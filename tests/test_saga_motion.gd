@@ -410,6 +410,68 @@ func lot8_runtime_visuals() -> void:
 	painter.draw_fighter(canvas,chariot,0)
 	check(painter.pose_suffix(chariot)=="_block" and canvas.drawings[0].texture.resource_path.ends_with("motion_2026-12-14_lot8/chariot_block.png"), "Actual Chariot blocked impact consumes its new drawing")
 
+# Independent pixel measurement belongs in validation, never in the draw loop.
+# It checks the native PNG named by the actual selected texture resource.
+func native_alpha_bounds(path: String, threshold: int) -> Rect2:
+	var source := Image.new()
+	var png := FileAccess.get_file_as_bytes(path)
+	if png.is_empty() or source.load_png_from_buffer(png) != OK: return Rect2()
+	source.convert(Image.FORMAT_RGBA8)
+	var pixels := source.get_data()
+	var width := source.get_width()
+	var left := width
+	var top := source.get_height()
+	var right := -1
+	var bottom := -1
+	for y in source.get_height():
+		for x in width:
+			if pixels[(y*width+x)*4+3] <= threshold: continue
+			left = mini(left,x)
+			top = mini(top,y)
+			right = maxi(right,x)
+			bottom = maxi(bottom,y)
+	return Rect2(left,top,right-left+1,bottom-top+1) if right >= left else Rect2()
+
+func motion_bounds_registration() -> void:
+	var painter := Painter.new()
+	painter.load_textures()
+	for suffix in ["_walk1","_walk2"]:
+		var key: String = "kate_soiree"+suffix
+		var selected := painter.saga_texture(key)
+		var authored: Dictionary = painter.motion.get_entry(key)
+		check(selected != null and not authored.is_empty() and selected.resource_path==authored.path, "Bounds refer to the actually selected Motion walk: "+key)
+		if selected != null:
+			var measured := native_alpha_bounds(selected.resource_path,16)
+			check(measured.has_area() and painter.visible_bounds(selected).is_equal_approx(measured), "Motion walk bounds match native alpha-16 pixels: "+key)
+		# Explicit legacy paths retain coverage even when Motion supersedes them.
+		for costume in ["kate","kate_soiree"]:
+			var legacy_path: String = "res://assets/dossier_curien/saga/"+costume+suffix+".png"
+			var legacy := painter.cached(legacy_path)
+			check(legacy != null and legacy.resource_path==legacy_path, "Preserved legacy walk remains independently loadable: "+costume+suffix)
+			if legacy != null:
+				var measured := native_alpha_bounds(legacy_path,16)
+				check(measured.has_area() and painter.visible_bounds(legacy).is_equal_approx(measured), "Legacy walk registration still matches its own alpha-16 pixels: "+costume+suffix)
+	# The oldest Motion collection has no alpha-16 review box; its own measured
+	# visible-alpha box must remain usable without borrowing another pose's data.
+	var older: Dictionary = painter.motion.get_entry("linda_block")
+	var older_texture := painter.saga_texture("linda_block")
+	check(not older.has("review_bbox_alpha_gt16") and older_texture != null and painter.visible_bounds(older_texture).is_equal_approx(native_alpha_bounds(older_texture.resource_path,int(older.visible_alpha_threshold))), "Older Motion collection retains its recorded visible-alpha threshold")
+	var fallback := {"dimensions":[100,120],"review_bbox_alpha_gt16":[2,3,90,110],"visible_bbox":[4,5,80,100],"alpha_bbox":[1,1,99,119]}
+	check(Painter.motion_visible_bounds(fallback)==Rect2(2,3,88,107), "Reviewed bounds take precedence over older measurements")
+	for invalid in [[-1,3,90,110],[2,3,101,110],[2,3,90,121],[90,3,2,110],[2,3,2,110],[2,3,INF,110],[2,3,"90",110],[]]:
+		var candidate := fallback.duplicate(true)
+		candidate.review_bbox_alpha_gt16 = invalid
+		check(Painter.motion_visible_bounds(candidate)==Rect2(4,5,76,95), "Invalid reviewed bounds fall back to valid measured bounds: "+str(invalid))
+	fallback.erase("review_bbox_alpha_gt16")
+	fallback.erase("visible_bbox")
+	check(Painter.motion_visible_bounds(fallback)==Rect2(1,1,98,118), "Any-alpha bounds remain the final measured fallback")
+	fallback.alpha_bbox = [0,0,100,120]
+	check(Painter.motion_visible_bounds(fallback)==Rect2(0,0,100,120), "Valid bounds may touch the native canvas edges")
+	fallback.alpha_bbox = [0,0,101,120]
+	check(not Painter.motion_visible_bounds(fallback).has_area(), "No invalid measured rectangle is registered")
+	fallback.dimensions = [100,NAN]
+	check(not Painter.motion_visible_bounds(fallback).has_area(), "Nonfinite dimensions cannot define registered bounds")
+
 func press(arena, keycode: int) -> void:
 	var event := InputEventKey.new()
 	event.pressed = true
@@ -499,6 +561,7 @@ func run() -> void:
 	rikiya_runtime_poses()
 	lot7_runtime_poses()
 	lot8_runtime_visuals()
+	motion_bounds_registration()
 	await rikiya_match_end_states()
 	print("SAGA MOTION: %d checks, %d failures" % [checks,failures])
 	quit(0 if failures==0 else 1)

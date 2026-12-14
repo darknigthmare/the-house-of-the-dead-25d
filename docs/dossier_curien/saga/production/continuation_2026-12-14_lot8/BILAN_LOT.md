@@ -50,7 +50,7 @@ Les métadonnées et la fiche de la cartouche déclarent cet usage. La galerie c
 
 Le [rapport HUD](../support_hud_2026-12-14_lot8/RAPPORT.md) décrit les exclusions et les points d’intégration constatés. Cette rangée de cartouches est une adaptation du HUD du mode 2D ; elle ne vaut pas reproduction complète de l’écran arcade.
 
-## Vérification obtenue
+## Vérification initiale au commit 35cb004
 
 | Contrôle ciblé | Résultat |
 | --- | --- |
@@ -67,7 +67,27 @@ Le [rapport HUD](../support_hud_2026-12-14_lot8/RAPPORT.md) décrit les exclusio
 
 Le test Motion contrôle notamment le portrait, les trois contacts du MP7 et leurs origines de flash, le dessin des marches, les postures basses et le blocage de Chariot. Sa fermeture laisse désormais le temps aux lectures audio de terminer après leur arrêt : le dernier passage ne signale plus d’instance ObjectDB conservée, d’erreur ni d’avertissement.
 
-Les journaux et empreintes des fichiers testés sont conservés dans les [preuves Motion](../motion_2026-12-14_lot8/VALIDATION.json) et les [preuves HUD](../support_hud_2026-12-14_lot8/VALIDATION.json). Les 323 empreintes d’entrée Motion et les 13 empreintes d’entrée HUD ont également été comparées au checkout final : elles correspondent toutes. La validation réutilise le projet temporaire déjà importé, sans import global du dépôt.
+Les journaux et empreintes de cette première intégration sont conservés dans les [preuves Motion](../motion_2026-12-14_lot8/VALIDATION.json) et les [preuves HUD](../support_hud_2026-12-14_lot8/VALIDATION.json), explicitement associées au commit `35cb004`. Les 323 empreintes d’entrée Motion et les 13 empreintes d’entrée HUD correspondent à cette version. Le correctif du contrôle général de CI possède un reçu distinct, qui précise les fichiers et les résultats de la version suivante. La validation réutilise le projet temporaire déjà importé, sans import global du dépôt.
+
+## Correctif du contrôle général de CI
+
+La [CI nº 84](https://github.com/darknigthmare/the-house-of-the-dead-25d/actions/runs/49280166266) a validé les données, le web, le cœur déterministe et les contrôles V3, puis signalé deux échecs dans le smoke de la saga. Le sélecteur utilisait les nouvelles marches de Kate, mais le catalogue générique des marges ne contenait que leurs anciens chemins. Il renvoyait donc le canevas entier pour les nouveaux fichiers.
+
+Le correctif enregistre les bornes Motion dans ce catalogue. Il privilégie les bornes revues à alpha > 16, puis les bornes visibles ou alpha des anciens manifestes, après validation des nombres, dimensions et limites. La conversion du rectangle conserve le format position/taille attendu. L’échelle anatomique, les pivots, les points d’émission et l’assertion du smoke restent inchangés.
+
+Les nouveaux contrôles comparent les bornes aux pixels natifs des deux marches actives, des quatre marches historiques et d’une ancienne collection Motion. La lecture des PNG dans le test utilise explicitement leurs octets pour éviter les avertissements de chargement de ressources ; aucun fichier image n’est modifié.
+
+| Vérification après correction | Résultat |
+| --- | --- |
+| Smoke de la saga, assertion conservée | **854 contrôles, 0 échec** |
+| Motion et bornes réelles | **341 contrôles, 0 échec**, sans diagnostic |
+| Extension / galerie réelle | **1 029 contrôles, 0 échec** |
+| Fixtures de galerie | **64 contrôles, 0 échec** |
+| HUD | **140 contrôles, 0 échec** |
+| Boss Rush | **74 contrôles, 0 échec** |
+| Atelier technique | **72 exercices, 229 contrôles, 0 erreur** ; six instances ObjectDB signalées à la fermeture de ce test distinct |
+
+Le [reçu final du correctif](../ci_fix_2026-12-14_lot8/VALIDATION.json) et ses journaux documentent cette validation. Les six instances signalées par le test Atelier ne sont pas assimilées à un échec fonctionnel, ni masquées par le bilan sans diagnostic du test Motion. Le correctif ne relance aucun import et conserve les treize PNG natifs.
 
 ## Travail restant et portée
 

@@ -195,5 +195,7 @@
     "Lot 7 reception reload and crouch still need neckline and jewellery harmonization. These fidelity revisions do not increase named-pose gap resolution.",
     "Manual head-to-chin/mask calibration retains head size but cannot remove native proportion differences without changing the source art.",
     "No screenshot, interactive graphical/controller playthrough, export, package rebuild or full-project suite is claimed here."
-  ]
+  ],
+  "validated_content_commit": "35cb00410d12feda975c38efaa458d104361298c",
+  "historical_receipt_note": "Initial lot-8 targeted validation. A subsequent CI smoke found missing registration of the new motion alpha bounds; the corrected runtime and final validation are documented separately in ci_fix_2026-12-14_lot8/VALIDATION.json."
 }

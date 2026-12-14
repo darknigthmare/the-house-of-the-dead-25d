@@ -284,5 +284,7 @@
     "No global import or global QA was run. Existing native texture imports were reused.",
     "Only the cartridge has an active display binding; the other five supports remain archive-only.",
     "The isolated HUD test does not certify the newly generated lot 8 motion images; those are validated separately by their owner."
-  ]
+  ],
+  "validated_content_commit": "35cb00410d12feda975c38efaa458d104361298c",
+  "historical_receipt_note": "Initial lot-8 targeted validation. A subsequent CI smoke found missing registration of the new motion alpha bounds; the corrected runtime and final validation are documented separately in ci_fix_2026-12-14_lot8/VALIDATION.json."
 }

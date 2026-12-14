@@ -96,6 +96,8 @@ func load_textures() -> void:
 	for key in motion.entries:
 		var entry: Dictionary = motion.entries[key]
 		var dimensions: Array = entry.dimensions
+		var bounds := motion_visible_bounds(entry)
+		if bounds.has_area(): visible_rects[entry.path] = bounds
 		pose_profiles[key] = {"pivot":[entry.pivot_px[0]/float(dimensions[0]),entry.pivot_px[1]/float(dimensions[1])],
 			"source_size":dimensions,"body_fraction":float(entry.standing_height_px)/float(dimensions[1])}
 		# Replacement art must not inherit a previous drawing's muzzle.
@@ -109,6 +111,19 @@ static func finite_numbers(value: Variant, count: int) -> bool:
 	for number in value:
 		if typeof(number) not in [TYPE_INT,TYPE_FLOAT] or not is_finite(float(number)): return false
 	return true
+
+static func motion_visible_bounds(entry: Dictionary) -> Rect2:
+	var dimensions = entry.get("dimensions")
+	if not finite_numbers(dimensions,2) or dimensions[0] <= 0 or dimensions[1] <= 0: return Rect2()
+	# Prefer reviewed alpha-16 silhouettes. Older Motion collections only carry
+	# visible-alpha or any-alpha boxes; validate each fallback independently.
+	for field in ["review_bbox_alpha_gt16", "visible_bbox", "alpha_bbox"]:
+		var box = entry.get(field)
+		if not finite_numbers(box,4): continue
+		if box[0] < 0 or box[1] < 0 or box[2] > dimensions[0] or box[3] > dimensions[1]: continue
+		if box[2] <= box[0] or box[3] <= box[1]: continue
+		return Rect2(box[0],box[1],box[2]-box[0],box[3]-box[1])
+	return Rect2()
 
 # Use the same native pixels, rectangle and transform as the painted body.
 # The returned point is in arena coordinates; origin_transform is applied once
@@ -279,8 +294,9 @@ func prop_at(c, id: String, x: float, bottom: float, h: float) -> void:
 	var index: int = int(c.elapsed / 12.0) % frames if prop_profiles[id].has("animate") else 0
 	c.draw_texture_rect_region(tex,Rect2(x-w/2,bottom-h,w,h),Rect2(cell.x * index,0,cell.x,cell.y))
 
-# Native masters retain their source pixels. Registered alpha bounds use a
-# 16/255 threshold so nearly invisible generator speckles do not move the feet.
+# Native masters retain their source pixels. Prefer reviewed alpha-16 bounds;
+# older Motion collections retain their recorded visible/any-alpha bounds.
+# Body scale still comes from anatomical pose profiles, not these rectangles.
 # Measurements are loaded once; drawing never reads back GPU texture data.
 func visible_bounds(tex: Texture2D) -> Rect2:
 	return visible_rects.get(tex.resource_path, Rect2(Vector2.ZERO, tex.get_size()))
