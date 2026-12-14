@@ -97,6 +97,48 @@
       "limitation": "This is not a SEGA game asset. It does not validate Scarlet Dawn's exact MP7 variant, stock or front-grip state, magazine length, accessories, markings, action poses, or animation timing.",
       "sha256": "7a200c7a74645dadb02545f9bca310de416306610fa77f1dd7295922f06b9661",
       "bytes": 55576
+    },
+    {
+      "id": "hotd2_james_sega_press_color",
+      "episode": "HOTD2",
+      "local": "hotd2_james_sega_press.jpg",
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+      "source": "https://game.watch.impress.co.jp/docs/20080310/hod02.jpg",
+      "context": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+      "source_kind": "SEGA promotional character render for HOTD2 & 3 Return, hosted by Game Watch",
+      "inspected": true,
+      "evidence": "James has a pale gray suit, white shirt, muted gray-green tie, very dark shoes, short dark brown hair with small front strands, and a light silver-metal pistol with a dark grip. The pose also appears in the original Dreamcast manual.",
+      "limitation": "2008 promotional image for the port collection, not a frame extracted from the original arcade game. Lighting and JPEG compression limit exact palette matching. One pose does not establish animation timing, hidden surfaces, or a real-world pistol model. Native Game Watch watermark retained.",
+      "sha256": "3de1b873292da6600e12be93979595141daee4817c1f5c6f3fd919fc41476043",
+      "bytes": 35418
+    },
+    {
+      "id": "hotd2_gary_sega_press_color",
+      "episode": "HOTD2",
+      "local": "hotd2_gary_sega_press.jpg",
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+      "source": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+      "context": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+      "source_kind": "SEGA promotional character render for HOTD2 & 3 Return, hosted by Game Watch",
+      "inspected": true,
+      "evidence": "Gary has a dark navy suit, white shirt, dark gray-green tie, reddish-brown shoes, wavy brown/chestnut hair, and a light silver-metal pistol with a dark grip. The pose also appears in the original Dreamcast manual.",
+      "limitation": "2008 promotional image for the port collection, not a frame extracted from the original arcade game. Lighting and JPEG compression limit exact palette matching. One pose does not establish animation timing, hidden surfaces, or a real-world pistol model. Native Game Watch watermark retained.",
+      "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe",
+      "bytes": 33269
+    },
+    {
+      "id": "hotd1_magician_windows_gameplay",
+      "episode": "HOTD1_PC",
+      "local": "hotd1_magician_windows_gameplay.jpg",
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd1_magician_windows_gameplay.jpg",
+      "source": "https://cdn.mobygames.com/screenshots/10094181-the-house-of-the-dead-windows-curien-activates-his-masterpiece-t.jpg",
+      "context": "https://www.mobygames.com/game/1218/the-house-of-the-dead/screenshots/windows/6345/",
+      "source_kind": "Primary game pixels from the original game's Windows port, screenshot hosted by MobyGames",
+      "inspected": true,
+      "evidence": "Full-body Magician in Curien's lab before combat, with two dark horns, pale segmented armor, angular shoulder plates, an exposed dark torso region, and asymmetric pale and dark regions on the limbs. Native image is 640 by 480 pixels.",
+      "limitation": "Windows port, not verified as pixel-identical to the Model 2 arcade model. The character is small within the screenshot and the scene lighting is cyan; exact palette, facial marks, fingers, plate boundaries, side views, walk cycle and timing cannot be certified from this image. Do not substitute HOTD2, 4 Special or remake models.",
+      "sha256": "9cd3c5a037097cd85db58c519ae9ddf6aec513cd394c4765465ef0c306e80377",
+      "bytes": 50249
     }
   ],
   "manual_sources": [

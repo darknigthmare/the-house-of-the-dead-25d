@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "scope": "Reused already imported test project; all Curien PNGs and recorded runtime/data/test inputs matched by SHA-256. No full workspace import or new export.",
+  "godot_version": "4.7.2.stable.official.ed1daf0bf",
+  "steps": [
+    {
+      "name": "smoke-curien",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://scripts/smoke_dossier_curien.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 2.825,
+      "log": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/qa_logs/smoke-curien.txt",
+      "sha256": "4a220763889ec051b4f3cef2ea985efc908921e80a306638b0d2dde87db196df",
+      "diagnostics": [],
+      "summary_lines": [
+        "DOSSIER CURIEN SMOKE: 0 failure(s)"
+      ],
+      "log_normalization": "Trailing horizontal whitespace and terminal blank lines removed only; original process output hash retained.",
+      "original_process_output_sha256": "4a220763889ec051b4f3cef2ea985efc908921e80a306638b0d2dde87db196df",
+      "script_sha256": "a2bff2b5c265ad61d271e16dca6ce6f0f4ca05c2bfcd7ee97316d38da304c894"
+    },
+    {
+      "name": "saga-archives",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_archives.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 0.277,
+      "log": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/qa_logs/saga-archives.txt",
+      "sha256": "5f6a27919dff58718efc35d55e88eaa578dea5c802f2712cf7eed78956c75bdb",
+      "diagnostics": [],
+      "summary_lines": [
+        "29 archives exercised, 0 failures"
+      ],
+      "log_normalization": "Trailing horizontal whitespace and terminal blank lines removed only; original process output hash retained.",
+      "original_process_output_sha256": "5f6a27919dff58718efc35d55e88eaa578dea5c802f2712cf7eed78956c75bdb",
+      "script_sha256": "9ff790514588ba0df88c684f4f1fff58858ffe49f8928847defd2c486916f50e"
+    },
+    {
+      "name": "smoke-saga",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://scripts/smoke_dossier_saga.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 7.992,
+      "log": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/qa_logs/smoke-saga.txt",
+      "sha256": "dc4a5aff1fc84eeb52327d6ec4bfc6285ce1d5afa1dce7fb933620f676bd15ea",
+      "diagnostics": [],
+      "summary_lines": [
+        "DOSSIER SAGA: 854 checks, 0 failures"
+      ],
+      "log_normalization": "Trailing horizontal whitespace and terminal blank lines removed only; original process output hash retained.",
+      "original_process_output_sha256": "dc4a5aff1fc84eeb52327d6ec4bfc6285ce1d5afa1dce7fb933620f676bd15ea",
+      "script_sha256": "f380c022d2fe1f5e6bac265b683839d1e9ec8b0cd4892654bf46d89e034712fb"
+    },
+    {
+      "name": "saga-expansion",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_expansion.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 5.687,
+      "log": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/qa_logs/saga-expansion.txt",
+      "sha256": "172217b7b626276baf4dca60ba4630026e5fb2b35463b073f466eb2aa3e0eda5",
+      "diagnostics": [],
+      "summary_lines": [
+        "SAGA EXPANSION: 1029 checks, 0 failures"
+      ],
+      "log_normalization": "Trailing horizontal whitespace and terminal blank lines removed only; original process output hash retained.",
+      "original_process_output_sha256": "172217b7b626276baf4dca60ba4630026e5fb2b35463b073f466eb2aa3e0eda5",
+      "script_sha256": "f33e0d6a593a3411dbb1afc546bab9396f100c7fc7667da4c6ceac1975faf75b"
+    },
+    {
+      "name": "saga-gallery",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_gallery.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 0.274,
+      "log": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/qa_logs/saga-gallery.txt",
+      "sha256": "84e0f85b3dcc886d631a6e8ce7bb33e90f863ad75ac573ee97968f253df72d1b",
+      "diagnostics": [],
+      "summary_lines": [
+        "SAGA GALLERY: 64 checks, 0 failures"
+      ],
+      "log_normalization": "Trailing horizontal whitespace and terminal blank lines removed only; original process output hash retained.",
+      "original_process_output_sha256": "84e0f85b3dcc886d631a6e8ce7bb33e90f863ad75ac573ee97968f253df72d1b",
+      "script_sha256": "0b5ca577ea6d1f90db1a2bbb4724d65a4b35e3f10e78e44e1a90468c2c3344c6"
+    },
+    {
+      "name": "saga-hud",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_hud.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 0.741,
+      "log": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/qa_logs/saga-hud.txt",
+      "sha256": "cc15c280d038c6d4ee2315fe9ba5f4f0c8a82b87138b481ed277cd5409d3133a",
+      "diagnostics": [],
+      "summary_lines": [
+        "SAGA HUD: 140 checks, 0 failures"
+      ],
+      "log_normalization": "Trailing horizontal whitespace and terminal blank lines removed only; original process output hash retained.",
+      "original_process_output_sha256": "cc15c280d038c6d4ee2315fe9ba5f4f0c8a82b87138b481ed277cd5409d3133a",
+      "script_sha256": "3c30a06344893429922d97906e0a769634b9b5513b6fc0d1ddd4f4e9cad00e20"
+    },
+    {
+      "name": "saga-rush",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_rush.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 2.338,
+      "log": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/qa_logs/saga-rush.txt",
+      "sha256": "964eebd83781dde4a1e8569b2a0dee8aabc98b145914164feb6db1fe0a04c0b7",
+      "diagnostics": [],
+      "summary_lines": [
+        "Boss Rush AMS: 74 checks, 0 failures."
+      ],
+      "log_normalization": "Trailing horizontal whitespace and terminal blank lines removed only; original process output hash retained.",
+      "original_process_output_sha256": "964eebd83781dde4a1e8569b2a0dee8aabc98b145914164feb6db1fe0a04c0b7",
+      "script_sha256": "01e3786876fb2bbc22aed6f7099c31c46328bd26a669ea954b08b0365a748794"
+    },
+    {
+      "name": "saga-lab",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_lab.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 2.829,
+      "log": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/qa_logs/saga-lab.txt",
+      "sha256": "ae9a3ccb449d664fdb6ac34e1c8860862b258f820fb22df81bb8eaecf1182954",
+      "diagnostics": [],
+      "summary_lines": [
+        "Atelier technique : 72/72 exercices, 229 contrôles, 0 erreurs."
+      ],
+      "log_normalization": "Trailing horizontal whitespace and terminal blank lines removed only; original process output hash retained.",
+      "original_process_output_sha256": "ae9a3ccb449d664fdb6ac34e1c8860862b258f820fb22df81bb8eaecf1182954",
+      "script_sha256": "1c9b70ae1f3644410ce43befd34ae3abbdd6141469e53a56f4b1112bb037562b"
+    }
+  ],
+  "all_exit_codes_zero": true,
+  "all_without_diagnostic": true,
+  "input_fingerprint_count": 786,
+  "tested_inputs": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/TESTED_INPUTS.json",
+  "no_full_workspace_import_or_export": true,
+  "historical_fixture_imports": 3,
+  "fixture_import_receipt": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/FIXTURE_IMPORT.json",
+  "fixture_source_receipt": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/TEST_FIXTURE_ADDITIONS.json",
+  "motion_receipt": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/VALIDATION.json",
+  "checked_assertions_in_counted_godot_suites_including_motion": 2835,
+  "archive_exercises": 29,
+  "curien_opening_smoke_failures": 0,
+  "motion_assertions": 445,
+  "ci_hud_test_added": true,
+  "teardown_corrections": [
+    "scripts/smoke_dossier_curien.gd: allow 100ms after queued node release",
+    "tests/test_saga_rush.gd: stop audio, process queued node release and allow 100ms",
+    "tests/test_saga_lab.gd: allow 100ms after stopped audio and queued node release"
+  ],
+  "initial_fixture_diagnostic": "The first opening smoke lacked historical environment PNGs in the scoped temporary test project. The exact existing Git sources were added only to that test project. Preserved before/after logs distinguish this fixture gap from a source-runtime defect.",
+  "prior_diagnostics_preserved": true
+}

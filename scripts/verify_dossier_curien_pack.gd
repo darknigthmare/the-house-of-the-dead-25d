@@ -11,7 +11,8 @@ const MOTION_MANIFEST_PATHS := [
 	"res://data/assets/dossier_curien_motion.json",
 	"res://data/assets/dossier_curien_motion_2026-11-20_lot6.json",
 	"res://data/assets/dossier_curien_motion_2026-12-14_lot7.json",
-	"res://data/assets/dossier_curien_motion_2026-12-14_lot8.json"
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot9.json"
 ]
 const ART_ROOT := "res://assets/dossier_curien/expansion/"
 const GALLERY_COLLECTIONS := [
@@ -41,6 +42,8 @@ var build_label := "mounted-pack"
 var expected_engine_minor := 7
 var compatibility_engine := false
 var motion_results: Array[Dictionary] = []
+var motion_source_results: Array[Dictionary] = []
+var motion_revision_results: Array[Dictionary] = []
 
 
 func _initialize() -> void:
@@ -268,16 +271,45 @@ func _motion(scripts: Dictionary) -> void:
 		var data := _read_object(manifest_path)
 		if not _check(data.get("assets") is Array and not data.assets.is_empty(), "Mounted motion manifest contains authored poses: " + manifest_path): return
 		_check(data.get("provisional", false) != true, "Packed motion manifest is finalized: " + manifest_path)
+		var collection_keys := {}
+		for item: Variant in data.assets:
+			if not _check(item is Dictionary, "Packed motion row is an object: " + manifest_path): continue
+			var key := str(item.get("art_id", item.get("fighter_id", ""))) + "_" + str(item.get("pose", ""))
+			_check(not collection_keys.has(key), "Each motion collection accepts a key only once: " + key)
+			collection_keys[key] = true
 		assets.append_array(data.assets)
 	if not scripts.has("saga_motion.gd") or not scripts.has("presentation.gd"): return
 	var motion: RefCounted = scripts["saga_motion.gd"].new()
 	if not _check(motion.load_manifest(), "Packed motion library accepts native textures and dimensions"): return
-	_check(motion.entries.size() == assets.size(), "Packed loader omits no authored pose from either collection")
-	var painter: RefCounted = scripts["presentation.gd"].new()
-	painter.load_textures()
-	for asset: Dictionary in assets:
+	var active := {}
+	var source_paths := {}
+	for value: Variant in assets:
+		if not value is Dictionary: continue
+		var asset: Dictionary = value
 		_check(asset.get("provenance_pending", false) != true, "Packed provenance complete: " + str(asset.get("path", "")))
 		var key := str(asset.get("art_id", asset.get("fighter_id", ""))) + "_" + str(asset.get("pose", ""))
+		var path := _resource_path(str(asset.get("path", "")))
+		if not _check(scripts["saga_motion.gd"].safe_path(path) and not source_paths.has(path), "Distinct safe native motion source: " + path): continue
+		source_paths[path] = true
+		var dimensions: Variant = asset.get("dimensions")
+		if not _check(_numeric_array(dimensions, 2) and dimensions[0] > 0 and dimensions[1] > 0, "Motion source declares native dimensions: " + key): continue
+		if not _check(_sha256_hex(asset.get("sha256")), "Motion source declares a SHA-256: " + key): continue
+		if not _check(ResourceLoader.exists(path, "Texture2D"), "Every motion source remains in the pack: " + path): continue
+		var native: Resource = ResourceLoader.load(path, "Texture2D")
+		if not _check(native is Texture2D and native.get_size().is_equal_approx(Vector2(dimensions[0], dimensions[1])), "Historical or active native texture retains dimensions: " + path): continue
+		motion_source_results.append({"key": key, "path": path, "dimensions": dimensions, "sha256": asset.sha256})
+		if asset.has("replaces") or asset.get("change_kind") == "registered_fidelity_revision":
+			if not _check(_motion_revision_matches(asset, active.get(key, {})), "Explicit revision binds the active identity, old path and SHA-256: " + key): continue
+			motion_revision_results.append({"key": key, "path": path, "replaces": asset.replaces})
+		elif not _check(not active.has(key), "An ordinary duplicate cannot replace an accepted pose: " + key):
+			continue
+		active[key] = asset
+	_check(motion.entries.size() == active.size(), "Packed loader contains every active pose after explicit revisions")
+	_check(assets.size() == active.size() + motion_revision_results.size(), "Only explicit revisions explain preserved inactive motion sources")
+	var painter: RefCounted = scripts["presentation.gd"].new()
+	painter.load_textures()
+	for key: String in active:
+		var asset: Dictionary = active[key]
 		var path := _resource_path(str(asset.get("path", "")))
 		var entry: Dictionary = motion.get_entry(key)
 		if not _check(not entry.is_empty() and str(entry.get("path", "")) == path, "Packed pose resolves declared path: " + key): continue
@@ -298,8 +330,31 @@ func _motion(scripts: Dictionary) -> void:
 		motion_results.append({"key":key, "path":path, "dimensions":dimensions, "pivot_px":asset.pivot_px, "standing_height_px":asset.standing_height_px})
 	counters["motion_manifests"] = MOTION_MANIFEST_PATHS.size()
 	counters["motion_manifest_assets"] = assets.size()
-	counters["loaded_motion_textures"] = motion_results.size()
-	_check(motion_results.size() == assets.size(), "Every authored texture is usable from the mounted PCK")
+	counters["motion_active_poses"] = active.size()
+	counters["motion_superseded_assets"] = motion_revision_results.size()
+	counters["loaded_motion_textures"] = motion_source_results.size()
+	counters["loaded_active_motion_poses"] = motion_results.size()
+	_check(motion_source_results.size() == assets.size(), "Every historical and active authored texture remains usable from the mounted PCK")
+	_check(motion_results.size() == active.size(), "Every active authored pose has its declared renderer calibration")
+
+
+func _sha256_hex(value: Variant) -> bool:
+	if not value is String or value.length() != 64: return false
+	for character in value:
+		if not character in "0123456789abcdef": return false
+	return true
+
+
+func _motion_revision_matches(candidate: Dictionary, previous: Dictionary) -> bool:
+	if previous.is_empty() or candidate.get("change_kind") != "registered_fidelity_revision": return false
+	if typeof(candidate.get("counts_as_named_pose_resolution")) != TYPE_BOOL or candidate.counts_as_named_pose_resolution: return false
+	var target: Variant = candidate.get("replaces")
+	if not target is Dictionary or target.size() != 2 or not target.has("path") or not target.has("sha256"): return false
+	if not target.path is String or target.path.begins_with("res://") or not _sha256_hex(target.sha256): return false
+	if target.path != previous.get("path") or target.sha256 != previous.get("sha256") or candidate.get("path") == target.path: return false
+	return (candidate.get("fighter_id") == previous.get("fighter_id")
+		and candidate.get("art_id", candidate.get("fighter_id")) == previous.get("art_id", previous.get("fighter_id"))
+		and candidate.get("pose") == previous.get("pose"))
 
 
 func _options() -> bool:
@@ -373,7 +428,8 @@ func _finish() -> void:
 		"scope": "mounted_pck_resources_only", "main_scene_instantiated": false,
 		"checks": checks, "failures": failures, "counts": counters,
 		"scripts": script_results, "textures": texture_results, "linda": linda_results, "motion": motion_results,
-		"notes": ["Textures are loaded through ResourceLoader and import remapping; source PNG bytes are not required inside the PCK.", "This verifies packaging and resource calibration, not animation smoothness or canonical visual fidelity."]
+		"motion_sources": motion_source_results, "motion_revisions": motion_revision_results,
+		"notes": ["Textures are loaded through ResourceLoader and import remapping; source PNG bytes are not required inside the PCK.", "Revision target hashes are compared against preserved manifest metadata; the source PNG byte hashes are verified by the Node release gate before packaging.", "This verifies packaging and resource calibration, not animation smoothness or canonical visual fidelity."]
 	}
 	if not report_path.is_empty():
 		var file := FileAccess.open(report_path, FileAccess.WRITE)

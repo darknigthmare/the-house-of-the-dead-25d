@@ -1,0 +1,23 @@
+{
+  "command": [
+    "godot",
+    "--headless",
+    "--verbose",
+    "--path",
+    "/tmp/hotd-support-gallery-yptacn90",
+    "--script",
+    "res://scripts/smoke_dossier_curien.gd"
+  ],
+  "exit_code": 0,
+  "log": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/qa_logs/smoke-curien-fixture-ready-before-drain.txt",
+  "sha256": "408a5b6421a198eab2344d044eef8af697e713ada2d7740d466d058b1c2a47b8",
+  "original_output_sha256": "408a5b6421a198eab2344d044eef8af697e713ada2d7740d466d058b1c2a47b8",
+  "script_sha256": "17a798a34ed7a8dafbf90215e1c3e1c02f9cf421c79df7fbfc16eb1276ae2728",
+  "diagnostics": [
+    "WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).",
+    "Leaked instance: AudioStreamWAV:9223372114633951104 - Reference count: 1",
+    "Leaked instance: AudioStreamPlaybackWAV:9223372115355371429 - Reference count: 1",
+    "Hint: Leaked instances typically happen when nodes are removed from the scene tree (with `remove_child()`) but not freed (with `free()` or `queue_free()`).",
+    "Orphan StringName: SFX (static: 0, total: 2)"
+  ]
+}

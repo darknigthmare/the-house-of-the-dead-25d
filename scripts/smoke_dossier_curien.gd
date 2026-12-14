@@ -86,5 +86,6 @@ func run() -> void:
 	verify(main.active_game==null and main.menu_layer.visible,"Original arcade menu restored")
 	main.queue_free()
 	await process_frame
+	await create_timer(0.1).timeout
 	print("DOSSIER CURIEN SMOKE: ", failures, " failure(s)")
 	quit(1 if failures else 0)

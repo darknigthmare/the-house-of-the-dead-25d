@@ -119,6 +119,50 @@ func cosmetic_timing() -> void:
 	for tick in 8: target.step(0,false,"",700)
 	check(target.block_ticks==0, "Block reaction expires independently")
 
+func registered_revisions() -> void:
+	var library := Motion.new()
+	var previous := entry("kate_soiree","reload")
+	previous.fighter_id = "kate"
+	previous.path = "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_reload.png"
+	previous.sha256 = "a".repeat(64)
+	var revision := previous.duplicate(true)
+	revision.path = "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png"
+	revision.sha256 = "b".repeat(64)
+	revision.pivot_px = [610,1150]
+	revision.change_kind = "registered_fidelity_revision"
+	revision.counts_as_named_pose_resolution = false
+	revision.replaces = {"path":previous.path,"sha256":previous.sha256}
+	check(library.load_data({"schema_version":1,"assets":[previous]},false), "Registered revision fixture starts from its historical entry")
+	check(library.append_data({"schema_version":1,"assets":[revision]},false) and library.entries.size()==1, "A verified revision succeeds without creating another active identity")
+	check(library.get_entry("kate_soiree_reload").path=="res://"+revision.path and library.get_entry("kate_soiree_reload").pivot_px==revision.pivot_px, "Explicit revision installs its own native path and calibration")
+	check(not library.append_data({"schema_version":1,"assets":[revision]},false), "Replaying a declaration against the superseded source is rejected")
+	check(previous.path.ends_with("lot7/kate_soiree_reload.png") and previous.pivot_px==[620,1160], "Input metadata of the historical drawing is not rewritten")
+	for changes in [
+		{"replaces":null},
+		{"replaces":{"path":previous.path,"sha256":"0".repeat(64)}},
+		{"replaces":{"path":previous.path,"sha256":previous.sha256,"extra":true}},
+		{"replaces":{"path":"res://"+previous.path,"sha256":previous.sha256}},
+		{"replaces":{"path":"assets/dossier_curien/motion_2026-12-14_lot7/other.png","sha256":previous.sha256}},
+		{"fighter_id":"gary"},{"art_id":"kate"},{"pose":"crouch"},
+		{"counts_as_named_pose_resolution":true},{"counts_as_named_pose_resolution":0},
+		{"change_kind":"missing_named_pose"},{"sha256":"bad"},
+		{"path":previous.path},{"standing_height_px":0}
+	]:
+		library.load_data({"schema_version":1,"assets":[previous]},false)
+		var invalid := revision.duplicate(true)
+		invalid.merge(changes,true)
+		check(not library.append_data({"schema_version":1,"assets":[invalid]},false) and library.entries.size()==1 and library.get_entry("kate_soiree_reload").path=="res://"+previous.path, "Invalid revision preserves the prior accepted art: "+str(changes))
+	library.load_data({"schema_version":1,"assets":[previous]},false)
+	var missing := revision.duplicate(true)
+	missing.path = "assets/dossier_curien/motion_2026-12-14_lot9/absent_test.png"
+	check(not library.append_data({"schema_version":1,"assets":[missing]}) and library.get_entry("kate_soiree_reload").path=="res://"+previous.path, "Unavailable replacement texture cannot discard the accepted source")
+	var ordinary := revision.duplicate(true)
+	ordinary.erase("replaces")
+	ordinary.erase("change_kind")
+	check(not library.append_data({"schema_version":1,"assets":[ordinary]},false), "Ordinary cross-collection duplicate still cannot replace historical art")
+	check(library.load_data({"schema_version":1,"assets":[previous,revision]},false) and library.get_entry("kate_soiree_reload").path=="res://"+previous.path, "One collection still keeps its first accepted identity")
+	check(not library.load_data({"schema_version":1,"assets":[revision]},false) and library.entries.is_empty(), "A revision cannot create an identity when its target was never accepted")
+
 func pose_selection_and_scale() -> void:
 	var painter := Painter.new()
 	var assets: Array = []
@@ -199,10 +243,16 @@ func rikiya_runtime_poses() -> void:
 	var historical = JSON.parse_string(FileAccess.get_file_as_string(Motion.MANIFEST))
 	var additions = JSON.parse_string(FileAccess.get_file_as_string(Motion.MANIFESTS[1]))
 	var expected_total := 0
+	var expected_keys := {}
+	var explicit_revisions := 0
 	for manifest_path in Motion.MANIFESTS:
 		var collection = JSON.parse_string(FileAccess.get_file_as_string(manifest_path))
 		expected_total += collection.assets.size()
-	check(painter.motion.entries.size()==expected_total, "Default renderer loads all dated motion collections")
+		for item in collection.assets:
+			expected_keys[str(item.get("art_id",item.fighter_id))+"_"+str(item.pose)] = true
+			if item.has("replaces"): explicit_revisions += 1
+	check(painter.motion.entries.size()==expected_keys.size(), "Default renderer loads every active identity across dated collections")
+	check(expected_total-expected_keys.size()==explicit_revisions, "Only explicit registered revisions separate raw files from active identities")
 	for item in historical.assets:
 		var key: String = str(item.get("art_id",item.fighter_id))+"_"+str(item.pose)
 		var actual: Dictionary = painter.motion.get_entry(key)
@@ -262,8 +312,16 @@ func lot7_runtime_poses() -> void:
 	var additions = JSON.parse_string(FileAccess.get_file_as_string("res://data/assets/dossier_curien_motion_2026-12-14_lot7.json"))
 	for item in additions.assets:
 		var identity := str(item.art_id)
-		var texture := painter.classic_art(item.id) if identity in ["rogan","g","chariot"] else painter.saga_texture(item.id)
-		check(texture != null and texture.get_size()==Vector2(item.dimensions[0],item.dimensions[1]), "Lot 7 drawing is consumed at its native dimensions: "+str(item.id))
+		# Preserve direct coverage of every historical source even when an exact
+		# path/hash declaration later supplies a revised active drawing.
+		var texture := painter.cached("res://"+str(item.path))
+		check(texture != null and texture.resource_path=="res://"+str(item.path) and texture.get_size()==Vector2(item.dimensions[0],item.dimensions[1]), "Lot 7 drawing remains loadable at its original path and dimensions: "+str(item.id))
+		var active: Dictionary = painter.motion.get_entry(str(item.id))
+		if not active.has("replaces"):
+			var selected := painter.classic_art(item.id) if identity in ["rogan","g","chariot"] else painter.saga_texture(item.id)
+			check(selected==texture, "Unrevised lot 7 entry remains the rendered source: "+str(item.id))
+		else:
+			check(active.replaces.path==item.path and active.replaces.sha256==item.sha256, "Revised lot 7 entry names the preserved historical path and hash: "+str(item.id))
 		var native_size := Vector2(item.dimensions[0],item.dimensions[1])
 		var pivot := Vector2(item.pivot_px[0],item.pivot_px[1])
 		var size := Motion.canvas_size(item,278.0)
@@ -472,6 +530,96 @@ func motion_bounds_registration() -> void:
 	fallback.dimensions = [100,NAN]
 	check(not Painter.motion_visible_bounds(fallback).has_area(), "Nonfinite dimensions cannot define registered bounds")
 
+func draws_registered_pose(painter, canvas: PaintRecorder, fighter, art_id: String, pose: String) -> bool:
+	if painter.pose_suffix(fighter,art_id) != "_"+pose: return false
+	var authored: Dictionary = painter.motion.get_entry(art_id+"_"+pose)
+	if authored.is_empty(): return false
+	canvas.clear()
+	painter.draw_fighter(canvas,fighter,0)
+	if canvas.drawings.size() != 1: return false
+	var drawing: Dictionary = canvas.drawings[0]
+	var native := Vector2(authored.dimensions[0],authored.dimensions[1])
+	var expected_size: Vector2 = native*float(fighter.profile.height)/float(authored.standing_height_px)
+	var source_pivot := Vector2(authored.pivot_px[0],authored.pivot_px[1])/native
+	var support: Vector2 = drawing.transform*(drawing.rect.position+source_pivot*drawing.rect.size)
+	return drawing.texture.resource_path==authored.path and drawing.rect.size.is_equal_approx(expected_size) and support.is_equal_approx(Vector2(fighter.x,Painter.floor_y(canvas.stage)))
+
+func lot9_runtime_poses() -> void:
+	var painter := Painter.new()
+	painter.load_textures()
+	var canvas := PaintRecorder.new()
+	var collection = JSON.parse_string(FileAccess.get_file_as_string("res://data/assets/dossier_curien_motion_2026-12-14_lot9.json"))
+	var resolved := 0
+	var revised := 0
+	for item in collection.assets:
+		var texture := painter.classic_art(item.id) if item.art_id in ["g","chariot","magician"] else painter.saga_texture(item.id)
+		var active: Dictionary = painter.motion.get_entry(str(item.id))
+		check(texture != null and texture.resource_path=="res://"+str(item.path) and active.path==texture.resource_path, "Lot 9 native texture is the accepted active source: "+str(item.id))
+		if texture != null:
+			var box: Array = item.review_bbox_alpha_gt16
+			check(painter.visible_bounds(texture).is_equal_approx(Rect2(box[0],box[1],box[2]-box[0],box[3]-box[1])), "Lot 9 selected texture carries its own reviewed bounds: "+str(item.id))
+		check(item.pose!="select" and item.runtime_role=="fighter_pose" and not item.has("emitter_px"), "Non-firing combat pose cannot become portrait or inherited emitter: "+str(item.id))
+		if item.has("replaces"):
+			revised += 1
+			check(active.replaces==item.replaces and not item.counts_as_named_pose_resolution and ResourceLoader.exists("res://"+str(item.replaces.path)), "Active registered revision keeps its declared historical resource: "+str(item.id))
+		else:
+			resolved += int(item.counts_as_named_pose_resolution)
+	var portraits := 0
+	for active in painter.motion.entries.values():
+		if active.pose=="select": portraits += 1
+	check(resolved==12 and revised==2 and portraits==1, "Lot 9 separates twelve missing poses, two revisions and the unchanged single portrait category")
+	for identity in [4,19,6]:
+		var fighter := Fighter.new(identity,400,1)
+		var art_id: String = "kate_soiree" if identity==6 else str(fighter.profile.id)
+		fighter.step(0,false,"special",1000)
+		var duration := int(fighter.move_data().end)
+		var expected_cost := fighter.shots_per_special
+		var recovery_seen := false
+		var recovery_correct := true
+		for tick in duration:
+			if identity != 6 and painter.pose_suffix(fighter,art_id)=="_recovery":
+				recovery_seen = true
+				recovery_correct = recovery_correct and draws_registered_pose(painter,canvas,fighter,art_id,"recovery") and canvas.flashes.is_empty()
+			fighter.step(0,false,"",1000)
+		if identity != 6:
+			check(recovery_seen and recovery_correct, "Actual special consumes calibrated non-firing recovery: "+art_id)
+		check(fighter.action=="" and fighter.ammo==fighter.profile.ammo-expected_cost, "New pose retains existing special duration and shot cost: "+art_id)
+		var depleted: int = fighter.ammo
+		fighter.step(0,false,"reload",1000)
+		check(fighter.ammo==depleted and draws_registered_pose(painter,canvas,fighter,art_id,"reload"), "Actual reload selects new source with no early ammunition or scale change: "+art_id)
+		for tick in int(fighter.profile.reload)-2: fighter.step(0,false,"",1000)
+		check(fighter.ammo==depleted and draws_registered_pose(painter,canvas,fighter,art_id,"reload"), "New reload art persists through its penultimate timing tick: "+art_id)
+		fighter.step(0,false,"",1000)
+		check(fighter.action=="" and fighter.ammo==fighter.profile.ammo and painter.pose_suffix(fighter,art_id)=="", "Reload refills at the existing final tick and returns to neutral: "+art_id)
+	for identity in [4,19,6,2]:
+		var fighter := Fighter.new(identity,400,1)
+		var art_id: String = "kate_soiree" if identity==6 else str(fighter.profile.id)
+		fighter.step(0,true,"",1000)
+		check(draws_registered_pose(painter,canvas,fighter,art_id,"crouch"), "Actual down input consumes new crouch at standing-equivalent scale: "+art_id)
+		fighter.step(0,false,"",1000)
+		check(not fighter.crouching and painter.pose_suffix(fighter,art_id)=="", "Releasing down restores the normal standing selection: "+art_id)
+	for identity in [1,2]:
+		var fighter := Fighter.new(identity,400,1)
+		fighter.step(-1,true,"",1000)
+		check(fighter.guarding and draws_registered_pose(painter,canvas,fighter,str(fighter.profile.id),"crouch_guard"), "Actual down-back consumes dedicated low guard: "+str(fighter.profile.id))
+	var agent_g := Fighter.new(1,400,1)
+	agent_g.step(-1,false,"",470)
+	var attacker := Fighter.new(0,470,-1)
+	attacker.begin("light")
+	attacker.tick = int(attacker.move_data().start)
+	check(not attacker.hit(agent_g) and agent_g.health==100 and agent_g.block_ticks>0 and draws_registered_pose(painter,canvas,agent_g,"g","block"), "Actual G blocked impact consumes new guard art without damage")
+	for facing in [-1,1]:
+		var magician := Fighter.new(3,400,facing)
+		var seen := {}
+		var native_geometry := true
+		for tick in 24:
+			magician.step(facing,false,"",1000.0 if facing==1 else 0.0)
+			var pose := painter.pose_suffix(magician)
+			seen[pose] = true
+			if pose in ["_walk1","_walk2"]:
+				native_geometry = native_geometry and draws_registered_pose(painter,canvas,magician,"magician",pose.trim_prefix("_"))
+		check(seen.has("_walk1") and seen.has("_walk2") and native_geometry and magician.action=="", "Actual Magician movement paints both native frames in this facing: "+str(facing))
+
 func press(arena, keycode: int) -> void:
 	var event := InputEventKey.new()
 	event.pressed = true
@@ -556,12 +704,14 @@ func rikiya_match_end_states() -> void:
 
 func run() -> void:
 	manifest_validation()
+	registered_revisions()
 	cosmetic_timing()
 	pose_selection_and_scale()
 	rikiya_runtime_poses()
 	lot7_runtime_poses()
 	lot8_runtime_visuals()
 	motion_bounds_registration()
+	lot9_runtime_poses()
 	await rikiya_match_end_states()
 	print("SAGA MOTION: %d checks, %d failures" % [checks,failures])
 	quit(0 if failures==0 else 1)

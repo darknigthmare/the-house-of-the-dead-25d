@@ -16,7 +16,8 @@ const MOTION_PATHS := [
 	"res://data/assets/dossier_curien_motion.json",
 	"res://data/assets/dossier_curien_motion_2026-11-20_lot6.json",
 	"res://data/assets/dossier_curien_motion_2026-12-14_lot7.json",
-	"res://data/assets/dossier_curien_motion_2026-12-14_lot8.json"
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot9.json"
 ]
 const GALLERY_PATHS := [
 	"res://data/assets/dossier_curien_gallery_2026-11-20.json",
@@ -127,6 +128,10 @@ func _build() -> bool:
 			if not entry is Dictionary or entry.get("provenance_pending", false) == true: return _fail("Every motion pose requires finalized provenance: " + motion_source)
 		buffers[motion_path] = motion_bytes
 		if baseline_set.has(motion_path): refreshed_manifest_count += 1
+	# The mounted baseline can predate the narrow HOTD2 HUD binding. Validate
+	# against the source script that this build is about to place in the pack.
+	var hud_contract: Resource = ResourceLoader.load(source_root.path_join("src/dossier_curien/saga_hud.gd"), "GDScript")
+	if not hud_contract is GDScript or not hud_contract.can_instantiate(): return _fail("Current episode HUD contract cannot be loaded from sources.")
 	for gallery_path: String in GALLERY_PATHS:
 		var gallery_source := source_root.path_join(gallery_path.trim_prefix("res://"))
 		var gallery_bytes := _read_bytes(gallery_source)
@@ -134,8 +139,10 @@ func _build() -> bool:
 		if _failed or gallery_parser.parse(gallery_bytes.get_string_from_utf8()) != OK or not gallery_parser.data is Dictionary or not gallery_parser.data.get("assets") is Array:
 			return _fail("Gallery manifest must contain an assets array: " + gallery_source)
 		for entry in gallery_parser.data.assets:
-			if not entry is Dictionary or entry.get("gallery", false) != true or entry.get("playable", true) != false or entry.get("animation_complete", true) != false or entry.get("runtime_role", "") != "bestiary":
-				return _fail("Gallery illustrations must remain explicitly non-playable, incomplete and assigned to the bestiary.")
+			if not entry is Dictionary: return _fail("Gallery manifest entry must be an object: " + gallery_source)
+			var bound_hud: bool = hud_contract.is_ammunition_entry(entry)
+			if entry.get("gallery", false) != true or entry.get("playable", true) != false or entry.get("animation_complete", true) != false or (entry.get("runtime_role", "") != "bestiary" and not bound_hud):
+				return _fail("Gallery illustrations must remain non-playable bestiary entries or match the exact episode HUD contract.")
 		buffers[gallery_path] = gallery_bytes
 		if baseline_set.has(gallery_path): refreshed_manifest_count += 1
 

@@ -1,0 +1,1303 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "repository": "darknigthmare/the-house-of-the-dead-25d",
+  "source_commit": "359cdff8c7a3140cee22d6dfb43582a1c17189eb",
+  "historical_manifests": [
+    {
+      "path": "data/assets/dossier_curien_motion.json",
+      "sha256": "d1eb9878ecb1d55a63a71ec544d3e4e888954f08a1e77f123976427551618270"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+      "sha256": "10e88a6fbd0c29b438e2516222a0b78086d0a53ac6d96ca0e43b4018bdd47b7e"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+      "sha256": "4e76019f3221c5d4105ad3579f36125380000b2370afa33448477814dfe4200b"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+      "sha256": "32de1118c8109313ec3012dcf0e6e94297c9d837aea5e2de2bdb7dbca47542ac"
+    }
+  ],
+  "scope": "Two explicit revisions of registered Kate reception poses and twelve genuinely missing combat poses. All historical PNGs and manifests remain unchanged.",
+  "provisional": false,
+  "summary": {
+    "assets": 14,
+    "bytes": 17399366,
+    "unique_sha256": 14,
+    "corrected_existing_visuals": 2,
+    "revised_registered_visuals": 2,
+    "resolved_named_pose_gaps": 12,
+    "selection_illustrations": 0,
+    "by_origin": {
+      "generated_imagegen_native": 14
+    }
+  },
+  "assets": [
+    {
+      "id": "kate_soiree_reload",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        0,
+        21,
+        1002,
+        1510
+      ],
+      "visible_bbox": [
+        209,
+        68,
+        851,
+        1485
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        208,
+        67,
+        852,
+        1486
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 1715378,
+      "sha256": "bff7b4299256327ac1e371220f5b6de38497d78599d0b51ad0a333aeea25eb1e",
+      "pivot_px": [
+        480,
+        1485
+      ],
+      "standing_height_px": 1335.953,
+      "anchors_px": {
+        "left_shoe_support": [
+          247,
+          1485
+        ],
+        "right_shoe_support": [
+          720,
+          1481
+        ],
+        "magazine_hand": [
+          637,
+          543
+        ],
+        "barrel_review": [
+          847,
+          365
+        ],
+        "earring_review": [
+          464,
+          249
+        ],
+        "neckline_opening_bottom": [
+          493,
+          429
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "registered_fidelity_revision",
+      "counts_as_named_pose_resolution": false,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 217 px versus reference 196 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_reload",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/review_sources/kate_soiree_reload_candidate1.png",
+        "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing reload action until its final timing tick; no early ammunition refill."
+      },
+      "replaces": {
+        "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_reload.png",
+        "sha256": "acaba497e56d073a4057aee59d3d46495084d62010f2792e9befe7f2c82c2dfa"
+      },
+      "revision_reason": "Align the collar opening and silver necklace with the approved lot-8 reception costume, retaining the corrected MP7. Keep the lot-7 PNG and manifest unchanged."
+    },
+    {
+      "id": "kate_soiree_crouch",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        37,
+        1234,
+        1254
+      ],
+      "visible_bbox": [
+        151,
+        120,
+        1131,
+        1145
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        150,
+        119,
+        1132,
+        1146
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 1139199,
+      "sha256": "bf2d756493548d2e7f7ba3143902a325d4ea101ac0dcfe21b87e8ae6d4c01a28",
+      "pivot_px": [
+        540,
+        1145
+      ],
+      "standing_height_px": 1539.116,
+      "anchors_px": {
+        "rear_shoe_support": [
+          224,
+          1132
+        ],
+        "front_shoe_support": [
+          870,
+          1139
+        ],
+        "folded_skirt_support": [
+          420,
+          1145
+        ],
+        "barrel_review": [
+          1128,
+          409
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "registered_fidelity_revision",
+      "counts_as_named_pose_resolution": false,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 250 px versus reference 196 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_crouch",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded down input without action, using anatomical standing-equivalent scale."
+      },
+      "replaces": {
+        "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+        "sha256": "45e6a1a8b04d504aba5d1d5104228d60f74743ebe9a0e54bb8c5b98f152f7bd0"
+      },
+      "revision_reason": "Align the collar opening and silver necklace with the approved lot-8 reception costume, retaining the corrected MP7. Keep the lot-7 PNG and manifest unchanged."
+    },
+    {
+      "id": "james_recovery",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "recovery",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        0,
+        19,
+        1008,
+        1536
+      ],
+      "visible_bbox": [
+        152,
+        77,
+        864,
+        1462
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        151,
+        76,
+        864,
+        1462
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 1517527,
+      "sha256": "b98b915a58685d1694cbe22e711d2727b47d4f0419b36e5634d2cd93dc096299",
+      "pivot_px": [
+        490,
+        1462
+      ],
+      "standing_height_px": 1249.762,
+      "anchors_px": {
+        "left_shoe_support": [
+          208,
+          1462
+        ],
+        "right_shoe_support": [
+          807,
+          1449
+        ],
+        "relaxed_hand": [
+          684,
+          573
+        ],
+        "barrel_review": [
+          709,
+          481
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 203 px versus reference 147 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "james_recovery",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing special recovery outside contact windows; no change to ammunition or action duration."
+      }
+    },
+    {
+      "id": "james_reload",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        65,
+        3,
+        988,
+        1536
+      ],
+      "visible_bbox": [
+        197,
+        56,
+        821,
+        1500
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        196,
+        55,
+        822,
+        1501
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 1565782,
+      "sha256": "a3df239e299b52037ac7eb6665740e4f55da8d9e66010be7423332ebedfca70f",
+      "pivot_px": [
+        495,
+        1500
+      ],
+      "standing_height_px": 1274.388,
+      "anchors_px": {
+        "left_shoe_support": [
+          269,
+          1500
+        ],
+        "right_shoe_support": [
+          795,
+          1485
+        ],
+        "magazine_hand": [
+          650,
+          559
+        ],
+        "barrel_review": [
+          765,
+          355
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 207 px versus reference 147 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "james_reload",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing reload action until its final timing tick; no early ammunition refill."
+      }
+    },
+    {
+      "id": "james_crouch",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+      "dimensions": [
+        1225,
+        1284
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        29,
+        1179,
+        1261
+      ],
+      "visible_bbox": [
+        137,
+        130,
+        1045,
+        1190
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        137,
+        129,
+        1045,
+        1190
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 973263,
+      "sha256": "60889fc4b8801b9799f6096717bd593a5e47c50c150f7e786156f6fea22249cf",
+      "pivot_px": [
+        570,
+        1190
+      ],
+      "standing_height_px": 1459.082,
+      "anchors_px": {
+        "rear_shoe_support": [
+          215,
+          1187
+        ],
+        "front_shoe_support": [
+          967,
+          1186
+        ],
+        "knee_support": [
+          470,
+          1190
+        ],
+        "barrel_review": [
+          1042,
+          350
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 237 px versus reference 147 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "james_crouch",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded down input without action, using anatomical standing-equivalent scale."
+      }
+    },
+    {
+      "id": "gary_recovery",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "recovery",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        39,
+        65,
+        1056,
+        1448
+      ],
+      "visible_bbox": [
+        199,
+        72,
+        886,
+        1385
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        198,
+        71,
+        887,
+        1386
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 786395,
+      "sha256": "8b8deae5a22dfd4bb84bd7f66dec733f07eaccf741239259de082a9a1ab1a92a",
+      "pivot_px": [
+        530,
+        1385
+      ],
+      "standing_height_px": 1245.925,
+      "anchors_px": {
+        "left_shoe_support": [
+          269,
+          1385
+        ],
+        "right_shoe_support": [
+          834,
+          1382
+        ],
+        "relaxed_hand": [
+          706,
+          554
+        ],
+        "barrel_review": [
+          753,
+          461
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 201 px versus reference 146 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "gary_recovery",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing special recovery outside contact windows; no change to ammunition or action duration."
+      }
+    },
+    {
+      "id": "gary_reload",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        50,
+        51,
+        1072,
+        1448
+      ],
+      "visible_bbox": [
+        253,
+        69,
+        837,
+        1387
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        252,
+        69,
+        838,
+        1388
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 770243,
+      "sha256": "e4541fedc6b11042f3984c2eb9e8ba4bc60f156b97a8169f1f277e69bdf75ff1",
+      "pivot_px": [
+        535,
+        1387
+      ],
+      "standing_height_px": 1252.123,
+      "anchors_px": {
+        "left_shoe_support": [
+          314,
+          1387
+        ],
+        "right_shoe_support": [
+          779,
+          1383
+        ],
+        "magazine_hand": [
+          664,
+          567
+        ],
+        "barrel_review": [
+          787,
+          374
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 202 px versus reference 146 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "gary_reload",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing reload action until its final timing tick; no early ammunition refill."
+      }
+    },
+    {
+      "id": "gary_crouch",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+      "dimensions": [
+        1377,
+        1142
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        55,
+        49,
+        1331,
+        1118
+      ],
+      "visible_bbox": [
+        250,
+        69,
+        1110,
+        1103
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        249,
+        68,
+        1110,
+        1104
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 962423,
+      "sha256": "323532aecf9db7d80fa0f4f2a96bf435260a17dd4117cd97e5eefef52da3c507",
+      "pivot_px": [
+        645,
+        1103
+      ],
+      "standing_height_px": 1524.863,
+      "anchors_px": {
+        "rear_shoe_support": [
+          316,
+          1087
+        ],
+        "front_shoe_support": [
+          1015,
+          1093
+        ],
+        "knee_support": [
+          611,
+          1103
+        ],
+        "barrel_review": [
+          1106,
+          288
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 246 px versus reference 146 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "gary_crouch",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded down input without action, using anatomical standing-equivalent scale."
+      }
+    },
+    {
+      "id": "magician_walk1",
+      "fighter_id": "magician",
+      "art_id": "magician",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        63,
+        39,
+        1000,
+        1488
+      ],
+      "visible_bbox": [
+        125,
+        51,
+        891,
+        1400
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        125,
+        50,
+        892,
+        1400
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 1590053,
+      "sha256": "1e4cd33acf9a04051f1c106bb85481e9c4c25bc12cb4f88bd255732c7916f94d",
+      "pivot_px": [
+        520,
+        1450
+      ],
+      "standing_height_px": 1406.685,
+      "anchors_px": {
+        "rear_claw_tip": [
+          299,
+          1264
+        ],
+        "front_claw_tip": [
+          825,
+          1399
+        ],
+        "lower_hand_tip": [
+          166,
+          831
+        ],
+        "raised_hand_tip": [
+          844,
+          378
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 143 px versus reference 92 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "magician_walk1",
+      "references": [
+        "assets/dossier_curien/magician_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd1_magician_windows_gameplay.jpg"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "First authored walking slot during grounded movement. The drawing depicts an adapted floating phase, not a certified original ground-contact frame."
+      },
+      "movement_adaptation": "Floating movement phase mapped to the existing walk1/walk2 selector; no change to altitude, jump or collision rules."
+    },
+    {
+      "id": "magician_walk2",
+      "fighter_id": "magician",
+      "art_id": "magician",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        0,
+        35,
+        1008,
+        1536
+      ],
+      "visible_bbox": [
+        174,
+        42,
+        874,
+        1405
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        173,
+        41,
+        875,
+        1406
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 1615942,
+      "sha256": "a8216be2bd487318fd01f317500f70805ed095038327b6f9dc76f559b4ad5c64",
+      "pivot_px": [
+        520,
+        1450
+      ],
+      "standing_height_px": 1406.685,
+      "anchors_px": {
+        "rear_claw_tip": [
+          252,
+          1342
+        ],
+        "front_claw_tip": [
+          834,
+          1404
+        ],
+        "lower_hand_tip": [
+          242,
+          859
+        ],
+        "raised_hand_tip": [
+          829,
+          356
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 143 px versus reference 92 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "magician_walk2",
+      "references": [
+        "assets/dossier_curien/magician_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd1_magician_windows_gameplay.jpg"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Second authored walking slot during grounded movement. The drawing depicts an adapted floating phase, not a certified original ground-contact frame."
+      },
+      "movement_adaptation": "Floating movement phase mapped to the existing walk1/walk2 selector; no change to altitude, jump or collision rules."
+    },
+    {
+      "id": "g_block",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        19,
+        1185,
+        1312
+      ],
+      "visible_bbox": [
+        175,
+        62,
+        994,
+        1267
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        174,
+        61,
+        995,
+        1267
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 766848,
+      "sha256": "0eb3ce229435a1605ce33e6ffbaab75f079afc6127c40321e1b6fc33931774fa",
+      "pivot_px": [
+        560,
+        1267
+      ],
+      "standing_height_px": 1448.0,
+      "anchors_px": {
+        "left_shoe_support": [
+          240,
+          1267
+        ],
+        "right_shoe_support": [
+          963,
+          1248
+        ],
+        "guard_fist": [
+          708,
+          137
+        ],
+        "barrel_review": [
+          747,
+          440
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 208 px versus reference 130 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "g_block",
+      "references": [
+        "assets/dossier_curien/g_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing standing blocked-impact timer, or stationary standing guard."
+      }
+    },
+    {
+      "id": "g_crouch_guard",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        33,
+        71,
+        1188,
+        1254
+      ],
+      "visible_bbox": [
+        239,
+        201,
+        959,
+        1110
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        239,
+        200,
+        959,
+        1110
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 698922,
+      "sha256": "a6b665c83025031162092c00e15e4b3d3b449519cbeb6170a85326af10818516",
+      "pivot_px": [
+        545,
+        1110
+      ],
+      "standing_height_px": 1517.615,
+      "anchors_px": {
+        "rear_shoe_support": [
+          301,
+          1109
+        ],
+        "front_shoe_support": [
+          911,
+          1104
+        ],
+        "knee_support": [
+          554,
+          1110
+        ],
+        "guard_fist": [
+          790,
+          301
+        ],
+        "barrel_review": [
+          746,
+          594
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 218 px versus reference 130 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "g_crouch_guard",
+      "references": [
+        "assets/dossier_curien/g_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded down-back input without action; dedicated low guard."
+      }
+    },
+    {
+      "id": "chariot_crouch",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        17,
+        21,
+        1516,
+        1009
+      ],
+      "visible_bbox": [
+        131,
+        240,
+        1466,
+        1003
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        131,
+        240,
+        1466,
+        1004
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 1610089,
+      "sha256": "d6a99c75176e23bdeead676f2cbd38ed7c6d70ac2546d4468e9a48133b4784df",
+      "pivot_px": [
+        620,
+        1003
+      ],
+      "standing_height_px": 1252.123,
+      "anchors_px": {
+        "rear_sole": [
+          184,
+          1003
+        ],
+        "front_sole": [
+          938,
+          1001
+        ],
+        "rear_weapon_grip": [
+          491,
+          738
+        ],
+        "front_weapon_grip": [
+          950,
+          619
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 202 px versus reference 146 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "chariot_crouch",
+      "references": [
+        "assets/dossier_curien/chariot_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded down input without action, using anatomical standing-equivalent scale."
+      }
+    },
+    {
+      "id": "chariot_crouch_guard",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        0,
+        33,
+        1458,
+        997
+      ],
+      "visible_bbox": [
+        197,
+        37,
+        1453,
+        987
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        196,
+        36,
+        1454,
+        988
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "bytes": 1687302,
+      "sha256": "afd9a12ff85ee3fc6b69dde82534c9e161720b0c8ff2aff85eff3dae291b3f1a",
+      "pivot_px": [
+        655,
+        987
+      ],
+      "standing_height_px": 1190.137,
+      "anchors_px": {
+        "rear_sole": [
+          270,
+          987
+        ],
+        "front_sole": [
+          1010,
+          977
+        ],
+        "rear_weapon_grip": [
+          535,
+          585
+        ],
+        "front_weapon_grip": [
+          870,
+          413
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 192 px versus reference 146 px. Low silhouettes, weapons and projecting horns do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "provenance_asset_id": "chariot_crouch_guard",
+      "references": [
+        "assets/dossier_curien/chariot_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded down-back input without action; dedicated low guard."
+      }
+    }
+  ]
+}

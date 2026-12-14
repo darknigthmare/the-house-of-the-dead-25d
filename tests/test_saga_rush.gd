@@ -90,5 +90,8 @@ func run() -> void:
 		DirAccess.remove_absolute(ProjectSettings.globalize_path(folder.path_join(f)))
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(folder))
 	print("Boss Rush AMS: %d checks, %d failures." % [checks,failures])
+	a.audio_player.stop()
 	a.queue_free()
+	await process_frame
+	await create_timer(0.1).timeout
 	quit(1 if failures else 0)
