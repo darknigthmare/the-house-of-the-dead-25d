@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "source_baseline_commit": "334de2ade179ce40946988e4ff0b470afdb9cafc",
+  "manual_landmark_uncertainty_px": 8,
+  "runtime_scale_source": {
+    "path": "src/dossier_curien/presentation.gd",
+    "sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423",
+    "function": "draw_fighter",
+    "default_body_fraction": "905.0/1024.0",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "guard_pose_overrides_present": false,
+    "note": "Both legacy guards use the existing default body fraction. Bounding boxes do not define standing-equivalent stature."
+  },
+  "references": {
+    "lisa": {
+      "path": "assets/dossier_curien/saga/lisa_guard.png",
+      "sha256": "9eae65e1f0b631527c575a522a78a890779ca4f5f1e587743075c9a329793ba2",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        236,
+        58,
+        793,
+        958
+      ],
+      "standing_height_px": 905,
+      "head_crown_y_px": 58,
+      "chin_y_px": 200,
+      "head_landmark_span_px": 142,
+      "measurement_note": "Manually reviewed vertical crown-to-chin landmarks on the preserved historical guard. Isaac crown includes the close-fitting cap. This reference transfers the existing display scale only; official sources govern appearance and equipment."
+    },
+    "isaac": {
+      "path": "assets/dossier_curien/saga/isaac_guard.png",
+      "sha256": "64be5ea484c49379008f91deba085c3dbcff04bdbbfc6eaa73244887b9eeec3c",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        220,
+        57,
+        812,
+        957
+      ],
+      "standing_height_px": 905,
+      "head_crown_y_px": 57,
+      "chin_y_px": 210,
+      "head_landmark_span_px": 153,
+      "measurement_note": "Manually reviewed vertical crown-to-chin landmarks on the preserved historical guard. Isaac crown includes the close-fitting cap. This reference transfers the existing display scale only; official sources govern appearance and equipment."
+    }
+  },
+  "limitations": [
+    "Manual image-plane measurements are approximate within the recorded pixel uncertainty.",
+    "Historical guards establish display scale only; neither their costume details nor their weapon appearance is adopted.",
+    "No canonical body dimensions or original animation is certified."
+  ]
+}

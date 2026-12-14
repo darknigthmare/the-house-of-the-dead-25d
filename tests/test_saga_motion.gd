@@ -21,14 +21,17 @@ class PaintRecorder:
 	var transform := Transform2D.IDENTITY
 	var drawings: Array = []
 	var flashes: Array = []
+	var lines: Array = []
 	func clear() -> void:
 		drawings.clear()
 		flashes.clear()
+		lines.clear()
 		transform = Transform2D.IDENTITY
 	func draw_set_transform_matrix(value: Transform2D) -> void: transform = value
 	func draw_texture_rect(texture: Texture2D, rectangle: Rect2, _tile: bool, _modulate := Color.WHITE) -> void:
 		drawings.append({"texture":texture, "rect":rectangle, "transform":transform})
-	func draw_line(_from: Vector2, _to: Vector2, _color: Color, _width := 1.0, _antialiased := false) -> void: pass
+	func draw_line(from: Vector2, to: Vector2, _color: Color, _width := 1.0, _antialiased := false) -> void:
+		lines.append({"from":from,"to":to,"transform":transform})
 	func draw_circle(position: Vector2, _radius: float, _color: Color) -> void: flashes.append(position)
 
 var checks := 0
@@ -567,7 +570,7 @@ func lot9_runtime_poses() -> void:
 	var portraits := 0
 	for active in painter.motion.entries.values():
 		if active.pose=="select": portraits += 1
-	check(resolved==12 and revised==2 and portraits==3, "Lot 9 retains twelve missing poses and two revisions alongside the three current selection portraits")
+	check(resolved==12 and revised==2 and portraits==5, "Lot 9 retains twelve missing poses and two revisions alongside the five current selection portraits")
 	for identity in [4,19,6]:
 		var fighter := Fighter.new(identity,400,1)
 		var art_id: String = "kate_soiree" if identity==6 else str(fighter.profile.id)
@@ -737,6 +740,168 @@ func lot10_native_gunfire() -> void:
 				check(hit_ticks==expectation.hit_ticks and target.health==expectation.health and fighter.ammo==expectation.ammo, "Corrected artwork preserves real hit windows, damage and ammunition: "+label)
 				check(fighter.action=="" and fighter.tick==38 and is_equal_approx(fighter.x,400-facing*expectation.retreat), "Corrected artwork preserves the 38-tick action and Gary's forty-unit retreat: "+label)
 
+func lot11_runtime_visuals() -> void:
+	var painter := Painter.new()
+	painter.load_textures()
+	var canvas := PaintRecorder.new()
+	var collection = JSON.parse_string(FileAccess.get_file_as_string("res://data/assets/dossier_curien_motion_2026-12-14_lot11.json"))
+	var corrections := 0
+	var resolutions := 0
+	var portraits := 0
+	for item in collection.assets:
+		var texture := painter.saga_texture(str(item.id))
+		var active: Dictionary = painter.motion.get_entry(str(item.id))
+		check(texture != null and texture.resource_path=="res://"+str(item.path) and active.get("path")==texture.resource_path, "Lot 11 selects the native Lisa/Isaac drawing: "+str(item.id))
+		var selection: bool = item.pose=="select"
+		portraits += int(selection)
+		check(item.runtime_role==("selection_illustration" if selection else "fighter_pose") and active.has("emitter_px")==(item.pose=="contact"), "Portrait/combat roles and measured firing emitters remain distinct: "+str(item.id))
+		if item.change_kind=="legacy_fidelity_correction":
+			corrections += 1
+			var legacy_path := "res://"+str(item.legacy_replacement.path)
+			check(not item.counts_as_named_pose_resolution and ResourceLoader.exists(legacy_path) and FileAccess.get_sha256(legacy_path)==item.legacy_replacement.sha256, "Legacy Lisa/Isaac source remains imported with exact preserved bytes: "+str(item.id))
+		elif item.change_kind=="missing_named_pose":
+			resolutions += int(item.counts_as_named_pose_resolution)
+		if item.pose in ["walk1","walk2"] and texture != null:
+			var measured := native_alpha_bounds(texture.resource_path,16)
+			check(measured.has_area() and painter.visible_bounds(texture).is_equal_approx(measured), "Generic bounds follow the actually selected Lisa/Isaac walk: "+str(item.id))
+	check(corrections==12 and resolutions==9 and portraits==2 and collection.assets.size()==21, "Lot 11 separates nine missing poses, ten combat corrections and two portrait corrections")
+	check(painter.motion.entries.size()==111 and not painter.motion.has_pose("rogan","block") and not painter.motion.has_pose("rogan","crouch_guard") and not painter.motion.has_pose("rogan","jump_fall") and not painter.motion.has_pose("g","jump_rise") and not painter.motion.has_pose("g","jump_fall"), "All 111 active visuals load while the five deferred Rogan/G proposals remain absent")
+	for identity in [5,8]:
+		var fighter := Fighter.new(identity,400,1)
+		var art_id: String = fighter.profile.id
+		canvas.case_id = fighter.profile.home
+		canvas.phase = "select"
+		canvas.preview = identity
+		canvas.clear()
+		painter.illustration(canvas)
+		check(canvas.drawings.size()==1 and canvas.drawings[0].texture.resource_path.ends_with("motion_2026-12-14_lot11/"+art_id+"_select.png"), "Actual character selection paints the corrected portrait: "+art_id)
+		canvas.phase = "fight"
+		canvas.clear()
+		painter.draw_fighter(canvas,fighter,0)
+		check(canvas.drawings.size()==1 and canvas.drawings[0].texture.resource_path.ends_with("motion_2026-12-14_lot11/"+art_id+"_guard.png") and canvas.flashes.is_empty() and canvas.lines.is_empty(), "Entering combat selects the coherent guard without a firing effect: "+art_id)
+		for facing in [-1,1]:
+			var other_x := 1000.0 if facing==1 else 0.0
+			for direction in [facing,-facing]:
+				var walker := Fighter.new(identity,400,facing)
+				var seen := {}
+				var geometry := true
+				for tick in 24:
+					walker.step(direction,false,"",other_x)
+					var pose := painter.pose_suffix(walker)
+					seen[pose] = true
+					if pose in ["_walk1","_walk2"]:
+						geometry = geometry and draws_registered_pose(painter,canvas,walker,art_id,pose.trim_prefix("_")) and canvas.lines.is_empty() and canvas.flashes.is_empty()
+				check(seen.has("_walk1") and seen.has("_walk2") and geometry and walker.guarding==(direction==-facing), "Forward/backward walking consumes both poses at native scale and planted pivots: "+art_id+" "+str(facing)+" "+str(direction))
+			if identity==5:
+				fighter = Fighter.new(identity,400,facing)
+				fighter.step(0,true,"",other_x)
+				check(fighter.crouching and not fighter.guarding and draws_registered_pose(painter,canvas,fighter,art_id,"crouch"), "Lisa down input paints the dedicated crouch without applying generic squat shrink: "+str(facing))
+				fighter.step(-facing,true,"",other_x)
+				check(fighter.guarding and fighter.crouching and not fighter.moving and draws_registered_pose(painter,canvas,fighter,art_id,"crouch_guard"), "Lisa down-back paints the distinct low guard at anatomical scale: "+str(facing))
+				fighter.step(0,false,"",other_x)
+				check(not fighter.guarding and not fighter.crouching and painter.pose_suffix(fighter)=="", "Releasing Lisa low input restores the coherent neutral pose: "+str(facing))
+				fighter.step(-facing,false,"",other_x)
+				var blocker_attacker := Fighter.new(0,fighter.x+facing*70,-facing)
+				blocker_attacker.step(0,false,"light",fighter.x)
+				while blocker_attacker.tick < int(blocker_attacker.move_data().start): blocker_attacker.step(0,false,"",fighter.x)
+				check(blocker_attacker.can_strike(fighter) and not blocker_attacker.hit(fighter) and fighter.health==100 and fighter.ammo==6 and fighter.block_ticks==8 and draws_registered_pose(painter,canvas,fighter,art_id,"block"), "Actual Lisa blocked impact consumes standing guard with no damage or ammunition cost: "+str(facing))
+			fighter = Fighter.new(identity,400,facing)
+			var attacker := Fighter.new(0,400+facing*70,-facing)
+			attacker.step(0,false,"light",fighter.x)
+			while attacker.tick < int(attacker.move_data().start): attacker.step(0,false,"",fighter.x)
+			check(attacker.can_strike(fighter) and attacker.hit(fighter) and fighter.health==93 and draws_registered_pose(painter,canvas,fighter,art_id,"recoil"), "Unblocked impact consumes the calibrated recoil and preserves light-hit damage: "+art_id+" "+str(facing))
+
+func lot11_reload_timing() -> void:
+	var painter := Painter.new()
+	painter.load_textures()
+	var canvas := PaintRecorder.new()
+	for identity in [5,8]:
+		for facing in [-1,1]:
+			var fighter := Fighter.new(identity,400,facing)
+			var art_id: String = fighter.profile.id
+			canvas.case_id = fighter.profile.home
+			var other_x := 1000.0 if facing==1 else 0.0
+			# Spend two rounds through real commands so Lisa's shell reload and
+			# Isaac's complete refill have different observable outcomes.
+			var recovery_seen := false
+			var recovery_geometry := true
+			for attack in 2:
+				fighter.step(0,false,"special",other_x)
+				for tick in int(fighter.profile.move.end):
+					if painter.pose_suffix(fighter)=="_recovery":
+						recovery_seen = true
+						recovery_geometry = recovery_geometry and draws_registered_pose(painter,canvas,fighter,art_id,"recovery") and canvas.lines.is_empty() and canvas.flashes.is_empty()
+					fighter.step(0,false,"",other_x)
+			check(recovery_seen and recovery_geometry and fighter.action=="" and fighter.ammo==4, "Real specials consume two rounds and select a nonfiring calibrated recovery: "+art_id+" "+str(facing))
+			fighter.step(0,false,"reload",other_x)
+			check(fighter.ammo==4 and draws_registered_pose(painter,canvas,fighter,art_id,"reload"), "Reload command paints the native source before ammunition changes: "+art_id+" "+str(facing))
+			for tick in int(fighter.profile.reload)-2: fighter.step(0,false,"",other_x)
+			check(fighter.ammo==4 and draws_registered_pose(painter,canvas,fighter,art_id,"reload"), "Reload retains native geometry and the depleted count through its penultimate tick: "+art_id+" "+str(facing))
+			fighter.step(0,false,"",other_x)
+			var expected_ammo := 5 if identity==5 else 6
+			var expected_duration := 18 if identity==5 else 34
+			check(fighter.ammo==expected_ammo and fighter.tick==expected_duration and fighter.action=="" and painter.pose_suffix(fighter)=="", "Lisa inserts one shell at tick 18 while Isaac refills at tick 34: "+art_id+" "+str(facing))
+			if identity==5:
+				fighter.step(0,false,"reload",other_x)
+				for tick in 17: fighter.step(0,false,"",other_x)
+				check(fighter.ammo==6 and fighter.action=="", "Lisa's second real reload inserts the remaining shell: "+str(facing))
+
+func lot11_native_firearms() -> void:
+	var painter := Painter.new()
+	painter.load_textures()
+	painter.origin_transform = Transform2D(0.13,Vector2(32,-19))
+	var canvas := PaintRecorder.new()
+	for expectation in [
+		{"identity":5,"effect_ticks":[13,14,15],"hit_ticks":[13],"health":81,"push":17.0,"lines":5,"flashes":0},
+		{"identity":8,"effect_ticks":[16,17,18],"hit_ticks":[16],"health":86,"push":65.0,"lines":1,"flashes":1}
+	]:
+		for facing in [-1,1]:
+			for side in [0,1]:
+				var fighter := Fighter.new(expectation.identity,400,facing)
+				var target := Fighter.new(0,400+facing*250,-facing)
+				var target_start := target.x
+				var art_id: String = fighter.profile.id
+				canvas.case_id = fighter.profile.home
+				var contact: Dictionary = painter.motion.get_entry(art_id+"_contact")
+				check(contact.has("emitter_px"), "Contact supplies its measured native firearm bore: "+art_id)
+				if not contact.has("emitter_px"): continue
+				fighter.step(0,false,"special",target.x)
+				var seen := {}
+				var effect_ticks := []
+				var hit_ticks := []
+				var native_emission := true
+				var authored_paths := true
+				var no_stale_effect := true
+				for frame in 42:
+					var pose := painter.pose_suffix(fighter)
+					seen[pose] = true
+					canvas.clear()
+					painter.draw_fighter(canvas,fighter,side)
+					var displayed: String = "_guard" if pose.is_empty() else pose
+					var active: Dictionary = painter.motion.get_entry(art_id+displayed)
+					authored_paths = authored_paths and canvas.drawings.size()==1 and canvas.drawings[0].texture.resource_path==active.get("path")
+					if pose=="_contact" and canvas.drawings.size()==1:
+						var drawing: Dictionary = canvas.drawings[0]
+						var muzzle: Vector2 = Vector2(contact.emitter_px[0],contact.emitter_px[1])/drawing.texture.get_size()
+						var drawn_position: Vector2 = drawing.transform*(drawing.rect.position+muzzle*drawing.rect.size)
+						var recorded: Dictionary = painter.rendered_pose_emitters.get(side,{})
+						native_emission = native_emission and recorded.get("pose")=="_contact" and (painter.origin_transform*recorded.get("position",Vector2.INF)).is_equal_approx(drawn_position)
+						native_emission = native_emission and canvas.lines.size()==expectation.lines and canvas.flashes.size()==expectation.flashes
+						for line in canvas.lines:
+							native_emission = native_emission and (line.transform*line.from).is_equal_approx(drawn_position)
+						for flash in canvas.flashes:
+							native_emission = native_emission and (painter.origin_transform*flash).is_equal_approx(drawn_position)
+					else:
+						no_stale_effect = no_stale_effect and canvas.lines.is_empty() and canvas.flashes.is_empty() and not painter.rendered_pose_emitters.has(side)
+					if not canvas.lines.is_empty(): effect_ticks.append(fighter.tick)
+					if fighter.can_strike(target) and fighter.hit(target): hit_ticks.append(fighter.tick)
+					fighter.step(0,false,"",target.x)
+				var label := art_id+" facing="+str(facing)+" side="+str(side)
+				check(seen.has("_windup") and seen.has("_contact") and seen.has("_recovery") and authored_paths, "Actual special consumes all coherent Lisa/Isaac attack phases: "+label)
+				check(native_emission and effect_ticks==expectation.effect_ticks and no_stale_effect, "Spread traces or handgun flash originate at the drawn muzzle under arena/player transforms: "+label)
+				check(hit_ticks==expectation.hit_ticks and target.health==expectation.health and fighter.ammo==5 and is_equal_approx(target.x,target_start+facing*expectation.push), "Artwork preserves impact ticks, damage, shot cost and character-specific knockback: "+label)
+				check(fighter.action=="" and fighter.tick==42 and is_equal_approx(fighter.x,400), "Both specials retain their existing 42-tick duration and stationary firing position: "+label)
+
 func press(arena, keycode: int) -> void:
 	var event := InputEventKey.new()
 	event.pressed = true
@@ -831,6 +996,9 @@ func run() -> void:
 	lot9_runtime_poses()
 	lot10_runtime_visuals()
 	lot10_native_gunfire()
+	lot11_runtime_visuals()
+	lot11_reload_timing()
+	lot11_native_firearms()
 	await rikiya_match_end_states()
 	print("SAGA MOTION: %d checks, %d failures" % [checks,failures])
 	quit(0 if failures==0 else 1)

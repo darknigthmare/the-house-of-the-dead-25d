@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-14",
+  "scope": "Lisa original HOTD3 lot11 source hierarchy and provenance",
+  "sources": [
+    {
+      "id": "hotd3_lisa_original_game_sega_press",
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+      "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+      "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+      "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+      "authority_for": [
+        "original-game Lisa silhouette",
+        "orange waist-covering vest",
+        "blue-green trousers",
+        "high red-brown lace-up boots",
+        "in-game shotgun family"
+      ],
+      "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+      "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+      "bytes": 79520,
+      "inspected_with_view_image": true
+    },
+    {
+      "id": "hotd3_g_original_game_weapon_sega_press",
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+      "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+      "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+      "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+      "authority_for": [
+        "supplementary view of original-game shotgun silhouette"
+      ],
+      "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+      "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+      "bytes": 100476,
+      "inspected_with_view_image": true
+    },
+    {
+      "id": "hotd3_lisa_colour_promotional_render",
+      "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+      "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+      "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+      "kind": "Original promotional render rehosted; original publisher file not retrieved",
+      "authority_for": [
+        "Lisa face and short blond hair",
+        "orange vest colour",
+        "plain tan glove colour"
+      ],
+      "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+      "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+      "bytes": 70805,
+      "inspected_with_view_image": true
+    },
+    {
+      "id": "hotd3_manual_lisa_page7",
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+      "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+      "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+      "pdf_page_index": 8,
+      "printed_page": 7,
+      "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+      "authority_for": [
+        "full-body Lisa costume silhouette",
+        "absence of head goggles",
+        "dog tag",
+        "boot height"
+      ],
+      "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+      "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+      "bytes": 630892,
+      "inspected_with_view_image": true
+    }
+  ],
+  "inspected_but_not_submitted": [
+    {
+      "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art2.jpg",
+      "sha256": "299a0d5df7e92b0d1d1d9614cee2b4b6755c6354dca242911cdfa51f970a474f",
+      "reason": "Original promotional full-body view examined for costume; primary in-game screenshot and manual already cover silhouette. Omitted from generation to stay within the five-reference tool limit."
+    },
+    {
+      "path": "assets/dossier_curien/saga/parts/lisa_shotgun.png",
+      "sha256": "3f912b7a3486ed7ffd9a4024731130cf5762ef9bffffffecb3274832d263ace7",
+      "reason": "Legacy part visually examined; smooth full-stock gun rejected as original-game weapon authority."
+    }
+  ],
+  "manual_pages_inspected": [
+    "09",
+    "11",
+    "16",
+    "17",
+    "18"
+  ],
+  "manual_pages_used_for_lisa_generation": [
+    "09"
+  ],
+  "excluded": [
+    "Typing of the Dead 2 character/equipment references",
+    "House of the Dead Remake references"
+  ],
+  "legacy_pose_sources_inspected": [
+    "assets/dossier_curien/saga/lisa_guard.png",
+    "assets/dossier_curien/saga/lisa_windup.png",
+    "assets/dossier_curien/saga/lisa_contact.png",
+    "assets/dossier_curien/saga/lisa_recoil.png",
+    "assets/dossier_curien/saga/lisa_walk1.png",
+    "assets/dossier_curien/saga/lisa_walk2.png",
+    "assets/dossier_curien/saga/lisa_select.png"
+  ],
+  "generated_work_source_is_not_canonical_reference": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/work_sources/lisa_walk2_contact_attempt.png"
+}

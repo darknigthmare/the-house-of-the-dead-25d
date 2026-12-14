@@ -1,0 +1,562 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "reviewer": "independent /root/hotd_audit",
+  "scope": "Independent visual review of all twelve Lisa native PNGs plus alpha/framing measurements. No image edits, runtime execution or claim of 1:1 original animation.",
+  "status": "all_twelve_final_drawings_visually_reviewed_no_blocking_findings",
+  "canonical_1_to_1_certified": false,
+  "animation_complete": false,
+  "summary": {
+    "assets": 12,
+    "combat_pngs": 11,
+    "selection_portraits": 1,
+    "unique_sha256": 12,
+    "total_bytes": 16429785,
+    "visible_edge_contacts_gt16": 0,
+    "blocking_findings": 0,
+    "unresolved_same_contact_findings": 0,
+    "resolved_same_contact_findings": 1
+  },
+  "references": [
+    {
+      "path": "docs/dossier_curien/sources_art/references-2026-11-20/costumes_iii/hotd3_g_lisa_art.jpg",
+      "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+      "role": "Original color promotional character rendering: hair, face, orange sleeveless top, dog tag and light tan gloves. Its early promotional weapon is not used as final in-game weapon authority.",
+      "visually_inspected": true
+    },
+    {
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+      "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+      "role": "Original-era SEGA in-game press image: Lisa outfit colors, brown boots/dark trousers and final long shotgun silhouette.",
+      "visually_inspected": true
+    },
+    {
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+      "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+      "role": "Original-era SEGA in-game press image: complementary final HOTD3 long shotgun silhouette, shown with G.",
+      "visually_inspected": true
+    },
+    {
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+      "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+      "role": "Original HOTD3 manual printed page7 character silhouettes; monochrome, not a basis for exact glove/clothing color.",
+      "visually_inspected": true
+    }
+  ],
+  "model_findings": [
+    "Short blond hair, sleeveless orange zip-front top, dog tag, light tan gloves, dark blue-green trousers and tall brown laced boots remain coherent across the twelve drawings.",
+    "Long ventilated shotgun with dark ribbed fore-end and pistol grip remains consistent across combat and selection drawings; no duplication of firearms or apparent extra limb found.",
+    "Contact remains free of a painted muzzle flash, projectile or scene. Runtime effect calibration is reviewed separately."
+  ],
+  "action_findings": [
+    "Forward preparation, extended firing contact, pain recoil and lowered return posture are distinguishable.",
+    "Final walk2 now has a raised knee and boot over a planted support leg, clearly distinguishing a passing phase from walk1 stride. This remains a two-keyframe interpretation, not a complete original gait.",
+    "Crouch, standing block and crouch_guard differ in body height, knee/foot support and protective arm gesture.",
+    "Reload visibly includes one separate shotgun shell at the receiver underside.",
+    "Portrait retains the corrected model and firearm with an intentional bust cut inside the canvas; not a combat silhouette."
+  ],
+  "resolved_source_question": {
+    "first_review": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/lisa_guard_independent_review_v1.json",
+    "followup_review": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/lisa_guard_independent_review_v2.json",
+    "resolution": "Original color promotional render corroborates light tan gloves. Dark appearance in monochrome manual does not justify a black recoloring; original recommendation withdrawn without pixel changes."
+  },
+  "assets": [
+    {
+      "id": "lisa_guard",
+      "pose": "guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+      "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864",
+      "bytes": 1692669,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "review_bbox_alpha_gt16": [
+        153,
+        58,
+        909,
+        1472
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Low ready two-hand shotgun guard; glove tone corroborated by original color promotional rendering.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_windup",
+      "pose": "windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+      "sha256": "f43b5efae1d871734b295b24fc07c088e736e955f1321fe8a515f3cef422a687",
+      "bytes": 794266,
+      "dimensions": [
+        1330,
+        1182
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        286,
+        113,
+        1269,
+        1134
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Forward lean, bent knees and shotgun raised close to cheek, visibly preparing to fire.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_contact",
+      "pose": "contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+      "sha256": "337093e904afcdea63785b750e86c4597cd5bf4f1c33fc4910f75c35103f5631",
+      "bytes": 817754,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        178,
+        134,
+        1103,
+        1189
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Shotgun extended forward with torso pushed back and wide stance; no painted muzzle flash.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_recoil",
+      "pose": "recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+      "sha256": "c162dd9602cb0980d18692e0195677887cf1c6b19b4092dd3187d6721d31c7fc",
+      "bytes": 788961,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        202,
+        105,
+        1066,
+        1204
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Head tilted back, eyes squeezed, mouth in pain and gun lowered across waist; distinct from firing contact.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_walk1",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+      "sha256": "7ddcf8f03e1ab145696f5215559c5065483fe3230db7acb2dd6bf2ff2dff2233",
+      "bytes": 721181,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        198,
+        55,
+        1029,
+        1205
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Forward stride with front foot planted to the right and rear heel raised to the left.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_walk2",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+      "sha256": "169c308f5c75d2e1b7bdae4983b414f660c6512e31787feaab8b8dc325f8e079",
+      "bytes": 1686770,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "review_bbox_alpha_gt16": [
+        207,
+        54,
+        877,
+        1488
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Clear passing phase: supporting leg planted under pelvis and opposite knee/boot raised, with visible space beneath lifted sole. Distinct from the forward stride of walk1; hair, orange top, gloves, boots and ventilated shotgun remain consistent.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_recovery",
+      "pose": "recovery",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+      "sha256": "a304ee6c43369b885c7a3488a266b775c62e5363181f4257f6cf56ce593a5f34",
+      "bytes": 1691972,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "review_bbox_alpha_gt16": [
+        209,
+        70,
+        847,
+        1482
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Gun lowered diagonally and feet drawing closer, one rear heel/foot lifted; distinct return posture after extended contact.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_reload",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+      "sha256": "684d1aaacc0176e2393a093a342aa981a76599f70fa49236ca4490699fded90a",
+      "bytes": 1803282,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "review_bbox_alpha_gt16": [
+        174,
+        27,
+        912,
+        1516
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Gun tilted upward, separate red-and-brass shotgun shell held at the receiver underside; single readable reload gesture.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_crouch",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+      "sha256": "6f8e2e46d342fa95808f426b545f3dc0db88695e6dc74fcb65f967a07f491bd0",
+      "bytes": 1705111,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "review_bbox_alpha_gt16": [
+        300,
+        11,
+        1227,
+        1001
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Low kneeling stance, front sole planted, rear knee lowered, both hands supporting the horizontal shotgun.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_block",
+      "pose": "block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+      "sha256": "c1b2f15cada68a4d38a6a50fc2d6c196a47269c87160c1e3cb82698f2381280c",
+      "bytes": 1852932,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "review_bbox_alpha_gt16": [
+        110,
+        82,
+        901,
+        1492
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Standing wide stance with free forearm/palm protecting above forehead while the gun remains angled upward across the torso.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_crouch_guard",
+      "pose": "crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png",
+      "sha256": "850d8f55804252a25f5d6d9d2592e27ebbfb81a427290f6e3f8f18516f1f2f27",
+      "bytes": 1483674,
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        141,
+        33,
+        1175,
+        1171
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Low kneeling stance with free forearm over the forehead and tucked head; clearly differs from ordinary crouch and standing block.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "lisa_select",
+      "pose": "select",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_select.png",
+      "sha256": "fcfe110f379fb28d41b41efb90704d8c9fe8792a9f708a89f5c4230aca891f1b",
+      "bytes": 1391213,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        89,
+        55,
+        1184,
+        1229
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Three-quarter bust with the same hair, orange top, dog tag, tan gloves and long ventilated shotgun; intentional lower-torso crop inside canvas, never combat art.",
+      "framing": "intentional_selection_bust_crop_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    }
+  ],
+  "limitations": [
+    "Visible model/costume/silhouette acceptance does not certify canonical 1:1 fidelity, original animation, exact weapon mechanisms or every fine detail.",
+    "PNG hashes identify this reviewed snapshot only; a later pixel change requires renewed review.",
+    "Several outputs use alpha max254 and contain warm colors under alpha0. This is valid transparency; RGB preview halo is not treated as a painted background.",
+    "Standing-equivalent anatomical scale must preserve head/limb proportions on the low crouch sources instead of using their compressed silhouette height. Calibration and runtime verification remain the integration validator scope.",
+    "No gameplay, runtime selection-role routing or import test is claimed by this visual report.",
+    "Two distinct walking drawings establish a stride and a passing pose, not every intermediate frame or two certified opposite heel strikes."
+  ],
+  "pixels_modified": false,
+  "narrative_followup_outside_lot11": {
+    "report": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/NARRATIVE_FIDELITE_FOLLOWUPS.json",
+    "scope_statement": "Combat and selection harmonized; narrative images are unchanged and not certified corrected.",
+    "entries": [
+      {
+        "id": "hotd3_intro",
+        "fighter_id": "lisa",
+        "path": "assets/dossier_curien/saga/hotd3_intro.png",
+        "sha256": "e58d5cd50efaed012da9acedd5df37bc59796fcd162101fb79128ba1eb62ba4c",
+        "bytes": 2280051,
+        "visually_inspected": true,
+        "status": "legacy_model_details_still_present",
+        "findings": [
+          "Lisa still wears goggles on the head and a pocketed cargo trouser silhouette.",
+          "The dark smooth-barrel shotgun differs from the long ventilated final-game silhouette used in the corrected combat drawings."
+        ],
+        "modified": false,
+        "counts_as_named_pose_resolution": false
+      },
+      {
+        "id": "hotd3_rival",
+        "fighter_id": "lisa",
+        "path": "assets/dossier_curien/saga/hotd3_rival.png",
+        "sha256": "f8f89814ec85fc0087a48591e3435e0c16a94245d710f2d574f7fc0192c5113a",
+        "bytes": 2336465,
+        "visually_inspected": true,
+        "status": "target_character_not_depicted",
+        "findings": [
+          "Scene depicts Death, with no Lisa visible. No Lisa costume discontinuity is claimed from this illustration. Boss fidelity was not evaluated in this follow-up."
+        ],
+        "modified": false,
+        "counts_as_named_pose_resolution": false
+      },
+      {
+        "id": "hotd3_ending",
+        "fighter_id": "lisa",
+        "path": "assets/dossier_curien/saga/hotd3_ending.png",
+        "sha256": "563d58c90080fc65c693bc49e905e560e7a32342df56e99803bd9e22cbc8ca1d",
+        "bytes": 2189053,
+        "visually_inspected": true,
+        "status": "legacy_model_details_still_present",
+        "findings": [
+          "Lisa still has goggles on the head, pocketed cargo trousers and a short raised hem exposing the waist.",
+          "The shotgun resting in the foreground has the former smooth-barrel configuration rather than the corrected ventilated silhouette."
+        ],
+        "modified": false,
+        "counts_as_named_pose_resolution": false
+      }
+    ]
+  },
+  "resolved_walk2_issue": {
+    "initial_review_snapshot": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/lisa_independent_visual_review_before_walk2_revision.json",
+    "rejected_initial_drawing": {
+      "id": "lisa_walk2",
+      "sha256": "5ee9eb7eef821231e4651cafee36a635ed6d288b9022848aa09936a620390fa1",
+      "bytes": 699739,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "finding": "Another forward stride with the same leading/trailing contact as walk1; length of stride and folds differ, but no clearly alternating gait phase. Deliberately preserved as a correction of the legacy drawing.",
+      "active": false
+    },
+    "accepted_final_sha256": "169c308f5c75d2e1b7bdae4983b414f660c6512e31787feaab8b8dc325f8e079",
+    "resolution": "Parent requested a regenerated passing phase. Final image inspected independently; pose distinction is now clear. Other eleven Lisa hashes remain unchanged.",
+    "counts_as_extra_named_pose_resolution": false
+  }
+}

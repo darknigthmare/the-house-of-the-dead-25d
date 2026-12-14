@@ -1,0 +1,5114 @@
+{
+  "schema_version": 1,
+  "prepared_at": "2026-12-14T15:51:34+01:00",
+  "project": "/tmp/hotd-support-gallery-yptacn90",
+  "source_baseline_commit": "334de2ade179ce40946988e4ff0b470afdb9cafc",
+  "existing_imports_reused": true,
+  "main_checkout_imported": false,
+  "godot_version": "4.7.2.stable.official.ed1daf0bf",
+  "copied_files": [
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_select.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_select.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+    "data/assets/dossier_curien_motion_2026-12-14_lot11.json",
+    "scripts/build_dossier_curien_compat.gd",
+    "scripts/build_dossier_curien_pack.gd",
+    "scripts/verify_dossier_curien_motion.mjs",
+    "scripts/verify_dossier_curien_pack.gd",
+    "src/dossier_curien/saga_motion.gd",
+    "tests/test_saga_motion.gd"
+  ],
+  "fixture_paths": [
+    "assets/dossier_curien/chariot_contact.png",
+    "assets/dossier_curien/chariot_guard.png",
+    "assets/dossier_curien/chariot_recoil.png",
+    "assets/dossier_curien/chariot_recovery.png",
+    "assets/dossier_curien/chariot_select.png",
+    "assets/dossier_curien/chariot_windup.png",
+    "assets/dossier_curien/court_back.png",
+    "assets/dossier_curien/court_front.png",
+    "assets/dossier_curien/court_mid.png",
+    "assets/dossier_curien/expansion/hotd_ex/empress_ex_guard.png",
+    "assets/dossier_curien/expansion/hotd_ex/justice_ex_guard.png",
+    "assets/dossier_curien/expansion/hotd_ex/lovers_ex_guard.png",
+    "assets/dossier_curien/expansion/hotd_ex/star_ex_guard.png",
+    "assets/dossier_curien/expansion/hotd_ex/temperance_ex_guard.png",
+    "assets/dossier_curien/expansion/hotd_ex/zobiko_ex_guard_v2.png",
+    "assets/dossier_curien/expansion/hotd_ex/zobio_ex_guard_v2.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/black_magician_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/neclien_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/nikelle_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/shell_hedlin_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/uds02_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/uds03_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/uds04c_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/uds05_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/uds06b_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/uds_tpii_00_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/uds_tpii_01_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/warm_hedlin_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_bosses/zed_idle.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/linda_contact.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/linda_crouch.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/linda_crouch_guard.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/linda_recoil.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/linda_recovery.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/linda_rotta_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/linda_slide_contact.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/linda_walk1.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/linda_walk2.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/linda_windup.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/marco_cloud_portrait.png",
+    "assets/dossier_curien/expansion/zombie_revenge_characters/yoko_portrait.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/bat_zombie_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/biff_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/buddy_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/ebitan_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/factory_worker_1_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/factory_worker_2_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/frog_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/hedgeros_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/hedlin_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/hedrian_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/hermonkey_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/latch_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/mansion_zombie_1_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/mansion_zombie_2_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/mccoy_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/mecha_zombie_base.png",
+    "assets/dossier_curien/expansion/zombie_revenge_enemies/mummy_base.png",
+    "assets/dossier_curien/g_contact.png",
+    "assets/dossier_curien/g_guard.png",
+    "assets/dossier_curien/g_recoil.png",
+    "assets/dossier_curien/g_recovery.png",
+    "assets/dossier_curien/g_select.png",
+    "assets/dossier_curien/g_windup.png",
+    "assets/dossier_curien/gallery_2026-11-20/bosses/hangedman_base.png",
+    "assets/dossier_curien/gallery_2026-11-20/bosses/hermit_base.png",
+    "assets/dossier_curien/gallery_2026-11-20/characters/amy_crystal_base.png",
+    "assets/dossier_curien/gallery_2026-11-20/characters/candi_stryper_base.png",
+    "assets/dossier_curien/gallery_2026-11-20/characters/harry_harris_base.png",
+    "assets/dossier_curien/gallery_2026-11-20/characters/varla_guns_base.png",
+    "assets/dossier_curien/gallery_2026-11-20/costumes/g_hotd3_base.png",
+    "assets/dossier_curien/gallery_2026-11-20/costumes/g_overkill_base.png",
+    "assets/dossier_curien/gallery_2026-11-20/costumes/rogan_hotd3_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/fool_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/kuarl_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/strength_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/sun_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/tower_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/zeal_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/characters/clement_darling_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/characters/goldman_human_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/characters/papa_caesar_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/characters/thornheart_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/costumes/gary_typing_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot2/costumes/james_typing_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot3/bosses/brutus_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot3/bosses/crawler_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot3/bosses/high_priestess_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot3/bosses/screamer_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot3/characters/dr_curien_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot3/characters/sophie_richards_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot3/costumes/g_hotd4special_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot3/costumes/james_hotd4_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot4/bosses/coco_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot4/bosses/lobber_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot4/bosses/meat_katie_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot4/bosses/nigel_sebastian_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot4/bosses/sindy_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot4/characters/goldman_zombie_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot4/characters/jasper_human_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot4/characters/mother_human_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot4/characters/sophie_zombie_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/bosses/hangedman_scarlet_dawn_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/characters/dan_hotd3_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/characters/g_typing2_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/characters/lisa_typing2_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/characters/yukio_creature_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/costumes/linda_zr_alt_leather_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/costumes/linda_zr_alt_qipao_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/costumes/rikiya_zr_alt_leather_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/costumes/rikiya_zr_alt_suit_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/costumes/stick_zr_alt_armor_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot5/costumes/stick_zr_alt_suit_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot6/costumes/g_saturn2_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot6/costumes/researcher_saturn_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot6/costumes/rogan_saturn2_base.png",
+    "assets/dossier_curien/gallery_2026-11-20_lot6/costumes/sophie_saturn_base.png",
+    "assets/dossier_curien/magician_contact.png",
+    "assets/dossier_curien/magician_guard.png",
+    "assets/dossier_curien/magician_recoil.png",
+    "assets/dossier_curien/magician_recovery.png",
+    "assets/dossier_curien/magician_select.png",
+    "assets/dossier_curien/magician_windup.png",
+    "assets/dossier_curien/motion_2026-11-19/linda_block.png",
+    "assets/dossier_curien/motion_2026-11-19/linda_finish.png",
+    "assets/dossier_curien/motion_2026-11-19/linda_jump_fall.png",
+    "assets/dossier_curien/motion_2026-11-19/linda_jump_rise.png",
+    "assets/dossier_curien/motion_2026-11-19/linda_reload.png",
+    "assets/dossier_curien/motion_2026-11-19/linda_taunt.png",
+    "assets/dossier_curien/motion_2026-11-19/linda_throw.png",
+    "assets/dossier_curien/motion_2026-11-19/linda_victory.png",
+    "assets/dossier_curien/motion_2026-11-19/rikiya_recovery.png",
+    "assets/dossier_curien/motion_2026-11-19/rikiya_walk1.png",
+    "assets/dossier_curien/motion_2026-11-19/rikiya_walk2.png",
+    "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+    "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+    "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+    "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+    "assets/dossier_curien/motion_2026-11-19/stick_walk2.png",
+    "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+    "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+    "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+    "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+    "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+    "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+    "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png",
+    "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+    "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+    "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+    "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+    "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+    "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+    "assets/dossier_curien/motion_2026-11-19/zobio_windup.png",
+    "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_block.png",
+    "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_crouch.png",
+    "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_crouch_guard.png",
+    "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_finish.png",
+    "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_jump_fall.png",
+    "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_jump_rise.png",
+    "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_taunt.png",
+    "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_throw.png",
+    "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_victory.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_select.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_select.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_select.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_select.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+    "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png.import",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_select.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_select.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+    "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+    "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+    "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_reload.png",
+    "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+    "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_select.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png",
+    "assets/dossier_curien/rogan_contact.png",
+    "assets/dossier_curien/rogan_ending.png",
+    "assets/dossier_curien/rogan_guard.png",
+    "assets/dossier_curien/rogan_intro.png",
+    "assets/dossier_curien/rogan_recoil.png",
+    "assets/dossier_curien/rogan_recovery.png",
+    "assets/dossier_curien/rogan_rival.png",
+    "assets/dossier_curien/rogan_select.png",
+    "assets/dossier_curien/rogan_windup.png",
+    "assets/dossier_curien/saga/ams_underground_back.png",
+    "assets/dossier_curien/saga/ams_underground_front.png",
+    "assets/dossier_curien/saga/ams_underground_mid.png",
+    "assets/dossier_curien/saga/bayou_back.png",
+    "assets/dossier_curien/saga/bayou_front.png",
+    "assets/dossier_curien/saga/bayou_mid.png",
+    "assets/dossier_curien/saga/carnival_back.png",
+    "assets/dossier_curien/saga/carnival_front.png",
+    "assets/dossier_curien/saga/carnival_mid.png",
+    "assets/dossier_curien/saga/citydespair_back.png",
+    "assets/dossier_curien/saga/citydespair_front.png",
+    "assets/dossier_curien/saga/citydespair_mid.png",
+    "assets/dossier_curien/saga/clocktower_back.png",
+    "assets/dossier_curien/saga/clocktower_front.png",
+    "assets/dossier_curien/saga/clocktower_mid.png",
+    "assets/dossier_curien/saga/creeping_flesh_back.png",
+    "assets/dossier_curien/saga/creeping_flesh_front.png",
+    "assets/dossier_curien/saga/creeping_flesh_mid.png",
+    "assets/dossier_curien/saga/daniel_contact.png",
+    "assets/dossier_curien/saga/daniel_ending.png",
+    "assets/dossier_curien/saga/daniel_guard.png",
+    "assets/dossier_curien/saga/daniel_intro.png",
+    "assets/dossier_curien/saga/daniel_recoil.png",
+    "assets/dossier_curien/saga/daniel_rival.png",
+    "assets/dossier_curien/saga/daniel_select.png",
+    "assets/dossier_curien/saga/daniel_walk1.png",
+    "assets/dossier_curien/saga/daniel_walk2.png",
+    "assets/dossier_curien/saga/daniel_windup.png",
+    "assets/dossier_curien/saga/death_contact.png",
+    "assets/dossier_curien/saga/death_guard.png",
+    "assets/dossier_curien/saga/death_recoil.png",
+    "assets/dossier_curien/saga/death_select.png",
+    "assets/dossier_curien/saga/death_windup.png",
+    "assets/dossier_curien/saga/efi_back.png",
+    "assets/dossier_curien/saga/efi_front.png",
+    "assets/dossier_curien/saga/efi_mid.png",
+    "assets/dossier_curien/saga/emperor_contact.png",
+    "assets/dossier_curien/saga/emperor_ending.png",
+    "assets/dossier_curien/saga/emperor_guard.png",
+    "assets/dossier_curien/saga/emperor_intro.png",
+    "assets/dossier_curien/saga/emperor_recoil.png",
+    "assets/dossier_curien/saga/emperor_rival.png",
+    "assets/dossier_curien/saga/emperor_select.png",
+    "assets/dossier_curien/saga/emperor_windup.png",
+    "assets/dossier_curien/saga/ex_back.png",
+    "assets/dossier_curien/saga/ex_duo.png",
+    "assets/dossier_curien/saga/ex_ending.png",
+    "assets/dossier_curien/saga/ex_front.png",
+    "assets/dossier_curien/saga/ex_intro.png",
+    "assets/dossier_curien/saga/ex_mid.png",
+    "assets/dossier_curien/saga/ex_rival.png",
+    "assets/dossier_curien/saga/fool_enclosure_back.png",
+    "assets/dossier_curien/saga/fool_enclosure_front.png",
+    "assets/dossier_curien/saga/fool_enclosure_mid.png",
+    "assets/dossier_curien/saga/gary_contact.png",
+    "assets/dossier_curien/saga/gary_ending.png",
+    "assets/dossier_curien/saga/gary_guard.png",
+    "assets/dossier_curien/saga/gary_intro.png",
+    "assets/dossier_curien/saga/gary_melee.png",
+    "assets/dossier_curien/saga/gary_recoil.png",
+    "assets/dossier_curien/saga/gary_rival.png",
+    "assets/dossier_curien/saga/gary_select.png",
+    "assets/dossier_curien/saga/gary_walk1.png",
+    "assets/dossier_curien/saga/gary_walk2.png",
+    "assets/dossier_curien/saga/gary_windup.png",
+    "assets/dossier_curien/saga/goldman_back.png",
+    "assets/dossier_curien/saga/goldman_front.png",
+    "assets/dossier_curien/saga/goldman_mid.png",
+    "assets/dossier_curien/saga/hangedman_roof_back.png",
+    "assets/dossier_curien/saga/hangedman_roof_front.png",
+    "assets/dossier_curien/saga/hangedman_roof_mid.png",
+    "assets/dossier_curien/saga/hermit_dome_back.png",
+    "assets/dossier_curien/saga/hermit_dome_front.png",
+    "assets/dossier_curien/saga/hermit_dome_mid.png",
+    "assets/dossier_curien/saga/hierophant_contact.png",
+    "assets/dossier_curien/saga/hierophant_guard.png",
+    "assets/dossier_curien/saga/hierophant_recoil.png",
+    "assets/dossier_curien/saga/hierophant_select.png",
+    "assets/dossier_curien/saga/hierophant_windup.png",
+    "assets/dossier_curien/saga/hotd2_ending.png",
+    "assets/dossier_curien/saga/hotd2_final.png",
+    "assets/dossier_curien/saga/hotd2_intro.png",
+    "assets/dossier_curien/saga/hotd2_rival.png",
+    "assets/dossier_curien/saga/hotd3_ending.png",
+    "assets/dossier_curien/saga/hotd3_final.png",
+    "assets/dossier_curien/saga/hotd3_intro.png",
+    "assets/dossier_curien/saga/hotd3_rival.png",
+    "assets/dossier_curien/saga/hotd4_ending.png",
+    "assets/dossier_curien/saga/hotd4_final.png",
+    "assets/dossier_curien/saga/hotd4_intro.png",
+    "assets/dossier_curien/saga/hotd4_rival.png",
+    "assets/dossier_curien/saga/isaac_contact.png",
+    "assets/dossier_curien/saga/isaac_contact.png.import",
+    "assets/dossier_curien/saga/isaac_guard.png",
+    "assets/dossier_curien/saga/isaac_guard.png.import",
+    "assets/dossier_curien/saga/isaac_recoil.png",
+    "assets/dossier_curien/saga/isaac_recoil.png.import",
+    "assets/dossier_curien/saga/isaac_select.png",
+    "assets/dossier_curien/saga/isaac_select.png.import",
+    "assets/dossier_curien/saga/isaac_windup.png",
+    "assets/dossier_curien/saga/isaac_windup.png.import",
+    "assets/dossier_curien/saga/james_contact.png",
+    "assets/dossier_curien/saga/james_guard.png",
+    "assets/dossier_curien/saga/james_recoil.png",
+    "assets/dossier_curien/saga/james_select.png",
+    "assets/dossier_curien/saga/james_walk1.png",
+    "assets/dossier_curien/saga/james_walk2.png",
+    "assets/dossier_curien/saga/james_windup.png",
+    "assets/dossier_curien/saga/jasper_contact.png",
+    "assets/dossier_curien/saga/jasper_guard.png",
+    "assets/dossier_curien/saga/jasper_recoil.png",
+    "assets/dossier_curien/saga/jasper_select.png",
+    "assets/dossier_curien/saga/jasper_windup.png",
+    "assets/dossier_curien/saga/justice_contact.png",
+    "assets/dossier_curien/saga/justice_guard.png",
+    "assets/dossier_curien/saga/justice_recoil.png",
+    "assets/dossier_curien/saga/justice_select.png",
+    "assets/dossier_curien/saga/justice_windup.png",
+    "assets/dossier_curien/saga/kate_contact.png",
+    "assets/dossier_curien/saga/kate_guard.png",
+    "assets/dossier_curien/saga/kate_recoil.png",
+    "assets/dossier_curien/saga/kate_select.png",
+    "assets/dossier_curien/saga/kate_soiree_contact.png",
+    "assets/dossier_curien/saga/kate_soiree_guard.png",
+    "assets/dossier_curien/saga/kate_soiree_recoil.png",
+    "assets/dossier_curien/saga/kate_soiree_select.png",
+    "assets/dossier_curien/saga/kate_soiree_walk1.png",
+    "assets/dossier_curien/saga/kate_soiree_walk2.png",
+    "assets/dossier_curien/saga/kate_soiree_windup.png",
+    "assets/dossier_curien/saga/kate_walk1.png",
+    "assets/dossier_curien/saga/kate_walk2.png",
+    "assets/dossier_curien/saga/kate_windup.png",
+    "assets/dossier_curien/saga/lisa_contact.png",
+    "assets/dossier_curien/saga/lisa_contact.png.import",
+    "assets/dossier_curien/saga/lisa_guard.png",
+    "assets/dossier_curien/saga/lisa_guard.png.import",
+    "assets/dossier_curien/saga/lisa_recoil.png",
+    "assets/dossier_curien/saga/lisa_recoil.png.import",
+    "assets/dossier_curien/saga/lisa_select.png",
+    "assets/dossier_curien/saga/lisa_select.png.import",
+    "assets/dossier_curien/saga/lisa_walk1.png",
+    "assets/dossier_curien/saga/lisa_walk1.png.import",
+    "assets/dossier_curien/saga/lisa_walk2.png",
+    "assets/dossier_curien/saga/lisa_walk2.png.import",
+    "assets/dossier_curien/saga/lisa_windup.png",
+    "assets/dossier_curien/saga/lisa_windup.png.import",
+    "assets/dossier_curien/saga/moon_contact.png",
+    "assets/dossier_curien/saga/moon_ending.png",
+    "assets/dossier_curien/saga/moon_final.png",
+    "assets/dossier_curien/saga/moon_guard.png",
+    "assets/dossier_curien/saga/moon_intro.png",
+    "assets/dossier_curien/saga/moon_recoil.png",
+    "assets/dossier_curien/saga/moon_rival.png",
+    "assets/dossier_curien/saga/moon_select.png",
+    "assets/dossier_curien/saga/moon_windup.png",
+    "assets/dossier_curien/saga/moonstage_back.png",
+    "assets/dossier_curien/saga/moonstage_front.png",
+    "assets/dossier_curien/saga/moonstage_mid.png",
+    "assets/dossier_curien/saga/overkill_ending.png",
+    "assets/dossier_curien/saga/overkill_hospital_back.png",
+    "assets/dossier_curien/saga/overkill_hospital_front.png",
+    "assets/dossier_curien/saga/overkill_hospital_mid.png",
+    "assets/dossier_curien/saga/overkill_intro.png",
+    "assets/dossier_curien/saga/overkill_papa_back.png",
+    "assets/dossier_curien/saga/overkill_papa_front.png",
+    "assets/dossier_curien/saga/overkill_papa_mid.png",
+    "assets/dossier_curien/saga/overkill_rival.png",
+    "assets/dossier_curien/saga/parts/lisa_goggles.png",
+    "assets/dossier_curien/saga/parts/lisa_shotgun.png",
+    "assets/dossier_curien/saga/prelude_square_back.png",
+    "assets/dossier_curien/saga/prelude_square_front.png",
+    "assets/dossier_curien/saga/prelude_square_mid.png",
+    "assets/dossier_curien/saga/props/efi_alarm_beacon.png",
+    "assets/dossier_curien/saga/props/subway_ticket_machine.png",
+    "assets/dossier_curien/saga/props/venice_bollard.png",
+    "assets/dossier_curien/saga/props/venice_lamp.png",
+    "assets/dossier_curien/saga/props/venice_railing.png",
+    "assets/dossier_curien/saga/reactor_back.png",
+    "assets/dossier_curien/saga/reactor_front.png",
+    "assets/dossier_curien/saga/reactor_mid.png",
+    "assets/dossier_curien/saga/revenge_back.png",
+    "assets/dossier_curien/saga/revenge_ending.png",
+    "assets/dossier_curien/saga/revenge_front.png",
+    "assets/dossier_curien/saga/revenge_intro.png",
+    "assets/dossier_curien/saga/revenge_mid.png",
+    "assets/dossier_curien/saga/revenge_rival.png",
+    "assets/dossier_curien/saga/rikiya_contact.png",
+    "assets/dossier_curien/saga/rikiya_guard.png",
+    "assets/dossier_curien/saga/rikiya_recoil.png",
+    "assets/dossier_curien/saga/rikiya_select.png",
+    "assets/dossier_curien/saga/rikiya_windup.png",
+    "assets/dossier_curien/saga/ryan_contact.png",
+    "assets/dossier_curien/saga/ryan_guard.png",
+    "assets/dossier_curien/saga/ryan_recoil.png",
+    "assets/dossier_curien/saga/ryan_select.png",
+    "assets/dossier_curien/saga/ryan_soiree_contact.png",
+    "assets/dossier_curien/saga/ryan_soiree_guard.png",
+    "assets/dossier_curien/saga/ryan_soiree_recoil.png",
+    "assets/dossier_curien/saga/ryan_soiree_select.png",
+    "assets/dossier_curien/saga/ryan_soiree_walk1.png",
+    "assets/dossier_curien/saga/ryan_soiree_walk2.png",
+    "assets/dossier_curien/saga/ryan_soiree_windup.png",
+    "assets/dossier_curien/saga/ryan_walk1.png",
+    "assets/dossier_curien/saga/ryan_walk2.png",
+    "assets/dossier_curien/saga/ryan_windup.png",
+    "assets/dossier_curien/saga/scarlet_annex_back.png",
+    "assets/dossier_curien/saga/scarlet_annex_front.png",
+    "assets/dossier_curien/saga/scarlet_annex_mid.png",
+    "assets/dossier_curien/saga/scarlet_back.png",
+    "assets/dossier_curien/saga/scarlet_ending.png",
+    "assets/dossier_curien/saga/scarlet_final.png",
+    "assets/dossier_curien/saga/scarlet_front.png",
+    "assets/dossier_curien/saga/scarlet_intro.png",
+    "assets/dossier_curien/saga/scarlet_mid.png",
+    "assets/dossier_curien/saga/scarlet_rival.png",
+    "assets/dossier_curien/saga/special_back.png",
+    "assets/dossier_curien/saga/special_ending.png",
+    "assets/dossier_curien/saga/special_front.png",
+    "assets/dossier_curien/saga/special_intro.png",
+    "assets/dossier_curien/saga/special_mid.png",
+    "assets/dossier_curien/saga/special_rival.png",
+    "assets/dossier_curien/saga/stick_contact.png",
+    "assets/dossier_curien/saga/stick_guard.png",
+    "assets/dossier_curien/saga/stick_recoil.png",
+    "assets/dossier_curien/saga/stick_select.png",
+    "assets/dossier_curien/saga/stick_windup.png",
+    "assets/dossier_curien/saga/strength_colosseum_back.png",
+    "assets/dossier_curien/saga/strength_colosseum_front.png",
+    "assets/dossier_curien/saga/strength_colosseum_mid.png",
+    "assets/dossier_curien/saga/subway_back.png",
+    "assets/dossier_curien/saga/subway_front.png",
+    "assets/dossier_curien/saga/subway_mid.png",
+    "assets/dossier_curien/saga/sun_bio_back.png",
+    "assets/dossier_curien/saga/sun_bio_front.png",
+    "assets/dossier_curien/saga/sun_bio_mid.png",
+    "assets/dossier_curien/saga/tower_canal_back.png",
+    "assets/dossier_curien/saga/tower_canal_front.png",
+    "assets/dossier_curien/saga/tower_canal_mid.png",
+    "assets/dossier_curien/saga/venice_back.png",
+    "assets/dossier_curien/saga/venice_front.png",
+    "assets/dossier_curien/saga/venice_mid.png",
+    "assets/dossier_curien/saga/wheel_contact.png",
+    "assets/dossier_curien/saga/wheel_ending.png",
+    "assets/dossier_curien/saga/wheel_guard.png",
+    "assets/dossier_curien/saga/wheel_intro.png",
+    "assets/dossier_curien/saga/wheel_recoil.png",
+    "assets/dossier_curien/saga/wheel_rival.png",
+    "assets/dossier_curien/saga/wheel_select.png",
+    "assets/dossier_curien/saga/wheel_windup.png",
+    "assets/dossier_curien/saga/world_contact.png",
+    "assets/dossier_curien/saga/world_ending.png",
+    "assets/dossier_curien/saga/world_final.png",
+    "assets/dossier_curien/saga/world_guard.png",
+    "assets/dossier_curien/saga/world_intro.png",
+    "assets/dossier_curien/saga/world_recoil.png",
+    "assets/dossier_curien/saga/world_rival.png",
+    "assets/dossier_curien/saga/world_select.png",
+    "assets/dossier_curien/saga/world_windup.png",
+    "assets/dossier_curien/saga/worldstage_back.png",
+    "assets/dossier_curien/saga/worldstage_front.png",
+    "assets/dossier_curien/saga/worldstage_mid.png",
+    "assets/dossier_curien/saga/zobiko_contact.png",
+    "assets/dossier_curien/saga/zobiko_guard.png",
+    "assets/dossier_curien/saga/zobiko_recoil.png",
+    "assets/dossier_curien/saga/zobiko_select.png",
+    "assets/dossier_curien/saga/zobiko_windup.png",
+    "assets/dossier_curien/saga/zobio_contact.png",
+    "assets/dossier_curien/saga/zobio_guard.png",
+    "assets/dossier_curien/saga/zobio_recoil.png",
+    "assets/dossier_curien/saga/zobio_select.png",
+    "assets/dossier_curien/saga/zobio_windup.png",
+    "assets/dossier_curien/saga/zr_chemical_plant_back.png",
+    "assets/dossier_curien/saga/zr_chemical_plant_front.png",
+    "assets/dossier_curien/saga/zr_chemical_plant_mid.png",
+    "assets/dossier_curien/saga/zr_sewage_back.png",
+    "assets/dossier_curien/saga/zr_sewage_front.png",
+    "assets/dossier_curien/saga/zr_sewage_mid.png",
+    "assets/dossier_curien/saga/zr_train_back.png",
+    "assets/dossier_curien/saga/zr_train_front.png",
+    "assets/dossier_curien/saga/zr_train_mid.png",
+    "assets/dossier_curien/support_2026-12-14_lot7/hotd2_bullet_round.png",
+    "assets/dossier_curien/support_2026-12-14_lot7/hotd2_chamber_plus2.png",
+    "assets/dossier_curien/support_2026-12-14_lot7/hotd2_gem.png",
+    "assets/dossier_curien/support_2026-12-14_lot7/hotd2_life_flame.png",
+    "assets/dossier_curien/support_2026-12-14_lot7/scarlet_dawn_drake_dagger.png",
+    "assets/dossier_curien/support_2026-12-14_lot7/scarlet_dawn_life_case.png",
+    "data/assets/actor_visual_profiles.json",
+    "data/assets/animated_effect_generation_provenance.json",
+    "data/assets/dossier_curien_additions.json",
+    "data/assets/dossier_curien_expansion.json",
+    "data/assets/dossier_curien_gallery_2026-11-20.json",
+    "data/assets/dossier_curien_gallery_2026-11-20_lot2.json",
+    "data/assets/dossier_curien_gallery_2026-11-20_lot3.json",
+    "data/assets/dossier_curien_gallery_2026-11-20_lot4.json",
+    "data/assets/dossier_curien_gallery_2026-11-20_lot5.json",
+    "data/assets/dossier_curien_gallery_2026-11-20_lot6.json",
+    "data/assets/dossier_curien_motion.json",
+    "data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+    "data/assets/dossier_curien_motion_2026-12-14_lot10.json",
+    "data/assets/dossier_curien_motion_2026-12-14_lot11.json",
+    "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+    "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+    "data/assets/dossier_curien_motion_2026-12-14_lot9.json",
+    "data/assets/dossier_curien_support_2026-12-14_lot7.json",
+    "data/assets/environment_generation_provenance.json",
+    "data/assets/environment_manifest.json",
+    "data/assets/gameplay_support_manifest.json",
+    "data/assets/sprite_generation_provenance.json",
+    "data/assets/sprite_generation_provenance_v3.json",
+    "data/assets/sprite_manifest.json",
+    "data/assets/sprite_manifest_v3.json",
+    "data/audio/audio_cues.json",
+    "data/bosses/boss_profiles.json",
+    "data/chapters/chapter_01.json",
+    "data/chapters/chapter_02.json",
+    "data/chapters/chapter_03.json",
+    "data/chapters/chapter_04.json",
+    "data/enemies/enemy_profiles.json",
+    "data/routes/chapter_01_route_graph.json",
+    "data/routes/chapter_01_route_graph.tres",
+    "data/routes/chapter_02_route_graph.json",
+    "data/routes/chapter_02_route_graph.tres",
+    "data/routes/chapter_03_route_graph.json",
+    "data/routes/chapter_03_route_graph.tres",
+    "data/routes/chapter_04_route_graph.json",
+    "data/routes/chapter_04_route_graph.tres",
+    "data/runtime/campaign_timeline.json",
+    "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/MANQUANTS.json",
+    "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/NATIVE_CHECKS.json",
+    "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/build_manifest.py",
+    "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+    "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+    "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/selection_plan.json",
+    "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/verify_import_pixels.gd",
+    "scenes/gameplay/gameplay.tscn",
+    "scenes/main.tscn",
+    "scripts/assemble_directional_atlases.py",
+    "scripts/audit_content_families.mjs",
+    "scripts/build_animated_effects.py",
+    "scripts/build_dossier_curien_compat.gd",
+    "scripts/build_dossier_curien_compat.gd.uid",
+    "scripts/build_dossier_curien_pack.gd",
+    "scripts/build_dossier_curien_pack.gd.uid",
+    "scripts/build_environment_assets.py",
+    "scripts/build_gameplay_support_assets.py",
+    "scripts/build_sprite_contract_v2.mjs",
+    "scripts/build_sprite_contract_v3.mjs",
+    "scripts/capture_dossier_curien_motion.gd",
+    "scripts/capture_dossier_curien_motion.gd.uid",
+    "scripts/catalogue_dossier_curien_motion.py",
+    "scripts/enrich_campaign_assets.mjs",
+    "scripts/normalize_generated_atlases.mjs",
+    "scripts/optimize_texture_imports.mjs",
+    "scripts/package_dossier_curien_expansion.py",
+    "scripts/package_release.ps1",
+    "scripts/parse_runtime.gd",
+    "scripts/parse_runtime.gd.uid",
+    "scripts/patch-web-accessibility.mjs",
+    "scripts/qa.mjs",
+    "scripts/review_motion_alignment.py",
+    "scripts/smoke_campaign.gd",
+    "scripts/smoke_campaign.gd.uid",
+    "scripts/smoke_curien_finale.gd",
+    "scripts/smoke_curien_finale.gd.uid",
+    "scripts/smoke_directional_sprites.gd",
+    "scripts/smoke_directional_sprites.gd.uid",
+    "scripts/smoke_dossier_curien.gd",
+    "scripts/smoke_dossier_curien.gd.uid",
+    "scripts/smoke_dossier_saga.gd",
+    "scripts/smoke_dossier_saga.gd.uid",
+    "scripts/smoke_gameplay.gd",
+    "scripts/smoke_gameplay.gd.uid",
+    "scripts/smoke_hud_text.gd",
+    "scripts/smoke_hud_text.gd.uid",
+    "scripts/smoke_initials.gd",
+    "scripts/smoke_initials.gd.uid",
+    "scripts/smoke_route_decisions.gd",
+    "scripts/smoke_route_decisions.gd.uid",
+    "scripts/smoke_score_qa.gd",
+    "scripts/smoke_score_qa.gd.uid",
+    "scripts/smoke_sequence_pacing.gd",
+    "scripts/smoke_sequence_pacing.gd.uid",
+    "scripts/smoke_spawn_density.gd",
+    "scripts/smoke_spawn_density.gd.uid",
+    "scripts/verify-web-build.mjs",
+    "scripts/verify_animated_effects.mjs",
+    "scripts/verify_campaign_routes.mjs",
+    "scripts/verify_dossier_curien_art.mjs",
+    "scripts/verify_dossier_curien_assets.mjs",
+    "scripts/verify_dossier_curien_expansion.mjs",
+    "scripts/verify_dossier_curien_gallery.mjs",
+    "scripts/verify_dossier_curien_motion.mjs",
+    "scripts/verify_dossier_curien_pack.gd",
+    "scripts/verify_dossier_curien_pack.gd.uid",
+    "scripts/verify_enemy_roster.mjs",
+    "scripts/verify_environment_assets.mjs",
+    "scripts/verify_gameplay_support_assets.mjs",
+    "scripts/verify_route_graph_integrity.mjs",
+    "scripts/verify_sprite_atlas_v2.mjs",
+    "scripts/verify_sprite_atlas_v3.mjs",
+    "src/audio/audio_cue_library.gd",
+    "src/audio/audio_cue_library.gd.uid",
+    "src/audio/procedural_sfx.gd",
+    "src/audio/procedural_sfx.gd.uid",
+    "src/core/ammo_controller.gd",
+    "src/core/ammo_controller.gd.uid",
+    "src/core/arcade_rule_set.gd",
+    "src/core/arcade_rule_set.gd.uid",
+    "src/core/credit_continue_manager.gd",
+    "src/core/credit_continue_manager.gd.uid",
+    "src/core/ending_resolver.gd",
+    "src/core/ending_resolver.gd.uid",
+    "src/core/game_session.gd",
+    "src/core/game_session.gd.uid",
+    "src/core/health_manager.gd",
+    "src/core/health_manager.gd.uid",
+    "src/core/localization_manager.gd",
+    "src/core/localization_manager.gd.uid",
+    "src/core/player_gun_controller.gd",
+    "src/core/player_gun_controller.gd.uid",
+    "src/core/player_input_router.gd",
+    "src/core/player_input_router.gd.uid",
+    "src/core/raw_light_gun_input.gd",
+    "src/core/raw_light_gun_input.gd.uid",
+    "src/core/save_manager.gd",
+    "src/core/save_manager.gd.uid",
+    "src/core/score_manager.gd",
+    "src/core/score_manager.gd.uid",
+    "src/core/settings_manager.gd",
+    "src/core/settings_manager.gd.uid",
+    "src/dossier_curien/arena.gd",
+    "src/dossier_curien/arena.gd.uid",
+    "src/dossier_curien/combatant.gd",
+    "src/dossier_curien/combatant.gd.uid",
+    "src/dossier_curien/presentation.gd",
+    "src/dossier_curien/presentation.gd.uid",
+    "src/dossier_curien/saga.gd",
+    "src/dossier_curien/saga.gd.uid",
+    "src/dossier_curien/saga_archives.gd",
+    "src/dossier_curien/saga_archives.gd.uid",
+    "src/dossier_curien/saga_bestiary.gd",
+    "src/dossier_curien/saga_bestiary.gd.uid",
+    "src/dossier_curien/saga_costumes.gd",
+    "src/dossier_curien/saga_costumes.gd.uid",
+    "src/dossier_curien/saga_hud.gd",
+    "src/dossier_curien/saga_hud.gd.uid",
+    "src/dossier_curien/saga_lab.gd",
+    "src/dossier_curien/saga_lab.gd.uid",
+    "src/dossier_curien/saga_motion.gd",
+    "src/dossier_curien/saga_motion.gd.uid",
+    "src/dossier_curien/saga_rush.gd",
+    "src/dossier_curien/saga_rush.gd.uid",
+    "src/dossier_curien/saga_stage.gd",
+    "src/dossier_curien/saga_stage.gd.uid",
+    "src/gameplay/audio_director.gd",
+    "src/gameplay/audio_director.gd.uid",
+    "src/gameplay/boss_controller.gd",
+    "src/gameplay/boss_controller.gd.uid",
+    "src/gameplay/breakable_object.gd",
+    "src/gameplay/breakable_object.gd.uid",
+    "src/gameplay/chapter_controller.gd",
+    "src/gameplay/chapter_controller.gd.uid",
+    "src/gameplay/civilian_controller.gd",
+    "src/gameplay/civilian_controller.gd.uid",
+    "src/gameplay/dialogue_timeline.gd",
+    "src/gameplay/dialogue_timeline.gd.uid",
+    "src/gameplay/directional_clip_player_v3.gd",
+    "src/gameplay/directional_clip_player_v3.gd.uid",
+    "src/gameplay/directional_sprite_resolver.gd",
+    "src/gameplay/directional_sprite_resolver.gd.uid",
+    "src/gameplay/dismemberment_controller.gd",
+    "src/gameplay/dismemberment_controller.gd.uid",
+    "src/gameplay/encounter_director.gd",
+    "src/gameplay/encounter_director.gd.uid",
+    "src/gameplay/enemy_profile_library.gd",
+    "src/gameplay/enemy_profile_library.gd.uid",
+    "src/gameplay/enemy_pursuit_controller.gd",
+    "src/gameplay/enemy_pursuit_controller.gd.uid",
+    "src/gameplay/enemy_spawn_event.gd",
+    "src/gameplay/enemy_spawn_event.gd.uid",
+    "src/gameplay/environment_asset_library.gd",
+    "src/gameplay/environment_asset_library.gd.uid",
+    "src/gameplay/environment_layout_classifier.gd",
+    "src/gameplay/environment_layout_classifier.gd.uid",
+    "src/gameplay/environment_motion_controller.gd",
+    "src/gameplay/environment_motion_controller.gd.uid",
+    "src/gameplay/environment_prop_state_controller.gd",
+    "src/gameplay/environment_prop_state_controller.gd.uid",
+    "src/gameplay/environment_scene_lifecycle.gd",
+    "src/gameplay/environment_scene_lifecycle.gd.uid",
+    "src/gameplay/gameplay_controller.gd",
+    "src/gameplay/gameplay_controller.gd.uid",
+    "src/gameplay/gameplay_runtime_base.gd",
+    "src/gameplay/gameplay_runtime_base.gd.uid",
+    "src/gameplay/gameplay_runtime_combat.gd",
+    "src/gameplay/gameplay_runtime_combat.gd.uid",
+    "src/gameplay/gameplay_runtime_final.gd",
+    "src/gameplay/gameplay_runtime_final.gd.uid",
+    "src/gameplay/gameplay_runtime_flow.gd",
+    "src/gameplay/gameplay_runtime_flow.gd.uid",
+    "src/gameplay/gameplay_runtime_presentation.gd",
+    "src/gameplay/gameplay_runtime_presentation.gd.uid",
+    "src/gameplay/gameplay_support_library.gd",
+    "src/gameplay/gameplay_support_library.gd.uid",
+    "src/gameplay/hit_zone_controller.gd",
+    "src/gameplay/hit_zone_controller.gd.uid",
+    "src/gameplay/pickup_controller.gd",
+    "src/gameplay/pickup_controller.gd.uid",
+    "src/gameplay/sprite_actor_3d.gd",
+    "src/gameplay/sprite_actor_3d.gd.uid",
+    "src/gameplay/sprite_animation_controller.gd",
+    "src/gameplay/sprite_animation_controller.gd.uid",
+    "src/gameplay/sprite_atlas_library.gd",
+    "src/gameplay/sprite_atlas_library.gd.uid",
+    "src/gameplay/sprite_clip_library_v3.gd",
+    "src/gameplay/sprite_clip_library_v3.gd.uid",
+    "src/gameplay/walkable_surface_resolver.gd",
+    "src/gameplay/walkable_surface_resolver.gd.uid",
+    "src/main.gd",
+    "src/main.gd.uid",
+    "src/rail/camera_rail_continuity.gd",
+    "src/rail/camera_rail_continuity.gd.uid",
+    "src/rail/camera_rail_controller.gd",
+    "src/rail/camera_rail_controller.gd.uid",
+    "src/rail/camera_rail_path_sampler.gd",
+    "src/rail/camera_rail_path_sampler.gd.uid",
+    "src/rail/encounter_spawn_timing_policy.gd",
+    "src/rail/encounter_spawn_timing_policy.gd.uid",
+    "src/rail/rail_segment.gd",
+    "src/rail/rail_segment.gd.uid",
+    "src/rail/route_condition.gd",
+    "src/rail/route_condition.gd.uid",
+    "src/rail/route_graph.gd",
+    "src/rail/route_graph.gd.uid",
+    "src/rail/route_outcome_policy.gd",
+    "src/rail/route_outcome_policy.gd.uid",
+    "src/rail/sequence_timing_policy.gd",
+    "src/rail/sequence_timing_policy.gd.uid",
+    "src/tools/debug_route_inspector.gd",
+    "src/tools/debug_route_inspector.gd.uid",
+    "src/ui/crosshair_control.gd",
+    "src/ui/crosshair_control.gd.uid",
+    "src/ui/ui_text_sanitizer.gd",
+    "src/ui/ui_text_sanitizer.gd.uid",
+    "tests/reference_checkpoints/README.md",
+    "tests/test_camera_rail_continuity.gd",
+    "tests/test_camera_rail_continuity.gd.uid",
+    "tests/test_directional_clip_player_v3.gd",
+    "tests/test_directional_clip_player_v3.gd.uid",
+    "tests/test_directional_sprite_pipeline.gd",
+    "tests/test_directional_sprite_pipeline.gd.uid",
+    "tests/test_dossier_curien.gd",
+    "tests/test_dossier_curien.gd.uid",
+    "tests/test_encounter_spawn_timing_policy.gd",
+    "tests/test_encounter_spawn_timing_policy.gd.uid",
+    "tests/test_enemy_profile_library.gd",
+    "tests/test_enemy_profile_library.gd.uid",
+    "tests/test_enemy_pursuit_controller.gd",
+    "tests/test_enemy_pursuit_controller.gd.uid",
+    "tests/test_environment_asset_library.gd",
+    "tests/test_environment_asset_library.gd.uid",
+    "tests/test_environment_layout_classifier.gd",
+    "tests/test_environment_layout_classifier.gd.uid",
+    "tests/test_gameplay_support_library.gd",
+    "tests/test_gameplay_support_library.gd.uid",
+    "tests/test_procedural_audio.gd",
+    "tests/test_procedural_audio.gd.uid",
+    "tests/test_route_graph_resources.gd",
+    "tests/test_route_graph_resources.gd.uid",
+    "tests/test_route_outcome_policy.gd",
+    "tests/test_route_outcome_policy.gd.uid",
+    "tests/test_runner.gd",
+    "tests/test_runner.gd.uid",
+    "tests/test_runtime_components.gd",
+    "tests/test_runtime_components.gd.uid",
+    "tests/test_saga_archives.gd",
+    "tests/test_saga_archives.gd.uid",
+    "tests/test_saga_expansion.gd",
+    "tests/test_saga_expansion.gd.uid",
+    "tests/test_saga_gallery.gd",
+    "tests/test_saga_gallery.gd.uid",
+    "tests/test_saga_hud.gd",
+    "tests/test_saga_hud.gd.uid",
+    "tests/test_saga_lab.gd",
+    "tests/test_saga_lab.gd.uid",
+    "tests/test_saga_motion.gd",
+    "tests/test_saga_motion.gd.uid",
+    "tests/test_saga_rush.gd",
+    "tests/test_saga_rush.gd.uid",
+    "tests/test_sequence_timing_policy.gd",
+    "tests/test_sequence_timing_policy.gd.uid",
+    "tests/test_sprite_actor_state_machine.gd",
+    "tests/test_sprite_actor_state_machine.gd.uid",
+    "tests/test_sprite_atlas_library_atomic.gd",
+    "tests/test_sprite_atlas_library_atomic.gd.uid",
+    "tests/test_sprite_clip_library_v3_atomic.gd",
+    "tests/test_sprite_clip_library_v3_atomic.gd.uid",
+    "tests/test_sprite_manifest_v3_production.gd",
+    "tests/test_sprite_manifest_v3_production.gd.uid",
+    "tests/test_walkable_surface_resolver.gd",
+    "tests/test_walkable_surface_resolver.gd.uid"
+  ],
+  "native_images": [
+    {
+      "id": "lisa_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-4a4d6dad-a260-4e9d-bdd1-eb6dcd2b21b7.png",
+      "bytes": 1692669,
+      "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864",
+      "source_sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-e81224f1-06d1-402d-b561-518c6252bd1f.png",
+      "bytes": 794266,
+      "sha256": "f43b5efae1d871734b295b24fc07c088e736e955f1321fe8a515f3cef422a687",
+      "source_sha256": "f43b5efae1d871734b295b24fc07c088e736e955f1321fe8a515f3cef422a687",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-99b0909b-6e4f-472b-adb7-fd3f1d72f107.png",
+      "bytes": 817754,
+      "sha256": "337093e904afcdea63785b750e86c4597cd5bf4f1c33fc4910f75c35103f5631",
+      "source_sha256": "337093e904afcdea63785b750e86c4597cd5bf4f1c33fc4910f75c35103f5631",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-174cced5-c62e-456e-9cc8-97ab461cc570.png",
+      "bytes": 788961,
+      "sha256": "c162dd9602cb0980d18692e0195677887cf1c6b19b4092dd3187d6721d31c7fc",
+      "source_sha256": "c162dd9602cb0980d18692e0195677887cf1c6b19b4092dd3187d6721d31c7fc",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-8614b8d2-b227-4f96-9673-46cd7713e197.png",
+      "bytes": 721181,
+      "sha256": "7ddcf8f03e1ab145696f5215559c5065483fe3230db7acb2dd6bf2ff2dff2233",
+      "source_sha256": "7ddcf8f03e1ab145696f5215559c5065483fe3230db7acb2dd6bf2ff2dff2233",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-ce1313a9-5837-432b-8657-15c570492afa.png",
+      "bytes": 1686770,
+      "sha256": "169c308f5c75d2e1b7bdae4983b414f660c6512e31787feaab8b8dc325f8e079",
+      "source_sha256": "169c308f5c75d2e1b7bdae4983b414f660c6512e31787feaab8b8dc325f8e079",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_select",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_select.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-8168b0e9-2e06-4128-964d-588f81a5ae92.png",
+      "bytes": 1391213,
+      "sha256": "fcfe110f379fb28d41b41efb90704d8c9fe8792a9f708a89f5c4230aca891f1b",
+      "source_sha256": "fcfe110f379fb28d41b41efb90704d8c9fe8792a9f708a89f5c4230aca891f1b",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "isaac_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-09c703f6-fae7-4f77-a8ce-d939415e0c93.png",
+      "bytes": 991645,
+      "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938",
+      "source_sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "isaac_windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-18935be2-b24e-4dda-a87d-c0d7e17f4e06.png",
+      "bytes": 1173841,
+      "sha256": "e8632a2d7c41a10f2850b475914d09bb252f09b9eaf369539cbd0296155ae8da",
+      "source_sha256": "e8632a2d7c41a10f2850b475914d09bb252f09b9eaf369539cbd0296155ae8da",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "isaac_contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-f72abfb4-38ca-43ca-a555-2ede85c2b0aa.png",
+      "bytes": 1073049,
+      "sha256": "4bc6b1c8d2462b0cb950481844ebfd59c23b819084769d8cd27f096d64178c8d",
+      "source_sha256": "4bc6b1c8d2462b0cb950481844ebfd59c23b819084769d8cd27f096d64178c8d",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "isaac_recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-46563422-7998-4b5b-a27c-36d1e3a3078a.png",
+      "bytes": 986523,
+      "sha256": "6f17c51a0bb7f53b75eff7986a6ef3b69c9bcebfd634f1d3f9a9e0e9680f34f4",
+      "source_sha256": "6f17c51a0bb7f53b75eff7986a6ef3b69c9bcebfd634f1d3f9a9e0e9680f34f4",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "isaac_select",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_select.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-c9fe740c-f001-4b29-9c09-51e4f0f22aa1.png",
+      "bytes": 1759872,
+      "sha256": "505efa00f70944616b405fd36fd46fac30afabea4a3c4c5e01d6cb96f3fd8094",
+      "source_sha256": "505efa00f70944616b405fd36fd46fac30afabea4a3c4c5e01d6cb96f3fd8094",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_recovery",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-a35f1fae-a365-4084-a13b-9546eed08be8.png",
+      "bytes": 1691972,
+      "sha256": "a304ee6c43369b885c7a3488a266b775c62e5363181f4257f6cf56ce593a5f34",
+      "source_sha256": "a304ee6c43369b885c7a3488a266b775c62e5363181f4257f6cf56ce593a5f34",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-54285278-7456-4087-9544-de4eaa6ee9dd.png",
+      "bytes": 1803282,
+      "sha256": "684d1aaacc0176e2393a093a342aa981a76599f70fa49236ca4490699fded90a",
+      "source_sha256": "684d1aaacc0176e2393a093a342aa981a76599f70fa49236ca4490699fded90a",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-2e0b5d22-ae54-4ba1-aea9-dc871f17880b.png",
+      "bytes": 1705111,
+      "sha256": "6f8e2e46d342fa95808f426b545f3dc0db88695e6dc74fcb65f967a07f491bd0",
+      "source_sha256": "6f8e2e46d342fa95808f426b545f3dc0db88695e6dc74fcb65f967a07f491bd0",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-d2d10166-3d5c-43db-a6d7-2cc04d839f88.png",
+      "bytes": 1852932,
+      "sha256": "c1b2f15cada68a4d38a6a50fc2d6c196a47269c87160c1e3cb82698f2381280c",
+      "source_sha256": "c1b2f15cada68a4d38a6a50fc2d6c196a47269c87160c1e3cb82698f2381280c",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "lisa_crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-ab9f1a3a-9d11-423b-b13f-e469288b2ebe.png",
+      "bytes": 1483674,
+      "sha256": "850d8f55804252a25f5d6d9d2592e27ebbfb81a427290f6e3f8f18516f1f2f27",
+      "source_sha256": "850d8f55804252a25f5d6d9d2592e27ebbfb81a427290f6e3f8f18516f1f2f27",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "isaac_recovery",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-6cbb6146-c807-4abd-8ec4-f3b6347f4a87.png",
+      "bytes": 948463,
+      "sha256": "5f2a22c0e4518555ca97151a2ee95c4a2021a3480297c5077c774ad066d4d51d",
+      "source_sha256": "5f2a22c0e4518555ca97151a2ee95c4a2021a3480297c5077c774ad066d4d51d",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "isaac_walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-fe99d852-c004-41dd-b793-c69e942775d3.png",
+      "bytes": 874548,
+      "sha256": "a035865eb885d61300378ffb985050de7b6deb4cf81080ec14edecd71324ff28",
+      "source_sha256": "a035865eb885d61300378ffb985050de7b6deb4cf81080ec14edecd71324ff28",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "isaac_walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-c66a3b77-ccb4-4c62-a696-ef26337a62d7.png",
+      "bytes": 1754816,
+      "sha256": "2bf97ac3036e1718f39f268d8047e46dec70f9bdf326266722a127dde318adb0",
+      "source_sha256": "2bf97ac3036e1718f39f268d8047e46dec70f9bdf326266722a127dde318adb0",
+      "identical_to_native_generation_source": true
+    },
+    {
+      "id": "isaac_reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-d94f586f-629d-41e4-91cb-0fcdc6b1d481.png",
+      "bytes": 937490,
+      "sha256": "d2d630e3e977a53bc341d21b52f8f7f9d5bd91370372cbd84927f69ea561d796",
+      "source_sha256": "d2d630e3e977a53bc341d21b52f8f7f9d5bd91370372cbd84927f69ea561d796",
+      "identical_to_native_generation_source": true
+    }
+  ],
+  "existing_cache_stats": {
+    ".godot/imported/gary_select.png-17b66fdbd2996cf87330af95f8bf632f.md5": [
+      91,
+      1797256044629192608
+    ],
+    ".godot/imported/james_select.png-623bbe5551d90f575a286a0c35832e0e.md5": [
+      91,
+      1797256044625192545
+    ],
+    ".godot/imported/gary_select.png-17b66fdbd2996cf87330af95f8bf632f.ctex": [
+      930344,
+      1797256044618825841
+    ],
+    ".godot/imported/james_select.png-623bbe5551d90f575a286a0c35832e0e.ctex": [
+      939148,
+      1797256044613192355
+    ],
+    ".godot/imported/james_walk2.png-fd9f652c4beed1155d7ef46605aba8fa.md5": [
+      91,
+      1797255586249492070
+    ],
+    ".godot/imported/james_walk2.png-fd9f652c4beed1155d7ef46605aba8fa.ctex": [
+      437390,
+      1797255586245684838
+    ],
+    ".godot/imported/james_walk1.png-3e690f2fa1803107eb34cc37e93650b4.md5": [
+      91,
+      1797255586185104235
+    ],
+    ".godot/imported/james_windup.png-02ff3ac5ef75213f5606779884c693f9.md5": [
+      91,
+      1797255586182969295
+    ],
+    ".godot/imported/james_walk1.png-3e690f2fa1803107eb34cc37e93650b4.ctex": [
+      446546,
+      1797255586181570951
+    ],
+    ".godot/imported/james_windup.png-02ff3ac5ef75213f5606779884c693f9.ctex": [
+      471914,
+      1797255586177681457
+    ],
+    ".godot/imported/james_block.png-518259144d7eba91fe4efd2ba7feb9a2.md5": [
+      91,
+      1797255586085676883
+    ],
+    ".godot/imported/james_block.png-518259144d7eba91fe4efd2ba7feb9a2.ctex": [
+      1116602,
+      1797255586081676684
+    ],
+    ".godot/imported/james_recoil.png-37ae72b17f5b9e70de1bd558f9f70ecf.md5": [
+      91,
+      1797255586078962176
+    ],
+    ".godot/imported/james_recoil.png-37ae72b17f5b9e70de1bd558f9f70ecf.ctex": [
+      503556,
+      1797255586073676286
+    ],
+    ".godot/imported/james_guard.png-c96ed9029ab8b7ab3d666720d5b3594c.md5": [
+      91,
+      1797255585874540874
+    ],
+    ".godot/imported/james_guard.png-c96ed9029ab8b7ab3d666720d5b3594c.ctex": [
+      454644,
+      1797255585869666144
+    ],
+    ".godot/imported/james_crouch_guard.png-e3e762db056bb9421d1218be5879fea7.md5": [
+      91,
+      1797255585829664155
+    ],
+    ".godot/imported/james_crouch_guard.png-e3e762db056bb9421d1218be5879fea7.ctex": [
+      654588,
+      1797255585825663955
+    ],
+    ".godot/imported/james_contact.png-eccbd0ecccd8a5687ead8db99f0729f5.md5": [
+      91,
+      1797255585820458643
+    ],
+    ".godot/imported/james_contact.png-eccbd0ecccd8a5687ead8db99f0729f5.ctex": [
+      472952,
+      1797255585813663359
+    ],
+    ".godot/imported/gary_windup.png-746a080733d482ff2a81b251522e11f6.md5": [
+      91,
+      1797255585741190596
+    ],
+    ".godot/imported/gary_windup.png-746a080733d482ff2a81b251522e11f6.ctex": [
+      484428,
+      1797255585733659382
+    ],
+    ".godot/imported/gary_walk2.png-5f96c45aebd94fa5fea4a9b35ae5dfdf.md5": [
+      91,
+      1797255585641654808
+    ],
+    ".godot/imported/gary_walk2.png-5f96c45aebd94fa5fea4a9b35ae5dfdf.ctex": [
+      332170,
+      1797255585637654609
+    ],
+    ".godot/imported/gary_recoil.png-a4443e7594c1c7aa66afae36e87aa0a6.md5": [
+      91,
+      1797255585418912085
+    ],
+    ".godot/imported/gary_recoil.png-a4443e7594c1c7aa66afae36e87aa0a6.ctex": [
+      515404,
+      1797255585413643472
+    ],
+    ".godot/imported/gary_block.png-c0b413ed881bcaf7c4f2ec139c858f84.md5": [
+      91,
+      1797255585410936591
+    ],
+    ".godot/imported/gary_block.png-c0b413ed881bcaf7c4f2ec139c858f84.ctex": [
+      610976,
+      1797255585405643074
+    ],
+    ".godot/imported/gary_walk1.png-116e7ebde8e1fb8ea8a91dc6d74c7ef9.md5": [
+      91,
+      1797255585361800109
+    ],
+    ".godot/imported/gary_walk1.png-116e7ebde8e1fb8ea8a91dc6d74c7ef9.ctex": [
+      397186,
+      1797255585357640688
+    ],
+    ".godot/imported/gary_contact.png-c17c02eefa0e82d79243cc25abd2d914.md5": [
+      91,
+      1797255585349640291
+    ],
+    ".godot/imported/gary_contact.png-c17c02eefa0e82d79243cc25abd2d914.ctex": [
+      464566,
+      1797255585345640092
+    ],
+    ".godot/imported/gary_crouch_guard.png-9eb63d9e2a090584ca33184193c08392.md5": [
+      91,
+      1797255585289637307
+    ],
+    ".godot/imported/gary_crouch_guard.png-9eb63d9e2a090584ca33184193c08392.ctex": [
+      710706,
+      1797255585285637109
+    ],
+    ".godot/imported/gary_guard.png-a29bf421e7a302b72281cfd585454e8a.md5": [
+      91,
+      1797255585270187084
+    ],
+    ".godot/imported/gary_guard.png-a29bf421e7a302b72281cfd585454e8a.ctex": [
+      453888,
+      1797255585265636114
+    ],
+    ".godot/imported/curien-laboratory.png-3753273ad9636083b5d10a1771bd02f8.md5": [
+      91,
+      1797253832928729325
+    ],
+    ".godot/imported/curien-laboratory.png-3753273ad9636083b5d10a1771bd02f8.ctex": [
+      1568346,
+      1797253832908728918
+    ],
+    ".godot/imported/mansion-exterior.png-6474661cddffda54bf6e35bdf86497ee.md5": [
+      91,
+      1797253832880728350
+    ],
+    ".godot/imported/mansion-hall.png-f94a654dce8d8f4f880245ce9f536072.md5": [
+      91,
+      1797253832864728025
+    ],
+    ".godot/imported/mansion-exterior.png-6474661cddffda54bf6e35bdf86497ee.ctex": [
+      1880936,
+      1797253832860727944
+    ],
+    ".godot/imported/mansion-hall.png-f94a654dce8d8f4f880245ce9f536072.ctex": [
+      1765902,
+      1797253832832727376
+    ],
+    ".godot/imported/kate_soiree_reload.png-96516ddf7c061b5fecd021e21508f4e7.md5": [
+      91,
+      1797253614734598631
+    ],
+    ".godot/imported/kate_soiree_reload.png-96516ddf7c061b5fecd021e21508f4e7.ctex": [
+      1167586,
+      1797253614724947737
+    ],
+    ".godot/imported/magician_walk2.png-ca10b8d7e1675b6572386d60a1a43205.md5": [
+      91,
+      1797253347350993093
+    ],
+    ".godot/imported/magician_walk2.png-ca10b8d7e1675b6572386d60a1a43205.ctex": [
+      1138630,
+      1797253347340517724
+    ],
+    ".godot/imported/magician_walk1.png-e1835aa563690297ccbef40b1406c5a1.md5": [
+      91,
+      1797253347244516204
+    ],
+    ".godot/imported/magician_walk1.png-e1835aa563690297ccbef40b1406c5a1.ctex": [
+      1117250,
+      1797253347240516139
+    ],
+    ".godot/imported/james_reload.png-4cb3f43b4549b99f92f613d2f9f51012.md5": [
+      91,
+      1797253347000512317
+    ],
+    ".godot/imported/james_reload.png-4cb3f43b4549b99f92f613d2f9f51012.ctex": [
+      1070844,
+      1797253346996512252
+    ],
+    ".godot/imported/kate_soiree_crouch.png-7bb1cdd03dce73c31f1be4c46281dbd1.md5": [
+      91,
+      1797253346938843085
+    ],
+    ".godot/imported/kate_soiree_crouch.png-7bb1cdd03dce73c31f1be4c46281dbd1.ctex": [
+      776364,
+      1797253346928511169
+    ],
+    ".godot/imported/james_crouch.png-76bc09827b108d9e154f6e93a836eed1.md5": [
+      91,
+      1797253346837211535
+    ],
+    ".godot/imported/james_crouch.png-76bc09827b108d9e154f6e93a836eed1.ctex": [
+      630222,
+      1797253346828509575
+    ],
+    ".godot/imported/james_recovery.png-3206c81d5edde9d5cb8e0733c25b5ced.md5": [
+      91,
+      1797253346824509511
+    ],
+    ".godot/imported/james_recovery.png-3206c81d5edde9d5cb8e0733c25b5ced.ctex": [
+      1063872,
+      1797253346820509447
+    ],
+    ".godot/imported/g_crouch_guard.png-eefa2788b2377e15ce8109ca33a5c1d1.md5": [
+      91,
+      1797253346723651890
+    ],
+    ".godot/imported/g_crouch_guard.png-eefa2788b2377e15ce8109ca33a5c1d1.ctex": [
+      455470,
+      1797253346716507791
+    ],
+    ".godot/imported/chariot_crouch_guard.png-fde4a864688d4b7ecd42cff8312f3035.md5": [
+      91,
+      1797253346516504673
+    ],
+    ".godot/imported/chariot_crouch_guard.png-fde4a864688d4b7ecd42cff8312f3035.ctex": [
+      1094344,
+      1797253346512504612
+    ],
+    ".godot/imported/chariot_crouch.png-101e1f5fc63025f7d8b46b2bf04f934e.md5": [
+      91,
+      1797253346426768419
+    ],
+    ".godot/imported/chariot_crouch.png-101e1f5fc63025f7d8b46b2bf04f934e.ctex": [
+      1065690,
+      1797253346416503139
+    ],
+    ".godot/imported/gary_recovery.png-7792a16b679d2dc4682cfe08f5f4c1e0.md5": [
+      91,
+      1797253346335608529
+    ],
+    ".godot/imported/gary_recovery.png-7792a16b679d2dc4682cfe08f5f4c1e0.ctex": [
+      524684,
+      1797253346328501789
+    ],
+    ".godot/imported/gary_crouch.png-07f4f1d84863696714b8990e6cce90f7.md5": [
+      91,
+      1797253346325782814
+    ],
+    ".godot/imported/gary_crouch.png-07f4f1d84863696714b8990e6cce90f7.ctex": [
+      648730,
+      1797253346318566784
+    ],
+    ".godot/imported/g_block.png-daf2df30926915bfcd45453b01f3eb63.md5": [
+      91,
+      1797253346318566784
+    ],
+    ".godot/imported/g_block.png-daf2df30926915bfcd45453b01f3eb63.ctex": [
+      488592,
+      1797253346312501543
+    ],
+    ".godot/imported/gary_reload.png-a10506eb3d277714d1a507d9b5856b04.md5": [
+      91,
+      1797253346302607706
+    ],
+    ".godot/imported/gary_reload.png-a10506eb3d277714d1a507d9b5856b04.ctex": [
+      510716,
+      1797253346292501236
+    ],
+    ".godot/imported/kate_soiree_walk2.png-fea453abf7a9406fc12907d76aa5316b.md5": [
+      91,
+      1797248853105544247
+    ],
+    ".godot/imported/kate_soiree_walk2.png-fea453abf7a9406fc12907d76aa5316b.ctex": [
+      1094448,
+      1797248853095727866
+    ],
+    ".godot/imported/kate_soiree_recovery.png-b65e000b81c36c24e5ed3ae0cb600bc5.md5": [
+      91,
+      1797248852715728068
+    ],
+    ".godot/imported/kate_soiree_recovery.png-b65e000b81c36c24e5ed3ae0cb600bc5.ctex": [
+      1306566,
+      1797248852703728076
+    ],
+    ".godot/imported/kate_soiree_select.png-4df25b2d042af6d8bdf370a71c1f22e1.md5": [
+      91,
+      1797248852695728079
+    ],
+    ".godot/imported/kate_soiree_select.png-4df25b2d042af6d8bdf370a71c1f22e1.ctex": [
+      1221900,
+      1797248852687728084
+    ],
+    ".godot/imported/kate_soiree_windup.png-261a452066468a5bbba72b277d87a4a3.md5": [
+      91,
+      1797248852675122394
+    ],
+    ".godot/imported/kate_soiree_windup.png-261a452066468a5bbba72b277d87a4a3.ctex": [
+      603604,
+      1797248852667728094
+    ],
+    ".godot/imported/kate_soiree_recoil.png-6b530784ac82b4eb324c0896705909cd.md5": [
+      91,
+      1797248852355956124
+    ],
+    ".godot/imported/kate_soiree_recoil.png-6b530784ac82b4eb324c0896705909cd.ctex": [
+      578550,
+      1797248852347728266
+    ],
+    ".godot/imported/kate_soiree_walk1.png-7866eedf54100761e6f9a9cabd9c0dec.md5": [
+      91,
+      1797248852243728321
+    ],
+    ".godot/imported/kate_soiree_walk1.png-7866eedf54100761e6f9a9cabd9c0dec.ctex": [
+      513542,
+      1797248852223728331
+    ],
+    ".godot/imported/kate_soiree_crouch_guard.png-ba7c595101a8ea076fa3dd1009620d5e.md5": [
+      91,
+      1797248851827728544
+    ],
+    ".godot/imported/kate_soiree_crouch_guard.png-ba7c595101a8ea076fa3dd1009620d5e.ctex": [
+      1005604,
+      1797248851815728550
+    ],
+    ".godot/imported/chariot_block.png-948a64bf5bf513dcc51c391b7773291c.md5": [
+      91,
+      1797248851768914354
+    ],
+    ".godot/imported/chariot_block.png-948a64bf5bf513dcc51c391b7773291c.ctex": [
+      613588,
+      1797248851759728581
+    ],
+    ".godot/imported/kate_soiree_guard.png-07e482503965cf5d5c70b7e858babff8.md5": [
+      91,
+      1797248851678185585
+    ],
+    ".godot/imported/kate_soiree_guard.png-07e482503965cf5d5c70b7e858babff8.ctex": [
+      583118,
+      1797248851667728629
+    ],
+    ".godot/imported/kate_soiree_contact.png-3c4cfcec086691ff8bb1bdf8a601458a.md5": [
+      91,
+      1797248851595728668
+    ],
+    ".godot/imported/kate_soiree_contact.png-3c4cfcec086691ff8bb1bdf8a601458a.ctex": [
+      573786,
+      1797248851587728673
+    ],
+    ".godot/imported/g_walk1.png-ae22e587c92575f47511ff55c14d1fed.md5": [
+      91,
+      1797248851385789413
+    ],
+    ".godot/imported/g_walk1.png-ae22e587c92575f47511ff55c14d1fed.ctex": [
+      287190,
+      1797248851379728784
+    ],
+    ".godot/imported/g_walk2.png-31b7028279bdcca6e6f7bc3740c1743f.md5": [
+      91,
+      1797248851366779143
+    ],
+    ".godot/imported/g_walk2.png-31b7028279bdcca6e6f7bc3740c1743f.ctex": [
+      261294,
+      1797248851359728795
+    ],
+    ".godot/imported/g_crouch.png-6418ac76993d6bf5e23d134476c32689.md5": [
+      91,
+      1797248851082780954
+    ],
+    ".godot/imported/g_crouch.png-6418ac76993d6bf5e23d134476c32689.ctex": [
+      421978,
+      1797248851075728946
+    ],
+    ".godot/imported/chariot_walk2.png-ee2117c501556c25ec3831d3e99e2310.md5": [
+      91,
+      1797244548170196954
+    ],
+    ".godot/imported/chariot_walk2.png-ee2117c501556c25ec3831d3e99e2310.ctex": [
+      392636,
+      1797244548162509688
+    ],
+    ".godot/imported/chariot_walk1.png-d71dafa7fc0e55845bd1062554c1c4d4.md5": [
+      91,
+      1797244548150509491
+    ],
+    ".godot/imported/chariot_walk1.png-d71dafa7fc0e55845bd1062554c1c4d4.ctex": [
+      395692,
+      1797244548146509425
+    ],
+    ".godot/imported/g_reload.png-44311f5d9603d5db4addf45863c7458d.md5": [
+      91,
+      1797244548134941618
+    ],
+    ".godot/imported/g_reload.png-44311f5d9603d5db4addf45863c7458d.ctex": [
+      335130,
+      1797244548130509163
+    ],
+    ".godot/imported/kate_soiree_reload.png-6444d1232428fe389e02ba055372551a.md5": [
+      91,
+      1797244548122509032
+    ],
+    ".godot/imported/kate_soiree_reload.png-6444d1232428fe389e02ba055372551a.ctex": [
+      1197352,
+      1797244548114508900
+    ],
+    ".godot/imported/kate_soiree_crouch.png-e939ce628abfd58c37dfdfa6b44ed5e9.md5": [
+      91,
+      1797244547974506605
+    ],
+    ".godot/imported/kate_soiree_crouch.png-e939ce628abfd58c37dfdfa6b44ed5e9.ctex": [
+      799730,
+      1797244547970506539
+    ],
+    ".godot/imported/rogan_reload.png-17706fadf1b780793ccea78f84b7adc8.md5": [
+      91,
+      1797244547826452098
+    ],
+    ".godot/imported/rogan_reload.png-17706fadf1b780793ccea78f84b7adc8.ctex": [
+      440208,
+      1797244547822504114
+    ],
+    ".godot/imported/rogan_walk1.png-1c50fa66590022a8af0774ad716d131d.md5": [
+      91,
+      1797244547774503312
+    ],
+    ".godot/imported/rogan_walk1.png-1c50fa66590022a8af0774ad716d131d.ctex": [
+      462712,
+      1797244547770503240
+    ],
+    ".godot/imported/lisa_goggles.png-d2b07e6d552608e3063468cbf833f091.md5": [
+      91,
+      1797244547710502149
+    ],
+    ".godot/imported/lisa_goggles.png-d2b07e6d552608e3063468cbf833f091.ctex": [
+      427796,
+      1797244547706502076
+    ],
+    ".godot/imported/rogan_walk2.png-61c40f7cbabf853223b57bd868bc6bd8.md5": [
+      91,
+      1797244547684704369
+    ],
+    ".godot/imported/rogan_walk2.png-61c40f7cbabf853223b57bd868bc6bd8.ctex": [
+      390660,
+      1797244547678501567
+    ],
+    ".godot/imported/efi_alarm_beacon.png-ad8052f402b12b537f556197cbc8299e.md5": [
+      91,
+      1797244547546955044
+    ],
+    ".godot/imported/efi_alarm_beacon.png-ad8052f402b12b537f556197cbc8299e.ctex": [
+      629918,
+      1797244547538499022
+    ],
+    ".godot/imported/subway_ticket_machine.png-bbc287d7f820d6e9072aae68aaa97998.md5": [
+      91,
+      1797244547518498658
+    ],
+    ".godot/imported/subway_ticket_machine.png-bbc287d7f820d6e9072aae68aaa97998.ctex": [
+      906442,
+      1797244547514498585
+    ],
+    ".godot/imported/lisa_shotgun.png-7ba65a8d1c664d327813b9dbf6115db9.md5": [
+      91,
+      1797244547489193779
+    ],
+    ".godot/imported/lisa_shotgun.png-7ba65a8d1c664d327813b9dbf6115db9.ctex": [
+      182934,
+      1797244547486498076
+    ],
+    ".godot/imported/venice_lamp.png-4dad1ec01287ca338bc468e7f9142fc7.md5": [
+      91,
+      1797244547366887015
+    ],
+    ".godot/imported/venice_lamp.png-4dad1ec01287ca338bc468e7f9142fc7.ctex": [
+      159674,
+      1797244547362495822
+    ],
+    ".godot/imported/venice_bollard.png-1dacdbc0442109f489790c2b1a076312.md5": [
+      91,
+      1797244547354750019
+    ],
+    ".godot/imported/venice_bollard.png-1dacdbc0442109f489790c2b1a076312.ctex": [
+      742980,
+      1797244547350495604
+    ],
+    ".godot/imported/venice_railing.png-68988dfec04c6f9ea8ebbd9ba16670b8.md5": [
+      91,
+      1797244547342495458
+    ],
+    ".godot/imported/venice_railing.png-68988dfec04c6f9ea8ebbd9ba16670b8.ctex": [
+      722344,
+      1797244547338495386
+    ],
+    ".godot/imported/ams_underground_back.png-f36738c360b25e111a087d6e704db392.md5": [
+      91,
+      1797244547194492767
+    ],
+    ".godot/imported/ams_underground_back.png-f36738c360b25e111a087d6e704db392.ctex": [
+      1706526,
+      1797244547186492621
+    ],
+    ".godot/imported/ams_underground_front.png-f6702e5323cc32205c60d75bba6d4ee6.md5": [
+      91,
+      1797244547168187972
+    ],
+    ".godot/imported/ams_underground_front.png-f6702e5323cc32205c60d75bba6d4ee6.ctex": [
+      14118,
+      1797244547162492186
+    ],
+    ".godot/imported/ams_underground_mid.png-19cc89cf7d625029b9716568a1d16877.md5": [
+      91,
+      1797244547121176045
+    ],
+    ".godot/imported/ams_underground_mid.png-19cc89cf7d625029b9716568a1d16877.ctex": [
+      115418,
+      1797244547118491386
+    ],
+    ".godot/imported/bayou_back.png-655495f25828847567de9c1ff97154e1.md5": [
+      91,
+      1797244547042490004
+    ],
+    ".godot/imported/bayou_back.png-655495f25828847567de9c1ff97154e1.ctex": [
+      1762560,
+      1797244547034489858
+    ],
+    ".godot/imported/bayou_front.png-ca1587e26216f06976220ae02a1b0ac6.md5": [
+      91,
+      1797244546968701224
+    ],
+    ".godot/imported/bayou_front.png-ca1587e26216f06976220ae02a1b0ac6.ctex": [
+      90032,
+      1797244546966488622
+    ],
+    ".godot/imported/bayou_mid.png-93e53b20f145bf19724707a73bea1885.md5": [
+      91,
+      1797244546935274196
+    ],
+    ".godot/imported/bayou_mid.png-93e53b20f145bf19724707a73bea1885.ctex": [
+      45324,
+      1797244546930487968
+    ],
+    ".godot/imported/carnival_back.png-4104288c41b3f0ff6d1cbc9a6ad34aab.md5": [
+      91,
+      1797244546910487604
+    ],
+    ".godot/imported/carnival_back.png-4104288c41b3f0ff6d1cbc9a6ad34aab.ctex": [
+      1955462,
+      1797244546902487459
+    ],
+    ".godot/imported/citydespair_back.png-3e56752881775ff7e3d6378dc77c4a5d.md5": [
+      91,
+      1797244546870486877
+    ],
+    ".godot/imported/citydespair_back.png-3e56752881775ff7e3d6378dc77c4a5d.ctex": [
+      1926694,
+      1797244546862486731
+    ],
+    ".godot/imported/carnival_mid.png-ca2c0dd2501be5253c958f4cf7b5b1fe.md5": [
+      91,
+      1797244546812962309
+    ],
+    ".godot/imported/carnival_mid.png-ca2c0dd2501be5253c958f4cf7b5b1fe.ctex": [
+      152766,
+      1797244546811067387
+    ],
+    ".godot/imported/carnival_front.png-1353f94c1ddc701db499aa5468aac9b1.md5": [
+      91,
+      1797244546811067387
+    ],
+    ".godot/imported/carnival_front.png-1353f94c1ddc701db499aa5468aac9b1.ctex": [
+      103420,
+      1797244546806485713
+    ],
+    ".godot/imported/citydespair_mid.png-8bd4a0c3b1510dcfb1f1e06756c2670d.md5": [
+      91,
+      1797244546663134691
+    ],
+    ".godot/imported/citydespair_mid.png-8bd4a0c3b1510dcfb1f1e06756c2670d.ctex": [
+      79544,
+      1797244546658483022
+    ],
+    ".godot/imported/citydespair_front.png-cfdce4c722dad20a39c2da1fb9b66370.md5": [
+      91,
+      1797244546637262434
+    ],
+    ".godot/imported/citydespair_front.png-cfdce4c722dad20a39c2da1fb9b66370.ctex": [
+      70844,
+      1797244546630482513
+    ],
+    ".godot/imported/rogan_jump_rise.png-58e52d6d52ab8d1e5a672db8f207399c.md5": [
+      91,
+      1797244546547009075
+    ],
+    ".godot/imported/rogan_jump_rise.png-58e52d6d52ab8d1e5a672db8f207399c.ctex": [
+      891618,
+      1797244546538480840
+    ],
+    ".godot/imported/rogan_crouch.png-1b06c678c0cf1092d8e31567a7e7111b.md5": [
+      91,
+      1797244546508101139
+    ],
+    ".godot/imported/rogan_crouch.png-1b06c678c0cf1092d8e31567a7e7111b.ctex": [
+      911186,
+      1797244546502480186
+    ],
+    ".godot/imported/clocktower_back.png-8558d8164701e45ee2872be16a0c51cd.md5": [
+      91,
+      1797244546478479750
+    ],
+    ".godot/imported/clocktower_back.png-8558d8164701e45ee2872be16a0c51cd.ctex": [
+      1970846,
+      1797244546470479604
+    ],
+    ".godot/imported/clocktower_front.png-f1f07cc8fbfe49212dcc95bb6faa8441.md5": [
+      91,
+      1797244546463627187
+    ],
+    ".godot/imported/clocktower_front.png-f1f07cc8fbfe49212dcc95bb6faa8441.ctex": [
+      143732,
+      1797244546458479386
+    ],
+    ".godot/imported/stick_recovery.png-86263f8a107ae4783899c4ad51c3de8c.md5": [
+      91,
+      1797244546353518395
+    ],
+    ".godot/imported/stick_walk1.png-509fd606b528cdcb558557c030f0318d.md5": [
+      91,
+      1797244546351370672
+    ],
+    ".godot/imported/stick_recovery.png-86263f8a107ae4783899c4ad51c3de8c.ctex": [
+      499950,
+      1797244546346477350
+    ],
+    ".godot/imported/stick_walk1.png-509fd606b528cdcb558557c030f0318d.ctex": [
+      490448,
+      1797244546346477350
+    ],
+    ".godot/imported/stick_walk2.png-1289563371be15c5af854741b69345a9.md5": [
+      91,
+      1797244546190232453
+    ],
+    ".godot/imported/stick_walk2.png-1289563371be15c5af854741b69345a9.ctex": [
+      510548,
+      1797244546186474441
+    ],
+    ".godot/imported/zobiko_contact.png-0d4c60342775f31f5b26e9381db5e4ba.md5": [
+      91,
+      1797244546178349029
+    ],
+    ".godot/imported/zobiko_contact.png-0d4c60342775f31f5b26e9381db5e4ba.ctex": [
+      658216,
+      1797244546170474150
+    ],
+    ".godot/imported/zobiko_recoil.png-10642cf5bf3418be8a336e57a4d4c865.md5": [
+      91,
+      1797244546014471313
+    ],
+    ".godot/imported/zobiko_recoil.png-10642cf5bf3418be8a336e57a4d4c865.ctex": [
+      680466,
+      1797244546010471241
+    ],
+    ".godot/imported/zobiko_recovery.png-cce2ad6a16fc6858f5a9ed6e5f100070.md5": [
+      91,
+      1797244545974470586
+    ],
+    ".godot/imported/zobiko_recovery.png-cce2ad6a16fc6858f5a9ed6e5f100070.ctex": [
+      555108,
+      1797244545970470514
+    ],
+    ".godot/imported/zobiko_guard.png-b36d7b8e3bb7161c50a4aefd706e96c8.md5": [
+      91,
+      1797244545966470441
+    ],
+    ".godot/imported/zobiko_guard.png-b36d7b8e3bb7161c50a4aefd706e96c8.ctex": [
+      583922,
+      1797244545958470296
+    ],
+    ".godot/imported/zobiko_walk1.png-c1961c0e24173d08e78843e74cb6218c.md5": [
+      91,
+      1797244545950470150
+    ],
+    ".godot/imported/zobiko_walk1.png-c1961c0e24173d08e78843e74cb6218c.ctex": [
+      554156,
+      1797244545938469932
+    ],
+    ".godot/imported/zobiko_walk2.png-903faa7affdd06cbaa1f0571124f3bfe.md5": [
+      91,
+      1797244545782247874
+    ],
+    ".godot/imported/zobiko_walk2.png-903faa7affdd06cbaa1f0571124f3bfe.ctex": [
+      575934,
+      1797244545774466950
+    ],
+    ".godot/imported/zobiko_windup.png-57fa58bcfa0df4f487dee5b7df4d0a02.md5": [
+      91,
+      1797244545678465205
+    ],
+    ".godot/imported/zobiko_windup.png-57fa58bcfa0df4f487dee5b7df4d0a02.ctex": [
+      610646,
+      1797244545670465059
+    ],
+    ".godot/imported/zobio_guard.png-db1a756efb9a15c56af71f057227d5be.md5": [
+      91,
+      1797244545530462514
+    ],
+    ".godot/imported/zobio_guard.png-db1a756efb9a15c56af71f057227d5be.ctex": [
+      835410,
+      1797244545522462368
+    ],
+    ".godot/imported/zobio_recoil.png-95a21a3967933e9da64af9dd0cfdca63.md5": [
+      91,
+      1797244545522462368
+    ],
+    ".godot/imported/zobio_recoil.png-95a21a3967933e9da64af9dd0cfdca63.ctex": [
+      884896,
+      1797244545518462296
+    ],
+    ".godot/imported/zobio_contact.png-98c8a319695c8765b146d128c48ce445.md5": [
+      91,
+      1797244545486461714
+    ],
+    ".godot/imported/zobio_contact.png-98c8a319695c8765b146d128c48ce445.ctex": [
+      839120,
+      1797244545482461641
+    ],
+    ".godot/imported/zobio_recovery.png-a34e82e137bee7a372d20548b1276aee.md5": [
+      91,
+      1797244545422460550
+    ],
+    ".godot/imported/zobio_recovery.png-a34e82e137bee7a372d20548b1276aee.ctex": [
+      761792,
+      1797244545414460405
+    ],
+    ".godot/imported/zobio_walk1.png-ee0e360c38c11c209e33691f5bd71376.md5": [
+      91,
+      1797244545366459532
+    ],
+    ".godot/imported/zobio_walk1.png-ee0e360c38c11c209e33691f5bd71376.ctex": [
+      728440,
+      1797244545362459460
+    ],
+    ".godot/imported/zobio_walk2.png-0ea9a0ef9c175b592b1105f9cb33e90f.md5": [
+      91,
+      1797244545206456623
+    ],
+    ".godot/imported/zobio_walk2.png-0ea9a0ef9c175b592b1105f9cb33e90f.ctex": [
+      756054,
+      1797244545202456551
+    ],
+    ".godot/imported/rikiya_block.png-0c313f66760d277d82a7910c31d2a449.md5": [
+      91,
+      1797244545078089860
+    ],
+    ".godot/imported/rikiya_block.png-0c313f66760d277d82a7910c31d2a449.ctex": [
+      460000,
+      1797244545074454223
+    ],
+    ".godot/imported/zobio_windup.png-8f13142b748a9cfbbcb722df74fe0b25.md5": [
+      91,
+      1797244545062454005
+    ],
+    ".godot/imported/rikiya_crouch.png-92c5d5201310a1d57be9f5bb2c79943b.md5": [
+      91,
+      1797244545062454005
+    ],
+    ".godot/imported/rikiya_crouch.png-92c5d5201310a1d57be9f5bb2c79943b.ctex": [
+      566818,
+      1797244545060011677
+    ],
+    ".godot/imported/zobio_windup.png-8f13142b748a9cfbbcb722df74fe0b25.ctex": [
+      953670,
+      1797244545054453860
+    ],
+    ".godot/imported/rikiya_crouch_guard.png-15ff014c22648893b4ed29299adc6350.md5": [
+      91,
+      1797244545009083111
+    ],
+    ".godot/imported/rikiya_crouch_guard.png-15ff014c22648893b4ed29299adc6350.ctex": [
+      450566,
+      1797244545002452915
+    ],
+    ".godot/imported/rikiya_finish.png-472a9a8acda16ea65ba8b750834f4a96.md5": [
+      91,
+      1797244544938451751
+    ],
+    ".godot/imported/rikiya_finish.png-472a9a8acda16ea65ba8b750834f4a96.ctex": [
+      599186,
+      1797244544934451678
+    ],
+    ".godot/imported/rikiya_jump_rise.png-cb3886716ce1e50449e20e6067e545ec.md5": [
+      91,
+      1797244544770133747
+    ],
+    ".godot/imported/rikiya_jump_rise.png-cb3886716ce1e50449e20e6067e545ec.ctex": [
+      403748,
+      1797244544762448551
+    ],
+    ".godot/imported/rikiya_jump_fall.png-eb7231e3d4d8f925f12e8ed624c18931.md5": [
+      91,
+      1797244544673366464
+    ],
+    ".godot/imported/rikiya_victory.png-006f199fa01c3c3230bb8f032b8d6a14.md5": [
+      91,
+      1797244544671366474
+    ],
+    ".godot/imported/rikiya_jump_fall.png-eb7231e3d4d8f925f12e8ed624c18931.ctex": [
+      484502,
+      1797244544669698318
+    ],
+    ".godot/imported/rikiya_victory.png-006f199fa01c3c3230bb8f032b8d6a14.ctex": [
+      442884,
+      1797244544666446806
+    ],
+    ".godot/imported/rikiya_taunt.png-d99739882fd2ea1f4e845e7f486eab6d.md5": [
+      91,
+      1797244544653509655
+    ],
+    ".godot/imported/rikiya_taunt.png-d99739882fd2ea1f4e845e7f486eab6d.ctex": [
+      530308,
+      1797244544646446442
+    ],
+    ".godot/imported/rikiya_throw.png-15c0bf665b5c49fa539c4549900a8ca9.md5": [
+      91,
+      1797244544537781441
+    ],
+    ".godot/imported/rikiya_throw.png-15c0bf665b5c49fa539c4549900a8ca9.ctex": [
+      502812,
+      1797244544530444333
+    ],
+    ".godot/imported/ex_back.png-f37baa40475868afeff84383eeade7d3.md5": [
+      91,
+      1797244544438442660
+    ],
+    ".godot/imported/ex_back.png-f37baa40475868afeff84383eeade7d3.ctex": [
+      1982830,
+      1797244544430442515
+    ],
+    ".godot/imported/emperor_select.png-e198d881d018de2fd591c2ece6bd74c7.md5": [
+      91,
+      1797244544326440624
+    ],
+    ".godot/imported/emperor_select.png-e198d881d018de2fd591c2ece6bd74c7.ctex": [
+      659402,
+      1797244544322440552
+    ],
+    ".godot/imported/emperor_windup.png-78e821392f4a21a462066eb05a8b922d.md5": [
+      91,
+      1797244544318440479
+    ],
+    ".godot/imported/emperor_windup.png-78e821392f4a21a462066eb05a8b922d.ctex": [
+      384746,
+      1797244544314440406
+    ],
+    ".godot/imported/ex_ending.png-d2e989b68f9844ff8fa90a93cd3d66f5.md5": [
+      91,
+      1797244544206438443
+    ],
+    ".godot/imported/ex_ending.png-d2e989b68f9844ff8fa90a93cd3d66f5.ctex": [
+      1957424,
+      1797244544198438297
+    ],
+    ".godot/imported/ex_intro.png-83c8a8759b88e6e5a5822d86c1e5e661.md5": [
+      91,
+      1797244544162437643
+    ],
+    ".godot/imported/ex_duo.png-8d5643a45c2f3d968fb827c6f464e0eb.md5": [
+      91,
+      1797244544158437570
+    ],
+    ".godot/imported/ex_duo.png-8d5643a45c2f3d968fb827c6f464e0eb.ctex": [
+      766062,
+      1797244544154437497
+    ],
+    ".godot/imported/ex_intro.png-83c8a8759b88e6e5a5822d86c1e5e661.ctex": [
+      2053326,
+      1797244544150437424
+    ],
+    ".godot/imported/ex_front.png-44e0311038d0a0fd4cf46041c895049f.md5": [
+      91,
+      1797244544136854174
+    ],
+    ".godot/imported/ex_front.png-44e0311038d0a0fd4cf46041c895049f.ctex": [
+      57108,
+      1797244544134437134
+    ],
+    ".godot/imported/ex_mid.png-d3af01046c9cf35f87d89d4e4ac7f5bc.md5": [
+      91,
+      1797244544074004982
+    ],
+    ".godot/imported/ex_mid.png-d3af01046c9cf35f87d89d4e4ac7f5bc.ctex": [
+      86990,
+      1797244544066435897
+    ],
+    ".godot/imported/ex_rival.png-c2c85281433c49f4cce0173d98bf6c02.md5": [
+      91,
+      1797244544034435316
+    ],
+    ".godot/imported/ex_rival.png-c2c85281433c49f4cce0173d98bf6c02.ctex": [
+      2048902,
+      1797244544026435170
+    ],
+    ".godot/imported/fool_enclosure_back.png-f72de7e988e9413fb197580cf7aa63ca.md5": [
+      91,
+      1797244543922433279
+    ],
+    ".godot/imported/fool_enclosure_back.png-f72de7e988e9413fb197580cf7aa63ca.ctex": [
+      2256036,
+      1797244543910433061
+    ],
+    ".godot/imported/fool_enclosure_front.png-47abf73c167f7b58b54f6bca5b95e927.md5": [
+      91,
+      1797244543850621273
+    ],
+    ".godot/imported/fool_enclosure_front.png-47abf73c167f7b58b54f6bca5b95e927.ctex": [
+      36386,
+      1797244543848396906
+    ],
+    ".godot/imported/fool_enclosure_mid.png-d3e61083141d96a687a8cf4708553056.md5": [
+      91,
+      1797244543848396906
+    ],
+    ".godot/imported/fool_enclosure_mid.png-d3e61083141d96a687a8cf4708553056.ctex": [
+      175532,
+      1797244543842431825
+    ],
+    ".godot/imported/gary_ending.png-52f769f1fe4d88ba588cb2a4165b068c.md5": [
+      91,
+      1797244543782430734
+    ],
+    ".godot/imported/gary_ending.png-52f769f1fe4d88ba588cb2a4165b068c.ctex": [
+      1768356,
+      1797244543774430589
+    ],
+    ".godot/imported/gary_contact.png-e56fac01fc0a71c56b8777ac9f7421ef.md5": [
+      91,
+      1797244543750067492
+    ],
+    ".godot/imported/gary_contact.png-e56fac01fc0a71c56b8777ac9f7421ef.ctex": [
+      324790,
+      1797244543746430079
+    ],
+    ".godot/imported/gary_intro.png-c06303ce75a1e9a0b8ffe2aa9c22a96b.md5": [
+      91,
+      1797244543630428038
+    ],
+    ".godot/imported/gary_intro.png-c06303ce75a1e9a0b8ffe2aa9c22a96b.ctex": [
+      2109216,
+      1797244543622427908
+    ],
+    ".godot/imported/gary_guard.png-52ecd5ef56a7b881b706dc9dc8487f1d.md5": [
+      91,
+      1797244543514426149
+    ],
+    ".godot/imported/gary_guard.png-52ecd5ef56a7b881b706dc9dc8487f1d.ctex": [
+      276812,
+      1797244543510426084
+    ],
+    ".godot/imported/gary_rival.png-7acce072d480e78544d31aa6f4c28f2f.md5": [
+      91,
+      1797244543510426084
+    ],
+    ".godot/imported/gary_rival.png-7acce072d480e78544d31aa6f4c28f2f.ctex": [
+      2320348,
+      1797244543498425888
+    ],
+    ".godot/imported/gary_melee.png-f7a2cdec58d3cb62bcf8932f090dd407.md5": [
+      91,
+      1797244543462663469
+    ],
+    ".godot/imported/gary_melee.png-f7a2cdec58d3cb62bcf8932f090dd407.ctex": [
+      339208,
+      1797244543458425236
+    ],
+    ".godot/imported/gary_recoil.png-49c07c958a6b464f773aa1a2e2892437.md5": [
+      91,
+      1797244543437175308
+    ],
+    ".godot/imported/gary_recoil.png-49c07c958a6b464f773aa1a2e2892437.ctex": [
+      373264,
+      1797244543434424846
+    ],
+    ".godot/imported/gary_walk1.png-f53ad64bc967975c2cccd01ab12ef158.md5": [
+      91,
+      1797244543334423216
+    ],
+    ".godot/imported/gary_walk1.png-f53ad64bc967975c2cccd01ab12ef158.ctex": [
+      292716,
+      1797244543330423150
+    ],
+    ".godot/imported/gary_select.png-d5870ff1c4a60b6450712a857db7a93a.md5": [
+      91,
+      1797244543238421652
+    ],
+    ".godot/imported/gary_select.png-d5870ff1c4a60b6450712a857db7a93a.ctex": [
+      490790,
+      1797244543234421587
+    ],
+    ".godot/imported/gary_walk2.png-0aad6eaeb44d9379c0c245911c40432f.md5": [
+      91,
+      1797244543225662414
+    ],
+    ".godot/imported/gary_walk2.png-0aad6eaeb44d9379c0c245911c40432f.ctex": [
+      234734,
+      1797244543222421391
+    ],
+    ".godot/imported/gary_windup.png-78670c174d48cdfd5e151bdcd36f7746.md5": [
+      91,
+      1797244543222128643
+    ],
+    ".godot/imported/gary_windup.png-78670c174d48cdfd5e151bdcd36f7746.ctex": [
+      350678,
+      1797244543218421326
+    ],
+    ".godot/imported/goldman_back.png-f90441ebc2cce1a4de320168dae17d0e.md5": [
+      91,
+      1797244543146420153
+    ],
+    ".godot/imported/goldman_back.png-f90441ebc2cce1a4de320168dae17d0e.ctex": [
+      1697846,
+      1797244543138420023
+    ],
+    ".godot/imported/hangedman_roof_back.png-9ff562334793a7f74f23b88befa60575.md5": [
+      91,
+      1797244543062418785
+    ],
+    ".godot/imported/hangedman_roof_back.png-9ff562334793a7f74f23b88befa60575.ctex": [
+      1753390,
+      1797244543054418655
+    ],
+    ".godot/imported/goldman_front.png-6b759b16d7307adae05b7dcb2d2c2798.md5": [
+      91,
+      1797244543037902613
+    ],
+    ".godot/imported/goldman_front.png-6b759b16d7307adae05b7dcb2d2c2798.ctex": [
+      58600,
+      1797244543034418329
+    ],
+    ".godot/imported/hangedman_roof_front.png-7f1c2ca7a2741a33db502be61c02eca3.md5": [
+      91,
+      1797244543014493888
+    ],
+    ".godot/imported/hangedman_roof_front.png-7f1c2ca7a2741a33db502be61c02eca3.ctex": [
+      28602,
+      1797244543010417938
+    ],
+    ".godot/imported/goldman_mid.png-ef6501054b323b314f5295d199a84319.md5": [
+      91,
+      1797244542946489997
+    ],
+    ".godot/imported/goldman_mid.png-ef6501054b323b314f5295d199a84319.ctex": [
+      68572,
+      1797244542942416830
+    ],
+    ".godot/imported/hangedman_roof_mid.png-c33b7316200493ab6b89a9e4d7d3d220.md5": [
+      91,
+      1797244542906984873
+    ],
+    ".godot/imported/hangedman_roof_mid.png-c33b7316200493ab6b89a9e4d7d3d220.ctex": [
+      258998,
+      1797244542902416179
+    ],
+    ".godot/imported/creeping_flesh_back.png-b191e9e8f0b383c57dd2cdde8d7d6f83.md5": [
+      91,
+      1797244542738413507
+    ],
+    ".godot/imported/creeping_flesh_back.png-b191e9e8f0b383c57dd2cdde8d7d6f83.ctex": [
+      1780520,
+      1797244542731924325
+    ],
+    ".godot/imported/clocktower_mid.png-8e51980ad8e68af63fe221f515ed868a.md5": [
+      91,
+      1797244542731924325
+    ],
+    ".godot/imported/clocktower_mid.png-8e51980ad8e68af63fe221f515ed868a.ctex": [
+      98960,
+      1797244542730413376
+    ],
+    ".godot/imported/creeping_flesh_front.png-435e6f84b2becf8d5e1e1b4c1f16dcd9.md5": [
+      91,
+      1797244542682988710
+    ],
+    ".godot/imported/creeping_flesh_front.png-435e6f84b2becf8d5e1e1b4c1f16dcd9.ctex": [
+      38006,
+      1797244542678412529
+    ],
+    ".godot/imported/daniel_contact.png-b10fd2ffcb18663fbf26a2992beec6d2.md5": [
+      91,
+      1797244542678412529
+    ],
+    ".godot/imported/daniel_contact.png-b10fd2ffcb18663fbf26a2992beec6d2.ctex": [
+      343150,
+      1797244542674412464
+    ],
+    ".godot/imported/creeping_flesh_mid.png-b3e3e0e44e6e6cd2f7d172d18ab0c3ad.md5": [
+      91,
+      1797244542663827208
+    ],
+    ".godot/imported/creeping_flesh_mid.png-b3e3e0e44e6e6cd2f7d172d18ab0c3ad.ctex": [
+      126608,
+      1797244542658412203
+    ],
+    ".godot/imported/daniel_ending.png-422324774eb676c3ba447df4c4359fed.md5": [
+      91,
+      1797244542534410183
+    ],
+    ".godot/imported/daniel_ending.png-422324774eb676c3ba447df4c4359fed.ctex": [
+      1399394,
+      1797244542530410118
+    ],
+    ".godot/imported/daniel_rival.png-422e19cc33988b70b017f841db7d76db.md5": [
+      91,
+      1797244542430408489
+    ],
+    ".godot/imported/daniel_rival.png-422e19cc33988b70b017f841db7d76db.ctex": [
+      1395644,
+      1797244542426408424
+    ],
+    ".godot/imported/daniel_intro.png-ce38a50a060bc595c0e8c56108d051fd.md5": [
+      91,
+      1797244542422408358
+    ],
+    ".godot/imported/daniel_intro.png-ce38a50a060bc595c0e8c56108d051fd.ctex": [
+      1297952,
+      1797244542418408293
+    ],
+    ".godot/imported/daniel_guard.png-6dd1299f64e2a1bc0c416010fbc8edcf.md5": [
+      91,
+      1797244542415121050
+    ],
+    ".godot/imported/daniel_guard.png-6dd1299f64e2a1bc0c416010fbc8edcf.ctex": [
+      260216,
+      1797244542410408163
+    ],
+    ".godot/imported/daniel_recoil.png-633ce87ed3d9a408645ab4db064d190b.md5": [
+      91,
+      1797244542349065412
+    ],
+    ".godot/imported/daniel_recoil.png-633ce87ed3d9a408645ab4db064d190b.ctex": [
+      255522,
+      1797244542346407120
+    ],
+    ".godot/imported/daniel_walk1.png-ff377bcb920ea72b4aeba8cec08c304c.md5": [
+      91,
+      1797244542292788537
+    ],
+    ".godot/imported/daniel_walk1.png-ff377bcb920ea72b4aeba8cec08c304c.ctex": [
+      280524,
+      1797244542290406208
+    ],
+    ".godot/imported/daniel_select.png-2c07429b9367519e9b944c6c85f7b792.md5": [
+      91,
+      1797244542190100793
+    ],
+    ".godot/imported/daniel_select.png-2c07429b9367519e9b944c6c85f7b792.ctex": [
+      452430,
+      1797244542186404514
+    ],
+    ".godot/imported/death_contact.png-1e355bb9cde459a799ee2a729a46c423.md5": [
+      91,
+      1797244542142403797
+    ],
+    ".godot/imported/death_contact.png-1e355bb9cde459a799ee2a729a46c423.ctex": [
+      775050,
+      1797244542138403732
+    ],
+    ".godot/imported/daniel_windup.png-c753cdb87b8f7d64063d447c10ecbf6d.md5": [
+      91,
+      1797244542116125237
+    ],
+    ".godot/imported/daniel_windup.png-c753cdb87b8f7d64063d447c10ecbf6d.ctex": [
+      294974,
+      1797244542110403275
+    ],
+    ".godot/imported/daniel_walk2.png-006183ebe326f65575a7ff30e54d1a93.md5": [
+      91,
+      1797244542094403015
+    ],
+    ".godot/imported/daniel_walk2.png-006183ebe326f65575a7ff30e54d1a93.ctex": [
+      211374,
+      1797244542090402950
+    ],
+    ".godot/imported/death_guard.png-1d14342cafc132447597679a48dd9aa8.md5": [
+      91,
+      1797244542038402102
+    ],
+    ".godot/imported/death_guard.png-1d14342cafc132447597679a48dd9aa8.ctex": [
+      609004,
+      1797244542034402037
+    ],
+    ".godot/imported/death_recoil.png-a30141a5f0b821e01aabdfe22f235bee.md5": [
+      91,
+      1797244542010401647
+    ],
+    ".godot/imported/death_recoil.png-a30141a5f0b821e01aabdfe22f235bee.ctex": [
+      583372,
+      1797244542006401582
+    ],
+    ".godot/imported/emperor_contact.png-c65f01a45633aff186fc94e7b41ceae7.md5": [
+      91,
+      1797244541998401451
+    ],
+    ".godot/imported/emperor_contact.png-c65f01a45633aff186fc94e7b41ceae7.ctex": [
+      503436,
+      1797244541994401386
+    ],
+    ".godot/imported/death_select.png-4cea87122c53c6cacc459831e240d3d1.md5": [
+      91,
+      1797244541814398453
+    ],
+    ".godot/imported/efi_back.png-370cab22692a50dd08b7b0aa62541e73.md5": [
+      91,
+      1797244541814398453
+    ],
+    ".godot/imported/death_select.png-4cea87122c53c6cacc459831e240d3d1.ctex": [
+      781760,
+      1797244541810398388
+    ],
+    ".godot/imported/efi_back.png-370cab22692a50dd08b7b0aa62541e73.ctex": [
+      1927898,
+      1797244541806398323
+    ],
+    ".godot/imported/efi_mid.png-1670e68b348600ab537dd31dd685849b.md5": [
+      91,
+      1797244541726907000
+    ],
+    ".godot/imported/efi_mid.png-1670e68b348600ab537dd31dd685849b.ctex": [
+      164504,
+      1797244541722396955
+    ],
+    ".godot/imported/efi_front.png-51defe09696cf7a38622386baafe8185.md5": [
+      91,
+      1797244541721809127
+    ],
+    ".godot/imported/efi_front.png-51defe09696cf7a38622386baafe8185.ctex": [
+      205078,
+      1797244541718396889
+    ],
+    ".godot/imported/death_windup.png-3816e6197b77db48f470e40bd67e79dc.md5": [
+      91,
+      1797244541681483333
+    ],
+    ".godot/imported/death_windup.png-3816e6197b77db48f470e40bd67e79dc.ctex": [
+      546768,
+      1797244541674396172
+    ],
+    ".godot/imported/emperor_ending.png-e5b1ad1beb0c4f7be320c2c10a2221f0.md5": [
+      91,
+      1797244541586394739
+    ],
+    ".godot/imported/emperor_ending.png-e5b1ad1beb0c4f7be320c2c10a2221f0.ctex": [
+      1710836,
+      1797244541578394609
+    ],
+    ".godot/imported/linda_windup.png-d63f062efaa490683e52feb072d922b9.md5": [
+      91,
+      1797244541354390959
+    ],
+    ".godot/imported/emperor_intro.png-71f97b821716e5a60757b256f7737b74.md5": [
+      91,
+      1797244541354390959
+    ],
+    ".godot/imported/linda_windup.png-d63f062efaa490683e52feb072d922b9.ctex": [
+      1217392,
+      1797244541351160237
+    ],
+    ".godot/imported/emperor_guard.png-0a1bb5298c1955cb2a76eddd9fa73c38.md5": [
+      91,
+      1797244541351160237
+    ],
+    ".godot/imported/emperor_guard.png-0a1bb5298c1955cb2a76eddd9fa73c38.ctex": [
+      343860,
+      1797244541348951978
+    ],
+    ".godot/imported/emperor_intro.png-71f97b821716e5a60757b256f7737b74.ctex": [
+      1964802,
+      1797244541346390829
+    ],
+    ".godot/imported/linda_walk2.png-b6bb351224c8b70804a5d4c8f8603d9b.md5": [
+      91,
+      1797244541338390699
+    ],
+    ".godot/imported/linda_walk2.png-b6bb351224c8b70804a5d4c8f8603d9b.ctex": [
+      1182440,
+      1797244541330390569
+    ],
+    ".godot/imported/emperor_rival.png-efdcf092e28c507c7f205473332036e8.md5": [
+      91,
+      1797244541266389526
+    ],
+    ".godot/imported/emperor_rival.png-efdcf092e28c507c7f205473332036e8.ctex": [
+      2226410,
+      1797244541258389396
+    ],
+    ".godot/imported/emperor_recoil.png-b0993bbbbf39101693bfe50f1ded8371.md5": [
+      91,
+      1797244541206144169
+    ],
+    ".godot/imported/emperor_recoil.png-b0993bbbbf39101693bfe50f1ded8371.ctex": [
+      405416,
+      1797244541202388483
+    ],
+    ".godot/imported/yoko_portrait.png-a9a272257d77dea7f8bef2bc9efd85ff.md5": [
+      91,
+      1797244541046385942
+    ],
+    ".godot/imported/yoko_portrait.png-a9a272257d77dea7f8bef2bc9efd85ff.ctex": [
+      1421268,
+      1797244541038385812
+    ],
+    ".godot/imported/marco_cloud_portrait.png-a442101e2057d65c286f8442a6a081cd.md5": [
+      91,
+      1797244540894383465
+    ],
+    ".godot/imported/marco_cloud_portrait.png-a442101e2057d65c286f8442a6a081cd.ctex": [
+      1351096,
+      1797244540890383400
+    ],
+    ".godot/imported/bat_zombie_base.png-03b7609938780f459e9cba07cecf313e.md5": [
+      91,
+      1797244540846382683
+    ],
+    ".godot/imported/bat_zombie_base.png-03b7609938780f459e9cba07cecf313e.ctex": [
+      684752,
+      1797244540838382553
+    ],
+    ".godot/imported/biff_base.png-f763990dcbfbd243a25d5c1d94e6fb0e.md5": [
+      91,
+      1797244540822382292
+    ],
+    ".godot/imported/biff_base.png-f763990dcbfbd243a25d5c1d94e6fb0e.ctex": [
+      657138,
+      1797244540818382227
+    ],
+    ".godot/imported/buddy_base.png-585e4af988a0a8fcf34e5dd03f0a2681.md5": [
+      91,
+      1797244540622379034
+    ],
+    ".godot/imported/buddy_base.png-585e4af988a0a8fcf34e5dd03f0a2681.ctex": [
+      731314,
+      1797244540618378969
+    ],
+    ".godot/imported/ebitan_base.png-6c2bb39a4473e114cdc0c1df96551f77.md5": [
+      91,
+      1797244540598722478
+    ],
+    ".godot/imported/ebitan_base.png-6c2bb39a4473e114cdc0c1df96551f77.ctex": [
+      431100,
+      1797244540590378513
+    ],
+    ".godot/imported/frog_base.png-57c1eb9618e0f17a73809abb2dd0ecd9.md5": [
+      91,
+      1797244540426375769
+    ],
+    ".godot/imported/frog_base.png-57c1eb9618e0f17a73809abb2dd0ecd9.ctex": [
+      1174372,
+      1797244540422375701
+    ],
+    ".godot/imported/factory_worker_2_base.png-3525ed2220983e54adf8ade94287e7ad.md5": [
+      91,
+      1797244540366374752
+    ],
+    ".godot/imported/factory_worker_1_base.png-4a0824f3b069d7387204b8bfb3a00145.md5": [
+      91,
+      1797244540365309243
+    ],
+    ".godot/imported/factory_worker_2_base.png-3525ed2220983e54adf8ade94287e7ad.ctex": [
+      669694,
+      1797244540362646749
+    ],
+    ".godot/imported/factory_worker_1_base.png-4a0824f3b069d7387204b8bfb3a00145.ctex": [
+      700556,
+      1797244540358374616
+    ],
+    ".godot/imported/hedgeros_base.png-394e6dd57ea36ef9292431fa1f4c7f56.md5": [
+      91,
+      1797244540310373802
+    ],
+    ".godot/imported/hedgeros_base.png-394e6dd57ea36ef9292431fa1f4c7f56.ctex": [
+      1071530,
+      1797244540302373666
+    ],
+    ".godot/imported/hedlin_base.png-b73d91d7674e6682c3afb2d9f47e626e.md5": [
+      91,
+      1797244540242372649
+    ],
+    ".godot/imported/hedlin_base.png-b73d91d7674e6682c3afb2d9f47e626e.ctex": [
+      1013876,
+      1797244540238372581
+    ],
+    ".godot/imported/hedrian_base.png-c6f92a4e767a4a81d2776218d924fe64.md5": [
+      91,
+      1797244540142290486
+    ],
+    ".godot/imported/hedrian_base.png-c6f92a4e767a4a81d2776218d924fe64.ctex": [
+      620328,
+      1797244540134370817
+    ],
+    ".godot/imported/latch_base.png-9d77ea26f387c52cd3dc14b7a8ed41c1.md5": [
+      91,
+      1797244539998368511
+    ],
+    ".godot/imported/hermonkey_base.png-b56512735d500f787ef169066581131b.md5": [
+      91,
+      1797244539995965965
+    ],
+    ".godot/imported/latch_base.png-9d77ea26f387c52cd3dc14b7a8ed41c1.ctex": [
+      1233646,
+      1797244539994368444
+    ],
+    ".godot/imported/hermonkey_base.png-b56512735d500f787ef169066581131b.ctex": [
+      788930,
+      1797244539990368375
+    ],
+    ".godot/imported/mummy_base.png-84bf592f3f35596e2413e65cbd21eb1d.md5": [
+      91,
+      1797244539914367086
+    ],
+    ".godot/imported/mummy_base.png-84bf592f3f35596e2413e65cbd21eb1d.ctex": [
+      1046300,
+      1797244539910367019
+    ],
+    ".godot/imported/mansion_zombie_1_base.png-f5a36efa01d8e334b8230101e610a322.md5": [
+      91,
+      1797244539726761811
+    ],
+    ".godot/imported/mansion_zombie_1_base.png-f5a36efa01d8e334b8230101e610a322.ctex": [
+      571314,
+      1797244539722363831
+    ],
+    ".godot/imported/mccoy_base.png-e6c9b1e6dc8d2d7086b48e9f9667cf80.md5": [
+      91,
+      1797244539714418465
+    ],
+    ".godot/imported/mccoy_base.png-e6c9b1e6dc8d2d7086b48e9f9667cf80.ctex": [
+      574892,
+      1797244539710363627
+    ],
+    ".godot/imported/mansion_zombie_2_base.png-4bf79ac8069f8640f058e4463b8ab89c.md5": [
+      91,
+      1797244539698363424
+    ],
+    ".godot/imported/mansion_zombie_2_base.png-4bf79ac8069f8640f058e4463b8ab89c.ctex": [
+      598102,
+      1797244539694363356
+    ],
+    ".godot/imported/mecha_zombie_base.png-d8ab125a30f13e7ce697bb10b6d0bf19.md5": [
+      91,
+      1797244539621807300
+    ],
+    ".godot/imported/mecha_zombie_base.png-d8ab125a30f13e7ce697bb10b6d0bf19.ctex": [
+      449568,
+      1797244539618362067
+    ],
+    ".godot/imported/hangedman_base.png-fd99846de55e4afdefdc0bc4b6be2e10.md5": [
+      91,
+      1797244539382147329
+    ],
+    ".godot/imported/hangedman_base.png-fd99846de55e4afdefdc0bc4b6be2e10.ctex": [
+      869756,
+      1797244539374357930
+    ],
+    ".godot/imported/candi_stryper_base.png-ec0f2cfabd511ef44b908a3405ccddea.md5": [
+      91,
+      1797244539334357251
+    ],
+    ".godot/imported/candi_stryper_base.png-ec0f2cfabd511ef44b908a3405ccddea.ctex": [
+      570006,
+      1797244539330357184
+    ],
+    ".godot/imported/hermit_base.png-597332b9fe7c845646812ea817e6da55.md5": [
+      91,
+      1797244539330357184
+    ],
+    ".godot/imported/hermit_base.png-597332b9fe7c845646812ea817e6da55.ctex": [
+      808214,
+      1797244539322357048
+    ],
+    ".godot/imported/harry_harris_base.png-252ea90e2e0ea993eb6d9c359b2c980c.md5": [
+      91,
+      1797244539290356505
+    ],
+    ".godot/imported/harry_harris_base.png-252ea90e2e0ea993eb6d9c359b2c980c.ctex": [
+      464714,
+      1797244539286356438
+    ],
+    ".godot/imported/amy_crystal_base.png-73b06f0f585d942d373d186a0b5f5198.md5": [
+      91,
+      1797244539280515384
+    ],
+    ".godot/imported/amy_crystal_base.png-73b06f0f585d942d373d186a0b5f5198.ctex": [
+      382108,
+      1797244539274356234
+    ],
+    ".godot/imported/varla_guns_base.png-012fb7b09b8c09304f35a16472f230e8.md5": [
+      91,
+      1797244539238010252
+    ],
+    ".godot/imported/varla_guns_base.png-012fb7b09b8c09304f35a16472f230e8.ctex": [
+      456940,
+      1797244539230355488
+    ],
+    ".godot/imported/empress_ex_guard.png-05f45be4b87d11a054e3962e2c18981d.md5": [
+      91,
+      1797244538958350876
+    ],
+    ".godot/imported/empress_ex_guard.png-05f45be4b87d11a054e3962e2c18981d.ctex": [
+      987022,
+      1797244538954350807
+    ],
+    ".godot/imported/g_hotd3_base.png-f2fb88bf72889c02054ae39e6fdf883c.md5": [
+      91,
+      1797244538890248057
+    ],
+    ".godot/imported/g_hotd3_base.png-f2fb88bf72889c02054ae39e6fdf883c.ctex": [
+      484642,
+      1797244538882349587
+    ],
+    ".godot/imported/lovers_ex_guard.png-a3bafae96c2b543b5358d485bbc10371.md5": [
+      91,
+      1797244538862349248
+    ],
+    ".godot/imported/lovers_ex_guard.png-a3bafae96c2b543b5358d485bbc10371.ctex": [
+      1099014,
+      1797244538858349180
+    ],
+    ".godot/imported/g_overkill_base.png-c94ae6b3feb3fd9b41e0e842827fe03c.md5": [
+      91,
+      1797244538846348977
+    ],
+    ".godot/imported/g_overkill_base.png-c94ae6b3feb3fd9b41e0e842827fe03c.ctex": [
+      439068,
+      1797244538842348908
+    ],
+    ".godot/imported/justice_ex_guard.png-6f3352182ebdce71fdf817dab9e4dcbe.md5": [
+      91,
+      1797244538842348908
+    ],
+    ".godot/imported/justice_ex_guard.png-6f3352182ebdce71fdf817dab9e4dcbe.ctex": [
+      1421130,
+      1797244538834348773
+    ],
+    ".godot/imported/star_ex_guard.png-cef1b15b277ee5dc3507aad26a5f0d13.md5": [
+      91,
+      1797244538758347484
+    ],
+    ".godot/imported/star_ex_guard.png-cef1b15b277ee5dc3507aad26a5f0d13.ctex": [
+      763210,
+      1797244538750347348
+    ],
+    ".godot/imported/zobio_ex_guard_v2.png-696658bbff05308da3e4b2d273d8928e.md5": [
+      91,
+      1797244538462240216
+    ],
+    ".godot/imported/zobio_ex_guard_v2.png-696658bbff05308da3e4b2d273d8928e.ctex": [
+      835410,
+      1797244538454342329
+    ],
+    ".godot/imported/zobiko_ex_guard_v2.png-2a1dff30c6b002b354af3a9f1302f8f3.md5": [
+      91,
+      1797244538454342329
+    ],
+    ".godot/imported/temperance_ex_guard.png-e314a63e6b926353dd7e29d10ff32076.md5": [
+      91,
+      1797244538453373983
+    ],
+    ".godot/imported/zobiko_ex_guard_v2.png-2a1dff30c6b002b354af3a9f1302f8f3.ctex": [
+      583922,
+      1797244538450342261
+    ],
+    ".godot/imported/temperance_ex_guard.png-e314a63e6b926353dd7e29d10ff32076.ctex": [
+      973258,
+      1797244538446342193
+    ],
+    ".godot/imported/neclien_idle.png-041476830cd64da557374a9a86c5e381.md5": [
+      91,
+      1797244538394643276
+    ],
+    ".godot/imported/neclien_idle.png-041476830cd64da557374a9a86c5e381.ctex": [
+      757780,
+      1797244538386341176
+    ],
+    ".godot/imported/black_magician_idle.png-ef9e06907484a2d2d16b612d2df5d4d0.md5": [
+      91,
+      1797244538287165050
+    ],
+    ".godot/imported/black_magician_idle.png-ef9e06907484a2d2d16b612d2df5d4d0.ctex": [
+      685824,
+      1797244538282339413
+    ],
+    ".godot/imported/nikelle_idle.png-39a57cef3b69da231b169d550de9c161.md5": [
+      91,
+      1797244538250338869
+    ],
+    ".godot/imported/nikelle_idle.png-39a57cef3b69da231b169d550de9c161.ctex": [
+      854010,
+      1797244538242338734
+    ],
+    ".godot/imported/uds04c_idle.png-81570fb6fb70b5626f89586bfadd7e17.md5": [
+      91,
+      1797244538026335072
+    ],
+    ".godot/imported/uds04c_idle.png-81570fb6fb70b5626f89586bfadd7e17.ctex": [
+      1317520,
+      1797244538018334936
+    ],
+    ".godot/imported/uds05_idle.png-9829d13010f7eba888ffc87a49e25a3c.md5": [
+      91,
+      1797244537982334325
+    ],
+    ".godot/imported/uds05_idle.png-9829d13010f7eba888ffc87a49e25a3c.ctex": [
+      1354522,
+      1797244537978334258
+    ],
+    ".godot/imported/uds02_idle.png-9fd795a2f88ea24c7d6ede0747b74223.md5": [
+      91,
+      1797244537970334122
+    ],
+    ".godot/imported/uds02_idle.png-9fd795a2f88ea24c7d6ede0747b74223.ctex": [
+      683490,
+      1797244537966334054
+    ],
+    ".godot/imported/shell_hedlin_idle.png-a7f7d84f8c2e2cec25903e7c36ffdcbd.md5": [
+      91,
+      1797244537898332900
+    ],
+    ".godot/imported/shell_hedlin_idle.png-a7f7d84f8c2e2cec25903e7c36ffdcbd.ctex": [
+      634490,
+      1797244537890332765
+    ],
+    ".godot/imported/uds03_idle.png-c77db93c99ceacba8cba44cb94489323.md5": [
+      91,
+      1797244537874332494
+    ],
+    ".godot/imported/uds03_idle.png-c77db93c99ceacba8cba44cb94489323.ctex": [
+      774056,
+      1797244537870332426
+    ],
+    ".godot/imported/uds06b_idle.png-3ecd4ca460ef7feaf638f42d6e2efe49.md5": [
+      91,
+      1797244537774330798
+    ],
+    ".godot/imported/uds06b_idle.png-3ecd4ca460ef7feaf638f42d6e2efe49.ctex": [
+      1113952,
+      1797244537758330527
+    ],
+    ".godot/imported/uds_tpii_00_idle.png-fe395b7fb76e5921b943b7229a4d14ac.md5": [
+      91,
+      1797244537402324490
+    ],
+    ".godot/imported/uds_tpii_00_idle.png-fe395b7fb76e5921b943b7229a4d14ac.ctex": [
+      573702,
+      1797244537398324422
+    ],
+    ".godot/imported/linda_contact.png-b2715e8275fc97e8596be1f8bcf8bd36.md5": [
+      91,
+      1797244537386324219
+    ],
+    ".godot/imported/linda_contact.png-b2715e8275fc97e8596be1f8bcf8bd36.ctex": [
+      1229596,
+      1797244537382324151
+    ],
+    ".godot/imported/zed_idle.png-948e50fc6fb562310bda3ea218c256f1.md5": [
+      91,
+      1797244537330323269
+    ],
+    ".godot/imported/zed_idle.png-948e50fc6fb562310bda3ea218c256f1.ctex": [
+      994848,
+      1797244537326323201
+    ],
+    ".godot/imported/uds_tpii_01_idle.png-3e1c2c2575e3b5ee2e56f5574766e8e5.md5": [
+      91,
+      1797244537314259390
+    ],
+    ".godot/imported/uds_tpii_01_idle.png-3e1c2c2575e3b5ee2e56f5574766e8e5.ctex": [
+      527110,
+      1797244537306322862
+    ],
+    ".godot/imported/warm_hedlin_idle.png-561c5afeb47902dad447334ade1bbe57.md5": [
+      91,
+      1797244537298322726
+    ],
+    ".godot/imported/warm_hedlin_idle.png-561c5afeb47902dad447334ade1bbe57.ctex": [
+      785720,
+      1797244537290322591
+    ],
+    ".godot/imported/linda_crouch.png-ce3d8c4dcdc8a0e1aefbb3525315a56c.md5": [
+      91,
+      1797244537262322116
+    ],
+    ".godot/imported/linda_crouch.png-ce3d8c4dcdc8a0e1aefbb3525315a56c.ctex": [
+      1130082,
+      1797244537258322048
+    ],
+    ".godot/imported/linda_crouch_guard.png-cabb8c89cf19c2a2a075349e8a7aea6a.md5": [
+      91,
+      1797244536934316554
+    ],
+    ".godot/imported/linda_crouch_guard.png-cabb8c89cf19c2a2a075349e8a7aea6a.ctex": [
+      1129258,
+      1797244536930316486
+    ],
+    ".godot/imported/linda_recoil.png-2729ece4b84c6680a4d965ae12b7e217.md5": [
+      91,
+      1797244536846315061
+    ],
+    ".godot/imported/linda_recoil.png-2729ece4b84c6680a4d965ae12b7e217.ctex": [
+      1324164,
+      1797244536834314858
+    ],
+    ".godot/imported/linda_rotta_base.png-7b6b3051bef398b344dedab8531b2482.md5": [
+      91,
+      1797244536758313569
+    ],
+    ".godot/imported/linda_rotta_base.png-7b6b3051bef398b344dedab8531b2482.ctex": [
+      1207968,
+      1797244536750313434
+    ],
+    ".godot/imported/linda_recovery.png-57b9c37e9bf7348af77dfbacd4099a70.md5": [
+      91,
+      1797244536742313298
+    ],
+    ".godot/imported/linda_recovery.png-57b9c37e9bf7348af77dfbacd4099a70.ctex": [
+      1177050,
+      1797244536738313230
+    ],
+    ".godot/imported/linda_slide_contact.png-9ea328b248c71211c19ead82f9f3c185.md5": [
+      91,
+      1797244536614311128
+    ],
+    ".godot/imported/linda_slide_contact.png-9ea328b248c71211c19ead82f9f3c185.ctex": [
+      1010636,
+      1797244536610311059
+    ],
+    ".godot/imported/linda_walk1.png-12290d21eb4ace05735c20b87a7e17f7.md5": [
+      91,
+      1797244536550310042
+    ],
+    ".godot/imported/linda_walk1.png-12290d21eb4ace05735c20b87a7e17f7.ctex": [
+      1158416,
+      1797244536546309975
+    ],
+    ".godot/imported/sophie_zombie_base.png-4c982316fc4d00cb42ee7d2cbfceb12b.md5": [
+      91,
+      1797244536206304208
+    ],
+    ".godot/imported/sophie_zombie_base.png-4c982316fc4d00cb42ee7d2cbfceb12b.ctex": [
+      1011232,
+      1797244536202304141
+    ],
+    ".godot/imported/mother_human_base.png-84536a43a057881f060b385500ac3fe7.md5": [
+      91,
+      1797244536078302038
+    ],
+    ".godot/imported/mother_human_base.png-84536a43a057881f060b385500ac3fe7.ctex": [
+      1039268,
+      1797244536066301834
+    ],
+    ".godot/imported/hangedman_scarlet_dawn_base.png-724cd50c0521c81cc6dd3e848dd069bf.md5": [
+      91,
+      1797244535978300343
+    ],
+    ".godot/imported/g_typing2_base.png-821ceda0d3a880cead04adfd08521edb.md5": [
+      91,
+      1797244535974300275
+    ],
+    ".godot/imported/hangedman_scarlet_dawn_base.png-724cd50c0521c81cc6dd3e848dd069bf.ctex": [
+      1350762,
+      1797244535970300206
+    ],
+    ".godot/imported/g_typing2_base.png-821ceda0d3a880cead04adfd08521edb.ctex": [
+      1227410,
+      1797244535966300139
+    ],
+    ".godot/imported/lisa_typing2_base.png-ade81cd6a948fc4c384ed7a06fba63b5.md5": [
+      91,
+      1797244535894298918
+    ],
+    ".godot/imported/lisa_typing2_base.png-ade81cd6a948fc4c384ed7a06fba63b5.ctex": [
+      1206212,
+      1797244535886298783
+    ],
+    ".godot/imported/dan_hotd3_base.png-7b5feb632601ba1d01c1ae5d8347e244.md5": [
+      91,
+      1797244535794166677
+    ],
+    ".godot/imported/dan_hotd3_base.png-7b5feb632601ba1d01c1ae5d8347e244.ctex": [
+      599760,
+      1797244535786297086
+    ],
+    ".godot/imported/linda_zr_alt_leather_base.png-a265e5fb1bbc59b45f9c46f7c35f3bd9.md5": [
+      91,
+      1797244535546293094
+    ],
+    ".godot/imported/linda_zr_alt_leather_base.png-a265e5fb1bbc59b45f9c46f7c35f3bd9.ctex": [
+      941760,
+      1797244535538292965
+    ],
+    ".godot/imported/yukio_creature_base.png-f123ac828692185482511404e28595a7.md5": [
+      91,
+      1797244535498292316
+    ],
+    ".godot/imported/yukio_creature_base.png-f123ac828692185482511404e28595a7.ctex": [
+      889518,
+      1797244535494292251
+    ],
+    ".godot/imported/linda_zr_alt_qipao_base.png-0684528870e581739b3d439ab2fb0872.md5": [
+      91,
+      1797244535258288426
+    ],
+    ".godot/imported/linda_zr_alt_qipao_base.png-0684528870e581739b3d439ab2fb0872.ctex": [
+      1080410,
+      1797244535254288360
+    ],
+    ".godot/imported/rikiya_zr_alt_suit_base.png-f5f9c80caa0a588a849719b09811b082.md5": [
+      91,
+      1797244535230287971
+    ],
+    ".godot/imported/rikiya_zr_alt_suit_base.png-f5f9c80caa0a588a849719b09811b082.ctex": [
+      981400,
+      1797244535222287841
+    ],
+    ".godot/imported/rikiya_zr_alt_leather_base.png-aeaa99fc71e879c783c9f6b1b0aa8c84.md5": [
+      91,
+      1797244535214287712
+    ],
+    ".godot/imported/rikiya_zr_alt_leather_base.png-aeaa99fc71e879c783c9f6b1b0aa8c84.ctex": [
+      1061636,
+      1797244535210287647
+    ],
+    ".godot/imported/stick_zr_alt_suit_base.png-bc184d0620f2ff184182ff3a7d641d2d.md5": [
+      91,
+      1797244535166286934
+    ],
+    ".godot/imported/stick_zr_alt_suit_base.png-bc184d0620f2ff184182ff3a7d641d2d.ctex": [
+      1074314,
+      1797244535162286869
+    ],
+    ".godot/imported/stick_zr_alt_armor_base.png-a741c55506da20fd7e09be392e5b4311.md5": [
+      91,
+      1797244535026425904
+    ],
+    ".godot/imported/stick_zr_alt_armor_base.png-a741c55506da20fd7e09be392e5b4311.ctex": [
+      702586,
+      1797244535022284599
+    ],
+    ".godot/imported/g_saturn2_base.png-9b366e4aa7f47c50faa23913c60630e8.md5": [
+      91,
+      1797244534910282783
+    ],
+    ".godot/imported/g_saturn2_base.png-9b366e4aa7f47c50faa23913c60630e8.ctex": [
+      1039448,
+      1797244534902282653
+    ],
+    ".godot/imported/researcher_saturn_base.png-f8fac30f2dc33de2a52ee0dfd83ce3da.md5": [
+      91,
+      1797244534558277076
+    ],
+    ".godot/imported/researcher_saturn_base.png-f8fac30f2dc33de2a52ee0dfd83ce3da.ctex": [
+      1187408,
+      1797244534550276947
+    ],
+    ".godot/imported/linda_block.png-1f75e36fa4f94d363bdbdbbcfa668c50.md5": [
+      91,
+      1797244534518276428
+    ],
+    ".godot/imported/linda_block.png-1f75e36fa4f94d363bdbdbbcfa668c50.ctex": [
+      1209854,
+      1797244534510276298
+    ],
+    ".godot/imported/rogan_saturn2_base.png-ea2516675ed15f1fdfb2cee8765f0e02.md5": [
+      91,
+      1797244534502276169
+    ],
+    ".godot/imported/rogan_saturn2_base.png-ea2516675ed15f1fdfb2cee8765f0e02.ctex": [
+      1264162,
+      1797244534498276104
+    ],
+    ".godot/imported/sophie_saturn_base.png-4ded007a4098b572f2a1e40f6ace9998.md5": [
+      91,
+      1797244534486275909
+    ],
+    ".godot/imported/sophie_saturn_base.png-4ded007a4098b572f2a1e40f6ace9998.ctex": [
+      1205480,
+      1797244534482275845
+    ],
+    ".godot/imported/linda_finish.png-0c65c8c6ebdc5997131297217305aa85.md5": [
+      91,
+      1797244534462275520
+    ],
+    ".godot/imported/linda_finish.png-0c65c8c6ebdc5997131297217305aa85.ctex": [
+      1085830,
+      1797244534458275455
+    ],
+    ".godot/imported/linda_jump_fall.png-c18a060ff28087fe2389e3b6db8d26d9.md5": [
+      91,
+      1797244534242271953
+    ],
+    ".godot/imported/linda_jump_fall.png-c18a060ff28087fe2389e3b6db8d26d9.ctex": [
+      1148156,
+      1797244534238271889
+    ],
+    ".godot/imported/linda_reload.png-b88fd4c6b9fcfddaa523164879540da0.md5": [
+      91,
+      1797244533870265922
+    ],
+    ".godot/imported/linda_reload.png-b88fd4c6b9fcfddaa523164879540da0.ctex": [
+      1224950,
+      1797244533862265792
+    ],
+    ".godot/imported/linda_jump_rise.png-516a3f3d82399642fe79cef13c1090a0.md5": [
+      91,
+      1797244533855884608
+    ],
+    ".godot/imported/linda_jump_rise.png-516a3f3d82399642fe79cef13c1090a0.ctex": [
+      1117496,
+      1797244533846265533
+    ],
+    ".godot/imported/linda_taunt.png-44787b981e3a87ad2fe9bab5a20d752d.md5": [
+      91,
+      1797244533802264819
+    ],
+    ".godot/imported/linda_taunt.png-44787b981e3a87ad2fe9bab5a20d752d.ctex": [
+      1193764,
+      1797244533798264755
+    ],
+    ".godot/imported/linda_victory.png-3f7ddf56328f7d55f0e8d0b6f74514a4.md5": [
+      91,
+      1797244533774264366
+    ],
+    ".godot/imported/linda_victory.png-3f7ddf56328f7d55f0e8d0b6f74514a4.ctex": [
+      1211448,
+      1797244533766264236
+    ],
+    ".godot/imported/linda_throw.png-ed047255e9bb6e31ef5f3977ef775a12.md5": [
+      91,
+      1797244533762264171
+    ],
+    ".godot/imported/linda_throw.png-ed047255e9bb6e31ef5f3977ef775a12.ctex": [
+      1179996,
+      1797244533754264041
+    ],
+    ".godot/imported/rikiya_recovery.png-308754ae176d0c47b53f3443058396c4.md5": [
+      91,
+      1797244533442258984
+    ],
+    ".godot/imported/rikiya_recovery.png-308754ae176d0c47b53f3443058396c4.ctex": [
+      545884,
+      1797244533434258853
+    ],
+    ".godot/imported/rikiya_walk1.png-2a5c25b14562e159d72eba0c4faa1ef9.md5": [
+      91,
+      1797244533158254379
+    ],
+    ".godot/imported/rikiya_walk1.png-2a5c25b14562e159d72eba0c4faa1ef9.ctex": [
+      480626,
+      1797244533154643462
+    ],
+    ".godot/imported/rikiya_walk2.png-72ec1df2c783e76c193930a48e9e7048.md5": [
+      91,
+      1797244533154643462
+    ],
+    ".godot/imported/rikiya_walk2.png-72ec1df2c783e76c193930a48e9e7048.ctex": [
+      515422,
+      1797244533150254249
+    ],
+    ".godot/imported/fool_base.png-976685bbba23e3e52ce4e62397b5c24f.md5": [
+      91,
+      1797244533126253860
+    ],
+    ".godot/imported/fool_base.png-976685bbba23e3e52ce4e62397b5c24f.ctex": [
+      856708,
+      1797244533122253795
+    ],
+    ".godot/imported/kuarl_base.png-ca5668b01958f8643727173c9823f78f.md5": [
+      91,
+      1797244533014931037
+    ],
+    ".godot/imported/kuarl_base.png-ca5668b01958f8643727173c9823f78f.ctex": [
+      1004044,
+      1797244533006251915
+    ],
+    ".godot/imported/rogan_hotd3_base.png-e93d9051951b75b2040235c97cf1e3a9.md5": [
+      91,
+      1797244533002222491
+    ],
+    ".godot/imported/rogan_hotd3_base.png-e93d9051951b75b2040235c97cf1e3a9.ctex": [
+      543670,
+      1797244532994251720
+    ],
+    ".godot/imported/strength_base.png-b47e94f40b30ec7c8d2a4946dce34323.md5": [
+      91,
+      1797244532994251720
+    ],
+    ".godot/imported/strength_base.png-b47e94f40b30ec7c8d2a4946dce34323.ctex": [
+      805450,
+      1797244532986251591
+    ],
+    ".godot/imported/sun_base.png-9e2af28bac111ebcf3e06d059ca773d9.md5": [
+      91,
+      1797244532758247893
+    ],
+    ".godot/imported/sun_base.png-9e2af28bac111ebcf3e06d059ca773d9.ctex": [
+      1138040,
+      1797244532750247764
+    ],
+    ".godot/imported/goldman_human_base.png-4640126dd30b464ea84a173c3afcc8da.md5": [
+      91,
+      1797244532722247310
+    ],
+    ".godot/imported/goldman_human_base.png-4640126dd30b464ea84a173c3afcc8da.ctex": [
+      992332,
+      1797244532718247245
+    ],
+    ".godot/imported/tower_base.png-568bda41f0fbbf95e3972e5af90a8e0e.md5": [
+      91,
+      1797244532602245365
+    ],
+    ".godot/imported/tower_base.png-568bda41f0fbbf95e3972e5af90a8e0e.ctex": [
+      1039958,
+      1797244532594245235
+    ],
+    ".godot/imported/zeal_base.png-e7636749953ba777f611fd57948a6097.md5": [
+      91,
+      1797244532579084353
+    ],
+    ".godot/imported/zeal_base.png-e7636749953ba777f611fd57948a6097.ctex": [
+      732454,
+      1797244532574244911
+    ],
+    ".godot/imported/clement_darling_base.png-ab75eb7c55fe6caf12900aebfaf3ed94.md5": [
+      91,
+      1797244532482355713
+    ],
+    ".godot/imported/clement_darling_base.png-ab75eb7c55fe6caf12900aebfaf3ed94.ctex": [
+      439236,
+      1797244532474243290
+    ],
+    ".godot/imported/papa_caesar_base.png-25e62717b04018507fdba214a4bf1a69.md5": [
+      91,
+      1797244532454242965
+    ],
+    ".godot/imported/papa_caesar_base.png-25e62717b04018507fdba214a4bf1a69.ctex": [
+      1311746,
+      1797244532446242835
+    ],
+    ".godot/imported/thornheart_base.png-c2a7f918a1d9ba915b8ef292acdbafa2.md5": [
+      91,
+      1797244532149128142
+    ],
+    ".godot/imported/thornheart_base.png-c2a7f918a1d9ba915b8ef292acdbafa2.ctex": [
+      356432,
+      1797244532142237907
+    ],
+    ".godot/imported/gary_typing_base.png-03cbce7b2858b1f37aa9c92043f0a545.md5": [
+      91,
+      1797244532134237777
+    ],
+    ".godot/imported/gary_typing_base.png-03cbce7b2858b1f37aa9c92043f0a545.ctex": [
+      557684,
+      1797244532130237712
+    ],
+    ".godot/imported/brutus_base.png-fe1efb30dd1ce6a93806efcbc3f8403b.md5": [
+      91,
+      1797244532090237064
+    ],
+    ".godot/imported/brutus_base.png-fe1efb30dd1ce6a93806efcbc3f8403b.ctex": [
+      843320,
+      1797244532086236999
+    ],
+    ".godot/imported/crawler_base.png-a17533c204345383b50de63aa460745a.md5": [
+      91,
+      1797244532062236610
+    ],
+    ".godot/imported/crawler_base.png-a17533c204345383b50de63aa460745a.ctex": [
+      600348,
+      1797244532058236545
+    ],
+    ".godot/imported/james_typing_base.png-af0a1edb225b9aa6fd6ffcfbdf51a90f.md5": [
+      91,
+      1797244532054285522
+    ],
+    ".godot/imported/james_typing_base.png-af0a1edb225b9aa6fd6ffcfbdf51a90f.ctex": [
+      530836,
+      1797244532050236415
+    ],
+    ".godot/imported/dr_curien_base.png-2f5d6151ccc8af989f96621b1be04d91.md5": [
+      91,
+      1797244531786232135
+    ],
+    ".godot/imported/dr_curien_base.png-2f5d6151ccc8af989f96621b1be04d91.ctex": [
+      1183402,
+      1797244531778232005
+    ],
+    ".godot/imported/high_priestess_base.png-ba29c84262d8baabd9a12ebecb771605.md5": [
+      91,
+      1797244531726231162
+    ],
+    ".godot/imported/high_priestess_base.png-ba29c84262d8baabd9a12ebecb771605.ctex": [
+      1095080,
+      1797244531718231033
+    ],
+    ".godot/imported/sophie_richards_base.png-3cd4d911e8d7eb87ae3d36e37e2f8457.md5": [
+      91,
+      1797244531714230967
+    ],
+    ".godot/imported/sophie_richards_base.png-3cd4d911e8d7eb87ae3d36e37e2f8457.ctex": [
+      1063036,
+      1797244531710230903
+    ],
+    ".godot/imported/g_hotd4special_base.png-5743291a0ac54efd23216101787231d3.md5": [
+      91,
+      1797244531650229930
+    ],
+    ".godot/imported/g_hotd4special_base.png-5743291a0ac54efd23216101787231d3.ctex": [
+      1071760,
+      1797244531642229801
+    ],
+    ".godot/imported/screamer_base.png-436d11cd45cd30de60de15bc160dd6ad.md5": [
+      91,
+      1797244531602229152
+    ],
+    ".godot/imported/screamer_base.png-436d11cd45cd30de60de15bc160dd6ad.ctex": [
+      700676,
+      1797244531598229087
+    ],
+    ".godot/imported/james_hotd4_base.png-6b29e2dc78d9396ea31f6f48a93f0bb5.md5": [
+      91,
+      1797244531554228373
+    ],
+    ".godot/imported/james_hotd4_base.png-6b29e2dc78d9396ea31f6f48a93f0bb5.ctex": [
+      1155944,
+      1797244531546228244
+    ],
+    ".godot/imported/coco_base.png-d357d454e90b841c198f10d7d3e57c09.md5": [
+      91,
+      1797244531214222861
+    ],
+    ".godot/imported/coco_base.png-d357d454e90b841c198f10d7d3e57c09.ctex": [
+      778966,
+      1797244531210222796
+    ],
+    ".godot/imported/lobber_base.png-8856c425d5c44a8a5c2d134c3846e543.md5": [
+      91,
+      1797244531182222343
+    ],
+    ".godot/imported/lobber_base.png-8856c425d5c44a8a5c2d134c3846e543.ctex": [
+      1074040,
+      1797244531174222213
+    ],
+    ".godot/imported/goldman_zombie_base.png-78b7677f47c530c56d38634246e094dd.md5": [
+      91,
+      1797244531050220202
+    ],
+    ".godot/imported/goldman_zombie_base.png-78b7677f47c530c56d38634246e094dd.ctex": [
+      1282934,
+      1797244531042220073
+    ],
+    ".godot/imported/nigel_sebastian_base.png-1a2c32b1f0740c49f70cdcf981d9947a.md5": [
+      91,
+      1797244530982219100
+    ],
+    ".godot/imported/nigel_sebastian_base.png-1a2c32b1f0740c49f70cdcf981d9947a.ctex": [
+      750788,
+      1797244530974218971
+    ],
+    ".godot/imported/meat_katie_base.png-2b15016d9bf3a8b8f1f0db92e44c44be.md5": [
+      91,
+      1797244530939057317
+    ],
+    ".godot/imported/meat_katie_base.png-2b15016d9bf3a8b8f1f0db92e44c44be.ctex": [
+      809696,
+      1797244530934218322
+    ],
+    ".godot/imported/sindy_base.png-1905692db1dfd3fbeb785f57cefc1319.md5": [
+      91,
+      1797244530926218192
+    ],
+    ".godot/imported/sindy_base.png-1905692db1dfd3fbeb785f57cefc1319.ctex": [
+      936314,
+      1797244530918218062
+    ],
+    ".godot/imported/jasper_human_base.png-49ad22dd20fc35a743cea54e77669b29.md5": [
+      91,
+      1797244530750433132
+    ],
+    ".godot/imported/jasper_human_base.png-49ad22dd20fc35a743cea54e77669b29.ctex": [
+      723366,
+      1797244530742215210
+    ],
+    ".godot/imported/subway_mid.png-247e9305417214c8036063f0cab52126.md5": [
+      91,
+      1797244530651588227
+    ],
+    ".godot/imported/subway_mid.png-247e9305417214c8036063f0cab52126.ctex": [
+      202424,
+      1797244530646213653
+    ],
+    ".godot/imported/sun_bio_back.png-1c3455e8e815bd6f3a60776498cf343d.md5": [
+      91,
+      1797244530566212356
+    ],
+    ".godot/imported/sun_bio_back.png-1c3455e8e815bd6f3a60776498cf343d.ctex": [
+      1723110,
+      1797244530558212226
+    ],
+    ".godot/imported/sun_bio_mid.png-c3c3d30c8b991a8571326bc04478cdba.md5": [
+      91,
+      1797244530497980317
+    ],
+    ".godot/imported/sun_bio_mid.png-c3c3d30c8b991a8571326bc04478cdba.ctex": [
+      246138,
+      1797244530490211124
+    ],
+    ".godot/imported/sun_bio_front.png-a50bfae4727217ad80fdbab7b5df7d8e.md5": [
+      91,
+      1797244530459842515
+    ],
+    ".godot/imported/sun_bio_front.png-a50bfae4727217ad80fdbab7b5df7d8e.ctex": [
+      41512,
+      1797244530454210540
+    ],
+    ".godot/imported/tower_canal_back.png-9d6b2292f1e064eccfcf4fdad3d1db65.md5": [
+      91,
+      1797244530402209697
+    ],
+    ".godot/imported/tower_canal_back.png-9d6b2292f1e064eccfcf4fdad3d1db65.ctex": [
+      2037956,
+      1797244530394209567
+    ],
+    ".godot/imported/tower_canal_mid.png-ecdb6bef162d60980f8548ff1425e119.md5": [
+      91,
+      1797244530282266119
+    ],
+    ".godot/imported/tower_canal_mid.png-ecdb6bef162d60980f8548ff1425e119.ctex": [
+      599052,
+      1797244530274207622
+    ],
+    ".godot/imported/tower_canal_front.png-8ec6987f92f309f64c65ebb2b3e0355f.md5": [
+      91,
+      1797244530269165770
+    ],
+    ".godot/imported/tower_canal_front.png-8ec6987f92f309f64c65ebb2b3e0355f.ctex": [
+      69992,
+      1797244530266207492
+    ],
+    ".godot/imported/venice_mid.png-c065c22fb9410a44cbaa905df94c36fd.md5": [
+      91,
+      1797244530181705135
+    ],
+    ".godot/imported/venice_mid.png-c065c22fb9410a44cbaa905df94c36fd.ctex": [
+      167678,
+      1797244530178206066
+    ],
+    ".godot/imported/venice_back.png-b46e4a5249dba75fbe0b3e2292bff806.md5": [
+      91,
+      1797244530146205547
+    ],
+    ".godot/imported/venice_back.png-b46e4a5249dba75fbe0b3e2292bff806.ctex": [
+      1859588,
+      1797244530138205417
+    ],
+    ".godot/imported/venice_front.png-d803ca1e21092336cdc7b728f962839e.md5": [
+      91,
+      1797244530081068477
+    ],
+    ".godot/imported/venice_front.png-d803ca1e21092336cdc7b728f962839e.ctex": [
+      40150,
+      1797244530074204379
+    ],
+    ".godot/imported/wheel_ending.png-f86257a0fceb18a86c29853eaf29fc81.md5": [
+      91,
+      1797244529958202499
+    ],
+    ".godot/imported/wheel_ending.png-f86257a0fceb18a86c29853eaf29fc81.ctex": [
+      1603402,
+      1797244529946202304
+    ],
+    ".godot/imported/wheel_contact.png-fbb9e5cab0e5da6e8bc70e6dd3488f1f.md5": [
+      91,
+      1797244529882905595
+    ],
+    ".godot/imported/wheel_contact.png-fbb9e5cab0e5da6e8bc70e6dd3488f1f.ctex": [
+      581412,
+      1797244529878201202
+    ],
+    ".godot/imported/wheel_intro.png-b1a9588a41da32d56207ed8e3c7ad8bb.md5": [
+      91,
+      1797244529822200294
+    ],
+    ".godot/imported/wheel_intro.png-b1a9588a41da32d56207ed8e3c7ad8bb.ctex": [
+      1459972,
+      1797244529818200229
+    ],
+    ".godot/imported/wheel_rival.png-a8b985902b527a632a96fafc47a1929e.md5": [
+      91,
+      1797244529758199256
+    ],
+    ".godot/imported/wheel_rival.png-a8b985902b527a632a96fafc47a1929e.ctex": [
+      1880868,
+      1797244529750199126
+    ],
+    ".godot/imported/wheel_guard.png-cddb0c2cd9968ec6c8702100c55ee4b4.md5": [
+      91,
+      1797244529746310701
+    ],
+    ".godot/imported/wheel_recoil.png-f89f603da68718e6eb90cc3fb074680e.md5": [
+      91,
+      1797244529746310701
+    ],
+    ".godot/imported/wheel_recoil.png-f89f603da68718e6eb90cc3fb074680e.ctex": [
+      571330,
+      1797244529742198996
+    ],
+    ".godot/imported/wheel_guard.png-cddb0c2cd9968ec6c8702100c55ee4b4.ctex": [
+      537312,
+      1797244529742198996
+    ],
+    ".godot/imported/worldstage_back.png-3c1f1e7a64c3cdbeaab85fc0e3eb8fdf.md5": [
+      91,
+      1797244529594196597
+    ],
+    ".godot/imported/worldstage_back.png-3c1f1e7a64c3cdbeaab85fc0e3eb8fdf.ctex": [
+      1705548,
+      1797244529586196467
+    ],
+    ".godot/imported/wheel_windup.png-b33aeaffddbcbe01fee6b38dc744fbe5.md5": [
+      91,
+      1797244529506195170
+    ],
+    ".godot/imported/wheel_windup.png-b33aeaffddbcbe01fee6b38dc744fbe5.ctex": [
+      527840,
+      1797244529502195106
+    ],
+    ".godot/imported/worldstage_front.png-82ff8d30bb24b0a50bcbe5a222af0b88.md5": [
+      91,
+      1797244529454612650
+    ],
+    ".godot/imported/worldstage_front.png-82ff8d30bb24b0a50bcbe5a222af0b88.ctex": [
+      66466,
+      1797244529450194262
+    ],
+    ".godot/imported/wheel_select.png-48c1546c149d3b830051654bbd24caa1.md5": [
+      91,
+      1797244529418420397
+    ],
+    ".godot/imported/wheel_select.png-48c1546c149d3b830051654bbd24caa1.ctex": [
+      597238,
+      1797244529414892134
+    ],
+    ".godot/imported/world_contact.png-c4ad92b45ccaf93339bb047460755270.md5": [
+      91,
+      1797244529414892134
+    ],
+    ".godot/imported/world_contact.png-c4ad92b45ccaf93339bb047460755270.ctex": [
+      1005532,
+      1797244529406193549
+    ],
+    ".godot/imported/worldstage_mid.png-8582afca3c0c1f4940bd4ae55a409bab.md5": [
+      91,
+      1797244529370388524
+    ],
+    ".godot/imported/worldstage_mid.png-8582afca3c0c1f4940bd4ae55a409bab.ctex": [
+      45534,
+      1797244529366192900
+    ],
+    ".godot/imported/world_ending.png-58f8aed36213c15549c1533530390ba2.md5": [
+      91,
+      1797244529226190631
+    ],
+    ".godot/imported/world_final.png-46190f5baae69c3352021c5ad6291b92.md5": [
+      91,
+      1797244529224027762
+    ],
+    ".godot/imported/world_ending.png-58f8aed36213c15549c1533530390ba2.ctex": [
+      1787788,
+      1797244529222190566
+    ],
+    ".godot/imported/world_final.png-46190f5baae69c3352021c5ad6291b92.ctex": [
+      1736418,
+      1797244529214190436
+    ],
+    ".godot/imported/world_guard.png-9a91f613e13dd721d097366979bb0024.md5": [
+      91,
+      1797244529182189918
+    ],
+    ".godot/imported/world_guard.png-9a91f613e13dd721d097366979bb0024.ctex": [
+      1230258,
+      1797244529178189853
+    ],
+    ".godot/imported/world_recoil.png-6550bd9b93b2e6dea9b4300139af2dc0.md5": [
+      91,
+      1797244529162189594
+    ],
+    ".godot/imported/world_recoil.png-6550bd9b93b2e6dea9b4300139af2dc0.ctex": [
+      1119832,
+      1797244529154189463
+    ],
+    ".godot/imported/world_intro.png-98349ffd3f55d2ca1663b6238a6d3603.md5": [
+      91,
+      1797244529094188491
+    ],
+    ".godot/imported/world_intro.png-98349ffd3f55d2ca1663b6238a6d3603.ctex": [
+      1818216,
+      1797244529086188361
+    ],
+    ".godot/imported/world_rival.png-274480fca378794ea4b7e82d035a2035.md5": [
+      91,
+      1797244528990186805
+    ],
+    ".godot/imported/world_rival.png-274480fca378794ea4b7e82d035a2035.ctex": [
+      1899546,
+      1797244528982186675
+    ],
+    ".godot/imported/ryan_walk2.png-c0b3810c4d40d8bdc6898e04c7292039.md5": [
+      91,
+      1797244528914185572
+    ],
+    ".godot/imported/ryan_walk2.png-c0b3810c4d40d8bdc6898e04c7292039.ctex": [
+      423676,
+      1797244528910185508
+    ],
+    ".godot/imported/scarlet_annex_back.png-43807f6722840770399133396b5b468e.md5": [
+      91,
+      1797244528882185053
+    ],
+    ".godot/imported/scarlet_annex_back.png-43807f6722840770399133396b5b468e.ctex": [
+      1862474,
+      1797244528874184924
+    ],
+    ".godot/imported/world_select.png-53f252a12fdf52291a12ce7542de104f.md5": [
+      91,
+      1797244528733513026
+    ],
+    ".godot/imported/world_select.png-53f252a12fdf52291a12ce7542de104f.ctex": [
+      775042,
+      1797244528726182524
+    ],
+    ".godot/imported/scarlet_annex_front.png-b3ff2253f6b9a1f04d6fa7709688b8d5.md5": [
+      91,
+      1797244528688797387
+    ],
+    ".godot/imported/scarlet_annex_front.png-b3ff2253f6b9a1f04d6fa7709688b8d5.ctex": [
+      20692,
+      1797244528682181811
+    ],
+    ".godot/imported/scarlet_back.png-8e240ab4241a5c74d46158840ac20707.md5": [
+      91,
+      1797244528658181422
+    ],
+    ".godot/imported/scarlet_back.png-8e240ab4241a5c74d46158840ac20707.ctex": [
+      2072028,
+      1797244528650181292
+    ],
+    ".godot/imported/ryan_windup.png-1dffd979afd67588a41e07f98530a13b.md5": [
+      91,
+      1797244528620849626
+    ],
+    ".godot/imported/ryan_windup.png-1dffd979afd67588a41e07f98530a13b.ctex": [
+      428278,
+      1797244528614180709
+    ],
+    ".godot/imported/scarlet_annex_mid.png-8ad3ebd57810c06be2f03212cedc53aa.md5": [
+      91,
+      1797244528558200743
+    ],
+    ".godot/imported/scarlet_annex_mid.png-8ad3ebd57810c06be2f03212cedc53aa.ctex": [
+      145948,
+      1797244528554179735
+    ],
+    ".godot/imported/scarlet_ending.png-2fcbdaf1491890fbcb1a1b9789514e18.md5": [
+      91,
+      1797244528466178309
+    ],
+    ".godot/imported/scarlet_ending.png-2fcbdaf1491890fbcb1a1b9789514e18.ctex": [
+      1705654,
+      1797244528462178245
+    ],
+    ".godot/imported/scarlet_final.png-da039f17c5c1434187dfb1bf9d28a542.md5": [
+      91,
+      1797244528374176818
+    ],
+    ".godot/imported/scarlet_final.png-da039f17c5c1434187dfb1bf9d28a542.ctex": [
+      1812770,
+      1797244528370176753
+    ],
+    ".godot/imported/scarlet_intro.png-bd1155ad4ad6b7df8ca6e6b4dbd8cfe8.md5": [
+      91,
+      1797244528338176234
+    ],
+    ".godot/imported/scarlet_intro.png-bd1155ad4ad6b7df8ca6e6b4dbd8cfe8.ctex": [
+      1823820,
+      1797244528326176039
+    ],
+    ".godot/imported/scarlet_front.png-9802ec0d65eae2a73f5e3046e6117693.md5": [
+      91,
+      1797244528318294521
+    ],
+    ".godot/imported/scarlet_front.png-9802ec0d65eae2a73f5e3046e6117693.ctex": [
+      79952,
+      1797244528314175845
+    ],
+    ".godot/imported/scarlet_mid.png-5a2ca1ee4df7acee8481cac0ab035a5b.md5": [
+      91,
+      1797244528249872361
+    ],
+    ".godot/imported/scarlet_mid.png-5a2ca1ee4df7acee8481cac0ab035a5b.ctex": [
+      277334,
+      1797244528246174742
+    ],
+    ".godot/imported/scarlet_rival.png-a2f68d69d095a3768c1fb3bff7a65769.md5": [
+      91,
+      1797244528234174548
+    ],
+    ".godot/imported/scarlet_rival.png-a2f68d69d095a3768c1fb3bff7a65769.ctex": [
+      2171450,
+      1797244528222174354
+    ],
+    ".godot/imported/special_back.png-d3a9f895c4534f13d19a6c8ab9d699d1.md5": [
+      91,
+      1797244528042171436
+    ],
+    ".godot/imported/special_back.png-d3a9f895c4534f13d19a6c8ab9d699d1.ctex": [
+      1847760,
+      1797244528034171305
+    ],
+    ".godot/imported/special_ending.png-559bdaf2d7e8d983d12f765b264360e0.md5": [
+      91,
+      1797244528022171111
+    ],
+    ".godot/imported/special_ending.png-559bdaf2d7e8d983d12f765b264360e0.ctex": [
+      1824412,
+      1797244528014170981
+    ],
+    ".godot/imported/special_intro.png-4ba85586e2b34399d2d9df635945500b.md5": [
+      91,
+      1797244527962170138
+    ],
+    ".godot/imported/special_intro.png-4ba85586e2b34399d2d9df635945500b.ctex": [
+      1829916,
+      1797244527954170008
+    ],
+    ".godot/imported/special_front.png-34072aa973d358b4f36dfa7b40509c80.md5": [
+      91,
+      1797244527891845917
+    ],
+    ".godot/imported/special_front.png-34072aa973d358b4f36dfa7b40509c80.ctex": [
+      121386,
+      1797244527886168906
+    ],
+    ".godot/imported/special_mid.png-34417e6494714f16ae2b4c066db0046a.md5": [
+      91,
+      1797244527873244414
+    ],
+    ".godot/imported/special_mid.png-34417e6494714f16ae2b4c066db0046a.ctex": [
+      272756,
+      1797244527870168647
+    ],
+    ".godot/imported/special_rival.png-3cea5bad3a8d9fb8c775dd198fcc8e2f.md5": [
+      91,
+      1797244527830167998
+    ],
+    ".godot/imported/special_rival.png-3cea5bad3a8d9fb8c775dd198fcc8e2f.ctex": [
+      1843806,
+      1797244527822167868
+    ],
+    ".godot/imported/stick_contact.png-8ab2870e27b531361a16b0239fbb1d4b.md5": [
+      91,
+      1797244527598164241
+    ],
+    ".godot/imported/stick_contact.png-8ab2870e27b531361a16b0239fbb1d4b.ctex": [
+      346152,
+      1797244527594164177
+    ],
+    ".godot/imported/stick_guard.png-2a95583e16ccce7c4ecdc17fd06cd6a6.md5": [
+      91,
+      1797244527556621199
+    ],
+    ".godot/imported/stick_guard.png-2a95583e16ccce7c4ecdc17fd06cd6a6.ctex": [
+      391496,
+      1797244527551661780
+    ],
+    ".godot/imported/stick_recoil.png-0e05ebad2c455b68ea90e23b3e22e381.md5": [
+      91,
+      1797244527513569747
+    ],
+    ".godot/imported/stick_recoil.png-0e05ebad2c455b68ea90e23b3e22e381.ctex": [
+      390526,
+      1797244527510162825
+    ],
+    ".godot/imported/strength_colosseum_back.png-804d376e25891ffaba610dd3ff7704ba.md5": [
+      91,
+      1797244527490162503
+    ],
+    ".godot/imported/strength_colosseum_back.png-804d376e25891ffaba610dd3ff7704ba.ctex": [
+      2248346,
+      1797244527482162374
+    ],
+    ".godot/imported/stick_windup.png-e0fa1c84c49a80a9c1609fe2c0cdc896.md5": [
+      91,
+      1797244527430094507
+    ],
+    ".godot/imported/stick_windup.png-e0fa1c84c49a80a9c1609fe2c0cdc896.ctex": [
+      513078,
+      1797244527422161409
+    ],
+    ".godot/imported/stick_select.png-ea27750a233177e2450e20971e77426a.md5": [
+      91,
+      1797244527402519039
+    ],
+    ".godot/imported/stick_select.png-ea27750a233177e2450e20971e77426a.ctex": [
+      540346,
+      1797244527394160958
+    ],
+    ".godot/imported/strength_colosseum_front.png-dca439ba34bcff0c2dc26160c30dbd38.md5": [
+      91,
+      1797244527265295071
+    ],
+    ".godot/imported/strength_colosseum_front.png-dca439ba34bcff0c2dc26160c30dbd38.ctex": [
+      52974,
+      1797244527258158770
+    ],
+    ".godot/imported/subway_back.png-19169f15e35f679cc636a39b0eec7df0.md5": [
+      91,
+      1797244527246158576
+    ],
+    ".godot/imported/subway_back.png-19169f15e35f679cc636a39b0eec7df0.ctex": [
+      1751406,
+      1797244527238158448
+    ],
+    ".godot/imported/strength_colosseum_mid.png-0c6c8a9a5df904f4b5bdc57c8c83a705.md5": [
+      91,
+      1797244527225856088
+    ],
+    ".godot/imported/strength_colosseum_mid.png-0c6c8a9a5df904f4b5bdc57c8c83a705.ctex": [
+      430638,
+      1797244527218158126
+    ],
+    ".godot/imported/chariot_recovery.png-460dfbce40257b4ab9812faecb9e4b35.md5": [
+      91,
+      1797244527170157354
+    ],
+    ".godot/imported/chariot_recovery.png-460dfbce40257b4ab9812faecb9e4b35.ctex": [
+      356264,
+      1797244527166157289
+    ],
+    ".godot/imported/subway_front.png-913710d891d5dd39571c1d2fc7b166d2.md5": [
+      91,
+      1797244527067173455
+    ],
+    ".godot/imported/subway_front.png-913710d891d5dd39571c1d2fc7b166d2.ctex": [
+      172710,
+      1797244527062155615
+    ],
+    ".godot/imported/court_back.png-44a5ced507a650d45b03f3bbd39d2966.md5": [
+      91,
+      1797244526942153685
+    ],
+    ".godot/imported/court_back.png-44a5ced507a650d45b03f3bbd39d2966.ctex": [
+      2022744,
+      1797244526934153556
+    ],
+    ".godot/imported/chariot_recoil.png-d964b6fa518376cbe35a254536b0504c.md5": [
+      91,
+      1797244526922153362
+    ],
+    ".godot/imported/chariot_recoil.png-d964b6fa518376cbe35a254536b0504c.ctex": [
+      382182,
+      1797244526918153299
+    ],
+    ".godot/imported/chariot_windup.png-0aefea776aed0e91b94d58062ca44c61.md5": [
+      91,
+      1797244526859051224
+    ],
+    ".godot/imported/chariot_windup.png-0aefea776aed0e91b94d58062ca44c61.ctex": [
+      372002,
+      1797244526854152268
+    ],
+    ".godot/imported/chariot_select.png-29a1ef93e914c78911e826723086c095.md5": [
+      91,
+      1797244526790151238
+    ],
+    ".godot/imported/chariot_select.png-29a1ef93e914c78911e826723086c095.ctex": [
+      817972,
+      1797244526786151174
+    ],
+    ".godot/imported/g_contact.png-028e3d105add894b35840ee5cdd1ef61.md5": [
+      91,
+      1797244526666591152
+    ],
+    ".godot/imported/g_contact.png-028e3d105add894b35840ee5cdd1ef61.ctex": [
+      345822,
+      1797244526662149179
+    ],
+    ".godot/imported/g_recoil.png-75e16cc32ce03849375ccaf922031b58.md5": [
+      91,
+      1797244526614148406
+    ],
+    ".godot/imported/g_recoil.png-75e16cc32ce03849375ccaf922031b58.ctex": [
+      375844,
+      1797244526610148342
+    ],
+    ".godot/imported/court_mid.png-e892feeb5aeebed85216e83d90affcad.md5": [
+      91,
+      1797244526609323139
+    ],
+    ".godot/imported/court_mid.png-e892feeb5aeebed85216e83d90affcad.ctex": [
+      18724,
+      1797244526606148277
+    ],
+    ".godot/imported/court_front.png-fdd2176ab46ec18b64ba86613e520c43.md5": [
+      91,
+      1797244526588975293
+    ],
+    ".godot/imported/court_front.png-fdd2176ab46ec18b64ba86613e520c43.ctex": [
+      52536,
+      1797244526586147956
+    ],
+    ".godot/imported/g_recovery.png-49f9a1fc588c350f822c55b6ed7a1c42.md5": [
+      91,
+      1797244526540236574
+    ],
+    ".godot/imported/g_recovery.png-49f9a1fc588c350f822c55b6ed7a1c42.ctex": [
+      323852,
+      1797244526534147119
+    ],
+    ".godot/imported/g_guard.png-633af657437205e9c2c5bc400857f060.md5": [
+      91,
+      1797244526499894529
+    ],
+    ".godot/imported/g_guard.png-633af657437205e9c2c5bc400857f060.ctex": [
+      231548,
+      1797244526494146475
+    ],
+    ".godot/imported/g_windup.png-c9c38b1cd6718470a5304143c625f27d.md5": [
+      91,
+      1797244526351851171
+    ],
+    ".godot/imported/g_windup.png-c9c38b1cd6718470a5304143c625f27d.ctex": [
+      329138,
+      1797244526346144094
+    ],
+    ".godot/imported/magician_contact.png-70bc02e94f7076fe0ecdd8a45599ec5a.md5": [
+      91,
+      1797244526248934378
+    ],
+    ".godot/imported/magician_contact.png-70bc02e94f7076fe0ecdd8a45599ec5a.ctex": [
+      469654,
+      1797244526242142420
+    ],
+    ".godot/imported/magician_recovery.png-742dc9e050d791b93b3e5a4960144666.md5": [
+      91,
+      1797244526221938706
+    ],
+    ".godot/imported/magician_recovery.png-742dc9e050d791b93b3e5a4960144666.ctex": [
+      441500,
+      1797244526218142034
+    ],
+    ".godot/imported/magician_recoil.png-78e4491bcdeb51521044090c2128d900.md5": [
+      91,
+      1797244526197110377
+    ],
+    ".godot/imported/magician_recoil.png-78e4491bcdeb51521044090c2128d900.ctex": [
+      437232,
+      1797244526190141583
+    ],
+    ".godot/imported/g_select.png-e243bf0df1bc13631003bca87f106a96.md5": [
+      91,
+      1797244526154141004
+    ],
+    ".godot/imported/g_select.png-e243bf0df1bc13631003bca87f106a96.ctex": [
+      747740,
+      1797244526150140939
+    ],
+    ".godot/imported/magician_guard.png-c3585aaff993554e2155494eee9f10fe.md5": [
+      91,
+      1797244526113894658
+    ],
+    ".godot/imported/magician_guard.png-c3585aaff993554e2155494eee9f10fe.ctex": [
+      270552,
+      1797244526110140296
+    ],
+    ".godot/imported/magician_windup.png-2a3595c287b9033156ec9f1f1ab71d0d.md5": [
+      91,
+      1797244525958247646
+    ],
+    ".godot/imported/magician_windup.png-2a3595c287b9033156ec9f1f1ab71d0d.ctex": [
+      431162,
+      1797244525950137721
+    ],
+    ".godot/imported/rogan_contact.png-078117c4f99165d0402e1067a514f39f.md5": [
+      91,
+      1797244525902104829
+    ],
+    ".godot/imported/rogan_contact.png-078117c4f99165d0402e1067a514f39f.ctex": [
+      504752,
+      1797244525894136820
+    ],
+    ".godot/imported/rogan_ending.png-ba99b081949f6f6f53356d797786b19c.md5": [
+      91,
+      1797244525806135404
+    ],
+    ".godot/imported/rogan_ending.png-ba99b081949f6f6f53356d797786b19c.ctex": [
+      1943486,
+      1797244525794135211
+    ],
+    ".godot/imported/magician_select.png-73a524ed14d7fef1c7861b78236d8865.md5": [
+      91,
+      1797244525790135146
+    ],
+    ".godot/imported/magician_select.png-73a524ed14d7fef1c7861b78236d8865.ctex": [
+      782444,
+      1797244525786135082
+    ],
+    ".godot/imported/rogan_recoil.png-c18ab14510f7baaa33284fde4b9dbc26.md5": [
+      91,
+      1797244525738671256
+    ],
+    ".godot/imported/rogan_intro.png-1dfde90230ef27703f1563e8687601ed.md5": [
+      91,
+      1797244525735989195
+    ],
+    ".godot/imported/rogan_recoil.png-c18ab14510f7baaa33284fde4b9dbc26.ctex": [
+      544322,
+      1797244525730689150
+    ],
+    ".godot/imported/rogan_intro.png-1dfde90230ef27703f1563e8687601ed.ctex": [
+      1840410,
+      1797244525726134117
+    ],
+    ".godot/imported/rogan_guard.png-e78f98a3238d8e27eb862516fc11f4d7.md5": [
+      91,
+      1797244525626803451
+    ],
+    ".godot/imported/rogan_guard.png-e78f98a3238d8e27eb862516fc11f4d7.ctex": [
+      341776,
+      1797244525622132443
+    ],
+    ".godot/imported/rogan_recovery.png-3800ddb8fa1c474d18a8c0afbc3ba38c.md5": [
+      91,
+      1797244525545893081
+    ],
+    ".godot/imported/rogan_recovery.png-3800ddb8fa1c474d18a8c0afbc3ba38c.ctex": [
+      500386,
+      1797244525538131091
+    ],
+    ".godot/imported/rogan_rival.png-47c6cfca9d075d66c901cf3b81220059.md5": [
+      91,
+      1797244525486130254
+    ],
+    ".godot/imported/rogan_rival.png-47c6cfca9d075d66c901cf3b81220059.ctex": [
+      1755852,
+      1797244525478130126
+    ],
+    ".godot/imported/world_windup.png-01be3753d904b21ee239b7e33a862f8b.md5": [
+      91,
+      1797244525374128452
+    ],
+    ".godot/imported/world_windup.png-01be3753d904b21ee239b7e33a862f8b.ctex": [
+      1034736,
+      1797244525366128323
+    ],
+    ".godot/imported/rogan_windup.png-db469a926829a9ca4d23c36b12e4c9c9.md5": [
+      91,
+      1797244525346128001
+    ],
+    ".godot/imported/rogan_windup.png-db469a926829a9ca4d23c36b12e4c9c9.ctex": [
+      453110,
+      1797244525342127937
+    ],
+    ".godot/imported/zobiko_contact.png-50c2b06d97e7b81a2f26460856aa2e59.md5": [
+      91,
+      1797244525325268805
+    ],
+    ".godot/imported/zobiko_contact.png-50c2b06d97e7b81a2f26460856aa2e59.ctex": [
+      377662,
+      1797244525322127615
+    ],
+    ".godot/imported/rogan_select.png-a7dfa3d10aadea77058b895e18b2ed4e.md5": [
+      91,
+      1797244525246126392
+    ],
+    ".godot/imported/rogan_select.png-a7dfa3d10aadea77058b895e18b2ed4e.ctex": [
+      853040,
+      1797244525242126328
+    ],
+    ".godot/imported/zobiko_recoil.png-d0226450d7f6acb6ef9b87e01dd5a506.md5": [
+      91,
+      1797244525158124976
+    ],
+    ".godot/imported/zobiko_recoil.png-d0226450d7f6acb6ef9b87e01dd5a506.ctex": [
+      425680,
+      1797244525154124912
+    ],
+    ".godot/imported/zobiko_guard.png-a3eee5843600681373d3883f585e3f1e.md5": [
+      91,
+      1797244525129450697
+    ],
+    ".godot/imported/zobiko_guard.png-a3eee5843600681373d3883f585e3f1e.ctex": [
+      342230,
+      1797244525126124461
+    ],
+    ".godot/imported/zobio_contact.png-e4f5af55e73c2b71c2c6ed3f0afc6853.md5": [
+      91,
+      1797244525062123431
+    ],
+    ".godot/imported/zobio_contact.png-e4f5af55e73c2b71c2c6ed3f0afc6853.ctex": [
+      706706,
+      1797244525058123367
+    ],
+    ".godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.md5": [
+      91,
+      1797244525004427154
+    ],
+    ".godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex": [
+      2192,
+      1797244525004294234
+    ],
+    ".godot/imported/zobiko_windup.png-35f09f2d9ac62624c63c6e6956c0f45c.md5": [
+      91,
+      1797244524997917160
+    ],
+    ".godot/imported/zobiko_windup.png-35f09f2d9ac62624c63c6e6956c0f45c.ctex": [
+      344004,
+      1797244524994122337
+    ],
+    ".godot/imported/zobiko_select.png-48f875f84fdfba79e356c45ba0eb662e.md5": [
+      91,
+      1797244524961587801
+    ],
+    ".godot/imported/zobiko_select.png-48f875f84fdfba79e356c45ba0eb662e.ctex": [
+      557954,
+      1797244524958121757
+    ],
+    ".godot/imported/zobio_guard.png-bdf5e0f2407a646fe456967d533df1b9.md5": [
+      91,
+      1797244524945791991
+    ],
+    ".godot/imported/zobio_guard.png-bdf5e0f2407a646fe456967d533df1b9.ctex": [
+      588976,
+      1797244524938121436
+    ],
+    ".godot/imported/zobio_recoil.png-b8256ec79d687a0915acd007ddef95be.md5": [
+      91,
+      1797244524912885211
+    ],
+    ".godot/imported/zobio_recoil.png-b8256ec79d687a0915acd007ddef95be.ctex": [
+      601718,
+      1797244524906120921
+    ],
+    ".godot/imported/zr_chemical_plant_back.png-9c4328175843a1dd3b389e9d3f2c7f15.md5": [
+      91,
+      1797244524874120406
+    ],
+    ".godot/imported/zr_chemical_plant_back.png-9c4328175843a1dd3b389e9d3f2c7f15.ctex": [
+      2014296,
+      1797244524866120277
+    ],
+    ".godot/imported/zobio_select.png-3b140be383c263774cfe7f5f965e91d3.md5": [
+      91,
+      1797244524758790232
+    ],
+    ".godot/imported/zobio_windup.png-09550b4382fc2c9381a56dfc8fe556ea.md5": [
+      91,
+      1797244524754355407
+    ],
+    ".godot/imported/zobio_select.png-3b140be383c263774cfe7f5f965e91d3.ctex": [
+      809910,
+      1797244524750346808
+    ],
+    ".godot/imported/zobio_windup.png-09550b4382fc2c9381a56dfc8fe556ea.ctex": [
+      663442,
+      1797244524746118346
+    ],
+    ".godot/imported/zr_sewage_back.png-6c154b3a5a1d750af89006c20097440f.md5": [
+      91,
+      1797244524742118282
+    ],
+    ".godot/imported/zr_sewage_back.png-6c154b3a5a1d750af89006c20097440f.ctex": [
+      2141440,
+      1797244524734118153
+    ],
+    ".godot/imported/zr_chemical_plant_mid.png-6ecf93490b3fad3b5e1b048ba7ed3d50.md5": [
+      91,
+      1797244524632983063
+    ],
+    ".godot/imported/zr_chemical_plant_mid.png-6ecf93490b3fad3b5e1b048ba7ed3d50.ctex": [
+      217478,
+      1797244524630116480
+    ],
+    ".godot/imported/zr_chemical_plant_front.png-7b03ac3af7b82ba06a923ce1cf8b3279.md5": [
+      91,
+      1797244524620038684
+    ],
+    ".godot/imported/zr_chemical_plant_front.png-7b03ac3af7b82ba06a923ce1cf8b3279.ctex": [
+      28236,
+      1797244524614116222
+    ],
+    ".godot/imported/zr_sewage_front.png-8a8ac4ad422a9dc1ff8160b5b3a303e9.md5": [
+      91,
+      1797244524543313138
+    ],
+    ".godot/imported/zr_sewage_front.png-8a8ac4ad422a9dc1ff8160b5b3a303e9.ctex": [
+      28506,
+      1797244524538114999
+    ],
+    ".godot/imported/zr_sewage_mid.png-8a1dc0b7594031b29daa6dbc9684f842.md5": [
+      91,
+      1797244524478114033
+    ],
+    ".godot/imported/zr_sewage_mid.png-8a1dc0b7594031b29daa6dbc9684f842.ctex": [
+      261836,
+      1797244524474113969
+    ],
+    ".godot/imported/zr_train_back.png-5cabf482d07361d43cbfaf63879017d2.md5": [
+      91,
+      1797244524446113519
+    ],
+    ".godot/imported/zr_train_back.png-5cabf482d07361d43cbfaf63879017d2.ctex": [
+      1959136,
+      1797244524438113390
+    ],
+    ".godot/imported/zr_train_mid.png-d253fca6dba6d9024ed7b91f857f3e27.md5": [
+      91,
+      1797244524340818135
+    ],
+    ".godot/imported/zr_train_mid.png-d253fca6dba6d9024ed7b91f857f3e27.ctex": [
+      102580,
+      1797244524334111716
+    ],
+    ".godot/imported/zr_train_front.png-60efe084c7798c6ae5b22da4eb2f7a97.md5": [
+      91,
+      1797244524292072630
+    ],
+    ".godot/imported/zr_train_front.png-60efe084c7798c6ae5b22da4eb2f7a97.ctex": [
+      56598,
+      1797244524290111008
+    ],
+    ".godot/imported/hotd2_bullet_round.png-b3bcf3e93c7a8043cb819cd3e73af903.md5": [
+      91,
+      1797244524279607356
+    ],
+    ".godot/imported/hotd2_bullet_round.png-b3bcf3e93c7a8043cb819cd3e73af903.ctex": [
+      169502,
+      1797244524274110750
+    ],
+    ".godot/imported/hotd2_gem.png-3aa581048802ed66819ed5715c9e793b.md5": [
+      91,
+      1797244524178109206
+    ],
+    ".godot/imported/hotd2_gem.png-3aa581048802ed66819ed5715c9e793b.ctex": [
+      847404,
+      1797244524174109142
+    ],
+    ".godot/imported/hotd2_chamber_plus2.png-fe541e5c1a182b7bc62f21bd577592c4.md5": [
+      91,
+      1797244524079560041
+    ],
+    ".godot/imported/hotd2_chamber_plus2.png-fe541e5c1a182b7bc62f21bd577592c4.ctex": [
+      264296,
+      1797244524074107532
+    ],
+    ".godot/imported/chariot_contact.png-f004391b0ab6b548a992401a60519d19.md5": [
+      91,
+      1797244524027721508
+    ],
+    ".godot/imported/chariot_contact.png-f004391b0ab6b548a992401a60519d19.ctex": [
+      364100,
+      1797244524022106695
+    ],
+    ".godot/imported/scarlet_dawn_drake_dagger.png-d5ab29772143b7b10aa8d8aa85d712b7.md5": [
+      91,
+      1797244523998865050
+    ],
+    ".godot/imported/scarlet_dawn_drake_dagger.png-d5ab29772143b7b10aa8d8aa85d712b7.ctex": [
+      755746,
+      1797244523994106245
+    ],
+    ".godot/imported/hotd2_life_flame.png-b96e880d65dfc4de794678bad3580db5.md5": [
+      91,
+      1797244523993568390
+    ],
+    ".godot/imported/hotd2_life_flame.png-b96e880d65dfc4de794678bad3580db5.ctex": [
+      123614,
+      1797244523990106181
+    ],
+    ".godot/imported/scarlet_dawn_life_case.png-f1369c486ee9dd132bcb4bc581e4ad2c.md5": [
+      91,
+      1797244523878104378
+    ],
+    ".godot/imported/scarlet_dawn_life_case.png-f1369c486ee9dd132bcb4bc581e4ad2c.ctex": [
+      966044,
+      1797244523870104249
+    ],
+    ".godot/imported/chariot_guard.png-87b3dc29af0502d317933146a279a34a.md5": [
+      91,
+      1797244523610100066
+    ],
+    ".godot/imported/chariot_guard.png-87b3dc29af0502d317933146a279a34a.ctex": [
+      368864,
+      1797244523606100001
+    ],
+    ".godot/imported/james_walk1.png-d1f5aaea753180195f10b7a35671624e.md5": [
+      91,
+      1797244523594102624
+    ],
+    ".godot/imported/james_walk1.png-d1f5aaea753180195f10b7a35671624e.ctex": [
+      437060,
+      1797244523590099743
+    ],
+    ".godot/imported/james_walk2.png-4b018e54dabc4b4f4d7e7d9b2473c783.md5": [
+      91,
+      1797244523586018125
+    ],
+    ".godot/imported/james_walk2.png-4b018e54dabc4b4f4d7e7d9b2473c783.ctex": [
+      438130,
+      1797244523578099551
+    ],
+    ".godot/imported/jasper_contact.png-83f9f9d52bdaa94f2e954205a2a37d40.md5": [
+      91,
+      1797244523436477070
+    ],
+    ".godot/imported/jasper_contact.png-83f9f9d52bdaa94f2e954205a2a37d40.ctex": [
+      326398,
+      1797244523430097169
+    ],
+    ".godot/imported/james_windup.png-091ae840ab830c64f51e715295e88ab8.md5": [
+      91,
+      1797244523386599519
+    ],
+    ".godot/imported/james_windup.png-091ae840ab830c64f51e715295e88ab8.ctex": [
+      333000,
+      1797244523382096397
+    ],
+    ".godot/imported/james_select.png-a24963133241c493e07dd17bf65e4652.md5": [
+      91,
+      1797244523382096397
+    ],
+    ".godot/imported/james_select.png-a24963133241c493e07dd17bf65e4652.ctex": [
+      482986,
+      1797244523378096332
+    ],
+    ".godot/imported/jasper_recoil.png-941f7158e346b340fea8adc2607bca02.md5": [
+      91,
+      1797244523201467495
+    ],
+    ".godot/imported/jasper_recoil.png-941f7158e346b340fea8adc2607bca02.ctex": [
+      302894,
+      1797244523198093436
+    ],
+    ".godot/imported/jasper_guard.png-49aaf027bf3714317c5baf30b874e270.md5": [
+      91,
+      1797244523168695593
+    ],
+    ".godot/imported/jasper_guard.png-49aaf027bf3714317c5baf30b874e270.ctex": [
+      228724,
+      1797244523166092920
+    ],
+    ".godot/imported/justice_contact.png-cdd752ed8b6aa5ec4e3b5c17a35a1658.md5": [
+      91,
+      1797244523110887443
+    ],
+    ".godot/imported/justice_contact.png-cdd752ed8b6aa5ec4e3b5c17a35a1658.ctex": [
+      643170,
+      1797244523106091955
+    ],
+    ".godot/imported/justice_guard.png-d2613aa00d232d95bed8170b32d90b33.md5": [
+      91,
+      1797244523090091697
+    ],
+    ".godot/imported/justice_guard.png-d2613aa00d232d95bed8170b32d90b33.ctex": [
+      851958,
+      1797244523082091569
+    ],
+    ".godot/imported/jasper_windup.png-1d07664454b6bdabf088f513f0ecb1f1.md5": [
+      91,
+      1797244523061163874
+    ],
+    ".godot/imported/jasper_windup.png-1d07664454b6bdabf088f513f0ecb1f1.ctex": [
+      208700,
+      1797244523058091183
+    ],
+    ".godot/imported/jasper_select.png-974d0130cdefd6a342de6b13e2ddfa88.md5": [
+      91,
+      1797244523049461737
+    ],
+    ".godot/imported/jasper_select.png-974d0130cdefd6a342de6b13e2ddfa88.ctex": [
+      548696,
+      1797244523042090926
+    ],
+    ".godot/imported/kate_contact.png-4dd646fa3d378fee6ffd3d4523948f91.md5": [
+      91,
+      1797244522896904640
+    ],
+    ".godot/imported/kate_contact.png-4dd646fa3d378fee6ffd3d4523948f91.ctex": [
+      462800,
+      1797244522890088479
+    ],
+    ".godot/imported/justice_recoil.png-f42100abffb197a2cd66c2f82101c20b.md5": [
+      91,
+      1797244522871001299
+    ],
+    ".godot/imported/justice_recoil.png-f42100abffb197a2cd66c2f82101c20b.ctex": [
+      731814,
+      1797244522866088093
+    ],
+    ".godot/imported/justice_windup.png-c9a45a0432982202acbe2fa3efca77b9.md5": [
+      91,
+      1797244522826510695
+    ],
+    ".godot/imported/justice_windup.png-c9a45a0432982202acbe2fa3efca77b9.ctex": [
+      721924,
+      1797244522818087320
+    ],
+    ".godot/imported/kate_guard.png-2a52b86ee7b54d6e9abf42cf918d6402.md5": [
+      91,
+      1797244522757062381
+    ],
+    ".godot/imported/kate_guard.png-2a52b86ee7b54d6e9abf42cf918d6402.ctex": [
+      318900,
+      1797244522754086290
+    ],
+    ".godot/imported/kate_recoil.png-a2c6faba68a42efd8087d79c2c4580d3.md5": [
+      91,
+      1797244522752074765
+    ],
+    ".godot/imported/kate_recoil.png-a2c6faba68a42efd8087d79c2c4580d3.ctex": [
+      387778,
+      1797244522746086162
+    ],
+    ".godot/imported/justice_select.png-d461e98d3fa8bbc339bc48b2527483e0.md5": [
+      91,
+      1797244522706085518
+    ],
+    ".godot/imported/justice_select.png-d461e98d3fa8bbc339bc48b2527483e0.ctex": [
+      785466,
+      1797244522702085453
+    ],
+    ".godot/imported/kate_select.png-691cf9667cea75eb53fcd83773ec3d39.md5": [
+      91,
+      1797244522534253853
+    ],
+    ".godot/imported/kate_select.png-691cf9667cea75eb53fcd83773ec3d39.ctex": [
+      624138,
+      1797244522526082621
+    ],
+    ".godot/imported/kate_soiree_contact.png-51cc9c2b45e851668297b3c7441c6389.md5": [
+      91,
+      1797244522517123979
+    ],
+    ".godot/imported/kate_soiree_contact.png-51cc9c2b45e851668297b3c7441c6389.ctex": [
+      348688,
+      1797244522514082429
+    ],
+    ".godot/imported/kate_soiree_guard.png-444d811b3d48e0349fc92f85edd6bd5a.md5": [
+      91,
+      1797244522507646015
+    ],
+    ".godot/imported/kate_soiree_guard.png-444d811b3d48e0349fc92f85edd6bd5a.ctex": [
+      338054,
+      1797244522502082235
+    ],
+    ".godot/imported/kate_soiree_recoil.png-caffddffd7c365ec3b423cf13ff81a61.md5": [
+      91,
+      1797244522473854319
+    ],
+    ".godot/imported/kate_soiree_recoil.png-caffddffd7c365ec3b423cf13ff81a61.ctex": [
+      282768,
+      1797244522470081721
+    ],
+    ".godot/imported/kate_soiree_walk1.png-ee8e6db109d11510201272458dd7a59d.md5": [
+      91,
+      1797244522454081463
+    ],
+    ".godot/imported/kate_soiree_walk1.png-ee8e6db109d11510201272458dd7a59d.ctex": [
+      444954,
+      1797244522450081399
+    ],
+    ".godot/imported/kate_soiree_walk2.png-cee327a2f265432189da4d1d73af50ba.md5": [
+      91,
+      1797244522438378222
+    ],
+    ".godot/imported/kate_soiree_walk2.png-cee327a2f265432189da4d1d73af50ba.ctex": [
+      477068,
+      1797244522434081141
+    ],
+    ".godot/imported/kate_soiree_windup.png-73cfc36aa83f031f17e9ff813bbd5af2.md5": [
+      91,
+      1797244522310079146
+    ],
+    ".godot/imported/kate_soiree_windup.png-73cfc36aa83f031f17e9ff813bbd5af2.ctex": [
+      380022,
+      1797244522306079081
+    ],
+    ".godot/imported/kate_walk1.png-088ea74aea10438150785310b8d8f8ff.md5": [
+      91,
+      1797244522257894890
+    ],
+    ".godot/imported/kate_walk1.png-088ea74aea10438150785310b8d8f8ff.ctex": [
+      445028,
+      1797244522250078180
+    ],
+    ".godot/imported/kate_soiree_select.png-4d9965563f0f6112c8c8d8a8d20d462c.md5": [
+      91,
+      1797244522234732945
+    ],
+    ".godot/imported/kate_soiree_select.png-4d9965563f0f6112c8c8d8a8d20d462c.ctex": [
+      550656,
+      1797244522230077858
+    ],
+    ".godot/imported/kate_walk2.png-9e4910981bc3efac093958a84d8743cb.md5": [
+      91,
+      1797244522170649544
+    ],
+    ".godot/imported/kate_walk2.png-9e4910981bc3efac093958a84d8743cb.ctex": [
+      437800,
+      1797244522162076764
+    ],
+    ".godot/imported/hermit_dome_back.png-e5012f04aa32576c794454cb05c9ff14.md5": [
+      91,
+      1797244522062075155
+    ],
+    ".godot/imported/hermit_dome_back.png-e5012f04aa32576c794454cb05c9ff14.ctex": [
+      2100686,
+      1797244522054075026
+    ],
+    ".godot/imported/lisa_contact.png-d51b67b3e540fa7bf33aaf3b9858d254.md5": [
+      91,
+      1797244521978073803
+    ],
+    ".godot/imported/lisa_contact.png-d51b67b3e540fa7bf33aaf3b9858d254.ctex": [
+      412942,
+      1797244521974073738
+    ],
+    ".godot/imported/kate_windup.png-47209abe540cd137d4f873f96fda0529.md5": [
+      91,
+      1797244521974073738
+    ],
+    ".godot/imported/hierophant_contact.png-f19b10139e8ce4693c765c4a31273085.md5": [
+      91,
+      1797244521974073738
+    ],
+    ".godot/imported/kate_windup.png-47209abe540cd137d4f873f96fda0529.ctex": [
+      443976,
+      1797244521970623757
+    ],
+    ".godot/imported/hierophant_contact.png-f19b10139e8ce4693c765c4a31273085.ctex": [
+      1036250,
+      1797244521966073610
+    ],
+    ".godot/imported/hermit_dome_front.png-4046bc6499591addce6345253d4a37fd.md5": [
+      91,
+      1797244521778840356
+    ],
+    ".godot/imported/hermit_dome_front.png-4046bc6499591addce6345253d4a37fd.ctex": [
+      26200,
+      1797244521774070520
+    ],
+    ".godot/imported/hierophant_windup.png-b33460fb9ec54807185f68543a86d60f.md5": [
+      91,
+      1797244521674068911
+    ],
+    ".godot/imported/hierophant_windup.png-b33460fb9ec54807185f68543a86d60f.ctex": [
+      1126742,
+      1797244521670068847
+    ],
+    ".godot/imported/hermit_dome_mid.png-e61ba033cc1e51f9fcbf62aed179b56d.md5": [
+      91,
+      1797244521656126640
+    ],
+    ".godot/imported/hermit_dome_mid.png-e61ba033cc1e51f9fcbf62aed179b56d.ctex": [
+      175960,
+      1797244521650717101
+    ],
+    ".godot/imported/hierophant_guard.png-7f7a28830d89caf8cc8679b7e679d31e.md5": [
+      91,
+      1797244521650717101
+    ],
+    ".godot/imported/hierophant_guard.png-7f7a28830d89caf8cc8679b7e679d31e.ctex": [
+      758388,
+      1797244521642068396
+    ],
+    ".godot/imported/hierophant_recoil.png-bbc83d16d7795cfbf4e106777cf0e374.md5": [
+      91,
+      1797244521630068203
+    ],
+    ".godot/imported/hierophant_recoil.png-bbc83d16d7795cfbf4e106777cf0e374.ctex": [
+      726134,
+      1797244521626068139
+    ],
+    ".godot/imported/hotd2_ending.png-74e041e404dca498a17de567df00ecb7.md5": [
+      91,
+      1797244521378064148
+    ],
+    ".godot/imported/hotd2_ending.png-74e041e404dca498a17de567df00ecb7.ctex": [
+      1869660,
+      1797244521370064019
+    ],
+    ".godot/imported/hotd2_final.png-559a53a6cb63966e144c64c76e244f7c.md5": [
+      91,
+      1797244521286062668
+    ],
+    ".godot/imported/hotd2_intro.png-4639214c29a3df55765ead32b49dcd3a.md5": [
+      91,
+      1797244521282062603
+    ],
+    ".godot/imported/hotd2_final.png-559a53a6cb63966e144c64c76e244f7c.ctex": [
+      1911136,
+      1797244521278062539
+    ],
+    ".godot/imported/hotd2_intro.png-4639214c29a3df55765ead32b49dcd3a.ctex": [
+      1755416,
+      1797244521275379247
+    ],
+    ".godot/imported/hierophant_select.png-73ab294c891512f8b7f7becb02ab0b1e.md5": [
+      91,
+      1797244521262062281
+    ],
+    ".godot/imported/hierophant_select.png-73ab294c891512f8b7f7becb02ab0b1e.ctex": [
+      796422,
+      1797244521258062217
+    ],
+    ".godot/imported/hotd2_rival.png-2d7781f3322e66c4c06b281de6ac2ce4.md5": [
+      91,
+      1797244521146060415
+    ],
+    ".godot/imported/hotd2_rival.png-2d7781f3322e66c4c06b281de6ac2ce4.ctex": [
+      2277288,
+      1797244521138060286
+    ],
+    ".godot/imported/hotd3_ending.png-8f3a4d6bf7b061a12a8e61afc18570ee.md5": [
+      91,
+      1797244521022058419
+    ],
+    ".godot/imported/hotd3_ending.png-8f3a4d6bf7b061a12a8e61afc18570ee.ctex": [
+      1738584,
+      1797244521014058291
+    ],
+    ".godot/imported/hotd3_final.png-c30649921fdb42f8e2d85d5c28d035bf.md5": [
+      91,
+      1797244520958057389
+    ],
+    ".godot/imported/hotd3_final.png-c30649921fdb42f8e2d85d5c28d035bf.ctex": [
+      2101344,
+      1797244520950057260
+    ],
+    ".godot/imported/hotd3_intro.png-311f74080b96bf78bbc89d9ddfe8078b.md5": [
+      91,
+      1797244520930056938
+    ],
+    ".godot/imported/hotd3_intro.png-311f74080b96bf78bbc89d9ddfe8078b.ctex": [
+      1750786,
+      1797244520922056810
+    ],
+    ".godot/imported/hotd4_ending.png-cfcef7bee4d899449149aab9abcea65f.md5": [
+      91,
+      1797244520850055651
+    ],
+    ".godot/imported/hotd3_rival.png-e35ffc46571049fcdaf1f20f82e7b6b0.md5": [
+      91,
+      1797244520850055651
+    ],
+    ".godot/imported/hotd4_ending.png-cfcef7bee4d899449149aab9abcea65f.ctex": [
+      2003412,
+      1797244520844777863
+    ],
+    ".godot/imported/hotd3_rival.png-e35ffc46571049fcdaf1f20f82e7b6b0.ctex": [
+      1817204,
+      1797244520842055522
+    ],
+    ".godot/imported/hotd4_final.png-a14b084482301c52861ac94bfabed683.md5": [
+      91,
+      1797244520698053205
+    ],
+    ".godot/imported/hotd4_final.png-a14b084482301c52861ac94bfabed683.ctex": [
+      1775904,
+      1797244520690053076
+    ],
+    ".godot/imported/hotd4_rival.png-634cf5cca46e32e3504635278582e6f4.md5": [
+      91,
+      1797244520610051789
+    ],
+    ".godot/imported/hotd4_rival.png-634cf5cca46e32e3504635278582e6f4.ctex": [
+      1867820,
+      1797244520602051661
+    ],
+    ".godot/imported/hotd4_intro.png-a171e1dc5f6267ac08df11280da9f7c4.md5": [
+      91,
+      1797244520554050888
+    ],
+    ".godot/imported/hotd4_intro.png-a171e1dc5f6267ac08df11280da9f7c4.ctex": [
+      1694206,
+      1797244520546050759
+    ],
+    ".godot/imported/isaac_contact.png-cbce7064bd969febe0e2bbda89adf20c.md5": [
+      91,
+      1797244520437839478
+    ],
+    ".godot/imported/isaac_contact.png-cbce7064bd969febe0e2bbda89adf20c.ctex": [
+      494994,
+      1797244520430048892
+    ],
+    ".godot/imported/isaac_guard.png-f51cde23704fd8763725f00fa0d0b6d2.md5": [
+      91,
+      1797244520382048120
+    ],
+    ".godot/imported/isaac_guard.png-f51cde23704fd8763725f00fa0d0b6d2.ctex": [
+      441876,
+      1797244520378048055
+    ],
+    ".godot/imported/isaac_recoil.png-1eca023ee9cd84a286c032e5e5efb289.md5": [
+      91,
+      1797244520366047863
+    ],
+    ".godot/imported/isaac_recoil.png-1eca023ee9cd84a286c032e5e5efb289.ctex": [
+      461484,
+      1797244520362047798
+    ],
+    ".godot/imported/isaac_windup.png-3d92567b064a98e240cc52ab7ba598b1.md5": [
+      91,
+      1797244520266046253
+    ],
+    ".godot/imported/isaac_windup.png-3d92567b064a98e240cc52ab7ba598b1.ctex": [
+      538442,
+      1797244520262046189
+    ],
+    ".godot/imported/isaac_select.png-c972b809fc09bf22123562dd30223ae6.md5": [
+      91,
+      1797244520214761570
+    ],
+    ".godot/imported/isaac_select.png-c972b809fc09bf22123562dd30223ae6.ctex": [
+      648276,
+      1797244520210045352
+    ],
+    ".godot/imported/james_contact.png-e983ab2af2d9c3bfa44a1b8b3f7c27a1.md5": [
+      91,
+      1797244520131117642
+    ],
+    ".godot/imported/james_contact.png-e983ab2af2d9c3bfa44a1b8b3f7c27a1.ctex": [
+      372610,
+      1797244520126044001
+    ],
+    ".godot/imported/james_guard.png-0bdb8596fb1f5e8f4fcd503c1d228725.md5": [
+      91,
+      1797244520120590366
+    ],
+    ".godot/imported/james_guard.png-0bdb8596fb1f5e8f4fcd503c1d228725.ctex": [
+      315464,
+      1797244520114043807
+    ],
+    ".godot/imported/prelude_square_mid.png-248ff980c3eec0b1bdfcbca84f022fb9.md5": [
+      91,
+      1797244520071700389
+    ],
+    ".godot/imported/prelude_square_mid.png-248ff980c3eec0b1bdfcbca84f022fb9.ctex": [
+      208372,
+      1797244520066043035
+    ],
+    ".godot/imported/james_recoil.png-96cfa61c79b134a8812d680902856983.md5": [
+      91,
+      1797244520058319124
+    ],
+    ".godot/imported/reactor_back.png-094f9f893dab217a2f229c4024c4ee21.md5": [
+      91,
+      1797244520054042842
+    ],
+    ".godot/imported/james_recoil.png-96cfa61c79b134a8812d680902856983.ctex": [
+      345278,
+      1797244520050042777
+    ],
+    ".godot/imported/reactor_back.png-094f9f893dab217a2f229c4024c4ee21.ctex": [
+      1833824,
+      1797244520042042649
+    ],
+    ".godot/imported/prelude_square_front.png-5542b54c4f87767b67d85d1805b53692.md5": [
+      91,
+      1797244519980072192
+    ],
+    ".godot/imported/prelude_square_front.png-5542b54c4f87767b67d85d1805b53692.ctex": [
+      24572,
+      1797244519978041619
+    ],
+    ".godot/imported/reactor_front.png-cd400d60ed9b2aca1a3e677108f34124.md5": [
+      91,
+      1797244519861622910
+    ],
+    ".godot/imported/reactor_front.png-cd400d60ed9b2aca1a3e677108f34124.ctex": [
+      32334,
+      1797244519858039688
+    ],
+    ".godot/imported/reactor_mid.png-5de50b868191f25c4945134c44a800de.md5": [
+      91,
+      1797244519815404513
+    ],
+    ".godot/imported/reactor_mid.png-5de50b868191f25c4945134c44a800de.ctex": [
+      92424,
+      1797244519810038915
+    ],
+    ".godot/imported/revenge_ending.png-82ceb3b47a07e0c0c2cde6f4053df8d5.md5": [
+      91,
+      1797244519762038143
+    ],
+    ".godot/imported/revenge_ending.png-82ceb3b47a07e0c0c2cde6f4053df8d5.ctex": [
+      1811548,
+      1797244519754038014
+    ],
+    ".godot/imported/revenge_back.png-66b3f0f95172f201b4f62e34ef713188.md5": [
+      91,
+      1797244519722037499
+    ],
+    ".godot/imported/revenge_back.png-66b3f0f95172f201b4f62e34ef713188.ctex": [
+      1993080,
+      1797244519714037371
+    ],
+    ".godot/imported/revenge_intro.png-5e48f8b28899d604f4b5df0b58841d35.md5": [
+      91,
+      1797244519674036727
+    ],
+    ".godot/imported/revenge_front.png-fd3d5e3bfeed7cd972c13603c0e91167.md5": [
+      91,
+      1797244519672226868
+    ],
+    ".godot/imported/revenge_front.png-fd3d5e3bfeed7cd972c13603c0e91167.ctex": [
+      83826,
+      1797244519670575301
+    ],
+    ".godot/imported/revenge_intro.png-5e48f8b28899d604f4b5df0b58841d35.ctex": [
+      1816590,
+      1797244519666036598
+    ],
+    ".godot/imported/revenge_mid.png-e0f1ce78af81654b70d85626b1344d96.md5": [
+      91,
+      1797244519590199075
+    ],
+    ".godot/imported/revenge_mid.png-e0f1ce78af81654b70d85626b1344d96.ctex": [
+      82348,
+      1797244519586035306
+    ],
+    ".godot/imported/rikiya_contact.png-5f40e302988361b5c8f047f213d7518b.md5": [
+      91,
+      1797244519511042798
+    ],
+    ".godot/imported/rikiya_contact.png-5f40e302988361b5c8f047f213d7518b.ctex": [
+      428274,
+      1797244519506034006
+    ],
+    ".godot/imported/revenge_rival.png-52432e26d80d66aeefbf620250fdc649.md5": [
+      91,
+      1797244519446033031
+    ],
+    ".godot/imported/revenge_rival.png-52432e26d80d66aeefbf620250fdc649.ctex": [
+      1953580,
+      1797244519438032901
+    ],
+    ".godot/imported/ryan_contact.png-3fff2aa410c9062757ae44f899fc035f.md5": [
+      91,
+      1797244519366031731
+    ],
+    ".godot/imported/ryan_contact.png-3fff2aa410c9062757ae44f899fc035f.ctex": [
+      421368,
+      1797244519362031666
+    ],
+    ".godot/imported/rikiya_recoil.png-a5483f973a8bb4c6d17f35eec88fd076.md5": [
+      91,
+      1797244519298030626
+    ],
+    ".godot/imported/rikiya_recoil.png-a5483f973a8bb4c6d17f35eec88fd076.ctex": [
+      383370,
+      1797244519294030561
+    ],
+    ".godot/imported/rikiya_windup.png-6f2ef8018fc77e220ef4e737a47bc5cb.md5": [
+      91,
+      1797244519282589826
+    ],
+    ".godot/imported/rikiya_windup.png-6f2ef8018fc77e220ef4e737a47bc5cb.ctex": [
+      521646,
+      1797244519274030235
+    ],
+    ".godot/imported/rikiya_guard.png-45903f32d7426d4344870a31d2429675.md5": [
+      91,
+      1797244519248936398
+    ],
+    ".godot/imported/rikiya_guard.png-45903f32d7426d4344870a31d2429675.ctex": [
+      348564,
+      1797244519242029716
+    ],
+    ".godot/imported/rikiya_select.png-03e3d7fe65e63f6f1dc38f94db75b602.md5": [
+      91,
+      1797244519083181610
+    ],
+    ".godot/imported/rikiya_select.png-03e3d7fe65e63f6f1dc38f94db75b602.ctex": [
+      548584,
+      1797244519078027050
+    ],
+    ".godot/imported/ryan_recoil.png-60073c2e84db4416d0eb3991920e3eee.md5": [
+      91,
+      1797244519055978422
+    ],
+    ".godot/imported/ryan_recoil.png-60073c2e84db4416d0eb3991920e3eee.ctex": [
+      356354,
+      1797244519050026595
+    ],
+    ".godot/imported/ryan_guard.png-fdac8a1f940436edeb9a572807376660.md5": [
+      91,
+      1797244518986151668
+    ],
+    ".godot/imported/ryan_guard.png-fdac8a1f940436edeb9a572807376660.ctex": [
+      342028,
+      1797244518982025490
+    ],
+    ".godot/imported/ryan_soiree_walk1.png-8d31967ec8addbac4b2f4b1a2d6d9fcb.md5": [
+      91,
+      1797244518941564457
+    ],
+    ".godot/imported/ryan_soiree_walk1.png-8d31967ec8addbac4b2f4b1a2d6d9fcb.ctex": [
+      418906,
+      1797244518938024775
+    ],
+    ".godot/imported/ryan_soiree_contact.png-19e157d0ec92491828ae789dbd74d9de.md5": [
+      91,
+      1797244518924445962
+    ],
+    ".godot/imported/ryan_soiree_contact.png-19e157d0ec92491828ae789dbd74d9de.ctex": [
+      322594,
+      1797244518918024450
+    ],
+    ".godot/imported/ryan_soiree_guard.png-8c51b111e83bb62b166f97bce1ebd037.md5": [
+      91,
+      1797244518917410912
+    ],
+    ".godot/imported/ryan_soiree_guard.png-8c51b111e83bb62b166f97bce1ebd037.ctex": [
+      337664,
+      1797244518914024385
+    ],
+    ".godot/imported/ryan_select.png-b2fc3cb47740b0d50554459b0154a6c4.md5": [
+      91,
+      1797244518878023800
+    ],
+    ".godot/imported/ryan_select.png-b2fc3cb47740b0d50554459b0154a6c4.ctex": [
+      575418,
+      1797244518874023735
+    ],
+    ".godot/imported/ryan_soiree_walk2.png-0633331d7ee3688ad95afbadc3d4060c.md5": [
+      91,
+      1797244518764110018
+    ],
+    ".godot/imported/ryan_soiree_recoil.png-f45cb963819c378c6f1536b3e616eac7.md5": [
+      91,
+      1797244518762245545
+    ],
+    ".godot/imported/ryan_soiree_walk2.png-0633331d7ee3688ad95afbadc3d4060c.ctex": [
+      430680,
+      1797244518761354932
+    ],
+    ".godot/imported/ryan_soiree_recoil.png-f45cb963819c378c6f1536b3e616eac7.ctex": [
+      308958,
+      1797244518758021850
+    ],
+    ".godot/imported/ryan_soiree_select.png-34a4b5797db99216c0fbcdc53901dfef.md5": [
+      91,
+      1797244518694651067
+    ],
+    ".godot/imported/ryan_walk1.png-cf796837181bcb915bba64984084106b.md5": [
+      91,
+      1797244518692460295
+    ],
+    ".godot/imported/ryan_soiree_select.png-34a4b5797db99216c0fbcdc53901dfef.ctex": [
+      539172,
+      1797244518691149635
+    ],
+    ".godot/imported/ryan_walk1.png-cf796837181bcb915bba64984084106b.ctex": [
+      421946,
+      1797244518686020680
+    ],
+    ".godot/imported/ryan_soiree_windup.png-a430a8f99028ec44587a5a73e26e2bf3.md5": [
+      91,
+      1797244518626019704
+    ],
+    ".godot/imported/ryan_soiree_windup.png-a430a8f99028ec44587a5a73e26e2bf3.ctex": [
+      338778,
+      1797244518622019639
+    ],
+    ".godot/imported/lisa_walk1.png-eecd1979a7135253846e78277e38f8c4.md5": [
+      91,
+      1797244518542525394
+    ],
+    ".godot/imported/lisa_walk1.png-eecd1979a7135253846e78277e38f8c4.ctex": [
+      472264,
+      1797244518538018274
+    ],
+    ".godot/imported/lisa_guard.png-a0ba2b38ee37e6da911fdf4ea8ad09b4.md5": [
+      91,
+      1797244518486457822
+    ],
+    ".godot/imported/lisa_guard.png-a0ba2b38ee37e6da911fdf4ea8ad09b4.ctex": [
+      361070,
+      1797244518482017364
+    ],
+    ".godot/imported/lisa_recoil.png-add4907fc99bd3a4f100707669a91162.md5": [
+      91,
+      1797244518479835277
+    ],
+    ".godot/imported/lisa_recoil.png-add4907fc99bd3a4f100707669a91162.ctex": [
+      381088,
+      1797244518474017234
+    ],
+    ".godot/imported/lisa_walk2.png-d8f1ed4cd4704eb01c9d554f9b0999d5.md5": [
+      91,
+      1797244518410589668
+    ],
+    ".godot/imported/lisa_walk2.png-d8f1ed4cd4704eb01c9d554f9b0999d5.ctex": [
+      463370,
+      1797244518406016129
+    ],
+    ".godot/imported/lisa_select.png-50cdcd3835ce88896a6d518cef515f69.md5": [
+      91,
+      1797244518380431899
+    ],
+    ".godot/imported/lisa_select.png-50cdcd3835ce88896a6d518cef515f69.ctex": [
+      522016,
+      1797244518374015609
+    ],
+    ".godot/imported/lisa_windup.png-915470abddcea58cbccd39da8733b510.md5": [
+      91,
+      1797244518308064772
+    ],
+    ".godot/imported/lisa_windup.png-915470abddcea58cbccd39da8733b510.ctex": [
+      430508,
+      1797244518302014439
+    ],
+    ".godot/imported/moonstage_back.png-78f161d1b3a6d7c2d23c13cb2e4afbf0.md5": [
+      91,
+      1797244518258013724
+    ],
+    ".godot/imported/moonstage_back.png-78f161d1b3a6d7c2d23c13cb2e4afbf0.ctex": [
+      1594352,
+      1797244518250013593
+    ],
+    ".godot/imported/moon_contact.png-b1f71119955e02d65cb6467f890ec8d3.md5": [
+      91,
+      1797244518246013529
+    ],
+    ".godot/imported/moon_contact.png-b1f71119955e02d65cb6467f890ec8d3.ctex": [
+      870632,
+      1797244518242013464
+    ],
+    ".godot/imported/moonstage_front.png-cbd26e0bc6060552f8a984a5ef714574.md5": [
+      91,
+      1797244518210406772
+    ],
+    ".godot/imported/moonstage_front.png-cbd26e0bc6060552f8a984a5ef714574.ctex": [
+      45004,
+      1797244518206012879
+    ],
+    ".godot/imported/moonstage_mid.png-fdaf4a6ee103ac1953c8d0ddb5e21e9d.md5": [
+      91,
+      1797244518182482641
+    ],
+    ".godot/imported/moonstage_mid.png-fdaf4a6ee103ac1953c8d0ddb5e21e9d.ctex": [
+      71824,
+      1797244518178012424
+    ],
+    ".godot/imported/moon_final.png-46ea1beffc1fd38fcb60ad827f0cc3ef.md5": [
+      91,
+      1797244518058010473
+    ],
+    ".godot/imported/moon_final.png-46ea1beffc1fd38fcb60ad827f0cc3ef.ctex": [
+      1781352,
+      1797244518054010409
+    ],
+    ".godot/imported/moon_ending.png-54ba6d1603ea3d1c9135142d897938b5.md5": [
+      91,
+      1797244518042010213
+    ],
+    ".godot/imported/moon_ending.png-54ba6d1603ea3d1c9135142d897938b5.ctex": [
+      1819752,
+      1797244518038010148
+    ],
+    ".godot/imported/moon_intro.png-19ccb0e275b7bbb70ebde56bfefd5a00.md5": [
+      91,
+      1797244517974009108
+    ],
+    ".godot/imported/moon_intro.png-19ccb0e275b7bbb70ebde56bfefd5a00.ctex": [
+      1849290,
+      1797244517970009044
+    ],
+    ".godot/imported/moon_rival.png-f1bdb0d4d80f8075de3cbbbf3c8fce81.md5": [
+      91,
+      1797244517914008134
+    ],
+    ".godot/imported/moon_rival.png-f1bdb0d4d80f8075de3cbbbf3c8fce81.ctex": [
+      1732338,
+      1797244517910008068
+    ],
+    ".godot/imported/moon_guard.png-08fca0f0e00265e1070cff09a5325d6c.md5": [
+      91,
+      1797244517869428438
+    ],
+    ".godot/imported/moon_guard.png-08fca0f0e00265e1070cff09a5325d6c.ctex": [
+      781542,
+      1797244517862007288
+    ],
+    ".godot/imported/moon_recoil.png-4c8804ca0c0ef876741c7b19ebd01e05.md5": [
+      91,
+      1797244517818434086
+    ],
+    ".godot/imported/moon_recoil.png-4c8804ca0c0ef876741c7b19ebd01e05.ctex": [
+      741248,
+      1797244517810006443
+    ],
+    ".godot/imported/overkill_hospital_back.png-c5f62e17a53e6aed78eb12cc1e2380dc.md5": [
+      91,
+      1797244517634003583
+    ],
+    ".godot/imported/overkill_ending.png-bf9ff80cf037d5ec39ba9aec9fbd8f5a.md5": [
+      91,
+      1797244517628406424
+    ],
+    ".godot/imported/overkill_hospital_back.png-c5f62e17a53e6aed78eb12cc1e2380dc.ctex": [
+      1919024,
+      1797244517626003453
+    ],
+    ".godot/imported/overkill_ending.png-bf9ff80cf037d5ec39ba9aec9fbd8f5a.ctex": [
+      1772982,
+      1797244517618003322
+    ],
+    ".godot/imported/moon_windup.png-2781eb9de8ecf6b36555476d8349e62b.md5": [
+      91,
+      1797244517566002477
+    ],
+    ".godot/imported/moon_windup.png-2781eb9de8ecf6b36555476d8349e62b.ctex": [
+      811764,
+      1797244517558002347
+    ],
+    ".godot/imported/overkill_hospital_front.png-e4cbf72d9f81c60ad57f31bd9633215f.md5": [
+      91,
+      1797244517544687149
+    ],
+    ".godot/imported/overkill_hospital_front.png-e4cbf72d9f81c60ad57f31bd9633215f.ctex": [
+      29308,
+      1797244517538002022
+    ],
+    ".godot/imported/overkill_hospital_mid.png-e67ee40bedc3c183de366465de23b298.md5": [
+      91,
+      1797244517515955594
+    ],
+    ".godot/imported/overkill_hospital_mid.png-e67ee40bedc3c183de366465de23b298.ctex": [
+      169114,
+      1797244517510001567
+    ],
+    ".godot/imported/moon_select.png-00044b93cbaea73bfe918cac9af22275.md5": [
+      91,
+      1797244517462000787
+    ],
+    ".godot/imported/moon_select.png-00044b93cbaea73bfe918cac9af22275.ctex": [
+      922204,
+      1797244517458000722
+    ],
+    ".godot/imported/prelude_square_back.png-9db9b4b2a6e15229a3af72bd6e90cb30.md5": [
+      91,
+      1797244517245997277
+    ],
+    ".godot/imported/prelude_square_back.png-9db9b4b2a6e15229a3af72bd6e90cb30.ctex": [
+      2174474,
+      1797244517233997082
+    ],
+    ".godot/imported/overkill_rival.png-fd1c0d81290a4fd256c00b8a904cfa02.md5": [
+      91,
+      1797244517225996952
+    ],
+    ".godot/imported/overkill_rival.png-fd1c0d81290a4fd256c00b8a904cfa02.ctex": [
+      1988580,
+      1797244517217996822
+    ],
+    ".godot/imported/overkill_intro.png-bc066c0991c2f832ccdb0ed49ab6a4ec.md5": [
+      91,
+      1797244517205996627
+    ],
+    ".godot/imported/overkill_papa_back.png-956b33563f8598f68750e0fd27b39cc6.md5": [
+      91,
+      1797244517202581241
+    ],
+    ".godot/imported/overkill_intro.png-bc066c0991c2f832ccdb0ed49ab6a4ec.ctex": [
+      1755060,
+      1797244517197996497
+    ],
+    ".godot/imported/overkill_papa_back.png-956b33563f8598f68750e0fd27b39cc6.ctex": [
+      1922542,
+      1797244517193996432
+    ],
+    ".godot/imported/overkill_papa_mid.png-5c4882fefb2856ad9b046609789b4c8f.md5": [
+      91,
+      1797244517174763694
+    ],
+    ".godot/imported/overkill_papa_mid.png-5c4882fefb2856ad9b046609789b4c8f.ctex": [
+      246888,
+      1797244517169996042
+    ],
+    ".godot/imported/overkill_papa_front.png-5873450b7bbd52ff283619d996143ef2.md5": [
+      91,
+      1797244517139035017
+    ],
+    ".godot/imported/overkill_papa_front.png-5873450b7bbd52ff283619d996143ef2.ctex": [
+      15806,
+      1797244517133995457
+    ]
+  }
+}

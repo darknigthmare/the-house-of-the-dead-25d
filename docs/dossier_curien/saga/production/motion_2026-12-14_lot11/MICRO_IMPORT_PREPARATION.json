@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "project": "/tmp/hotd-lot11-micro-import-aqi4cisr",
+  "purpose": "Isolate the first failed fixture import with the same resource path and texture/rendering settings. No runtime validation is represented.",
+  "project_godot": "config_version=5\n\n[application]\nconfig/name=\"Lot 11 isolated native import\"\nconfig/features=PackedStringArray(\"4.7\", \"GL Compatibility\")\n\n[rendering]\nrenderer/rendering_method=\"gl_compatibility\"\nrenderer/rendering_method.mobile=\"gl_compatibility\"\ntextures/default_filters/use_nearest_mipmap_filter=false\ntextures/canvas_textures/default_texture_filter=0\n\n[editor]\nimport/use_multiple_threads=false\n",
+  "project_sha256": "0faa5026d45895b73283c7b1e739b966b8ae87e9937466ef1829e20846a7bcb7",
+  "initial_probe": {
+    "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+    "sha256": "f43b5efae1d871734b295b24fc07c088e736e955f1321fe8a515f3cef422a687",
+    "bytes": 794266
+  },
+  "original_fixture_project_sha256": "21fe2a409986523b567b5b28acffec386f85eef0df7530da7a0c22c8c9f99943",
+  "lossless_png_import_override": {
+    "setting": "rendering/textures/lossless_compression/force_png",
+    "value": true,
+    "project_godot": "config_version=5\n\n[application]\nconfig/name=\"Lot 11 isolated native import\"\nconfig/features=PackedStringArray(\"4.7\", \"GL Compatibility\")\n\n[rendering]\ntextures/lossless_compression/force_png=true\nrenderer/rendering_method=\"gl_compatibility\"\nrenderer/rendering_method.mobile=\"gl_compatibility\"\ntextures/default_filters/use_nearest_mipmap_filter=false\ntextures/canvas_textures/default_texture_filter=0\n\n[editor]\nimport/use_multiple_threads=false\n",
+    "sha256": "ec06396c89c1e4e2f761f88f0418142d7a99aa39bb0191f6be904fd38ad4f871",
+    "official_reference": "https://docs.godotengine.org/en/4.7/classes/class_projectsettings.html#class-projectsettings-property-rendering-textures-lossless-compression-force-png"
+  }
+}

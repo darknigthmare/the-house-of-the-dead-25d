@@ -18,7 +18,8 @@ const MOTION_PATHS := [
 	"res://data/assets/dossier_curien_motion_2026-12-14_lot7.json",
 	"res://data/assets/dossier_curien_motion_2026-12-14_lot8.json",
 	"res://data/assets/dossier_curien_motion_2026-12-14_lot9.json",
-	"res://data/assets/dossier_curien_motion_2026-12-14_lot10.json"
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot10.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot11.json"
 ]
 const GALLERY_PATHS := [
 	"res://data/assets/dossier_curien_gallery_2026-11-20.json",

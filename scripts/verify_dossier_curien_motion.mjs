@@ -16,6 +16,7 @@ const COLLECTIONS = [
   { manifest: 'data/assets/dossier_curien_motion_2026-12-14_lot8.json', artRoot: 'assets/dossier_curien/motion_2026-12-14_lot8' },
   { manifest: 'data/assets/dossier_curien_motion_2026-12-14_lot9.json', artRoot: 'assets/dossier_curien/motion_2026-12-14_lot9' },
   { manifest: 'data/assets/dossier_curien_motion_2026-12-14_lot10.json', artRoot: 'assets/dossier_curien/motion_2026-12-14_lot10' },
+  { manifest: 'data/assets/dossier_curien_motion_2026-12-14_lot11.json', artRoot: 'assets/dossier_curien/motion_2026-12-14_lot11' },
 ];
 const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 const ensure = (condition, message) => { if (!condition) throw new Error(message); };

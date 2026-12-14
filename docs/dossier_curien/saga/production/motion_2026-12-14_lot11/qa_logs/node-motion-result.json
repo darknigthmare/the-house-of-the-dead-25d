@@ -1,0 +1,18 @@
+{
+  "name": "node-motion",
+  "attempt": 1,
+  "command": [
+    "node",
+    "scripts/verify_dossier_curien_motion.mjs"
+  ],
+  "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+  "started_at": "2026-12-14T16:19:03+01:00",
+  "exit_code": 0,
+  "seconds": 6.95,
+  "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/node-motion.txt",
+  "sha256": "3ded331dedc9351088f89d99157d3298e4887520c417dd38165a2caa2cf61f5f",
+  "diagnostics": [],
+  "summary_lines": [
+    "SAGA MOTION MANIFEST: {\"assets\":113,\"active_assets\":111,\"superseded_assets\":2,\"bytes\":122871901,\"active_bytes\":119987689,\"collections\":[{\"manifest\":\"data/assets/dossier_curien_motion.json\",\"assets\":30,\"bytes\":35895640},{\"manifest\":\"data/assets/dossier_curien_motion_2026-11-20_lot6.json\",\"assets\":9,\"bytes\":6765323},{\"manifest\":\"data/assets/dossier_curien_motion_2026-12-14_lot7.json\",\"assets\":8,\"bytes\":6591692},{\"manifest\":\"data/assets/dossier_curien_motion_2026-12-14_lot8.json\",\"assets\":13,\"bytes\":13354322},{\"manifest\":\"data/assets/dossier_curien_motion_2026-12-14_lot9.json\",\"assets\":14,\"bytes\":17399366},{\"manifest\":\"data/assets/dossier_curien_motion_2026-12-14_lot10.json\",\"assets\":18,\"bytes\":15935526},{\"manifest\":\"data/assets/dossier_curien_motion_2026-12-14_lot11.json\",\"assets\":21,\"bytes\":26930032}]}"
+  ]
+}

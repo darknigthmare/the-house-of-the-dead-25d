@@ -1,0 +1,747 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "source_baseline_commit": "334de2ade179ce40946988e4ff0b470afdb9cafc",
+  "scope": "Rogan et G, apparences de base HOTD1 du Dossier Curien ; audit de suivi, sans génération ni modification runtime/manifeste.",
+  "status": "deferred_for_coherent_full_model_revision",
+  "canonical_1_to_1_certified": false,
+  "generation_calls": 0,
+  "generated_png_count": 0,
+  "new_named_pose_resolutions": 0,
+  "remaining_named_pose_gaps_baseline": 238,
+  "source_registry": {
+    "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/MANQUANTS.json",
+    "sha256": "2aefcc1675d1890694d23fa4d59a2c799c3e82a03879bc4802e7a9801b0afd78",
+    "bytes": 89940
+  },
+  "withdrawn_from_lot11": [
+    {
+      "fighter_id": "rogan",
+      "pose": "block",
+      "id": "rogan_block",
+      "status": "still_missing_not_generated",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "fighter_id": "rogan",
+      "pose": "crouch_guard",
+      "id": "rogan_crouch_guard",
+      "status": "still_missing_not_generated",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "fighter_id": "rogan",
+      "pose": "jump_fall",
+      "id": "rogan_jump_fall",
+      "status": "still_missing_not_generated",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "fighter_id": "g",
+      "pose": "jump_rise",
+      "id": "g_jump_rise",
+      "status": "still_missing_not_generated",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "fighter_id": "g",
+      "pose": "jump_fall",
+      "id": "g_jump_fall",
+      "status": "still_missing_not_generated",
+      "counts_as_named_pose_resolution": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "sega_hotd1_manual",
+      "kind": "primary_manual_rehosted",
+      "title": "The House of the Dead, SEGA Saturn manual, printed pages 14–15",
+      "url": "https://oldgamesdownload.com/wp-content/uploads/manuals/the-house-of-the-dead_saturn_manual_en_b2o.pdf",
+      "page_url": "https://oldgamesdownload.com/manual/the-house-of-the-dead-sega-saturn-manual-english/",
+      "native_download": {
+        "path": "/workspace/scratch/eaf7c0681a0b/references/hotd1_saturn_manual_lot11.pdf",
+        "sha256": "bcdf0154808b99aa10cc406ab363a216706b7813f11f637f894f554093e9a1aa",
+        "bytes": 22508855
+      },
+      "preserved_pages": [
+        {
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/rogan_g/hotd1_manual_p14.png",
+          "sha256": "5b3659820384cd34b52723f49ee31c77240f1481d239d6aeb4147016d4027f2c",
+          "bytes": 1233236,
+          "dimensions": [
+            635,
+            1065
+          ],
+          "printed_page": 14,
+          "pdf_page_index_zero_based": 15,
+          "render_scale": 0.6
+        },
+        {
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/rogan_g/hotd1_manual_p15.png",
+          "sha256": "02ca1af1e0307793bd6c523ce0268e03d58f243655043d05f453d669d56392be",
+          "bytes": 1192253,
+          "dimensions": [
+            635,
+            1065
+          ],
+          "printed_page": 15,
+          "pdf_page_index_zero_based": 16,
+          "render_scale": 0.6
+        }
+      ],
+      "limits": "Pages monochromes : coiffures/visages et texte utilisables, couleurs des tenues non déductibles. PDF natif inchangé conservé hors dépôt ; pages complètes préservées dans le dépôt."
+    },
+    {
+      "id": "sega_hotd1_rogan_render",
+      "kind": "primary_sega_promotional_art_rehosted",
+      "url": "https://www.imfdb.org/images/4/48/Hod2_glock2.jpg",
+      "page_url": "https://www.imfdb.org/wiki/House_of_the_Dead%2C_The_%28VG%29",
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/rogan_g/hotd1_rogan_official_render.jpg",
+      "sha256": "decdf0a831e9c2c0acfba0aac48a148bc69d883ce5fce954a6e958768a4c00bc",
+      "bytes": 52958,
+      "dimensions": [
+        419,
+        602
+      ],
+      "native_download_unchanged": true,
+      "caption": "Official artwork of AMS Agent Thomas Rogan with his AMS EATER Custom",
+      "limits": "Le nom de fichier hébergé contient Hod2 ; la page et sa légende l’attribuent au premier HOTD. Coiffure/visage cohérents avec le manuel. Résolution limitée et éclairage fort ; couleur exacte des cheveux incertaine."
+    },
+    {
+      "id": "sega_hotd1_g_render",
+      "kind": "primary_sega_promotional_art_rehosted",
+      "url": "https://www.imfdb.org/images/6/6e/Hod2_m1911-1.jpg",
+      "page_url": "https://www.imfdb.org/wiki/House_of_the_Dead%2C_The_%28VG%29",
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/rogan_g/hotd1_g_official_render.jpg",
+      "sha256": "15bfc145cfd34acdc5b70fe270c9b919960aa2a50bd090d71ee42d2644e034a5",
+      "bytes": 56790,
+      "dimensions": [
+        515,
+        569
+      ],
+      "native_download_unchanged": true,
+      "caption": "Official artwork of AMS Agent G with his AMS EATER Custom",
+      "limits": "Le nom de fichier hébergé contient Hod2 ; la page et sa légende l’attribuent au premier HOTD. Longs pans du manteau clairement visibles. Pas de certification mécanique du pistolet."
+    },
+    {
+      "id": "sega_hotd1_brochure",
+      "kind": "primary_sega_brochure",
+      "url": "https://www.sega.jp/history/arcade/uploads/2019-01-04_br01_1997_hod.jpg",
+      "page_url": "https://www.sega.jp/history/arcade/product/9038/",
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/rogan_g/hotd1_sega_official_brochure.jpg",
+      "sha256": "da5e3375dfca5ebd967f3dfc39b0c26c95b18681f7eb634ffb21cb4c9948f6e4",
+      "bytes": 56704,
+      "dimensions": [
+        352,
+        500
+      ],
+      "native_download_unchanged": true,
+      "limits": "Couverture avec zombie, sans Rogan ni G ; contexte de l’épisode uniquement, aucune autorité sur leurs costumes."
+    }
+  ],
+  "differences": [
+    {
+      "id": "rogan_hair",
+      "fighter_id": "rogan",
+      "status": "confirmed_shape_mismatch_and_unresolved_color_conflict",
+      "evidence_sources": [
+        "sega_hotd1_manual",
+        "sega_hotd1_rogan_render"
+      ],
+      "legacy_evidence": [
+        "rogan_guard",
+        "rogan_select",
+        "rogan_walk1"
+      ],
+      "original": "Cheveux courts redressés, front découvert. Le manuel indique blond ; le rendu couleur donne un brun sombre sous un éclairage chaud.",
+      "project": "Mèche longue et ondulée balayée sur le côté, volume châtain/cuivré.",
+      "action": "Corriger la coupe partout. Recouper la nuance sur une seconde source couleur d’époque avant de la figer ; ne pas traduire automatiquement le mot blond en jaune vif."
+    },
+    {
+      "id": "rogan_undercoat",
+      "fighter_id": "rogan",
+      "status": "confirmed",
+      "evidence_sources": [
+        "sega_hotd1_rogan_render"
+      ],
+      "legacy_evidence": [
+        "rogan_guard",
+        "rogan_walk1"
+      ],
+      "original": "Manteau brun long ouvert sur une veste de costume grise à longs pans, chemise blanche, cravate sombre et pantalon gris.",
+      "project": "Manteau brun sur gilet court gris à rangée de petits boutons et pointes à la taille.",
+      "action": "Restituer les couches, revers et longueur de veste ; préserver le manteau propre à l’apparence arcade, sans le confondre avec la variante Saturn en veste courte."
+    },
+    {
+      "id": "g_coat",
+      "fighter_id": "g",
+      "status": "confirmed",
+      "evidence_sources": [
+        "sega_hotd1_g_render"
+      ],
+      "legacy_evidence": [
+        "g_guard",
+        "g_block"
+      ],
+      "original": "Longue veste/manteau marine à pans descendant jusqu’aux genoux ; chemise bleue et cravate sombre.",
+      "project": "Veste de costume courte arrêtée aux hanches.",
+      "action": "Corriger le vêtement dans tous les états actifs, y compris marche, accroupi, garde et portraits. Prévoir des pans lisibles sans changer l’anatomie ni les appuis."
+    },
+    {
+      "id": "g_hair_face",
+      "fighter_id": "g",
+      "status": "confirmed_hair_mismatch_face_review_needed",
+      "evidence_sources": [
+        "sega_hotd1_manual",
+        "sega_hotd1_g_render"
+      ],
+      "legacy_evidence": [
+        "g_guard",
+        "g_select",
+        "g_block"
+      ],
+      "original": "Cheveux noirs courts et plaqués, faible hauteur ; visage long et anguleux.",
+      "project": "Coiffure volumineuse en banane, traits rajeunis et plus compacts.",
+      "action": "Réduire le volume de coiffure et retrouver les proportions du visage, en conservant la lisibilité du rendu 2D."
+    },
+    {
+      "id": "weapons",
+      "fighter_id": "rogan_and_g",
+      "status": "requires_dedicated_silhouette_review_not_model_certified",
+      "evidence_sources": [
+        "sega_hotd1_manual",
+        "sega_hotd1_rogan_render",
+        "sega_hotd1_g_render"
+      ],
+      "legacy_evidence": [
+        "rogan_guard",
+        "g_guard",
+        "g_block"
+      ],
+      "original": "Pistolets noirs spécifiques aux rendus et silhouettes distinctes suivant le personnage et la source.",
+      "project": "Les générations antérieures ont surtout copié le pistolet noir générique de la garde.",
+      "action": "Comparer directement profils, culasse, pontet et poignée aux images originales ; ne pas affirmer un modèle réel exact depuis ces petits rendus. Retirer tout flash peint uniquement via génération si confirmé lors de la revue."
+    }
+  ],
+  "historical_anatomical_references": {
+    "rogan": {
+      "path": "assets/dossier_curien/rogan_guard.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        219,
+        58,
+        803,
+        957
+      ],
+      "standing_height_px": 905,
+      "head_crown_y_px": 58,
+      "chin_y_px": 210,
+      "head_landmark_span_px": 152,
+      "sha256": "a8aeaa9d9be3c5b00b1b3d5bb85d7d345b0dc7c3dc7350a330e78162be7f7916",
+      "policy": "Référence historique d’échelle anatomique seulement ; ne pas préserver les détails de costume/coiffure démontrés incorrects."
+    },
+    "g": {
+      "path": "assets/dossier_curien/g_guard.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        228,
+        57,
+        796,
+        958
+      ],
+      "standing_height_px": 905,
+      "head_crown_y_px": 57,
+      "chin_y_px": 187,
+      "head_landmark_span_px": 130,
+      "sha256": "87e721884ef400c9dec8db297beac5a332227d0f275b329488f37026e4669859",
+      "policy": "Référence historique d’échelle anatomique seulement ; ne pas préserver les détails de costume/coiffure démontrés incorrects."
+    }
+  },
+  "active_inventory": [
+    {
+      "id": "rogan_contact",
+      "fighter_id": "rogan",
+      "role": "combat_pose",
+      "pose": "contact",
+      "path": "assets/dossier_curien/rogan_contact.png",
+      "sha256": "90be155e83df651ec88efc6f0f6107118e26b2320056c4e217d2b1f56623cafc",
+      "bytes": 774576,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "rogan_crouch",
+      "fighter_id": "rogan",
+      "role": "combat_pose",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+      "sha256": "d4d65d7c6453d612faf68a1dd33d413dcee607fe552ab7142925cfc074bafa6f",
+      "bytes": 1299986,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "rogan_guard",
+      "fighter_id": "rogan",
+      "role": "combat_pose",
+      "pose": "guard",
+      "path": "assets/dossier_curien/rogan_guard.png",
+      "sha256": "a8aeaa9d9be3c5b00b1b3d5bb85d7d345b0dc7c3dc7350a330e78162be7f7916",
+      "bytes": 469130,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": true,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "rogan_jump_rise",
+      "fighter_id": "rogan",
+      "role": "combat_pose",
+      "pose": "jump_rise",
+      "path": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+      "sha256": "82992346b67d245ad78bdc762a639bb14459b67c36548bf1daa6b8ddd380dfbe",
+      "bytes": 1276194,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "rogan_recoil",
+      "fighter_id": "rogan",
+      "role": "combat_pose",
+      "pose": "recoil",
+      "path": "assets/dossier_curien/rogan_recoil.png",
+      "sha256": "3eb7f96dfea94995a3160db54b77d5f30f0857e43bb17d28db300893126df0de",
+      "bytes": 820987,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "rogan_recovery",
+      "fighter_id": "rogan",
+      "role": "combat_pose",
+      "pose": "recovery",
+      "path": "assets/dossier_curien/rogan_recovery.png",
+      "sha256": "6942f046e734d17000c5de3d08fd4bde0c665ddbe5750b31081d3320776bfbb7",
+      "bytes": 745628,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "rogan_reload",
+      "fighter_id": "rogan",
+      "role": "combat_pose",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+      "sha256": "67638e7a1b332fa96168a73358c6b062afde0d84b150cf4566632808b7043695",
+      "bytes": 660372,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "rogan_walk1",
+      "fighter_id": "rogan",
+      "role": "combat_pose",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+      "sha256": "c3e5b7a142c751e5723fd79282ba865feac0f9e3223ae0cf96da6a0c17cf0042",
+      "bytes": 691654,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": true,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "rogan_walk2",
+      "fighter_id": "rogan",
+      "role": "combat_pose",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png",
+      "sha256": "1a892e7ad824a48c2e553d225f7a29ebc51ed140bd3a84edb6bc669ef3dbf1ee",
+      "bytes": 602887,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "rogan_windup",
+      "fighter_id": "rogan",
+      "role": "combat_pose",
+      "pose": "windup",
+      "path": "assets/dossier_curien/rogan_windup.png",
+      "sha256": "b9fccf0dd617c4a136dc7418709a9d80870cc868219c94f14b97451ca1c482a9",
+      "bytes": 683450,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "rogan_select",
+      "fighter_id": "rogan",
+      "role": "selection_illustration",
+      "pose": "select",
+      "path": "assets/dossier_curien/rogan_select.png",
+      "sha256": "ae6f753801ee3106fcfb66d952722a5c46f9c3cd0d2da3ac091b1f2fd5134881",
+      "bytes": 1115708,
+      "dimensions": [
+        832,
+        832
+      ],
+      "selection_rule": "presentation.gd illustration, phase select, classic_art",
+      "visually_inspected_in_this_audit": true,
+      "followup": "Corriger visage/coiffure/costume en continuité avec le modèle validé ; jamais texture de combat."
+    },
+    {
+      "id": "g_block",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+      "sha256": "0eb3ce229435a1605ce33e6ffbaab75f079afc6127c40321e1b6fc33931774fa",
+      "bytes": 766848,
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": true,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_contact",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "contact",
+      "path": "assets/dossier_curien/g_contact.png",
+      "sha256": "024133b59ca76a6fbc4af04610a727e25f3c13519af85c5682beb663a4b7b170",
+      "bytes": 534446,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_crouch",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+      "sha256": "ff8ba54e319a7c1cd392ca99a3ee1583691d693897570d9ddc3cccf80ce5dda0",
+      "bytes": 644626,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_crouch_guard",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png",
+      "sha256": "a6b665c83025031162092c00e15e4b3d3b449519cbeb6170a85326af10818516",
+      "bytes": 698922,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_guard",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "guard",
+      "path": "assets/dossier_curien/g_guard.png",
+      "sha256": "87e721884ef400c9dec8db297beac5a332227d0f275b329488f37026e4669859",
+      "bytes": 318328,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": true,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_recoil",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "recoil",
+      "path": "assets/dossier_curien/g_recoil.png",
+      "sha256": "7fd3d7a2b57f9d6dfd4343c7dc34a91d6d57e20b32c57a66b93c432cb1ea299b",
+      "bytes": 585946,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_recovery",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "recovery",
+      "path": "assets/dossier_curien/g_recovery.png",
+      "sha256": "bf0aeaba105749ed37eb6dd4f5ea23ce087d5722b0d7d8022026f1d2771382c1",
+      "bytes": 505987,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_reload",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+      "sha256": "d2ceda619587979bbddaa32b2037dcda1fddb64dd75e00103de7b960f2b74781",
+      "bytes": 517764,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_walk1",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+      "sha256": "d20ae72808a02fbd546be2539c2b6620655321baecae22916f053edcfd529aa1",
+      "bytes": 424684,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_walk2",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+      "sha256": "26df4a85584a482248d114f73e530b3933190993c1fb2e421451efe540032605",
+      "bytes": 391978,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_windup",
+      "fighter_id": "g",
+      "role": "combat_pose",
+      "pose": "windup",
+      "path": "assets/dossier_curien/g_windup.png",
+      "sha256": "a5239c05f5ad4c15ef7bd749b944bf85a3a66ef89d83f3c3169b49b467153dc6",
+      "bytes": 506216,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "selection_rule": "motion.entries then classic_art fallback",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+    },
+    {
+      "id": "g_select",
+      "fighter_id": "g",
+      "role": "selection_illustration",
+      "pose": "select",
+      "path": "assets/dossier_curien/g_select.png",
+      "sha256": "d10a8713905cab244a40e1785e0a3a1015b0c81d2bd77a5788505e0d1dc9193c",
+      "bytes": 978639,
+      "dimensions": [
+        832,
+        832
+      ],
+      "selection_rule": "presentation.gd illustration, phase select, classic_art",
+      "visually_inspected_in_this_audit": true,
+      "followup": "Corriger visage/coiffure/costume en continuité avec le modèle validé ; jamais texture de combat."
+    },
+    {
+      "id": "rogan_intro",
+      "fighter_id": "rogan",
+      "role": "story_illustration",
+      "pose": "intro",
+      "path": "assets/dossier_curien/rogan_intro.png",
+      "sha256": "78da84e11516c10cd479d51dbda9066ad68c0a5c66be5cbc9fcb5b808f972294",
+      "bytes": 2471758,
+      "dimensions": [
+        1600,
+        900
+      ],
+      "selection_rule": "presentation.gd illustration, chosen == 0, Curien intro/rival/result",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Réexaminer Rogan et harmoniser si son apparence legacy est présente ; ne pas annoncer un défaut non inspecté."
+    },
+    {
+      "id": "rogan_rival",
+      "fighter_id": "rogan",
+      "role": "story_illustration",
+      "pose": "rival",
+      "path": "assets/dossier_curien/rogan_rival.png",
+      "sha256": "a447830ba8fbf2c905e39a033d75291d937d4b504f5519b2fa1dd4a7ab27c7f3",
+      "bytes": 2279970,
+      "dimensions": [
+        1600,
+        900
+      ],
+      "selection_rule": "presentation.gd illustration, chosen == 0, Curien intro/rival/result",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Réexaminer Rogan et harmoniser si son apparence legacy est présente ; ne pas annoncer un défaut non inspecté."
+    },
+    {
+      "id": "rogan_ending",
+      "fighter_id": "rogan",
+      "role": "story_illustration",
+      "pose": "ending",
+      "path": "assets/dossier_curien/rogan_ending.png",
+      "sha256": "a243d7ca6f283995ef7803cde9bf619a6bed4d7ef61baf12e7ba4501106184ea",
+      "bytes": 2404587,
+      "dimensions": [
+        1600,
+        900
+      ],
+      "selection_rule": "presentation.gd illustration, chosen == 0, Curien intro/rival/result",
+      "visually_inspected_in_this_audit": false,
+      "followup": "Réexaminer Rogan et harmoniser si son apparence legacy est présente ; ne pas annoncer un défaut non inspecté."
+    }
+  ],
+  "conditional_atlas_fallbacks": [
+    {
+      "fighter_id": "rogan",
+      "role": "conditional_atlas_fallback_reference",
+      "path": "assets/sprites_v2/heroes/thomas_rogan/thomas_rogan__v2__action_cycle__8dirx8f.png",
+      "present_in_checkout": false,
+      "sha256": "754ce2649c5e347f7a11f728f61b832bd3ddb8f340487d0e3d2dbf09a5002c7b",
+      "selection_rule": "presentation.gd draw_fighter else branch, atlas(), rows 6/2 by facing",
+      "followup": "Chemin déclaré par le runtime et suivi dans Git, absent du checkout partiel local. Réexaminer la portée effective et harmoniser si activé ; jamais comptabiliser ces cellules comme poses nommées autonomes.",
+      "tracked_at_baseline_commit": true,
+      "bytes": 2456917,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "hash_source": "git show baseline:path"
+    },
+    {
+      "fighter_id": "g",
+      "role": "conditional_atlas_fallback_reference",
+      "path": "assets/sprites_v2/heroes/agent_g/agent_g__v2__action_cycle__8dirx8f.png",
+      "present_in_checkout": false,
+      "sha256": "ee93962ab1fc8744aed3344f4f85d5edf3b55f13a5d0912ecdea27ddb3a3528b",
+      "selection_rule": "presentation.gd draw_fighter else branch, atlas(), rows 6/2 by facing",
+      "followup": "Chemin déclaré par le runtime et suivi dans Git, absent du checkout partiel local. Réexaminer la portée effective et harmoniser si activé ; jamais comptabiliser ces cellules comme poses nommées autonomes.",
+      "tracked_at_baseline_commit": true,
+      "bytes": 2236459,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "hash_source": "git show baseline:path"
+    }
+  ],
+  "counts": {
+    "rogan_combat_poses": 10,
+    "g_combat_poses": 11,
+    "selection_illustrations": 2,
+    "rogan_story_illustrations": 3,
+    "active_png_total": 26,
+    "conditional_atlas_files_tracked_in_git": 2,
+    "conditional_atlas_files_present_locally": 0
+  },
+  "runtime_resolution_evidence": [
+    {
+      "path": "src/dossier_curien/presentation.gd",
+      "sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423",
+      "bytes": 42656
+    },
+    {
+      "path": "src/dossier_curien/saga_motion.gd",
+      "sha256": "efb1243947ca8932fda38a33ffe2cfbba113540815acdcae59679415ef5411b9",
+      "bytes": 6628
+    }
+  ],
+  "inventory_method": "Present poses and registered Motion paths from lot10 MANQUANTS; classic_art resolves registered Motion first, then root PNG; selection and Rogan story textures checked against presentation.gd. List includes every resolved base pose/portrait/story texture and separately lists conditional atlas fallback. Other costumes are separate art IDs and excluded.",
+  "review_limitations": [
+    "Seuls les deux gardes, les deux portraits, rogan_walk1 et g_block ont été visuellement inspectés dans cet audit ; les autres entrées sont un inventaire de ressources actives à revoir, pas des défauts individuellement certifiés.",
+    "Les références originales ne fournissent pas les cinq keyframes de combat 2D manquants ; leurs futures poses resteront des reconstructions.",
+    "Le manteau arcade de Rogan ne doit pas être supprimé en copiant une variante de rendu Saturn/PC.",
+    "Aucun PNG de jeu, .import, code, manifeste ou compteur de manquants n’a été modifié par cet audit."
+  ]
+}
