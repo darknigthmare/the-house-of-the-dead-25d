@@ -14,7 +14,8 @@ const ADDITIONS_PATH := "res://data/assets/dossier_curien_additions.json"
 const EXPANSION_PATH := "res://data/assets/dossier_curien_expansion.json"
 const MOTION_PATHS := [
 	"res://data/assets/dossier_curien_motion.json",
-	"res://data/assets/dossier_curien_motion_2026-11-20_lot6.json"
+	"res://data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot7.json"
 ]
 const GALLERY_PATHS := [
 	"res://data/assets/dossier_curien_gallery_2026-11-20.json",
@@ -22,7 +23,8 @@ const GALLERY_PATHS := [
 	"res://data/assets/dossier_curien_gallery_2026-11-20_lot3.json",
 	"res://data/assets/dossier_curien_gallery_2026-11-20_lot4.json",
 	"res://data/assets/dossier_curien_gallery_2026-11-20_lot5.json",
-	"res://data/assets/dossier_curien_gallery_2026-11-20_lot6.json"
+	"res://data/assets/dossier_curien_gallery_2026-11-20_lot6.json",
+	"res://data/assets/dossier_curien_support_2026-12-14_lot7.json"
 ]
 const ASSET_PREFIX := "res://assets/dossier_curien/"
 const IMPORT_PREFIX := "res://.godot/imported/"

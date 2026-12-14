@@ -1,5 +1,11 @@
 # Continuation
 
+## Dossier Curien — lot 7, 2026-12-14
+
+The current continuation adds **14 native PNGs**: eight combat key poses (Rogan, G, Chariot and Kate reception) and six episode-specific visual-archive supports (three items, two HUD elements and Drake's separated dagger). The named minimum pose gap matrix moves **268 → 260**. Visual archives contain **99 entries**, including the six support records; these records do not activate pickups, HUD replacement or hostile-projectile gameplay.
+
+Use [the lot-7 report](docs/dossier_curien/saga/production/continuation_2026-12-14_lot7/BILAN_LOT.md), its two validation receipts and the dated motion/support manifests for current scope and remaining work. The eight additions are key poses, not complete animation clips. Kate's older reception states still need their weapon continuity reviewed. Canonical 1:1 fidelity and a new web/PCK export remain separate gates.
+
 ## Unreleased development after v0.5.0 — current worktree
 
 This section describes verified post-v0.5.0 work and publication evidence. It does not modify or supersede the tagged archives, GitHub Release or historical v0.5.0 deployment documented below.

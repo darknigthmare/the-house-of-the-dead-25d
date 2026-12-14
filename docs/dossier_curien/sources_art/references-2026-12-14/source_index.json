@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-14",
+  "entries": [
+    {
+      "id": "hotd2_gem_color",
+      "episode": "HOTD2",
+      "local": "hotd2_gem_reference.jpg",
+      "source": "https://www.k-triggerhappy.com/hod2/chapter6-7.jpg",
+      "context": "https://www.k-triggerhappy.com/hod2/chapter6.html",
+      "source_kind": "Original game screenshot hosted in independent guide",
+      "inspected": true,
+      "evidence": "Gem white pale-blue brilliant cut, pointed underside; original bullets and life icons visible.",
+      "limitation": "Game version rendering affects lighting; screenshot is small.",
+      "sha256": "4257d44a041326f13ac2bfb054d7792f5a469883a27069f65fd5737188c4cf6f",
+      "bytes": 38023,
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gem_reference.jpg"
+    },
+    {
+      "id": "hotd2_chambers_color",
+      "episode": "HOTD2_OriginalMode",
+      "local": "hotd2_original_chambers.jpg",
+      "source": "https://www.k-triggerhappy.com/hod2/item-original-C.jpg",
+      "context": "https://www.k-triggerhappy.com/hod2/items.html",
+      "source_kind": "Original game icon crops hosted in independent guide",
+      "inspected": true,
+      "evidence": "Silver magazine, brass cartridges, green +2/+4/+8; red infinity.",
+      "limitation": "Composite is a reference, not a game-ready sheet.",
+      "sha256": "6dfe2d7a64c95a57e298c24d49e16ffa9690e7793cf0143d41d60a8d7e8ae74d",
+      "bytes": 21836,
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_original_chambers.jpg"
+    },
+    {
+      "id": "scarlet_items_official",
+      "episode": "ScarletDawn",
+      "local": "scarlet_official_items.png",
+      "source": "https://hod.sega.jp/images/faq/faq-image3.png",
+      "context": "https://hod.sega.jp/faq/",
+      "source_kind": "SEGA official game site",
+      "inspected": true,
+      "evidence": "Silver/gold medals, three gold bars, LIFE case, black hat with purple band, golden frog.",
+      "limitation": "These are Scarlet Dawn variants; do not apply their appearance to HOTD2.",
+      "sha256": "d22b1c2a5404c44fdad60e7bfa808e89bf770341c78cad436155e567f5a88bfb",
+      "bytes": 41587,
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14/scarlet_official_items.png"
+    },
+    {
+      "id": "kate_scarlet_official",
+      "episode": "ScarletDawn",
+      "local": "kate_scarlet_official.png",
+      "source": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+      "context": "https://hod.sega.jp/",
+      "source_kind": "SEGA official character render",
+      "inspected": true,
+      "evidence": "Kate in red satin high-collar dress, asymmetric black lace, tied blond hair, strappy black heels, black MP7 in right hand.",
+      "limitation": "Only this pose; additional action frames remain adaptation.",
+      "sha256": "c6ef77b9b070662ea68ae92863acb688865bb01ecd46537f91cc3e5da9ef90de",
+      "bytes": 67419,
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png"
+    },
+    {
+      "id": "scarlet_drake_official",
+      "episode": "scarlet_dawn",
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14/scarlet_drake_official.png",
+      "source": "https://hod.sega.jp/images/top/chara_creature_img/drake.png",
+      "context": "https://hod.sega.jp/",
+      "source_kind": "SEGA official game character render",
+      "inspected": true,
+      "evidence": "Drake holds two long steel daggers with red handles. Full silhouette of left blade visible; separated projectile illustration uses this design.",
+      "limitation": "Still pose validates object appearance; flight spin, timing and VFX remain unmeasured.",
+      "sha256": "8ebb74e19a15e66bb670ddd5f0d4b049dbb9cc424fb18d776a0315cd1041da45",
+      "bytes": 92081
+    }
+  ],
+  "manual_sources": [
+    {
+      "url": "https://www.digitpress.com/library/manuals/dreamcast/house_dead_2.pdf",
+      "printed_pages": [
+        "8-9",
+        "18-19"
+      ],
+      "use": "HUD layout, item associations and Original Mode effects; consulted, not redistributed in this lot."
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "hotd1_parlor_laser_dagger",
+      "emitter": "Parlor E-4",
+      "status": "Secondary association established; projectile in-flight shape and color not visually verified",
+      "evidence_url": "https://thehouseofthedead.fandom.com/wiki/List_of_creatures_in_The_House_of_the_Dead",
+      "footage_url": "https://www.youtube.com/watch?v=zd9C0oV0y44&t=475",
+      "footage_inspected": false
+    },
+    {
+      "id": "hotd1_ebitan_b_vomit",
+      "emitter": "Ebitan B B-4 after disarm",
+      "status": "Secondary association established; particle shape and color not visually verified",
+      "evidence_url": "https://thehouseofthedead.fandom.com/wiki/Ebitan_B",
+      "footage_url": "https://www.youtube.com/watch?v=zd9C0oV0y44&t=160",
+      "footage_inspected": false
+    },
+    {
+      "id": "hotd1_burner_flame",
+      "emitter": "Burner C-3",
+      "status": "Blowtorch association established; flame shape and color not visually verified",
+      "evidence_url": "https://thehouseofthedead.fandom.com/wiki/List_of_creatures_in_The_House_of_the_Dead",
+      "footage_url": "https://www.youtube.com/watch?v=zd9C0oV0y44&t=532",
+      "footage_inspected": false
+    }
+  ]
+}

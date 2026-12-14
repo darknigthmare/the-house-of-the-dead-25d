@@ -2,8 +2,16 @@ extends RefCounted
 
 const MANIFEST := "res://data/assets/dossier_curien_motion.json"
 const ART_ROOT := "res://assets/dossier_curien/motion_2026-11-19/"
-const MANIFESTS := [MANIFEST, "res://data/assets/dossier_curien_motion_2026-11-20_lot6.json"]
-const ART_ROOTS := [ART_ROOT, "res://assets/dossier_curien/motion_2026-11-20_lot6/"]
+const MANIFESTS := [
+	MANIFEST,
+	"res://data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot7.json"
+]
+const ART_ROOTS := [
+	ART_ROOT,
+	"res://assets/dossier_curien/motion_2026-11-20_lot6/",
+	"res://assets/dossier_curien/motion_2026-12-14_lot7/"
+]
 const POSES := ["guard","windup","contact","recoil","recovery","jump_rise","jump_fall","crouch","crouch_guard","block","throw","victory","taunt","finish","reload","walk1","walk2","slide_contact"]
 var entries := {}
 

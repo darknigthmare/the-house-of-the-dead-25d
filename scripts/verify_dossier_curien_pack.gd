@@ -9,7 +9,8 @@ extends SceneTree
 const MANIFEST_PATH := "res://data/assets/dossier_curien_expansion.json"
 const MOTION_MANIFEST_PATHS := [
 	"res://data/assets/dossier_curien_motion.json",
-	"res://data/assets/dossier_curien_motion_2026-11-20_lot6.json"
+	"res://data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot7.json"
 ]
 const ART_ROOT := "res://assets/dossier_curien/expansion/"
 const GALLERY_COLLECTIONS := [
@@ -18,7 +19,8 @@ const GALLERY_COLLECTIONS := [
 	{"manifest":"res://data/assets/dossier_curien_gallery_2026-11-20_lot3.json", "art_root":"res://assets/dossier_curien/gallery_2026-11-20_lot3/"},
 	{"manifest":"res://data/assets/dossier_curien_gallery_2026-11-20_lot4.json", "art_root":"res://assets/dossier_curien/gallery_2026-11-20_lot4/"},
 	{"manifest":"res://data/assets/dossier_curien_gallery_2026-11-20_lot5.json", "art_root":"res://assets/dossier_curien/gallery_2026-11-20_lot5/"},
-	{"manifest":"res://data/assets/dossier_curien_gallery_2026-11-20_lot6.json", "art_root":"res://assets/dossier_curien/gallery_2026-11-20_lot6/"}
+	{"manifest":"res://data/assets/dossier_curien_gallery_2026-11-20_lot6.json", "art_root":"res://assets/dossier_curien/gallery_2026-11-20_lot6/"},
+	{"manifest":"res://data/assets/dossier_curien_support_2026-12-14_lot7.json", "art_root":"res://assets/dossier_curien/support_2026-12-14_lot7/"}
 ]
 const SCRIPT_ROOT := "res://src/dossier_curien/"
 const REQUIRED_SCRIPTS := [

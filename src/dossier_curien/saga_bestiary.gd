@@ -14,13 +14,17 @@ const LOT5_MANIFEST := "res://data/assets/dossier_curien_gallery_2026-11-20_lot5
 const LOT5_ART_ROOT := "res://assets/dossier_curien/gallery_2026-11-20_lot5/"
 const LOT6_MANIFEST := "res://data/assets/dossier_curien_gallery_2026-11-20_lot6.json"
 const LOT6_ART_ROOT := "res://assets/dossier_curien/gallery_2026-11-20_lot6/"
+const SUPPORT_MANIFEST := "res://data/assets/dossier_curien_support_2026-12-14_lot7.json"
+const SUPPORT_ART_ROOT := "res://assets/dossier_curien/support_2026-12-14_lot7/"
+const SUPPORT_CATEGORIES := ["projectile_asset", "item_asset", "hud_asset"]
 const GALLERY_COLLECTIONS := [
 	{"manifest":GALLERY_MANIFEST, "art_root":GALLERY_ART_ROOT},
 	{"manifest":LOT2_MANIFEST, "art_root":LOT2_ART_ROOT},
 	{"manifest":LOT3_MANIFEST, "art_root":LOT3_ART_ROOT},
 	{"manifest":LOT4_MANIFEST, "art_root":LOT4_ART_ROOT},
 	{"manifest":LOT5_MANIFEST, "art_root":LOT5_ART_ROOT},
-	{"manifest":LOT6_MANIFEST, "art_root":LOT6_ART_ROOT}
+	{"manifest":LOT6_MANIFEST, "art_root":LOT6_ART_ROOT},
+	{"manifest":SUPPORT_MANIFEST, "art_root":SUPPORT_ART_ROOT}
 ]
 const BASE_FILTERS := [
 	{"game":"", "label":"Tous"},
@@ -31,7 +35,8 @@ const CATEGORIES := {
 	"character_base":"Personnage", "dialogue_portrait":"Personnage de l’histoire",
 	"boss_base":"Boss", "enemy_base":"Créature", "fighter_pose":"Pose de combat",
 	"npc_base":"PNJ", "costume_variant":"Variante de costume",
-	"character_form":"Forme de personnage"
+	"character_form":"Forme de personnage", "projectile_asset":"Projectile",
+	"item_asset":"Objet", "hud_asset":"Élément du HUD"
 }
 var assets: Array = []
 var filters: Array = BASE_FILTERS.duplicate(true)
@@ -48,7 +53,7 @@ func load_manifest(path := MANIFEST, additional_collections: Array = []) -> bool
 		if not collection is Dictionary: continue
 		var manifest_path := str(collection.get("manifest", ""))
 		var art_root := str(collection.get("art_root", ""))
-		if manifest_path == "" or art_root not in [GALLERY_ART_ROOT, LOT2_ART_ROOT, LOT3_ART_ROOT, LOT4_ART_ROOT, LOT5_ART_ROOT, LOT6_ART_ROOT]: continue
+		if manifest_path == "" or art_root not in [GALLERY_ART_ROOT, LOT2_ART_ROOT, LOT3_ART_ROOT, LOT4_ART_ROOT, LOT5_ART_ROOT, LOT6_ART_ROOT, SUPPORT_ART_ROOT]: continue
 		_append_collection(manifest_path, art_root, ids, true)
 	assets.sort_custom(func(a: Dictionary, b: Dictionary): return str(a.get("name", a.id)).naturalnocasecmp_to(str(b.get("name", b.id))) < 0)
 	_refresh_filters()
@@ -62,6 +67,9 @@ func _append_collection(path: String, art_root: String, ids: Dictionary, gallery
 		if not item is Dictionary: continue
 		if item.get("gallery", true) == false: continue
 		if gallery_only and (item.get("gallery", false) != true or item.get("playable", true) != false or item.get("animation_complete", true) != false or item.get("runtime_role", "") != "bestiary"): continue
+		var support_asset := str(item.get("category", "")) in SUPPORT_CATEGORIES
+		if art_root == SUPPORT_ART_ROOT and not support_asset: continue
+		if support_asset and (art_root != SUPPORT_ART_ROOT or item.get("gameplay_enabled", true) != false or item.get("integration_status", "") != "archive_only"): continue
 		var id := str(item.get("id", ""))
 		var asset_path := str(item.get("path", ""))
 		if not asset_path.begins_with("res://"): asset_path = "res://" + asset_path
@@ -111,7 +119,7 @@ func show(a, requested_page := 0) -> void:
 	a.edition_id = ""
 	var entries := filtered()
 	page = clampi(requested_page, 0, maxi(0, ceili(entries.size()/float(a.PAGE_SIZE))-1))
-	a.sheet("Bestiaire & personnages", "Personnages, PNJ et variantes  /  Galerie des archives")
+	a.sheet("Archives visuelles", "Personnages et créatures  /  Objets, projectiles et interface")
 	var choice := OptionButton.new()
 	choice.fit_to_longest_item = false
 	choice.custom_minimum_size.y = 33
@@ -121,7 +129,7 @@ func show(a, requested_page := 0) -> void:
 	choice.item_selected.connect(func(index: int): select_filter(a, index))
 	a.box.add_child(choice)
 	choice.grab_focus()
-	a.paragraph("%d fiches  ·  Les illustrations de créatures sont consultables ici ; seules les fiches marquées « Jouable » donnent accès à un combattant." % entries.size())
+	a.paragraph("%d fiches  ·  Personnages et matériel par épisode. Les fiches marquées « Jouable » donnent accès à un combattant." % entries.size())
 	for index in range(page*a.PAGE_SIZE, mini((page+1)*a.PAGE_SIZE, entries.size())):
 		var entry: Dictionary = entries[index]
 		var kind := role_label(entry)
@@ -172,11 +180,17 @@ func detail(a, index: int) -> void:
 		a.paragraph("Variante de costume consultable dans la galerie. Elle ne peut pas être sélectionnée pour combattre ; les poses et les transitions restent à produire.")
 	elif str(entry.get("category", "")) == "character_form":
 		a.paragraph("Forme de personnage présentée dans la galerie. Cette illustration ne crée ni combattant ni transformation jouable ; les poses et les transitions restent à produire.")
+	elif str(entry.get("category", "")) == "projectile_asset":
+		a.paragraph("Projectile présenté séparément dans les archives. Son utilisation et ses effets en partie restent à intégrer.")
+	elif str(entry.get("category", "")) == "item_asset":
+		a.paragraph("Objet présenté séparément dans les archives. Son utilisation et ses effets en partie restent à intégrer.")
+	elif str(entry.get("category", "")) == "hud_asset":
+		a.paragraph("Élément d’interface consultable dans les archives. Son affichage dans le HUD de cet épisode reste à intégrer.")
 	else:
 		a.paragraph("Illustration de référence. Ce visuel n’est pas encore associé à une variante jouable dans le mode duel.")
 	if str(entry.get("category", "")) == "dialogue_portrait":
 		a.paragraph("Portrait destiné aux dialogues et aux scènes de l’histoire.")
-	elif str(entry.get("category", "")) not in ["npc_base", "costume_variant", "character_form"]:
+	elif str(entry.get("category", "")) not in ["npc_base", "costume_variant", "character_form"] and str(entry.get("category", "")) not in SUPPORT_CATEGORIES:
 		a.paragraph("Les poses et les animations de combat continuent d’être complétées.")
 	a.paragraph("Fiche %d / %d" % [selected+1, entries.size()])
 	if selected > 0: a.button("‹  Fiche précédente", detail.bind(a, selected-1))

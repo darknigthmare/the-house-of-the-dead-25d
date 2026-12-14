@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "source_baseline_commit": "d09741d5cd731762c28ee3f8383fee621d32c376",
+  "scope": "Six objets graphiques indépendants destinés aux Archives visuelles ; consommation en jeu à traiter par épisode.",
+  "assets": [
+    {
+      "id": "hotd2_gem",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_gem.png",
+      "name": "Gemme bonus",
+      "game": "hotd2",
+      "game_label": "The House of the Dead 2",
+      "category": "item_asset",
+      "status": "static_reference_reviewed",
+      "edition_scope": "HOTD2 original rendering reference",
+      "sources": [
+        {
+          "url": "https://www.k-triggerhappy.com/hod2/chapter6-7.jpg",
+          "title": "Capture du jeu original",
+          "kind": "Original game pixels hosted by an independent guide"
+        },
+        {
+          "url": "https://www.k-triggerhappy.com/hod2/chapter6.html",
+          "title": "Page de contexte",
+          "kind": "Reference context"
+        }
+      ],
+      "references": [
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gem_reference.jpg"
+      ],
+      "prompt": "Create one isolated game item sprite matching the icy white / very pale blue faceted bonus GEM visible at the CENTER of the provided original The House of the Dead 2 gameplay screenshot, just above the central oval shadow and below the walkway. Faithfully reconstruct its exact visible iconic shape: wide brilliant-cut upper crown made of angular irregular ice-blue and white facets, small flat top, sharp tapered pointed lower pavilion. Compact roughly diamond outline, approximately one and a half times wider than tall, sharp polygonal silhouette, low-poly late-1990s arcade-game materials with subtle original texture, modest cool highlights, not a photoreal modern jewelry advertisement. View angle should match the reference, upper crown visible, point downward. Isolate ONLY this single gem, no floor shadow, ring, chain, red mushroom, other pickups, scene, interface, text, outline, sparkle rays, aura, magical particles or new facets outside the silhouette. Make a clean detailed faithful game sprite on a truly transparent alpha background, centered and fully visible with margins.",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-14a74cb6-8b6b-463e-8745-351c3e3b0c45.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-14a74cb6-8b6b-463e-8745-351c3e3b0c45.png",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gem_reference.jpg"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "visually_observed_features": [
+        "Palette blanc / bleu très pâle",
+        "Couronne facettée large et pointe inférieure",
+        "Vue supérieure visible"
+      ],
+      "interpreted_or_unresolved_features": [
+        "La petite capture ne fournit ni modèle 3D ni atlas natif. Les facettes internes sont reconstruites ; rotation et animation du ramassage non mesurées."
+      ],
+      "limitations": [
+        "La petite capture ne fournit ni modèle 3D ni atlas natif. Les facettes internes sont reconstruites ; rotation et animation du ramassage non mesurées."
+      ],
+      "qa": {
+        "reference_inspected": true,
+        "visual_comparison_completed": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "animation_complete": false
+      },
+      "source_notes": "Les pixels natifs générés restent inchangés. Le RGB non nul sous alpha0, parfois visible dans l’aperçu outil, n’est pas un fond visible dans un compositage qui respecte l’alpha."
+    },
+    {
+      "id": "hotd2_chamber_plus2",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_chamber_plus2.png",
+      "name": "Chamber +2",
+      "game": "hotd2",
+      "game_label": "The House of the Dead 2",
+      "category": "item_asset",
+      "status": "static_reference_reviewed",
+      "edition_scope": "HOTD2 — Original Mode",
+      "sources": [
+        {
+          "url": "https://www.k-triggerhappy.com/hod2/item-original-C.jpg",
+          "title": "Capture du jeu original",
+          "kind": "Original game pixels hosted by an independent guide"
+        },
+        {
+          "url": "https://www.k-triggerhappy.com/hod2/items.html",
+          "title": "Page de contexte",
+          "kind": "Reference context"
+        }
+      ],
+      "references": [
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_original_chambers.jpg"
+      ],
+      "prompt": "Create ONE isolated faithful game item icon of the FIRST / LEFTMOST item in this The House of the Dead 2 Original Mode reference strip. Reconstruct only the green '+2' magazine upgrade icon. It consists of a long silver-gray pistol magazine leaning diagonally, its TOP at upper left and BOTTOM at lower right, with the same long recessed central line and tiny dark toothed details along the right edge; TWO small brass cartridges lie horizontally stacked to the right of the upper magazine. The bright lime-green text '+2' sits above the magazine and cartridges with the original simple slightly slanted block form, keep it exactly '+2'. Preserve icon layout, silhouette, colors, game-style shading and proportions; sharpen the low-resolution source carefully without inventing ornaments. A single composite icon isolated on true transparent alpha. Do not include the other +4, +8 or infinity icons, red frame, background photo, labels, extra bullets, weapons, drop shadow, white glow or a grid. The entire icon must have generous transparent margin.",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-52cb1ce0-60f7-4057-9263-df0879de4df6.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-52cb1ce0-60f7-4057-9263-df0879de4df6.png",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_original_chambers.jpg"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "visually_observed_features": [
+        "Libellé vert +2",
+        "Chargeur argent incliné vers le bas à droite",
+        "Deux cartouches laiton latérales"
+      ],
+      "interpreted_or_unresolved_features": [
+        "L’icône correspond à Original Mode ; aucune capacité de chargeur supplémentaire ni mode Original n’est activé dans le jeu par cet ajout.",
+        "Les gravures et microdétails du chargeur sont interprétés depuis une petite capture."
+      ],
+      "limitations": [
+        "L’icône correspond à Original Mode ; aucune capacité de chargeur supplémentaire ni mode Original n’est activé dans le jeu par cet ajout.",
+        "Les gravures et microdétails du chargeur sont interprétés depuis une petite capture."
+      ],
+      "qa": {
+        "reference_inspected": true,
+        "visual_comparison_completed": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "animation_complete": false
+      },
+      "source_notes": "Les pixels natifs générés restent inchangés. Le RGB non nul sous alpha0, parfois visible dans l’aperçu outil, n’est pas un fond visible dans un compositage qui respecte l’alpha."
+    },
+    {
+      "id": "hotd2_bullet_round",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_bullet_round.png",
+      "name": "Cartouche",
+      "game": "hotd2",
+      "game_label": "The House of the Dead 2",
+      "category": "hud_asset",
+      "status": "static_reference_reviewed",
+      "edition_scope": "HOTD2 original rendering reference",
+      "sources": [
+        {
+          "url": "https://www.k-triggerhappy.com/hod2/chapter6-7.jpg",
+          "title": "Capture du jeu original",
+          "kind": "Original game pixels hosted by an independent guide"
+        },
+        {
+          "url": "https://www.k-triggerhappy.com/hod2/chapter6.html",
+          "title": "Page de contexte",
+          "kind": "Reference context"
+        }
+      ],
+      "references": [
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gem_reference.jpg"
+      ],
+      "prompt": "Create ONE single HUD ammunition cartridge exactly based on any one of the six cartridge icons at the BOTTOM LEFT of the supplied original The House of the Dead 2 gameplay screenshot. Isolate a single complete cartridge, not the row of six. Faithfully match the stout pistol-round proportions, rounded silver-gray bullet nose, dark bronze/brass case with bright metallic vertical highlight and slightly flared small base rim. The entire upright cartridge leans gently to the RIGHT at the top, like the source icons, about fifteen degrees. Match the late-1990s arcade HUD shading, clean simple compact silhouette and visible upper bullet/case division, with enough edge clarity to survive downscaling. This is a faithful reconstructed sprite, no modern weapon redesign, no pointed rifle tip, no symbols or caliber engravings. One centered isolated small icon rendered large on a true transparent alpha canvas, generous margins. Do not include scene, other bullets, score, letters, 1P, life icons, outline, background, drop shadow or glow.",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-80530b1e-1b15-4ca9-9625-21871c441874.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-80530b1e-1b15-4ca9-9625-21871c441874.png",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gem_reference.jpg"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "visually_observed_features": [
+        "Ogive arrondie argentée",
+        "Étui laiton sombre avec reflet vertical",
+        "Inclinaison vers la droite"
+      ],
+      "interpreted_or_unresolved_features": [
+        "Une icône de munition isolée ; le groupe de six cartouches, son placement et les états vide/recharge de l’interface restent à relier au HUD actif.",
+        "La taille native générée est une reconstruction agrandie et ne constitue pas un pixel match de la capture."
+      ],
+      "limitations": [
+        "Une icône de munition isolée ; le groupe de six cartouches, son placement et les états vide/recharge de l’interface restent à relier au HUD actif.",
+        "La taille native générée est une reconstruction agrandie et ne constitue pas un pixel match de la capture."
+      ],
+      "qa": {
+        "reference_inspected": true,
+        "visual_comparison_completed": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "animation_complete": false
+      },
+      "source_notes": "Les pixels natifs générés restent inchangés. Le RGB non nul sous alpha0, parfois visible dans l’aperçu outil, n’est pas un fond visible dans un compositage qui respecte l’alpha."
+    },
+    {
+      "id": "hotd2_life_flame",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_life_flame.png",
+      "name": "Flamme de vie",
+      "game": "hotd2",
+      "game_label": "The House of the Dead 2",
+      "category": "hud_asset",
+      "status": "static_reference_reviewed",
+      "edition_scope": "HOTD2 original rendering reference",
+      "sources": [
+        {
+          "url": "https://www.k-triggerhappy.com/hod2/chapter6-7.jpg",
+          "title": "Capture du jeu original",
+          "kind": "Original game pixels hosted by an independent guide"
+        },
+        {
+          "url": "https://www.k-triggerhappy.com/hod2/chapter6.html",
+          "title": "Page de contexte",
+          "kind": "Reference context"
+        }
+      ],
+      "references": [
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gem_reference.jpg"
+      ],
+      "prompt": "Create ONE single player LIFE icon matching one of the three icons immediately to the RIGHT of red '1P' at the very BOTTOM LEFT of this original The House of the Dead 2 gameplay screenshot. Faithfully reconstruct the small low shallow black-and-gold fire bowl / brazier with a short central lower pedestal nub, wide dark rim and upward curving golden side ornaments, with a compact broad vivid red-orange flame and pale orange/yellow center sitting in the shallow bowl. Match the source silhouette: much wider than its complete height, a tiny ceremonial fire cup; NOT a long-handled torch, not a candle, not a heart, not a huge fireball, no tall spear. Preserve the old arcade HUD appearance and simple hard-edged game shading, emphasize readable silhouette at small scale. Only one life icon centered fully visible with margins on true transparent alpha. No black plate, no 1P text, no score or bullets, no background scene, no other life icons, no outside shadow, no aura or glow pixels outside the compact flame silhouette.",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-ff971b62-d2c1-4e9b-9f7a-869ac79f1f91.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-ff971b62-d2c1-4e9b-9f7a-869ac79f1f91.png",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gem_reference.jpg"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "visually_observed_features": [
+        "Flamme rouge-orange à centre jaune",
+        "Coupelle basse sombre et dorée",
+        "Petit pied central ; proportions plus larges que hautes"
+      ],
+      "interpreted_or_unresolved_features": [
+        "Une forme statique de la flamme, reconstruite à partir d’une petite capture ; aucun cycle animé d’origine relevé.",
+        "La répétition des vies, l’extinction, l’ajout de vie et le placement de l’indicateur 1P restent à intégrer."
+      ],
+      "limitations": [
+        "Une forme statique de la flamme, reconstruite à partir d’une petite capture ; aucun cycle animé d’origine relevé.",
+        "La répétition des vies, l’extinction, l’ajout de vie et le placement de l’indicateur 1P restent à intégrer."
+      ],
+      "qa": {
+        "reference_inspected": true,
+        "visual_comparison_completed": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "animation_complete": false
+      },
+      "source_notes": "Les pixels natifs générés restent inchangés. Le RGB non nul sous alpha0, parfois visible dans l’aperçu outil, n’est pas un fond visible dans un compositage qui respecte l’alpha."
+    },
+    {
+      "id": "scarlet_dawn_life_case",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/scarlet_dawn_life_case.png",
+      "name": "Coffret de soin",
+      "game": "scarlet_dawn",
+      "game_label": "House of the Dead: Scarlet Dawn",
+      "category": "item_asset",
+      "status": "static_reference_reviewed",
+      "edition_scope": "Scarlet Dawn official game render",
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/faq/faq-image3.png",
+          "title": "Rendu officiel SEGA",
+          "kind": "SEGA official game site"
+        },
+        {
+          "url": "https://hod.sega.jp/faq/",
+          "title": "Page de contexte",
+          "kind": "Reference context"
+        }
+      ],
+      "references": [
+        "docs/dossier_curien/sources_art/references-2026-12-14/scarlet_official_items.png"
+      ],
+      "prompt": "Create a single isolated faithful game item sprite of the silver-gray LIFE medical case, the FOURTH object from the left in the supplied official House of the Dead Scarlet Dawn item reference (after silver coin, gold coin, gold bars). Match that one case very closely: compact rectangular hard aluminum briefcase, almost frontal view with slight visible right-side thickness, horizontally ribbed silver panel, chunky dark gray/black protective vertical corner bumpers, dark short top handle with a red rectangular area immediately below it, two small lower edge metal latches, large dark red block letters 'LIFE' across the front. Same squat wide case proportions, metallic gray palette and restrained industrial details. No invented white hospital box, H emblem, red cross, straps or science fiction redesign. Crisp detailed illustrated game pickup, clean edges, centered, fully visible, true transparent alpha background. Only the single case; remove all other objects, red backing, arrow, Japanese text, highlights outside silhouette, scenery and shadows.",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-157f72e2-7f91-45ee-aab2-adf8189352d0.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-157f72e2-7f91-45ee-aab2-adf8189352d0.png",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/scarlet_official_items.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "visually_observed_features": [
+        "Mallette argent métallique",
+        "Poignée et renforts sombres",
+        "Marquage LIFE rouge foncé",
+        "Face rainurée et attaches inférieures"
+      ],
+      "interpreted_or_unresolved_features": [
+        "Cette variante appartient à Scarlet Dawn. Elle ne remplace pas la caisse H LIFE de HOTD2.",
+        "Les petites pièces du coffret sont reconstituées depuis le rendu officiel de faible taille ; effet de soin et animation de collecte non ajoutés."
+      ],
+      "limitations": [
+        "Cette variante appartient à Scarlet Dawn. Elle ne remplace pas la caisse H LIFE de HOTD2.",
+        "Les petites pièces du coffret sont reconstituées depuis le rendu officiel de faible taille ; effet de soin et animation de collecte non ajoutés."
+      ],
+      "qa": {
+        "reference_inspected": true,
+        "visual_comparison_completed": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "animation_complete": false
+      },
+      "source_notes": "Les pixels natifs générés restent inchangés. Le RGB non nul sous alpha0, parfois visible dans l’aperçu outil, n’est pas un fond visible dans un compositage qui respecte l’alpha."
+    },
+    {
+      "id": "scarlet_dawn_drake_dagger",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/scarlet_dawn_drake_dagger.png",
+      "name": "Couteau de Drake",
+      "game": "scarlet_dawn",
+      "game_label": "House of the Dead: Scarlet Dawn",
+      "category": "projectile_asset",
+      "status": "static_reference_reviewed",
+      "edition_scope": "Scarlet Dawn official game render",
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_creature_img/drake.png",
+          "title": "Rendu officiel SEGA",
+          "kind": "SEGA official game site"
+        },
+        {
+          "url": "https://hod.sega.jp/",
+          "title": "Page de contexte",
+          "kind": "Reference context"
+        }
+      ],
+      "references": [
+        "docs/dossier_curien/sources_art/references-2026-12-14/scarlet_drake_official.png"
+      ],
+      "prompt": "Reconstruct as an isolated separate game projectile sprite the long blade carried on the LEFT SIDE OF THE IMAGE by Drake in this official House of the Dead Scarlet Dawn character render. Match this precise weapon, not a generic fantasy knife. Preserve the visible side view and diagonal orientation: pointed tip at upper left, grip at lower right. Long straight heavily tapered steel blade, broad base narrowing to an acute point, visible subtle longitudinal center ridge, dark gray mottled scratched steel on the left-facing side, restrained narrow silver cutting edges; blade approximately five times the exposed red grip length. Small dark steel straight block-like crossguard at the base, short red cylindrical grip with worn surface and a small steel pommel, complete handle reconstructed only where the hand occludes it. The blade shape, long proportions and original gray/red palette must closely follow the source, without ornamental redesign, serrations, runes or curved katana form. Draw one entire weapon alone at a large clear resolution in the same textured arcade-game material style. Remove the creature, hand, sleeve and all flesh; no blood, no extra knife, no trail, magic, light beam, smoke, cast shadow, text or border. True transparent alpha background, all tip/guard/pommel inside the canvas with comfortable margins. This is a single static projectile-design reference sprite, not a montage.",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-a71e71db-3e9d-413b-ac13-af333868f472.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-a71e71db-3e9d-413b-ac13-af333868f472.png",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/scarlet_drake_official.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "visually_observed_features": [
+        "Longue lame d’acier droite et pointue",
+        "Surface grise usée, arête centrale discrète",
+        "Petite garde sombre et poignée rouge",
+        "Orientation diagonale proche de la lame visible à gauche du rendu"
+      ],
+      "interpreted_or_unresolved_features": [
+        "Le rendu officiel valide le dessin de l’arme tenue. Les parties de poignée masquées par la main sont interprétées.",
+        "Trajectoire, rotation, cadence, hitbox, destruction et éventuels VFX en vol ne sont pas attestés par cette image statique et ne sont pas activés.",
+        "Ce couteau ne remplace pas le projectile de Parlor dans HOTD1."
+      ],
+      "limitations": [
+        "Le rendu officiel valide le dessin de l’arme tenue. Les parties de poignée masquées par la main sont interprétées.",
+        "Trajectoire, rotation, cadence, hitbox, destruction et éventuels VFX en vol ne sont pas attestés par cette image statique et ne sont pas activés.",
+        "Ce couteau ne remplace pas le projectile de Parlor dans HOTD1."
+      ],
+      "qa": {
+        "reference_inspected": true,
+        "visual_comparison_completed": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "animation_complete": false
+      },
+      "source_notes": "Les pixels natifs générés restent inchangés. Le RGB non nul sous alpha0, parfois visible dans l’aperçu outil, n’est pas un fond visible dans un compositage qui respecte l’alpha."
+    }
+  ],
+  "selection_notes": [
+    "Les variantes ultérieures de gemme et de dague tentant de supprimer un halo d’aperçu ne sont pas intégrées. Les mesures alpha ont confirmé que le RGB du halo de l’image initiale est entièrement transparent.",
+    "Aucun dessin de Parlor, du vomi d’Ebitan B ou de la flamme de Burner n’a été inventé pour combler les références en vol non vérifiées.",
+    "Aucun PNG n’a été découpé, redimensionné, reconstitué par script ou réencodé pour l’intégration."
+  ]
+}

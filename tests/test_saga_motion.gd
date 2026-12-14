@@ -170,7 +170,11 @@ func rikiya_runtime_poses() -> void:
 	painter.load_textures()
 	var historical = JSON.parse_string(FileAccess.get_file_as_string(Motion.MANIFEST))
 	var additions = JSON.parse_string(FileAccess.get_file_as_string(Motion.MANIFESTS[1]))
-	check(painter.motion.entries.size()==historical.assets.size()+additions.assets.size(), "Default renderer loads all dated motion collections")
+	var expected_total := 0
+	for manifest_path in Motion.MANIFESTS:
+		var collection = JSON.parse_string(FileAccess.get_file_as_string(manifest_path))
+		expected_total += collection.assets.size()
+	check(painter.motion.entries.size()==expected_total, "Default renderer loads all dated motion collections")
 	for item in historical.assets:
 		var key: String = str(item.get("art_id",item.fighter_id))+"_"+str(item.pose)
 		var actual: Dictionary = painter.motion.get_entry(key)
@@ -223,6 +227,59 @@ func rikiya_runtime_poses() -> void:
 	check(rikiya.action=="" and painter.pose_suffix(rikiya)=="", "Throw recovery returns to existing neutral artwork")
 	rikiya.stun = 4
 	check(painter.pose_suffix(rikiya)=="_recoil", "Existing hit reaction still overrides new neutral action poses")
+
+func lot7_runtime_poses() -> void:
+	var painter := Painter.new()
+	painter.load_textures()
+	var additions = JSON.parse_string(FileAccess.get_file_as_string("res://data/assets/dossier_curien_motion_2026-12-14_lot7.json"))
+	for item in additions.assets:
+		var identity := str(item.art_id)
+		var texture := painter.classic_art(item.id) if identity in ["rogan","g","chariot"] else painter.saga_texture(item.id)
+		check(texture != null and texture.get_size()==Vector2(item.dimensions[0],item.dimensions[1]), "Lot 7 drawing is consumed at its native dimensions: "+str(item.id))
+		var native_size := Vector2(item.dimensions[0],item.dimensions[1])
+		var pivot := Vector2(item.pivot_px[0],item.pivot_px[1])
+		var size := Motion.canvas_size(item,278.0)
+		for facing in [-1,1]:
+			var transform := Transform2D(0.0,Vector2(400,601))
+			transform.x *= facing
+			check(Painter.painted_point(pivot,native_size,size,pivot/native_size,transform).is_equal_approx(Vector2(400,601)), "Lot 7 support pivot stays on the floor in either facing: "+str(item.id)+" "+str(facing))
+	for identity in [0,2]:
+		var walker := Fighter.new(identity,400,1)
+		var seen := {}
+		for tick in 24:
+			walker.step(1,false,"",1000)
+			seen[painter.pose_suffix(walker)] = true
+		check(seen.has("_walk1") and seen.has("_walk2") and seen.has("_guard"), "Actual forward movement uses both authored contacts and the existing passing pose: "+str(walker.profile.id))
+		check(walker.x>400 and walker.action=="" and walker.ammo==walker.profile.ammo, "Walking artwork preserves movement and ammunition rules: "+str(walker.profile.id))
+		walker.step(0,false,"",1000)
+		check(painter.pose_suffix(walker)=="", "Releasing movement returns to neutral art: "+str(walker.profile.id))
+		seen.clear()
+		for tick in 24:
+			walker.step(-1,false,"",1000)
+			seen[painter.pose_suffix(walker)] = true
+		check(walker.guarding and seen.has("_walk1") and seen.has("_walk2"), "Backward guarding movement retains both walking contacts: "+str(walker.profile.id))
+	for identity in [0,1,6]:
+		var shooter := Fighter.new(identity,400,1)
+		var art_id: String = "kate_soiree" if identity==6 else str(shooter.profile.id)
+		shooter.step(0,false,"special",1000)
+		for tick in int(shooter.move_data().end): shooter.step(0,false,"",1000)
+		var depleted: int = shooter.ammo
+		check(depleted<shooter.profile.ammo and shooter.action=="", "Ordinary special spends ammunition before the reload integration check: "+art_id)
+		shooter.step(0,false,"reload",1000)
+		check(shooter.action=="reload" and painter.pose_suffix(shooter,art_id)=="_reload" and shooter.ammo==depleted, "Actual reload input selects authored reload without early ammunition: "+art_id)
+		for tick in int(shooter.profile.reload)-2: shooter.step(0,false,"",1000)
+		check(shooter.action=="reload" and shooter.ammo==depleted and painter.pose_suffix(shooter,art_id)=="_reload", "Reload drawing and depleted ammunition persist through the penultimate timing tick: "+art_id)
+		shooter.step(0,false,"",1000)
+		check(shooter.ammo==shooter.profile.ammo and shooter.action=="" and painter.pose_suffix(shooter,art_id)=="", "Reload completes at existing timing and returns to neutral: "+art_id)
+	var kate := Fighter.new(6,400,1)
+	kate.step(0,true,"",1000)
+	check(painter.pose_suffix(kate,"kate_soiree")=="_crouch", "Kate reception down input selects her dedicated low pose")
+	check(is_equal_approx(painter.pose_height(kate,"kate_soiree","_crouch"),266.0), "Kate low pose uses anatomical calibration without extra shrink")
+	kate.step(-1,true,"",1000)
+	check(painter.pose_suffix(kate,"kate_soiree")=="_crouch", "Kate low guard keeps the crouched artwork while dedicated low-guard art is absent")
+	check(not painter.motion.has_pose("kate","reload") and not painter.motion.has_pose("kate","crouch"), "Reception costume drawings never replace the base outfit")
+	kate.step(0,false,"",1000)
+	check(painter.pose_suffix(kate,"kate_soiree")=="", "Kate returns to the existing standing outfit after release")
 
 func press(arena, keycode: int) -> void:
 	var event := InputEventKey.new()
@@ -308,6 +365,7 @@ func run() -> void:
 	cosmetic_timing()
 	pose_selection_and_scale()
 	rikiya_runtime_poses()
+	lot7_runtime_poses()
 	await rikiya_match_end_states()
 	print("SAGA MOTION: %d checks, %d failures" % [checks,failures])
 	quit(0 if failures==0 else 1)

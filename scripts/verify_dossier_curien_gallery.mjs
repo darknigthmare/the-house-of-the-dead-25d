@@ -15,6 +15,8 @@ const LOT3_ART_ROOT = 'assets/dossier_curien/gallery_2026-11-20_lot3';
 const LOT4_ART_ROOT = 'assets/dossier_curien/gallery_2026-11-20_lot4';
 const LOT5_ART_ROOT = 'assets/dossier_curien/gallery_2026-11-20_lot5';
 const LOT6_ART_ROOT = 'assets/dossier_curien/gallery_2026-11-20_lot6';
+const SUPPORT_ART_ROOT = 'assets/dossier_curien/support_2026-12-14_lot7';
+const SUPPORT_CATEGORIES = new Set(['projectile_asset', 'item_asset', 'hud_asset']);
 const COLLECTIONS = [
   { path: 'data/assets/dossier_curien_gallery_2026-11-20.json', artRoot: ART_ROOT },
   { path: 'data/assets/dossier_curien_gallery_2026-11-20_lot2.json', artRoot: LOT2_ART_ROOT },
@@ -22,8 +24,9 @@ const COLLECTIONS = [
   { path: 'data/assets/dossier_curien_gallery_2026-11-20_lot4.json', artRoot: LOT4_ART_ROOT },
   { path: 'data/assets/dossier_curien_gallery_2026-11-20_lot5.json', artRoot: LOT5_ART_ROOT },
   { path: 'data/assets/dossier_curien_gallery_2026-11-20_lot6.json', artRoot: LOT6_ART_ROOT },
+  { path: 'data/assets/dossier_curien_support_2026-12-14_lot7.json', artRoot: SUPPORT_ART_ROOT },
 ];
-const CATEGORIES = new Set(['character_base', 'npc_base', 'costume_variant', 'character_form', 'boss_base', 'enemy_base', 'dialogue_portrait']);
+const CATEGORIES = new Set(['character_base', 'npc_base', 'costume_variant', 'character_form', 'boss_base', 'enemy_base', 'dialogue_portrait', ...SUPPORT_CATEGORIES]);
 const GAMES = new Set(['hotd', 'hotd1_saturn', 'hotd2', 'hotd3', 'hotd4', 'hotd4_special', 'overkill', 'scarlet_dawn', 'zombie_revenge', 'hotd_ex', 'typing', 'typing2', 'english', 'pinball']);
 const ensure = (condition, message) => { if (!condition) throw new Error(message); };
 
@@ -37,11 +40,20 @@ function validateGallery(manifest, root, existingIds, artRoot = ART_ROOT) {
     ensure(asset.playable === false, `${label}: static gallery art cannot add a playable fighter or costume`);
     ensure(asset.animation_complete === false, `${label}: static gallery art cannot claim complete animation`);
     ensure(asset.runtime_role === 'bestiary', `${label}: static gallery art must use the bestiary runtime role`);
+    const supportAsset = SUPPORT_CATEGORIES.has(asset.category);
+    ensure(artRoot !== SUPPORT_ART_ROOT || supportAsset, `${label}: support collection must contain objects, projectiles or HUD art`);
+    if (supportAsset) {
+      ensure(artRoot === SUPPORT_ART_ROOT, `${label}: support art must use its own collection`);
+      ensure(asset.gameplay_enabled === false && asset.integration_status === 'archive_only', `${label}: support art must remain archive-only without active gameplay`);
+    }
   }
   const result = validate(manifest, root, { artRoot, categories: CATEGORIES, games: GAMES });
   ensure(manifest.summary && typeof manifest.summary === 'object', 'Gallery summary is required');
   for (const [key, expected] of Object.entries({ assets: result.assets, gallery_entries: result.gallery, bytes: result.bytes, playable_added: 0, animation_complete: 0 })) {
     ensure(manifest.summary[key] === expected, `Gallery summary.${key} is missing or stale`);
+  }
+  if (artRoot === SUPPORT_ART_ROOT) {
+    ensure(manifest.summary.support_entries === result.gallery && manifest.summary.characters_added === 0 && manifest.summary.gameplay_assets_added === 0, 'Support summary must separate archival art from characters and active gameplay');
   }
   if (manifest.production_receipts !== undefined) {
     ensure(Array.isArray(manifest.production_receipts) && manifest.production_receipts.length > 0, 'Gallery production receipts must be a nonempty array');
@@ -181,6 +193,28 @@ function selfTest() {
     const sixthPlayable = structuredClone(batches);
     sixthPlayable[5].manifest.assets[0].playable = true;
     assert.throws(() => validateCollections(sixthPlayable, fixture, existingIds), /cannot add a playable/, 'A Saturn Mode gallery study does not become an equipped costume'); cases++;
+    const support = structuredClone(valid);
+    Object.assign(support.assets[0], { id: 'test_support_item', category: 'item_asset', game: 'hotd2', path: SUPPORT_ART_ROOT + '/test_support_item.png', gameplay_enabled: false, integration_status: 'archive_only' });
+    Object.assign(support.summary, { support_entries: 1, characters_added: 0, gameplay_assets_added: 0 });
+    mkdirSync(join(fixture, SUPPORT_ART_ROOT), { recursive: true });
+    writeFileSync(join(fixture, support.assets[0].path), sample);
+    for (const category of SUPPORT_CATEGORIES) {
+      const candidate = structuredClone(support);
+      candidate.assets[0].category = category;
+      assert.equal(validateCollections([...batches, { manifest: candidate, artRoot: SUPPORT_ART_ROOT }], fixture, existingIds).at(-1).gallery, 1, 'Support categories append to historical gallery collections'); cases++;
+    }
+    for (const [name, mutate, expected] of [
+      ['active support art', data => { data.assets[0].gameplay_enabled = true; }, /archive-only/],
+      ['implicit support integration', data => { delete data.assets[0].integration_status; }, /archive-only/],
+      ['support counted as a character', data => { data.summary.characters_added = 1; }, /Support summary/],
+      ['character hidden in support collection', data => { data.assets[0].category = 'character_base'; }, /support collection/],
+      ['support replaces historical subject', data => { data.assets[0].id = valid.assets[0].id; }, /already belongs/],
+      ['support borrows historical artwork', data => { data.assets[0].path = valid.assets[0].path; }, /path must stay inside/],
+    ]) {
+      const candidate = structuredClone(support);
+      mutate(candidate);
+      assert.throws(() => validateCollections([...batches, { manifest: candidate, artRoot: SUPPORT_ART_ROOT }], fixture, existingIds), expected, name); cases++;
+    }
     const proof = Buffer.from(JSON.stringify({ assets: valid.assets }));
     writeFileSync(join(fixture, asset.provenance), proof);
     const withReceipt = structuredClone(valid);

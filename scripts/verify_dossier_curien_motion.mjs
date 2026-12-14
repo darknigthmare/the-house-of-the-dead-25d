@@ -12,6 +12,7 @@ const ART_ROOT = 'assets/dossier_curien/motion_2026-11-19';
 const COLLECTIONS = [
   { manifest: MANIFEST, artRoot: ART_ROOT },
   { manifest: 'data/assets/dossier_curien_motion_2026-11-20_lot6.json', artRoot: 'assets/dossier_curien/motion_2026-11-20_lot6' },
+  { manifest: 'data/assets/dossier_curien_motion_2026-12-14_lot7.json', artRoot: 'assets/dossier_curien/motion_2026-12-14_lot7' },
 ];
 const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 const ensure = (condition, message) => { if (!condition) throw new Error(message); };
@@ -204,7 +205,18 @@ function selfTest() {
     mkdirSync(join(fixture, dirname(MANIFEST)), { recursive: true });
     writeFileSync(join(fixture, MANIFEST), JSON.stringify(valid));
     writeFileSync(join(fixture, COLLECTIONS[1].manifest), JSON.stringify(addition));
-    assert.equal(validateCollections(fixture).assets, 2); cases++;
+    // Future dated collections must participate in both release validation and
+    // this fixture; the test must not silently assume only two manifests.
+    for (let index = 2; index < COLLECTIONS.length; index++) {
+      const collection = COLLECTIONS[index], next = structuredClone(valid);
+      next.assets[0].fighter_id = `fixture_${index}`;
+      next.assets[0].pose = 'reload';
+      next.assets[0].path = collection.artRoot + `/fixture_${index}_reload.png`;
+      mkdirSync(join(fixture, collection.artRoot), { recursive: true });
+      writeFileSync(join(fixture, next.assets[0].path), sample);
+      writeFileSync(join(fixture, collection.manifest), JSON.stringify(next));
+    }
+    assert.equal(validateCollections(fixture).assets, COLLECTIONS.length); cases++;
     addition.assets[0].fighter_id = 'linda'; addition.assets[0].pose = 'block';
     writeFileSync(join(fixture, COLLECTIONS[1].manifest), JSON.stringify(addition));
     assert.throws(() => validateCollections(fixture), /Duplicate pose across motion collections/); cases++;
