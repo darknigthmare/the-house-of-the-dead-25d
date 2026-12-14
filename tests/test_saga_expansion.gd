@@ -262,7 +262,10 @@ func gallery_extension() -> void:
 		var item: Dictionary = loaded[entry.id]
 		check(a.bestiary.fighter_id(item) < 0 and a.bestiary.role_label(item).contains("non jouable"), "New card remains explicitly non-playable: " + str(entry.id))
 		if str(item.get("category", "")) in Bestiary.SUPPORT_CATEGORIES:
-			check(item.get("gameplay_enabled", true) == false and item.get("integration_status", "") == "archive_only", "Support artwork is available in archives without claiming an active item, projectile or HUD: " + str(entry.id))
+			if entry.id == "hotd2_bullet_round":
+				check(Bestiary.EpisodeHud.is_ammunition_entry(item), "Cartouche card declares only its reviewed HOTD2 ammunition display")
+			else:
+				check(item.get("gameplay_enabled", true) == false and item.get("integration_status", "") == "archive_only" and not item.get("hud_enabled", false), "Other support artwork remains archive-only: " + str(entry.id))
 		var texture: Texture2D = ResourceLoader.load(item.path)
 		check(texture is Texture2D, "Native gallery texture loads: " + str(entry.id))
 		if texture is Texture2D:

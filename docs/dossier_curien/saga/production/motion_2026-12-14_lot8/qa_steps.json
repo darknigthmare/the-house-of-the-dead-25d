@@ -1,0 +1,56 @@
+[
+  {
+    "name": "godot-incremental-import",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--editor",
+      "--import"
+    ],
+    "exit_code": 0,
+    "seconds": 11.119,
+    "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/qa_logs/godot-incremental-import.txt",
+    "sha256": "0b404f4ffc9f558301d9b430722f1c36b691de8cd05ad3330d2965875f2afa81"
+  },
+  {
+    "name": "godot-motion",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--script",
+      "res://tests/test_saga_motion.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 7.245,
+    "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/qa_logs/godot-motion.txt",
+    "sha256": "39cfdabeafd80cba4dea2e652e16347ba26e7c1de822a5b15c1c0032c1e12463",
+    "diagnostics": []
+  },
+  {
+    "name": "node-motion",
+    "command": [
+      "node",
+      "scripts/verify_dossier_curien_motion.mjs"
+    ],
+    "exit_code": 0,
+    "seconds": 4.072,
+    "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/qa_logs/node-motion.txt",
+    "sha256": "fbaf38c9980c24cd875ef7ce2bb671fdbe8b68f8f30db132371d3a2803e98285"
+  },
+  {
+    "name": "node-motion-self-test",
+    "command": [
+      "node",
+      "scripts/verify_dossier_curien_motion.mjs",
+      "--self-test"
+    ],
+    "exit_code": 0,
+    "seconds": 2.397,
+    "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/qa_logs/node-motion-self-test.txt",
+    "sha256": "c0b9d2ee00e05768103112b0648ba7e2b7dbd79bfda8e5d493227775c2596056"
+  }
+]

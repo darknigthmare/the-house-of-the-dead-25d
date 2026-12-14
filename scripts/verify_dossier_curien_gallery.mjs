@@ -29,6 +29,18 @@ const COLLECTIONS = [
 const CATEGORIES = new Set(['character_base', 'npc_base', 'costume_variant', 'character_form', 'boss_base', 'enemy_base', 'dialogue_portrait', ...SUPPORT_CATEGORIES]);
 const GAMES = new Set(['hotd', 'hotd1_saturn', 'hotd2', 'hotd3', 'hotd4', 'hotd4_special', 'overkill', 'scarlet_dawn', 'zombie_revenge', 'hotd_ex', 'typing', 'typing2', 'english', 'pinball']);
 const ensure = (condition, message) => { if (!condition) throw new Error(message); };
+const HUD_BINDING = {
+  consumer: 'dossier_curien_ammunition', case_id: 'hotd2', edition_id: '', fighter_ids: ['james', 'gary'], capacity: 6,
+};
+const HUD_INTEGRATION = 'docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/integration.json';
+
+function isEpisodeHud(asset) {
+  return asset.id === 'hotd2_bullet_round' && asset.path === SUPPORT_ART_ROOT + '/hotd2_bullet_round.png'
+    && asset.game === 'hotd2' && asset.category === 'hud_asset'
+    && asset.runtime_role === 'bestiary_and_episode_hud' && asset.hud_enabled === true
+    && asset.gameplay_enabled === false && asset.integration_status === 'episode_hud'
+    && isDeepStrictEqual(asset.hud_binding, HUD_BINDING);
+}
 
 function validateGallery(manifest, root, existingIds, artRoot = ART_ROOT) {
   ensure(manifest && Array.isArray(manifest.assets), 'Gallery assets must be an array');
@@ -39,12 +51,13 @@ function validateGallery(manifest, root, existingIds, artRoot = ART_ROOT) {
     ensure(asset.gallery === true, `${label}: gallery-only entry must explicitly use gallery:true`);
     ensure(asset.playable === false, `${label}: static gallery art cannot add a playable fighter or costume`);
     ensure(asset.animation_complete === false, `${label}: static gallery art cannot claim complete animation`);
-    ensure(asset.runtime_role === 'bestiary', `${label}: static gallery art must use the bestiary runtime role`);
+    const episodeHud = isEpisodeHud(asset);
+    ensure(asset.runtime_role === 'bestiary' || episodeHud, `${label}: static gallery art must use the bestiary runtime role or the exact reviewed episode HUD binding`);
     const supportAsset = SUPPORT_CATEGORIES.has(asset.category);
     ensure(artRoot !== SUPPORT_ART_ROOT || supportAsset, `${label}: support collection must contain objects, projectiles or HUD art`);
     if (supportAsset) {
       ensure(artRoot === SUPPORT_ART_ROOT, `${label}: support art must use its own collection`);
-      ensure(asset.gameplay_enabled === false && asset.integration_status === 'archive_only', `${label}: support art must remain archive-only without active gameplay`);
+      ensure(asset.gameplay_enabled === false && (episodeHud || (asset.integration_status === 'archive_only' && asset.hud_enabled !== true)), `${label}: support art must remain archive-only unless its exact read-only HUD binding is reviewed`);
     }
   }
   const result = validate(manifest, root, { artRoot, categories: CATEGORIES, games: GAMES });
@@ -54,6 +67,21 @@ function validateGallery(manifest, root, existingIds, artRoot = ART_ROOT) {
   }
   if (artRoot === SUPPORT_ART_ROOT) {
     ensure(manifest.summary.support_entries === result.gallery && manifest.summary.characters_added === 0 && manifest.summary.gameplay_assets_added === 0, 'Support summary must separate archival art from characters and active gameplay');
+    const hudCount = manifest.assets.filter(isEpisodeHud).length;
+    ensure(manifest.summary.hud_assets_enabled === hudCount && manifest.summary.archive_only_entries === result.gallery - hudCount, 'Support summary must distinguish the active HUD display from archive-only entries');
+    if (hudCount > 0) {
+      ensure(manifest.runtime_input?.path === HUD_INTEGRATION, 'Support runtime receipt must use its reviewed integration record');
+      const bytes = readFileSync(join(root, HUD_INTEGRATION));
+      const sha = createHash('sha256').update(bytes).digest('hex');
+      ensure(manifest.runtime_input.sha256 === sha, 'Support runtime receipt SHA-256 mismatch');
+      const receipt = JSON.parse(bytes.toString('utf8'));
+      ensure(receipt.schema_version === 1 && Array.isArray(receipt.assets) && receipt.assets.length === 1, 'Support runtime receipt must bind exactly one reviewed HUD asset');
+      const bound = manifest.assets.find(isEpisodeHud);
+      ensure(bound.integration_provenance === HUD_INTEGRATION && bound.integration_sha256 === sha, 'Support HUD provenance does not match the reviewed receipt');
+      for (const field of ['id', 'runtime_role', 'gameplay_enabled', 'hud_enabled', 'integration_status', 'hud_binding']) {
+        ensure(isDeepStrictEqual(receipt.assets[0][field], bound[field]), `Support runtime receipt differs on ${field}`);
+      }
+    }
   }
   if (manifest.production_receipts !== undefined) {
     ensure(Array.isArray(manifest.production_receipts) && manifest.production_receipts.length > 0, 'Gallery production receipts must be a nonempty array');
@@ -195,7 +223,7 @@ function selfTest() {
     assert.throws(() => validateCollections(sixthPlayable, fixture, existingIds), /cannot add a playable/, 'A Saturn Mode gallery study does not become an equipped costume'); cases++;
     const support = structuredClone(valid);
     Object.assign(support.assets[0], { id: 'test_support_item', category: 'item_asset', game: 'hotd2', path: SUPPORT_ART_ROOT + '/test_support_item.png', gameplay_enabled: false, integration_status: 'archive_only' });
-    Object.assign(support.summary, { support_entries: 1, characters_added: 0, gameplay_assets_added: 0 });
+    Object.assign(support.summary, { support_entries: 1, characters_added: 0, gameplay_assets_added: 0, hud_assets_enabled: 0, archive_only_entries: 1 });
     mkdirSync(join(fixture, SUPPORT_ART_ROOT), { recursive: true });
     writeFileSync(join(fixture, support.assets[0].path), sample);
     for (const category of SUPPORT_CATEGORIES) {
@@ -214,6 +242,38 @@ function selfTest() {
       const candidate = structuredClone(support);
       mutate(candidate);
       assert.throws(() => validateCollections([...batches, { manifest: candidate, artRoot: SUPPORT_ART_ROOT }], fixture, existingIds), expected, name); cases++;
+    }
+    const hud = structuredClone(support);
+    Object.assign(hud.assets[0], {
+      id: 'hotd2_bullet_round', category: 'hud_asset', path: SUPPORT_ART_ROOT + '/hotd2_bullet_round.png',
+      runtime_role: 'bestiary_and_episode_hud', integration_status: 'episode_hud', hud_enabled: true, hud_binding: HUD_BINDING,
+    });
+    Object.assign(hud.summary, { hud_assets_enabled: 1, archive_only_entries: 0 });
+    const hudReceipt = Buffer.from(JSON.stringify({ schema_version: 1, assets: [hud.assets[0]] }));
+    const hudReceiptSha = createHash('sha256').update(hudReceipt).digest('hex');
+    hud.runtime_input = { path: HUD_INTEGRATION, sha256: hudReceiptSha };
+    Object.assign(hud.assets[0], { integration_provenance: HUD_INTEGRATION, integration_sha256: hudReceiptSha });
+    mkdirSync(dirname(join(fixture, HUD_INTEGRATION)), { recursive: true });
+    writeFileSync(join(fixture, HUD_INTEGRATION), hudReceipt);
+    rmSync(join(fixture, support.assets[0].path));
+    writeFileSync(join(fixture, hud.assets[0].path), sample);
+    assert.equal(validateCollections([...batches, { manifest: hud, artRoot: SUPPORT_ART_ROOT }], fixture, existingIds).at(-1).gallery, 1, 'The reviewed HOTD2 ammo binding remains a non-playable gallery card'); cases++;
+    for (const [name, mutate] of [
+      ['different episode', data => { data.assets[0].hud_binding.case_id = 'scarlet'; }],
+      ['derived edition', data => { data.assets[0].hud_binding.edition_id = 'remake2'; }],
+      ['guest fighter', data => { data.assets[0].hud_binding.fighter_ids.push('rogan'); }],
+      ['Original Mode capacity', data => { data.assets[0].hud_binding.capacity = 8; }],
+      ['unknown consumer', data => { data.assets[0].hud_binding.consumer = 'rail_shooter'; }],
+      ['other support identity', data => { data.assets[0].id = 'hotd2_life_flame'; }],
+      ['unreviewed role', data => { data.assets[0].runtime_role = 'bestiary'; }],
+      ['active item effects', data => { data.assets[0].gameplay_enabled = true; }],
+      ['missing explicit HUD enable', data => { delete data.assets[0].hud_enabled; }],
+      ['stale active HUD summary', data => { data.summary.hud_assets_enabled = 0; }],
+      ['stale integration receipt', data => { data.runtime_input.sha256 = '0'.repeat(64); }],
+    ]) {
+      const candidate = structuredClone(hud);
+      mutate(candidate);
+      assert.throws(() => validateCollections([...batches, { manifest: candidate, artRoot: SUPPORT_ART_ROOT }], fixture, existingIds), /runtime role|archive-only|Support summary|receipt/, name); cases++;
     }
     const proof = Buffer.from(JSON.stringify({ assets: valid.assets }));
     writeFileSync(join(fixture, asset.provenance), proof);

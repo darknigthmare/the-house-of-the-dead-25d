@@ -1,0 +1,899 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "source_baseline_commit": "711a432cacdb28c7d91e95ad20411faa040a0259",
+  "scope": {
+    "native_png": 13,
+    "legacy_corrections": 7,
+    "real_named_pose_resolutions": 6,
+    "remaining_named_pose_gaps_before": 260,
+    "remaining_named_pose_gaps_after": 254
+  },
+  "assets": [
+    {
+      "id": "kate_soiree_guard",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-65f880a0-2967-47ce-bf9c-f713a3fdc8b4.png",
+      "prompt": "Create ONE production-ready transparent PNG game sprite of adult Kate Green in her Scarlet Dawn reception dress. This is a faithful reference-based correction of the supplied old game pose, not a character redesign. Retain the detailed clean painted 2D game-art rendering, face, blonde updo with loose front strands, adult proportions, full body and two black cross-strap high heels entirely inside the canvas, side-on 3/4 facing RIGHT, generous empty transparent margin. The first image gives ONLY the action and body arrangement. Its old boxy Uzi weapon is WRONG and must be replaced with a compact black MP7. The second image provides the updated game style and right-hand-trigger / left-hand-front-grip arrangement. The third is the official full dress, fourth the official costume close-up: deep red satin high collar, black floral lace on BOTH long sleeves, asymmetric black floral overlays on BOTH sides of torso, small vertical diamond/keyhole opening directly below collar, a wide delicate silver crystal necklace draped around this opening (not a solid pearl bunch), light earrings and bracelet, subtle red fingernails. The fifth image is MP7 silhouette reference; do not copy its background or text. Match one consistent compact MP7: long low receiver, narrow continuous top rail, low iron sights, short thin slotted muzzle/flash hider pointing right, folded/retracted telescopic stock with small rear buttpad, magazine inside the main pistol grip extending below the trigger hand, distinct short deployed vertical foregrip under the front held by the support hand. No scope, suppressor, bulky vented Uzi block or rifle magazine in front of trigger. The garment and both sleeves stay recognizably the same in every pose. Show NO muzzle flash, smoke, bullets, cast floor shadow, glow, white cutout outline, room, floor, UI, text or secondary panels. All surrounding and between-limb areas are genuine alpha transparency. Single subject, single frame, not a sprite sheet.\nPOSE: stable standing combat guard matching the first reference: wide balanced stance, torso upright, knees relaxed, MP7 held near lower chest in both hands and barrel horizontal right, elbows bent. Both feet grounded, no movement.",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/kate_soiree_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+          "/workspace/scratch/eaf7c0681a0b/references/kate_scarlet_official_background.jpg",
+          "/workspace/scratch/eaf7c0681a0b/references/mp7_manufacturer_stage.webp"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "Official SEGA Scarlet Dawn full-body costume reference"
+        },
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_bg/01.jpg",
+          "kind": "Official SEGA in-game costume close-up; collar, lace, jewelry"
+        },
+        {
+          "url": "https://www.heckler-koch.com/_assets/thumbnail/1335/product-stage/webp",
+          "kind": "Manufacturer reference for external MP7 silhouette only; game weapon configuration not certified"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire.",
+        "Configuration précise du MP7, gestes de combat et répartition exacte de tous les motifs de dentelle non attestés pour chaque pose.",
+        "Les deux poses de Kate du lot7, reload et crouch, conservent le col fermé et le bijou compact ; retouches vestimentaires encore ouvertes."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "040597ac196c7198dd501da832375e689af180d430fe5cbaa46c41b430e2edff",
+        "native_bytes": 858089,
+        "dimensions": [
+          1199,
+          1312
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          245,
+          54,
+          968,
+          1268
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "kate_soiree_contact",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-fef95721-7cdb-4ca4-becd-071becea35f8.png",
+      "prompt": "Create ONE production-ready transparent PNG game sprite of adult Kate Green in her Scarlet Dawn reception dress. This is a faithful reference-based correction of the supplied old game pose, not a character redesign. Retain the detailed clean painted 2D game-art rendering, face, blonde updo with loose front strands, adult proportions, full body and two black cross-strap high heels entirely inside the canvas, side-on 3/4 facing RIGHT, generous empty transparent margin. The first image gives ONLY the action and body arrangement. Its old boxy Uzi weapon is WRONG and must be replaced with a compact black MP7. The second image provides the updated game style and right-hand-trigger / left-hand-front-grip arrangement. The third is the official full dress, fourth the official costume close-up: deep red satin high collar, black floral lace on BOTH long sleeves, asymmetric black floral overlays on BOTH sides of torso, small vertical diamond/keyhole opening directly below collar, a wide delicate silver crystal necklace draped around this opening (not a solid pearl bunch), light earrings and bracelet, subtle red fingernails. The fifth image is MP7 silhouette reference; do not copy its background or text. Match one consistent compact MP7: long low receiver, narrow continuous top rail, low iron sights, short thin slotted muzzle/flash hider pointing right, folded/retracted telescopic stock with small rear buttpad, magazine inside the main pistol grip extending below the trigger hand, distinct short deployed vertical foregrip under the front held by the support hand. No scope, suppressor, bulky vented Uzi block or rifle magazine in front of trigger. The garment and both sleeves stay recognizably the same in every pose. Show NO muzzle flash, smoke, bullets, cast floor shadow, glow, white cutout outline, room, floor, UI, text or secondary panels. All surrounding and between-limb areas are genuine alpha transparency. Single subject, single frame, not a sprite sheet.\nPOSE: precise firing contact matching the first reference: wide planted stance, torso straight, arms extended to aim the compact MP7 horizontally RIGHT at shoulder height. Right hand on main trigger grip, left hand around deployed front grip, visually correct arm anatomy. Keep exact tip of barrel clean and isolated for a separately spawned muzzle flash; remove the old painted orange muzzle flash entirely.",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_contact.png",
+        "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/kate_soiree_contact.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+          "/workspace/scratch/eaf7c0681a0b/references/kate_scarlet_official_background.jpg",
+          "/workspace/scratch/eaf7c0681a0b/references/mp7_manufacturer_stage.webp"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "Official SEGA Scarlet Dawn full-body costume reference"
+        },
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_bg/01.jpg",
+          "kind": "Official SEGA in-game costume close-up; collar, lace, jewelry"
+        },
+        {
+          "url": "https://www.heckler-koch.com/_assets/thumbnail/1335/product-stage/webp",
+          "kind": "Manufacturer reference for external MP7 silhouette only; game weapon configuration not certified"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire.",
+        "Configuration précise du MP7, gestes de combat et répartition exacte de tous les motifs de dentelle non attestés pour chaque pose.",
+        "Les deux poses de Kate du lot7, reload et crouch, conservent le col fermé et le bijou compact ; retouches vestimentaires encore ouvertes."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "b155f0dd50c7cc29e22e070189b29078a2aeb1322259c36029c6a55cb5b5eaf3",
+        "native_bytes": 831068,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          263,
+          64,
+          1042,
+          1222
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "kate_soiree_windup",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-edd63982-7423-4a4b-a20b-e80e5997d395.png",
+      "prompt": "Create ONE production-ready transparent PNG game sprite of adult Kate Green in her Scarlet Dawn reception dress. This is a faithful reference-based correction of the supplied old game pose, not a character redesign. Retain the detailed clean painted 2D game-art rendering, face, blonde updo with loose front strands, adult proportions, full body and two black cross-strap high heels entirely inside the canvas, side-on 3/4 facing RIGHT, generous empty transparent margin. The first image gives ONLY the action and body arrangement. Its old boxy Uzi weapon is WRONG and must be replaced with a compact black MP7. The second image is the approved new GUARD sprite: preserve its corrected face, MP7, costume, necklace, keyhole and rendering exactly. The third is the official full dress, fourth the official costume close-up: deep red satin high collar, black floral lace on BOTH long sleeves, asymmetric black floral overlays on BOTH sides of torso, small vertical diamond/keyhole opening directly below collar, a wide delicate silver crystal necklace draped around this opening (not a solid pearl bunch), light earrings and bracelet, subtle red fingernails. The fifth image is MP7 silhouette reference; do not copy its background or text. Match one consistent compact MP7: long low receiver, narrow continuous top rail, low iron sights, short thin slotted muzzle/flash hider pointing right, folded/retracted telescopic stock with small rear buttpad, magazine inside the main pistol grip extending below the trigger hand, distinct short deployed vertical foregrip under the front held by the support hand. No scope, suppressor, bulky vented Uzi block or rifle magazine in front of trigger. The garment and both sleeves stay recognizably the same in every pose. Show NO muzzle flash, smoke, bullets, cast floor shadow, glow, white cutout outline, room, floor, UI, text or secondary panels. All surrounding and between-limb areas are genuine alpha transparency. Single subject, single frame, not a sprite sheet.\nPOSE: anticipation of firing following first image: clearly bent knees, low forward lean, weight moving toward screen RIGHT. Body is visibly lower and more forward than the upright second image. MP7 near chest with elbows bent, right trigger grip, left front grip. All of head, both shoes and weapon remain inside generous transparent margins.",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_windup.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/kate_soiree_windup.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "Official SEGA Scarlet Dawn full-body costume reference"
+        },
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_bg/01.jpg",
+          "kind": "Official SEGA in-game costume close-up; collar, lace, jewelry"
+        },
+        {
+          "url": "https://www.heckler-koch.com/_assets/thumbnail/1335/product-stage/webp",
+          "kind": "Manufacturer reference for external MP7 silhouette only; game weapon configuration not certified"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire.",
+        "Configuration précise du MP7, gestes de combat et répartition exacte de tous les motifs de dentelle non attestés pour chaque pose.",
+        "Les deux poses de Kate du lot7, reload et crouch, conservent le col fermé et le bijou compact ; retouches vestimentaires encore ouvertes."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "e341ff3bc5e60506684ad8abf56d494ea5a4ec1201ae3a57ad281d0875af74df",
+        "native_bytes": 886006,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          217,
+          97,
+          1020,
+          1213
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "kate_soiree_recoil",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-3b8cd552-04fa-4acc-8e19-b9267e585fce.png",
+      "prompt": "Create ONE production-ready transparent PNG game sprite of adult Kate Green in her Scarlet Dawn reception dress. This is a faithful reference-based correction of the supplied old game pose, not a character redesign. Retain the detailed clean painted 2D game-art rendering, face, blonde updo with loose front strands, adult proportions, full body and two black cross-strap high heels entirely inside the canvas, side-on 3/4 facing RIGHT, generous empty transparent margin. The first image gives ONLY the action and body arrangement. Its old boxy Uzi weapon is WRONG and must be replaced with a compact black MP7. The second image is the approved new GUARD sprite: preserve its corrected face, MP7, costume, necklace, keyhole and rendering exactly. The third is the official full dress, fourth the official costume close-up: deep red satin high collar, black floral lace on BOTH long sleeves, asymmetric black floral overlays on BOTH sides of torso, small vertical diamond/keyhole opening directly below collar, a wide delicate silver crystal necklace draped around this opening (not a solid pearl bunch), light earrings and bracelet, subtle red fingernails. The fifth image is MP7 silhouette reference; do not copy its background or text. Match one consistent compact MP7: long low receiver, narrow continuous top rail, low iron sights, short thin slotted muzzle/flash hider pointing right, folded/retracted telescopic stock with small rear buttpad, magazine inside the main pistol grip extending below the trigger hand, distinct short deployed vertical foregrip under the front held by the support hand. No scope, suppressor, bulky vented Uzi block or rifle magazine in front of trigger. The garment and both sleeves stay recognizably the same in every pose. Show NO muzzle flash, smoke, bullets, cast floor shadow, glow, white cutout outline, room, floor, UI, text or secondary panels. All surrounding and between-limb areas are genuine alpha transparency. Single subject, single frame, not a sprite sheet.\nPOSE: HIT REACTION following the first image, not muzzle recoil. Kate winces with eyes partly closed, head and shoulders thrown BACK toward screen LEFT, upper body arched back, leading right foot briefly lifted, planted rear foot bracing. She retains the MP7 near her chest with both hands and barrel toward screen RIGHT. Loose fringe and red skirt follow the motion. No wound, blood, enemy, projectile, motion trails or firing effects.",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_recoil.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/kate_soiree_recoil.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "Official SEGA Scarlet Dawn full-body costume reference"
+        },
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_bg/01.jpg",
+          "kind": "Official SEGA in-game costume close-up; collar, lace, jewelry"
+        },
+        {
+          "url": "https://www.heckler-koch.com/_assets/thumbnail/1335/product-stage/webp",
+          "kind": "Manufacturer reference for external MP7 silhouette only; game weapon configuration not certified"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire.",
+        "Configuration précise du MP7, gestes de combat et répartition exacte de tous les motifs de dentelle non attestés pour chaque pose.",
+        "Les deux poses de Kate du lot7, reload et crouch, conservent le col fermé et le bijou compact ; retouches vestimentaires encore ouvertes."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "05eb1c349a282363540eefe332ba80791173457d1de6f83387d80414a9a5ab50",
+        "native_bytes": 840809,
+        "dimensions": [
+          1199,
+          1312
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          323,
+          30,
+          1023,
+          1289
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "kate_soiree_walk1",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-0526aff7-008a-4c0b-bcc2-b6d8644557d4.png",
+      "prompt": "Create ONE production-ready transparent PNG game sprite of adult Kate Green in her Scarlet Dawn reception dress. This is a faithful reference-based correction of the supplied old game pose, not a character redesign. Retain the detailed clean painted 2D game-art rendering, face, blonde updo with loose front strands, adult proportions, full body and two black cross-strap high heels entirely inside the canvas, side-on 3/4 facing RIGHT, generous empty transparent margin. The first image gives ONLY the action and body arrangement. Its old boxy Uzi weapon is WRONG and must be replaced with a compact black MP7. The second image is the approved new GUARD sprite: preserve its corrected face, MP7, costume, necklace, keyhole and rendering exactly. The third is the official full dress, fourth the official costume close-up: deep red satin high collar, black floral lace on BOTH long sleeves, asymmetric black floral overlays on BOTH sides of torso, small vertical diamond/keyhole opening directly below collar, a wide delicate silver crystal necklace draped around this opening (not a solid pearl bunch), light earrings and bracelet, subtle red fingernails. The fifth image is MP7 silhouette reference; do not copy its background or text. Match one consistent compact MP7: long low receiver, narrow continuous top rail, low iron sights, short thin slotted muzzle/flash hider pointing right, folded/retracted telescopic stock with small rear buttpad, magazine inside the main pistol grip extending below the trigger hand, distinct short deployed vertical foregrip under the front held by the support hand. No scope, suppressor, bulky vented Uzi block or rifle magazine in front of trigger. The garment and both sleeves stay recognizably the same in every pose. Show NO muzzle flash, smoke, bullets, cast floor shadow, glow, white cutout outline, room, floor, UI, text or secondary panels. All surrounding and between-limb areas are genuine alpha transparency. Single subject, single frame, not a sprite sheet.\nPOSE: walking CONTACT step toward screen RIGHT. Follow the first reference's wide walking stride: right/near foot reaches forward with heel contacting ground, far leg trails left with heel raised. Torso remains upright and composed, both hands hold MP7 close at chest, barrel horizontal right. A walking step, not a fighting lunge. Dress hangs around the legs and swings mildly, both high heels completely visible.",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_walk1.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/kate_soiree_walk1.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "Official SEGA Scarlet Dawn full-body costume reference"
+        },
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_bg/01.jpg",
+          "kind": "Official SEGA in-game costume close-up; collar, lace, jewelry"
+        },
+        {
+          "url": "https://www.heckler-koch.com/_assets/thumbnail/1335/product-stage/webp",
+          "kind": "Manufacturer reference for external MP7 silhouette only; game weapon configuration not certified"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire.",
+        "Configuration précise du MP7, gestes de combat et répartition exacte de tous les motifs de dentelle non attestés pour chaque pose.",
+        "Les deux poses de Kate du lot7, reload et crouch, conservent le col fermé et le bijou compact ; retouches vestimentaires encore ouvertes."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "5530c334656edcb11fdc6f67d61b5a1c9f30628e0fb122b407cf0f380f5a7618",
+        "native_bytes": 759665,
+        "dimensions": [
+          1199,
+          1312
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          177,
+          65,
+          949,
+          1244
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "kate_soiree_walk2",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-342bd213-98d6-4d97-9644-d31fd0ff5e61.png",
+      "prompt": "Create ONE production-ready transparent PNG game sprite of adult Kate Green in her Scarlet Dawn reception dress. This is a faithful reference-based correction of the supplied old game pose, not a character redesign. Retain the detailed clean painted 2D game-art rendering, face, blonde updo with loose front strands, adult proportions, full body and two black cross-strap high heels entirely inside the canvas, side-on 3/4 facing RIGHT, generous empty transparent margin. The first image gives ONLY the action and body arrangement. Its old boxy Uzi weapon is WRONG and must be replaced with a compact black MP7. The second image is the approved new GUARD sprite: preserve its corrected face, MP7, costume, necklace, keyhole and rendering exactly. The third is the official full dress, fourth the official costume close-up: deep red satin high collar, black floral lace on BOTH long sleeves, asymmetric black floral overlays on BOTH sides of torso, small vertical diamond/keyhole opening directly below collar, a wide delicate silver crystal necklace draped around this opening (not a solid pearl bunch), light earrings and bracelet, subtle red fingernails. The fifth image is MP7 silhouette reference; do not copy its background or text. Match one consistent compact MP7: long low receiver, narrow continuous top rail, low iron sights, short thin slotted muzzle/flash hider pointing right, folded/retracted telescopic stock with small rear buttpad, magazine inside the main pistol grip extending below the trigger hand, distinct short deployed vertical foregrip under the front held by the support hand. No scope, suppressor, bulky vented Uzi block or rifle magazine in front of trigger. The garment and both sleeves stay recognizably the same in every pose. Show NO muzzle flash, smoke, bullets, cast floor shadow, glow, white cutout outline, room, floor, UI, text or secondary panels. All surrounding and between-limb areas are genuine alpha transparency. Single subject, single frame, not a sprite sheet.\nPOSE: DISTINCT intermediate PASSING step toward screen RIGHT to pair with walk1. Unlike the long stride in the first reference, keep the far supporting leg almost VERTICAL directly beneath hips with heel planted; lift the nearer knee forward slightly, bend its shin back/down and keep that shoe visibly OFF ground near the planted ankle. Feet close together horizontally, never a second long stride. Dress hangs closer to body to show the lifted knee and the passing foot, keeping the SAME slit side, full skirt length and realistic folds. Torso upright, MP7 at chest in both hands exactly like reference2. One supporting foot and one lifted passing foot, no third leg. Preserve 3/4 right facing orientation.",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_walk2.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/kate_soiree_walk2.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "Official SEGA Scarlet Dawn full-body costume reference"
+        },
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_bg/01.jpg",
+          "kind": "Official SEGA in-game costume close-up; collar, lace, jewelry"
+        },
+        {
+          "url": "https://www.heckler-koch.com/_assets/thumbnail/1335/product-stage/webp",
+          "kind": "Manufacturer reference for external MP7 silhouette only; game weapon configuration not certified"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire.",
+        "Configuration précise du MP7, gestes de combat et répartition exacte de tous les motifs de dentelle non attestés pour chaque pose.",
+        "Les deux poses de Kate du lot7, reload et crouch, conservent le col fermé et le bijou compact ; retouches vestimentaires encore ouvertes."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "bb0ca0bcaa1894e528742c86d04513d2f730f25f3686c85f302af93103314592",
+        "native_bytes": 1626953,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "review_bbox_alpha_gt16": [
+          261,
+          72,
+          807,
+          1499
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "kate_soiree_select",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "select",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_select.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-130275e8-2912-41a3-9196-c7a92b22ee0c.png",
+      "prompt": "Create one transparent square character-selection BUST PORTRAIT of adult Kate Green in Scarlet Dawn reception costume. First image gives the existing portrait framing and three-quarter right-facing direction, second image gives our corrected game identity. Keep same detailed clean painted 2D game rendering, elegant determined neutral expression, full blonde updo, loose front hair strands, adult face, small white earrings. Align face and costume to second image. Correct clothing using official third/fourth references: high red satin collar patterned black, BOTH shoulders/long sleeves black floral lace, asymmetrical floral overlays over deep red satin torso, small vertical diamond/keyhole skin opening immediately BELOW collar, a wide delicate silver crystal necklace draped around that opening (not a pearl knot pasted on closed red fabric). Portrait from head to just below chest, both shoulders fully visible, head entirely inside generous clear margins. Deliberate clean lower bust crop; NOT a full body. No arms/hands/weapon visible, no text, badge, frame, background, outline, atmosphere, shadow or glow. True RGBA transparent background outside portrait. Preserve face/proportions of the existing project artwork without redesigning.",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_select.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/kate_soiree_select.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "Official SEGA Scarlet Dawn full-body costume reference"
+        },
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_bg/01.jpg",
+          "kind": "Official SEGA in-game costume close-up; collar, lace, jewelry"
+        },
+        {
+          "url": "https://www.heckler-koch.com/_assets/thumbnail/1335/product-stage/webp",
+          "kind": "Manufacturer reference for external MP7 silhouette only; game weapon configuration not certified"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Portrait de sélection harmonisé sans arme ; aucune pose de combat supplémentaire comptée.",
+        "Configuration précise du MP7, gestes de combat et répartition exacte de tous les motifs de dentelle non attestés pour chaque pose.",
+        "Les deux poses de Kate du lot7, reload et crouch, conservent le col fermé et le bijou compact ; retouches vestimentaires encore ouvertes."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "80c007a97d4240bac3b03d1b0641dba9d2c928f346976b175ceeff74606a8bfd",
+        "native_bytes": 1787896,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          161,
+          13,
+          1086,
+          1232
+        ],
+        "framing": "intentional_bust_crop"
+      }
+    },
+    {
+      "id": "kate_soiree_recovery",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "recovery",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-25eea27d-abdd-4531-9c7a-897738a3bc3b.png",
+      "prompt": "Create ONE transparent full-body 2D game sprite of adult Kate Green in Scarlet Dawn reception dress. This is the RECOVERY keyframe immediately after the first reference's firing pose. Same face, blonde updo, adult proportions, detailed clean painted rendering, SAME MP7 and costume as these approved references. She faces screen RIGHT, planted balanced feet apart, knees gently flexed. Change pose: arms withdraw from full extension, elbows now partially bent, MP7 lowered 10 degrees from firing height but still held clear of the upper chest, right hand trigger and left hand short front vertical grip. Torso settles slightly backward into balance, alert expression, heels both grounded. This is a calm transition between first firing pose and second guard, visibly different from both, not a flinch or a reload. Weapon anatomy: low elongated MP7 receiver, top rail low sights, short narrow slotted muzzle, retracted stock buttplate, magazine inside main pistol grip, separate front grip. Same red satin high collar, keyhole under collar with delicate broad silver crystal necklace, black floral lace on BOTH long sleeves, asymmetrical torso black flowers, pearl/light bracelet, small earrings, red nails, red slit skirt, two black cross-strap high heels. Official third/fourth references only constrain clothing details. Whole head, both feet, all skirt and whole weapon inside canvas with generous transparent margins. Single character single frame, no muzzle flash or projectile or smoke or impact, no floor/shadow/glow/outline/background/text/sheet. Real alpha transparency.",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "Official SEGA Scarlet Dawn full-body costume reference"
+        },
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_bg/01.jpg",
+          "kind": "Official SEGA in-game costume close-up; collar, lace, jewelry"
+        },
+        {
+          "url": "https://www.heckler-koch.com/_assets/thumbnail/1335/product-stage/webp",
+          "kind": "Manufacturer reference for external MP7 silhouette only; game weapon configuration not certified"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire.",
+        "Configuration précise du MP7, gestes de combat et répartition exacte de tous les motifs de dentelle non attestés pour chaque pose.",
+        "Les deux poses de Kate du lot7, reload et crouch, conservent le col fermé et le bijou compact ; retouches vestimentaires encore ouvertes."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "48270963a420fa570ec89046b896ae0ec6fb887727338b26c667efb9f98cc299",
+        "native_bytes": 1891758,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "review_bbox_alpha_gt16": [
+          106,
+          51,
+          900,
+          1501
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "g_walk1",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-2a0bcac3-3f1f-4a0e-9e1c-58528de7c22b.png",
+      "prompt": "Use case: identity-preserve. Create ONE individual transparent 2D game sprite of adult Agent G in his original The House of the Dead appearance. The supplied existing project sprite is the exact identity, palette, costume, weapon and pixel-rendering continuity reference. Preserve short swept black hair, young angular clean-shaven face, dark navy-black matching suit jacket/trousers, blue collared shirt, muted blue tie, black dress shoes, same compact black pistol. Preserve its crisp visible arcade pixel clusters and controlled stepped shading; do not change to smooth illustration, 3D render or photorealism. Full character head to both shoes and complete gun inside a centered square canvas with generous empty margins. Three-quarter SIDE view facing RIGHT. One single keyframe only. Hands anatomically correct, right trigger hand and left hand supporting pistol. Hold pistol near chest at ready, barrel pointing right, no muzzle flash. True RGBA transparent background outside and between limbs. No text, floor, shadow, glow, motion trail, scenery, sheet or duplicate character. POSE: walking CONTACT phase toward screen RIGHT. Near leg extends FORWARD right with heel reaching ground; far leg trails left with heel lifting. Cautious measured walking stride, upright torso, elbows bent to keep pistol near chest, small natural jacket movement. This must read as walking rather than the static wide combat stance of the reference.",
+      "references": [
+        "assets/dossier_curien/g_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/g_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "sources": [
+        {
+          "url": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/711a432cacdb28c7d91e95ad20411faa040a0259/assets/dossier_curien/g_guard.png",
+          "kind": "Existing project sprite; identity and style continuity, not an original Sega animation master"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "d20ae72808a02fbd546be2539c2b6620655321baecae22916f053edcfd529aa1",
+        "native_bytes": 424684,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          286,
+          82,
+          934,
+          1163
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "g_walk2",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-deef9dae-063d-48bb-9536-df40c24f4222.png",
+      "prompt": "Use case: identity-preserve. Create ONE individual transparent 2D game sprite of adult Agent G in his original The House of the Dead appearance. The supplied existing project sprite is the exact identity, palette, costume, weapon and pixel-rendering continuity reference. Preserve short swept black hair, young angular clean-shaven face, dark navy-black matching suit jacket/trousers, blue collared shirt, muted blue tie, black dress shoes, same compact black pistol. Preserve its crisp visible arcade pixel clusters and controlled stepped shading; do not change to smooth illustration, 3D render or photorealism. Full character head to both shoes and complete gun inside a centered square canvas with generous empty margins. Three-quarter SIDE view facing RIGHT. One single keyframe only. Hands anatomically correct, right trigger hand and left hand supporting pistol. Hold pistol near chest at ready, barrel pointing right, no muzzle flash. True RGBA transparent background outside and between limbs. No text, floor, shadow, glow, motion trail, scenery, sheet or duplicate character. POSE: walking PASSING phase toward screen RIGHT. Far supporting leg is nearly vertical beneath hips with shoe planted. NEAR leg lifts knee forward gently and bends at knee so its shoe is clearly OFF ground beside the support calf. Feet close horizontally. This is visibly different from a wide two-foot walking contact: one vertical support leg and one bent passing leg, no extra leg. Upright torso, elbows bent and pistol close at chest; small corresponding jacket fold changes.",
+      "references": [
+        "assets/dossier_curien/g_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/g_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "sources": [
+        {
+          "url": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/711a432cacdb28c7d91e95ad20411faa040a0259/assets/dossier_curien/g_guard.png",
+          "kind": "Existing project sprite; identity and style continuity, not an original Sega animation master"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "26df4a85584a482248d114f73e530b3933190993c1fb2e421451efe540032605",
+        "native_bytes": 391978,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          427,
+          68,
+          850,
+          1167
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "g_crouch",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-f14b82b5-eccf-4879-83b4-6cc0ba3d7635.png",
+      "prompt": "Create one individual TRANSPARENT full-body CROUCH keyframe of adult Agent G from original The House of the Dead, in exact continuity with supplied project sprites. Preserve black swept hair, angular clean-shaven youthful adult face, navy-black suit jacket and matching trousers, blue shirt, muted blue tie, black dress shoes, same compact black pistol. Same crisp visible arcade pixel clusters and controlled stepped shading, not painterly/photorealistic/3D. Change ONLY pose: 3/4 SIDE view facing RIGHT, low tactical kneel, rear knee almost touching ground and near forward knee bent about90degrees with shoe planted. Torso upright but lowered, elbows bent, both hands hold pistol at chest level aimed right, right trigger hand and left support hand clearly attached. Show ALL head, two knees, both shoes and complete gun inside square canvas with transparent margins; sensible leg anatomy and trouser folds. No blast, smoke, bullets, motion trail, floor, shadow, scenery, text or duplicate. True RGBA transparent background outside and between limbs. One sprite single frame, not a sheet.",
+      "references": [
+        "assets/dossier_curien/g_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/g_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "sources": [
+        {
+          "url": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/711a432cacdb28c7d91e95ad20411faa040a0259/assets/dossier_curien/g_guard.png",
+          "kind": "Existing project sprite; identity and style continuity, not an original Sega animation master"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "ff8ba54e319a7c1cd392ca99a3ee1583691d693897570d9ddc3cccf80ce5dda0",
+        "native_bytes": 644626,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          260,
+          185,
+          998,
+          1140
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "chariot_block",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-a114ef21-c378-4e82-9348-0ff566a21471.png",
+      "prompt": "Create ONE individual full-body transparent 2D game sprite of CHARIOT Type27 from original The House of the Dead, matching supplied existing project sprite identity, proportions, pale green-gray segmented armor, dark navy wrappings, brown leather straps and metal buckles, rounded respirator, red narrow eye lenses, red exposed chest weak point on anatomical RIGHT. Preserve the reference's detailed painted arcade boss rendering exactly. New pose is a distinct DEFENSIVE BLOCK: heavy feet wide planted, knees bent, torso braced and leaning slightly away from an unseen attack coming from screen RIGHT. Raise BOTH armored hands to hold the SAME long metal halberd shaft diagonally ACROSS upper chest/shoulder height as a parry, elbows bent and pulled inward. Crescent axe blade at far UPPER RIGHT, entire large curved blade clearly inside the canvas; dull pale green-gray sharpened border and rusty red interior matching the reference. Weapon is one continuous shaft with two attached gripping hands, no duplicate axe. Helmet remains readable just above/behind shaft, chest weak point partly shielded by the blocking arm but not redesigned or moved. This must differ visibly from the reference's relaxed low guard: lifted forearms and defensive upper-body brace. Entire helmet, all armor, feet, shaft butt and ALL blade inside generous transparent margins; use enough square canvas to avoid cropping. One subject single frame. No attacker, hit spark, gore, glow, floor, shadow, background, words or multi-panel sheet. Actual RGBA transparency.",
+      "references": [
+        "assets/dossier_curien/chariot_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/chariot_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "sources": [
+        {
+          "url": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/711a432cacdb28c7d91e95ad20411faa040a0259/assets/dossier_curien/chariot_guard.png",
+          "kind": "Existing project sprite; identity and style continuity, not an original Sega animation master"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "8d17d0ab7bf7f29f009ccfb6148196fa3132ae68705cf8a0b5215a7f838aa198",
+        "native_bytes": 929788,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          75,
+          26,
+          1211,
+          1221
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    },
+    {
+      "id": "kate_soiree_crouch_guard",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-53af79d6-fa65-4aaa-a1ca-b04f9802f0c4.png",
+      "prompt": "Create ONE transparent full-body 2D game sprite of adult Kate Green in Scarlet Dawn reception costume, in a LOW DEFENSIVE GUARD. Identity, face, blonde updo, proportions, corrected MP7, costume, necklace/keyhole and detailed clean painted style must match first approved new guard exactly. Second reference gives low kneeling anatomy only, not its outdated collar detail or firing-arm pose. Third official image clarifies costume. Distinct NEW action: facing screen RIGHT in three-quarter side view, kneel very low with rear knee folded to ground, front shoe planted and front knee high. Lean upper torso slightly BACK, tuck chin and raise bent forearms close to face in a defensive brace. Hold MP7 close at cheek/upper-chest height in both hands rather than aiming with outstretched arms: right trigger hand beside cheek, left hand on short front vertical grip just ahead of face, elbows bent tightly, gun muzzle slightly up and to the right, entire gun visible. This must visibly read as guarding while crouched rather than the second reference's forward aiming crouch: compact protected arms/head and backward brace. Keep both black cross-strap high heels and entire folded red skirt visible; no bent/impossible joints, no extra limb. Preserve TWO black floral lace sleeves, asymmetrical black flowers on red satin torso, red high collar, small vertical keyhole directly under collar, delicate broad silver crystal necklace draping around opening, light earrings/bracelet and red nails. Same compact MP7 with elongated low receiver, narrow top rail, low sights, retracted stock buttplate, short narrow slotted muzzle, magazine inside main pistol grip and distinct short front grip. No Uzi, no new attachments. Full head, all skirt, both shoes and whole weapon INSIDE canvas with generous empty transparent margin. Single character single frame, true RGBA alpha outside and between limbs. No muzzle flash, smoke, bullets, enemy, hit sparks, trail, floor, shadow, glowing halo, background, outline, text or sheet.",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "Official SEGA Scarlet Dawn full-body costume reference"
+        },
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_bg/01.jpg",
+          "kind": "Official SEGA in-game costume close-up; collar, lace, jewelry"
+        },
+        {
+          "url": "https://www.heckler-koch.com/_assets/thumbnail/1335/product-stage/webp",
+          "kind": "Manufacturer reference for external MP7 silhouette only; game weapon configuration not certified"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour Dossier Curien ; fidélité canonique 1:1 non certifiée et aucun relevé image par image des animations originales.",
+        "Pose clé unique ; transitions intermédiaires et clips directionnels complets restent à produire.",
+        "Configuration précise du MP7, gestes de combat et répartition exacte de tous les motifs de dentelle non attestés pour chaque pose.",
+        "Les deux poses de Kate du lot7, reload et crouch, conservent le col fermé et le bijou compact ; retouches vestimentaires encore ouvertes."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "3e47e2f5f87b4ae1e5d93fd8fff5d5b26816c8b46142d95c9aca6c38682d08be",
+        "native_bytes": 1481002,
+        "dimensions": [
+          1234,
+          1275
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "review_bbox_alpha_gt16": [
+          141,
+          66,
+          1081,
+          1237
+        ],
+        "framing": "full_body_and_weapon_inside_canvas"
+      }
+    }
+  ]
+}

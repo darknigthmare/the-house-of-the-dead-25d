@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "status": "passed",
+  "source_baseline_commit": "711a432cacdb28c7d91e95ad20411faa040a0259",
+  "scope": "Lot 8 motion: native images, additive collections, preserved legacy corrections, actual presentation dispatch/geometry and combat commands. This is not a full-project or graphical-playthrough certification.",
+  "counts": {
+    "new_native_images": 13,
+    "native_bytes": 13354322,
+    "corrections_existing_combat_states": 6,
+    "correction_selection_portrait": 1,
+    "resolved_new_named_pose_gaps": 6,
+    "prior_remaining_gaps": 260,
+    "remaining_named_pose_gaps": 254,
+    "total_registered_visuals": 60,
+    "total_registered_combat_poses": 59,
+    "selection_illustrations": 1,
+    "all_collections_native_bytes": 62606977,
+    "historical_correction_sources_preserved": 7
+  },
+  "build": {
+    "command": [
+      "python",
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/build_manifest.py"
+    ],
+    "exit_code": 0,
+    "result": {
+      "assets": 13,
+      "corrections": 7,
+      "new_poses": 6,
+      "bytes": 13354322,
+      "gaps": {
+        "before": 260,
+        "after": 254,
+        "resolved": 6
+      },
+      "provisional": false
+    }
+  },
+  "checks": [
+    {
+      "name": "godot-incremental-import",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--editor",
+        "--import"
+      ],
+      "exit_code": 0,
+      "seconds": 11.119,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/qa_logs/godot-incremental-import.txt",
+      "sha256": "0b404f4ffc9f558301d9b430722f1c36b691de8cd05ad3330d2965875f2afa81"
+    },
+    {
+      "name": "godot-motion",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_motion.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 7.245,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/qa_logs/godot-motion.txt",
+      "sha256": "39cfdabeafd80cba4dea2e652e16347ba26e7c1de822a5b15c1c0032c1e12463",
+      "diagnostics": []
+    },
+    {
+      "name": "node-motion",
+      "command": [
+        "node",
+        "scripts/verify_dossier_curien_motion.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 4.072,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/qa_logs/node-motion.txt",
+      "sha256": "fbaf38c9980c24cd875ef7ce2bb671fdbe8b68f8f30db132371d3a2803e98285"
+    },
+    {
+      "name": "node-motion-self-test",
+      "command": [
+        "node",
+        "scripts/verify_dossier_curien_motion.mjs",
+        "--self-test"
+      ],
+      "exit_code": 0,
+      "seconds": 2.397,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/qa_logs/node-motion-self-test.txt",
+      "sha256": "c0b9d2ee00e05768103112b0648ba7e2b7dbd79bfda8e5d493227775c2596056"
+    }
+  ],
+  "godot_motion_checks": 315,
+  "godot_motion_failures": 0,
+  "godot_motion_diagnostics": [],
+  "node_self_test_cases": 21,
+  "import": {
+    "project": "/tmp/hotd-support-gallery-yptacn90",
+    "reused_existing_import_cache": true,
+    "new_png_imports": 13,
+    "main_checkout_imported": false,
+    "new_png_sidecars_copied_back": 13,
+    "hud_uid_sidecars_copied_back": [
+      "src/dossier_curien/saga_hud.gd.uid",
+      "tests/test_saga_hud.gd.uid"
+    ]
+  },
+  "runtime_coverage": [
+    "Real imported textures resolve all 13 entries and preserve seven legacy source resources.",
+    "Actual selection illustration chooses the new reception portrait, while the base outfit keeps its separate historical portrait.",
+    "Actual Kate burst command consumes preparation, all nine contact ticks and recovery in both facings, spends three rounds and returns to neutral.",
+    "Actual contact body draw rectangle and transform place the measured MP7 muzzle at the emitted flash origin in both facings.",
+    "Actual walking commands for G and Kate reception consume both walk frames in both facings, keep registered anatomical scale and anchor their recorded pivot to the floor.",
+    "Actual down/down-back inputs consume G crouch and Kate reception low guard; low poses retain anatomical calibration.",
+    "A real hit consumes Kate recoil; a real blocked impact consumes Chariot block without damage.",
+    "Historical pose validation, cosmetics, reload, missing-art fallback, duplicate first-wins and real Rikiya match-end checks remain included."
+  ],
+  "audio_shutdown": {
+    "change": "Wait 100 ms after queue_free/process_frame in the test teardown, allowing the audio mixer to release hit playbacks.",
+    "gameplay_or_audio_disabled": false,
+    "current_run_has_objectdb_warning": false,
+    "prior_diagnostic": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/VALIDATION.json"
+  },
+  "tested_input_snapshot": {
+    "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/TESTED_INPUTS.json",
+    "sha256": "f2e6e417524a72996b1598efcaa9c436ba2675725190274a08cf5f8f3f20c1fd",
+    "recorded_input_files": 323,
+    "all_match_checkout_after_test": true
+  },
+  "final_input_fingerprints": [
+    {
+      "path": "src/dossier_curien/saga_motion.gd",
+      "sha256": "e6677fab019e5a6a382ca1e896811f74aa205b7ae2309373f6dce7866be9e230"
+    },
+    {
+      "path": "src/dossier_curien/presentation.gd",
+      "sha256": "7c661c0546eadae1792633c44ec9f196d12491e94070a7961f5e9bd4316369a4"
+    },
+    {
+      "path": "tests/test_saga_motion.gd",
+      "sha256": "2a7a44eaaec25022092509e457653e45d1f37c56435a6946a1c57da2905eff5a"
+    },
+    {
+      "path": "scripts/verify_dossier_curien_motion.mjs",
+      "sha256": "6596f1695fd27a7d37a3b7c3b03ce391995c7b083be253b00c171d0cb25a5147"
+    },
+    {
+      "path": "src/dossier_curien/combatant.gd",
+      "sha256": "2500c5f7ad6a5ccaf36d71a56ae6c2acbf3bfe5a4d4bf7da8963829a06a34826"
+    },
+    {
+      "path": "src/dossier_curien/saga_hud.gd",
+      "sha256": "61b551366b7a93f910bff17f4362babeed91ace274d45e0efbb80a35cf201699"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+      "sha256": "32de1118c8109313ec3012dcf0e6e94297c9d837aea5e2de2bdb7dbca47542ac"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/selection_plan.json",
+      "sha256": "efef01797be7816558144b97910b85bd79737bb70c6139134eede1720b022538"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "sha256": "7060bed21a95b1a74811f2f936bde57edeca854831e251652fb154cef27151ef"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "sha256": "bec00613233ab4a9fe97f5f14dff32bda2b9224e60c6dd5b99f63e6c5eb3ce48"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/build_manifest.py",
+      "sha256": "4ca0e66f77e979db83091d59b3d07161aa9df5333bdc17201f40cb979d4beb15"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/MANQUANTS.json",
+      "sha256": "e677be48622951a9da87f12253d34344bff3dd4211f8ac0da38ec0f2e96b8366"
+    }
+  ],
+  "native_checks": {
+    "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/NATIVE_CHECKS.json",
+    "sha256": "a929982f05105a0f9ff781fad5658f9d17509474bdd0950706240153782eebe3",
+    "native_source_hashes_compared": 13,
+    "historical_sources_hashes_unchanged": 7,
+    "unchanged_pngs_in_imported_copy": 13
+  },
+  "limits": [
+    "Named drawings and one portrait; not complete animation clips or certified canonical 1:1 reconstruction.",
+    "G and Kate walk2 are raised-knee passing poses. Two distinct drawings are not proof of two opposite heel-strikes or a complete walk cycle.",
+    "The selection portrait is unarmed, and its body-height/pivot metadata do not drive selection fit-to-frame layout.",
+    "Lot 7 reception reload and crouch still need neckline and jewellery harmonization. These fidelity revisions do not increase named-pose gap resolution.",
+    "Manual head-to-chin/mask calibration retains head size but cannot remove native proportion differences without changing the source art.",
+    "No screenshot, interactive graphical/controller playthrough, export, package rebuild or full-project suite is claimed here."
+  ]
+}

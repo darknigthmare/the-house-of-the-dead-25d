@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[5]
 PRODUCTION = Path("docs/dossier_curien/saga/production/support_2026-12-14_lot7")
 ART_ROOT = Path("assets/dossier_curien/support_2026-12-14_lot7")
 MANIFEST = Path("data/assets/dossier_curien_support_2026-12-14_lot7.json")
+INTEGRATION = Path("docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/integration.json")
 EXPECTED = {
     "scarlet_dawn_drake_dagger": ("projectile_asset", "scarlet_dawn"),
     "hotd2_bullet_round": ("hud_asset", "hotd2"),
@@ -77,6 +78,16 @@ def build(inputs_path):
     rows = inputs.get("assets", [])
     if len(rows) != len(EXPECTED) or {row.get("id") for row in rows} != set(EXPECTED):
         raise ValueError("Generation input must describe exactly the six planned support assets")
+    integration_bytes = local_path(INTEGRATION.as_posix()).read_bytes()
+    integration = json.loads(integration_bytes)
+    bindings = integration.get("assets", [])
+    if len(bindings) != 1 or bindings[0].get("id") != "hotd2_bullet_round":
+        raise ValueError("Only the reviewed HOTD2 ammunition display has a runtime binding")
+    binding = bindings[0]
+    if set(binding) != {"id", "runtime_role", "gameplay_enabled", "hud_enabled", "integration_status", "hud_binding", "limitations"}:
+        raise ValueError("The runtime receipt may update usage metadata, not generated artwork")
+    if binding["gameplay_enabled"] is not False or binding["hud_enabled"] is not True:
+        raise ValueError("The HOTD2 binding is a display-only use, without gameplay effects")
     assets = []
     for row in sorted(rows, key=lambda value: value["id"]):
         identity = row["id"]
@@ -109,6 +120,11 @@ def build(inputs_path):
             if key in row:
                 value = row[key]
                 asset[key] = [value] if key == "source_notes" and isinstance(value, str) else value
+        if identity == binding["id"]:
+            asset.update({key: value for key, value in binding.items() if key != "limitations"})
+            asset["limitations"] = binding["limitations"] + COMMON_LIMITATIONS[1:]
+            asset["integration_provenance"] = INTEGRATION.as_posix()
+            asset["integration_sha256"] = sha256(integration_bytes)
         assets.append(asset)
     if len({asset["sha256"] for asset in assets}) != len(assets):
         raise ValueError("The six support assets must have distinct native PNG bytes")
@@ -119,6 +135,8 @@ def build(inputs_path):
         "assets": len(assets), "gallery_entries": len(assets), "support_entries": len(assets),
         "bytes": sum(asset["bytes"] for asset in assets), "characters_added": 0,
         "playable_added": 0, "animation_complete": 0, "gameplay_assets_added": 0,
+        "hud_assets_enabled": sum(asset.get("hud_enabled", False) is True for asset in assets),
+        "archive_only_entries": sum(asset["integration_status"] == "archive_only" for asset in assets),
         "by_game": dict(Counter(asset["game"] for asset in assets)),
         "by_category": dict(Counter(asset["category"] for asset in assets)),
         "by_status": dict(Counter(asset["status"] for asset in assets)),
@@ -126,10 +144,12 @@ def build(inputs_path):
     manifest = {
         "schema_version": 1, "date": "2026-12-14", "timezone": "Europe/Paris",
         "batch": "support_2026-12-14_lot7", "summary": summary,
-        "scope": "Six independent native PNGs available in visual archives; gameplay remains unchanged.",
+        "scope": "Six native PNGs in visual archives; one also displays existing HOTD2 ammunition for James/Gary. Combat rules remain unchanged.",
         "source_baseline_commit": "d09741d5cd731762c28ee3f8383fee621d32c376",
         "historical_gallery_cards_preserved": 93, "total_gallery_cards_after": 99,
         "production_input": {"path": inputs_path, "sha256": sha256(input_bytes)}, "assets": assets,
+        "runtime_revision": "support_hud_2026-12-14_lot8",
+        "runtime_input": {"path": INTEGRATION.as_posix(), "sha256": sha256(integration_bytes)},
     }
     return manifest
 
@@ -152,7 +172,7 @@ def report(manifest):
     lines += [
         "", "## Consultation et portée", "",
         "Le menu **Bestiaire & personnages** ouvre désormais l’écran **Archives visuelles**. Le filtre par épisode, les fiches précédente/suivante et la navigation clavier/manette restent disponibles. Chaque objet indique sa catégorie, son épisode et son statut de référence. Aucun bouton Jouer n’est proposé pour ces éléments.", "",
-        "Les nouvelles illustrations sont consultables dans les archives. Aucun objet ramassable, bonus Original Mode, projectile hostile ou affichage du HUD en partie n’est activé par ce lot. Le projectile livré est le couteau de Drake de Scarlet Dawn. Le projectile propre à Parlor dans HOTD1 reste une lacune distincte, sans nouvelle illustration validée dans ce lot.", "",
+        "Les six illustrations restent consultables dans les archives. Le raccord du lot 8 utilise aussi la cartouche dans le compteur existant de James et Gary, uniquement dans les duels du dossier HOTD2 sans variante d’édition. Les cinq autres supports restent archivés ; aucun objet ramassable, bonus Original Mode ou projectile hostile n’est activé. Le projectile livré est le couteau de Drake de Scarlet Dawn. Le projectile propre à Parlor dans HOTD1 reste une lacune distincte.", "",
         "Les images natives restent intactes. Le manifeste décrit leurs dimensions, alpha et empreintes SHA-256. Le rendu de la galerie conserve le rapport d’aspect et n’écrit pas de nouvelle version du PNG.", "",
         "Les listes des builders autonome et compatibilité, ainsi que du vérificateur de paquet, incluent les nouveaux manifestes motion et support. Cette préparation ne constitue pas un nouvel export web ni un PCK reconstruit.", "",
         "## Références et réserves", "",
@@ -176,6 +196,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--inputs", default=(PRODUCTION / "generation_inputs.json").as_posix())
     parser.add_argument("--check", action="store_true", help="Check the manifest against its inputs without writing files")
+    parser.add_argument("--manifest-only", action="store_true", help="Refresh metadata while preserving the original lot 7 execution report")
     args = parser.parse_args()
     manifest = build(args.inputs)
     encoded = json.dumps(manifest, ensure_ascii=False, indent=2) + "\n"
@@ -184,7 +205,8 @@ def main():
             raise ValueError("Support manifest differs from the native files or generation inputs")
     else:
         (ROOT / MANIFEST).write_text(encoded, encoding="utf-8")
-        (ROOT / PRODUCTION / "RAPPORT.md").write_text(report(manifest), encoding="utf-8")
+        if not args.manifest_only:
+            (ROOT / PRODUCTION / "RAPPORT.md").write_text(report(manifest), encoding="utf-8")
     print(json.dumps({"manifest": MANIFEST.as_posix(), "checked_only": args.check, **manifest["summary"]}, ensure_ascii=False))
 
 

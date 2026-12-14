@@ -2,6 +2,7 @@ extends RefCounted
 
 const Fighter := preload("res://src/dossier_curien/combatant.gd")
 const Motion := preload("res://src/dossier_curien/saga_motion.gd")
+const EpisodeHud := preload("res://src/dossier_curien/saga_hud.gd")
 const ART := "res://assets/dossier_curien/"
 const EXPANSION_ART := {"linda_guard":"res://assets/dossier_curien/expansion/zombie_revenge_characters/linda_rotta_base.png"}
 const Saga := preload("res://src/dossier_curien/saga.gd")
@@ -41,6 +42,7 @@ var pose_emitters := {}
 var pose_profiles: Dictionary = {}
 var saga_props: Array = []
 var motion := Motion.new()
+var episode_hud := EpisodeHud.new()
 var pose_anchors := {}
 var rendered_pose_emitters := {}
 
@@ -49,6 +51,7 @@ static func floor_y(stage: int) -> float:
 	return 651.0 if stage == 3 else 601.0
 
 func load_textures() -> void:
+	episode_hud.load_manifest()
 	contact_emitters.clear()
 	visible_rects.clear()
 	pose_emitters.clear()
@@ -420,8 +423,9 @@ func draw_fighter(c, f, side: int) -> void:
 		var h := (height + breathing) / float(metrics.get("body_fraction",905.0/1024.0))
 		if not authored_pose.is_empty(): h = Motion.canvas_size(authored_pose,height+breathing).y
 		elif painted_low: h = linda_low_canvas_size(art.get_size(),height+breathing).y
-		# Kate's two outfits keep the earlier alpha-16 body calibration.
-		if f.id == 6 and displayed_pose in ["_walk1", "_walk2"]:
+		# Legacy Kate walking art keeps its earlier alpha-16 calibration.
+		# Registered Motion drawings already carry their native scale and pivot.
+		if f.id == 6 and displayed_pose in ["_walk1", "_walk2"] and authored_pose.is_empty():
 			var bounds := visible_bounds(art)
 			if bounds.has_area():
 				h = (height + breathing) * art.get_height() / bounds.size.y
@@ -643,7 +647,12 @@ func hud(c) -> void:
 		var status: String = ("%s   %d / %d" % [move_name,f.ammo,f.profile.ammo]) if int(f.profile.ammo) > 0 else move_name
 		if f.combo > 1: status += "     %d COUPS" % f.combo
 		if f.guarding: status += "     GARDE"
-		heading(c,Vector2(x,91),status,17,BONE,469,align)
+		var status_width := 469.0
+		if episode_hud.applies_to(c, f):
+			var width := episode_hud.row_width()
+			status_width -= width + 12.0
+			episode_hud.draw_ammunition(c, f, Vector2(x + 469.0 - width, 68.0))
+		heading(c,Vector2(x,91),status,17,BONE,status_width,align)
 	heading(c,Vector2(520,52),"∞" if c.mode==4 else str(ceili(float(c.clock_ticks)/60)),42,BONE,240,HORIZONTAL_ALIGNMENT_CENTER)
 	heading(c,Vector2(520,83),"%d    /    %d" % [c.wins[0],c.wins[1]],18,GOLD,240,HORIZONTAL_ALIGNMENT_CENTER)
 	c.draw_rect(Rect2(0,664,1280,56),Color("10151cdd"))

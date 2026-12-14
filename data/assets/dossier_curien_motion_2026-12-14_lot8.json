@@ -1,0 +1,1209 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "repository": "darknigthmare/the-house-of-the-dead-25d",
+  "source_commit": "711a432cacdb28c7d91e95ad20411faa040a0259",
+  "scope": "Seven corrected legacy Kate reception visuals (six combat states plus selection portrait), and six genuinely missing combat poses. Preserved historical source pixels; no new fighter or complete animation.",
+  "provisional": false,
+  "summary": {
+    "assets": 13,
+    "bytes": 13354322,
+    "unique_sha256": 13,
+    "corrected_existing_visuals": 7,
+    "resolved_named_pose_gaps": 6,
+    "selection_illustrations": 1,
+    "by_origin": {
+      "generated_imagegen_native": 13
+    }
+  },
+  "assets": [
+    {
+      "id": "kate_soiree_guard",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        23,
+        1163,
+        1294
+      ],
+      "visible_bbox": [
+        246,
+        56,
+        968,
+        1267
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        245,
+        54,
+        968,
+        1268
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 858089,
+      "sha256": "040597ac196c7198dd501da832375e689af180d430fe5cbaa46c41b430e2edff",
+      "pivot_px": [
+        600,
+        1267
+      ],
+      "standing_height_px": 1206.667,
+      "anchors_px": {
+        "left_shoe_support": [
+          291,
+          1267
+        ],
+        "right_shoe_support": [
+          890,
+          1254
+        ],
+        "barrel_review": [
+          906,
+          414
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 196 px versus reference 147 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_guard",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Default standing combat art and legacy neutral fallback for this costume."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "sha256": "179f6d14ce38296e6efe04150d33d5d1d9ffa2eddb6c6d7a6fe31a4d5df01b03",
+        "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+      }
+    },
+    {
+      "id": "kate_soiree_windup",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        27,
+        1234,
+        1254
+      ],
+      "visible_bbox": [
+        217,
+        98,
+        1019,
+        1212
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        217,
+        97,
+        1020,
+        1213
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 886006,
+      "sha256": "e341ff3bc5e60506684ad8abf56d494ea5a4ec1201ae3a57ad281d0875af74df",
+      "pivot_px": [
+        570,
+        1212
+      ],
+      "standing_height_px": 1311.327,
+      "anchors_px": {
+        "left_shoe_support": [
+          302,
+          1212
+        ],
+        "right_shoe_support": [
+          968,
+          1208
+        ],
+        "barrel_review": [
+          950,
+          481
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 213 px versus reference 147 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_windup",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "assets/dossier_curien/saga/kate_soiree_windup.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Special action before its existing first contact tick."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/kate_soiree_windup.png",
+        "sha256": "4f6e19b559150ce3d73f2f069146e9f2c6748edd869323e2936ff42aeb28a961",
+        "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+      }
+    },
+    {
+      "id": "kate_soiree_contact",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        31,
+        21,
+        1224,
+        1254
+      ],
+      "visible_bbox": [
+        263,
+        65,
+        1042,
+        1221
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        263,
+        64,
+        1042,
+        1222
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 831068,
+      "sha256": "b155f0dd50c7cc29e22e070189b29078a2aeb1322259c36029c6a55cb5b5eaf3",
+      "pivot_px": [
+        560,
+        1221
+      ],
+      "standing_height_px": 1108.163,
+      "anchors_px": {
+        "left_shoe_support": [
+          301,
+          1221
+        ],
+        "right_shoe_support": [
+          904,
+          1217
+        ],
+        "muzzle_rim": [
+          1041,
+          253
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 180 px versus reference 147 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_contact",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "assets/dossier_curien/saga/kate_soiree_contact.png",
+        "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing special pulse contact windows; measured MP7 muzzle supplies the drawn flash/trace origin."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/kate_soiree_contact.png",
+        "sha256": "a1ed59c8d37f4afae1fc9a97825fe3adb18ac3fa2e6172064a839e431c4ffa16",
+        "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+      },
+      "emitter_px": [
+        1041,
+        253
+      ]
+    },
+    {
+      "id": "kate_soiree_recoil",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        62,
+        19,
+        1198,
+        1312
+      ],
+      "visible_bbox": [
+        324,
+        31,
+        1023,
+        1289
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        323,
+        30,
+        1023,
+        1289
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 840809,
+      "sha256": "05eb1c349a282363540eefe332ba80791173457d1de6f83387d80414a9a5ab50",
+      "pivot_px": [
+        675,
+        1289
+      ],
+      "standing_height_px": 1194.354,
+      "anchors_px": {
+        "support_sole": [
+          494,
+          1289
+        ],
+        "raised_sole": [
+          978,
+          1138
+        ],
+        "barrel_review": [
+          935,
+          345
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 194 px versus reference 147 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_recoil",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "assets/dossier_curien/saga/kate_soiree_recoil.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Positive stun timer takes precedence over ordinary action art."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/kate_soiree_recoil.png",
+        "sha256": "72a5e2b8cc27ee5419293b66c326a7ce36eb5a2c241817f814167be9440a985f",
+        "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+      }
+    },
+    {
+      "id": "kate_soiree_walk1",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        21,
+        1177,
+        1312
+      ],
+      "visible_bbox": [
+        178,
+        66,
+        949,
+        1243
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        177,
+        65,
+        949,
+        1244
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 759665,
+      "sha256": "5530c334656edcb11fdc6f67d61b5a1c9f30628e0fb122b407cf0f380f5a7618",
+      "pivot_px": [
+        590,
+        1243
+      ],
+      "standing_height_px": 1175.884,
+      "anchors_px": {
+        "leading_heel": [
+          801,
+          1243
+        ],
+        "leading_toe": [
+          917,
+          1241
+        ],
+        "trailing_toe": [
+          252,
+          1230
+        ],
+        "barrel_review": [
+          890,
+          422
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 191 px versus reference 147 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_walk1",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "assets/dossier_curien/saga/kate_soiree_walk1.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded movement with both walk drawings available; first authored slot of the existing gait."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/kate_soiree_walk1.png",
+        "sha256": "8f8f2148496c0d216a929202f23ff9270ce8e409035f9fbe510faa2c493cb8b5",
+        "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+      }
+    },
+    {
+      "id": "kate_soiree_walk2",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        0,
+        43,
+        1010,
+        1504
+      ],
+      "visible_bbox": [
+        262,
+        72,
+        806,
+        1498
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        261,
+        72,
+        807,
+        1499
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 1626953,
+      "sha256": "bb0ca0bcaa1894e528742c86d04513d2f730f25f3686c85f302af93103314592",
+      "pivot_px": [
+        435,
+        1498
+      ],
+      "standing_height_px": 1372.891,
+      "anchors_px": {
+        "support_toe": [
+          450,
+          1498
+        ],
+        "support_heel": [
+          355,
+          1487
+        ],
+        "raised_toe": [
+          571,
+          1310
+        ],
+        "barrel_review": [
+          804,
+          485
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 223 px versus reference 147 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_walk2",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "assets/dossier_curien/saga/kate_soiree_walk2.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14/mp7_manufacturer_stage.webp"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded movement with both walk drawings available; second authored slot of the existing gait."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/kate_soiree_walk2.png",
+        "sha256": "41c9cf07fa04929bbda6d236cd4825836763ddedeb1c666516de8b08060c2c1b",
+        "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+      }
+    },
+    {
+      "id": "kate_soiree_select",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "select",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_select.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        9,
+        1238,
+        1242
+      ],
+      "visible_bbox": [
+        162,
+        14,
+        1085,
+        1230
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        161,
+        13,
+        1086,
+        1232
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 1787896,
+      "sha256": "80c007a97d4240bac3b03d1b0641dba9d2c928f346976b175ceeff74606a8bfd",
+      "pivot_px": [
+        630,
+        1233
+      ],
+      "standing_height_px": 3706.19,
+      "anchors_px": {
+        "eye_line": [
+          767,
+          390
+        ],
+        "collar_centre": [
+          643,
+          746
+        ]
+      },
+      "runtime_role": "selection_illustration",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "calibration_used_by_runtime": false,
+      "calibration_notes": "Selection layout fits the native canvas into its existing frame; body-scale and pivot metadata do not drive this portrait.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_select",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "assets/dossier_curien/saga/kate_soiree_select.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:illustration",
+        "condition": "Selection illustration for Kate reception, fitted into the existing portrait frame; never selected as combat action art."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/kate_soiree_select.png",
+        "sha256": "1007e46b09e1f33a08180468d8a8bbf6be3f3201a7debe954061e1aa3710c3e1",
+        "reason": "Portrait identity/official-reference alignment; previous bust has no visible weapon."
+      }
+    },
+    {
+      "id": "kate_soiree_recovery",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "recovery",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        0,
+        23,
+        1010,
+        1536
+      ],
+      "visible_bbox": [
+        107,
+        53,
+        900,
+        1500
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        106,
+        51,
+        900,
+        1501
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 1891758,
+      "sha256": "48270963a420fa570ec89046b896ae0ec6fb887727338b26c667efb9f98cc299",
+      "pivot_px": [
+        480,
+        1500
+      ],
+      "standing_height_px": 1323.639,
+      "anchors_px": {
+        "left_shoe_support": [
+          151,
+          1500
+        ],
+        "right_shoe_support": [
+          837,
+          1495
+        ],
+        "barrel_review": [
+          857,
+          518
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 215 px versus reference 147 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_recovery",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Special recovery outside pulse-contact windows, until the existing action ends."
+      }
+    },
+    {
+      "id": "kate_soiree_crouch_guard",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png",
+      "dimensions": [
+        1234,
+        1275
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1214,
+        1275
+      ],
+      "visible_bbox": [
+        141,
+        67,
+        1080,
+        1236
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        141,
+        66,
+        1081,
+        1237
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 1481002,
+      "sha256": "3e47e2f5f87b4ae1e5d93fd8fff5d5b26816c8b46142d95c9aca6c38682d08be",
+      "pivot_px": [
+        600,
+        1236
+      ],
+      "standing_height_px": 1760.748,
+      "anchors_px": {
+        "rear_shoe_support": [
+          213,
+          1216
+        ],
+        "front_shoe_support": [
+          1048,
+          1226
+        ],
+        "folded_skirt_support": [
+          536,
+          1236
+        ],
+        "barrel_review": [
+          906,
+          199
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 286 px versus reference 147 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_crouch_guard",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official_background.jpg"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded down-back input without action; dedicated low-guard drawing."
+      }
+    },
+    {
+      "id": "g_walk1",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        41,
+        19,
+        1228,
+        1229
+      ],
+      "visible_bbox": [
+        286,
+        83,
+        933,
+        1163
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        286,
+        82,
+        934,
+        1163
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 424684,
+      "sha256": "d20ae72808a02fbd546be2539c2b6620655321baecae22916f053edcfd529aa1",
+      "pivot_px": [
+        600,
+        1163
+      ],
+      "standing_height_px": 1127.769,
+      "anchors_px": {
+        "leading_heel": [
+          770,
+          1163
+        ],
+        "trailing_toe": [
+          395,
+          1153
+        ],
+        "barrel_review": [
+          913,
+          282
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 162 px versus reference 130 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "g_walk1",
+      "references": [
+        "assets/dossier_curien/g_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded movement with both walk drawings available; first authored slot of the existing gait."
+      }
+    },
+    {
+      "id": "g_walk2",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        41,
+        31,
+        1154,
+        1178
+      ],
+      "visible_bbox": [
+        427,
+        68,
+        849,
+        1166
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        427,
+        68,
+        850,
+        1167
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 391978,
+      "sha256": "26df4a85584a482248d114f73e530b3933190993c1fb2e421451efe540032605",
+      "pivot_px": [
+        565,
+        1166
+      ],
+      "standing_height_px": 1113.846,
+      "anchors_px": {
+        "support_sole": [
+          514,
+          1166
+        ],
+        "raised_sole": [
+          693,
+          1028
+        ],
+        "barrel_review": [
+          845,
+          263
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 160 px versus reference 130 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "g_walk2",
+      "references": [
+        "assets/dossier_curien/g_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded movement with both walk drawings available; second authored slot of the existing gait."
+      }
+    },
+    {
+      "id": "g_crouch",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        73,
+        37,
+        1214,
+        1254
+      ],
+      "visible_bbox": [
+        260,
+        186,
+        997,
+        1139
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        260,
+        185,
+        998,
+        1140
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 644626,
+      "sha256": "ff8ba54e319a7c1cd392ca99a3ee1583691d693897570d9ddc3cccf80ce5dda0",
+      "pivot_px": [
+        560,
+        1139
+      ],
+      "standing_height_px": 1559.385,
+      "anchors_px": {
+        "rear_shoe_support": [
+          333,
+          1135
+        ],
+        "front_shoe_support": [
+          865,
+          1127
+        ],
+        "knee_support": [
+          579,
+          1139
+        ],
+        "barrel_review": [
+          989,
+          415
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 224 px versus reference 130 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "g_crouch",
+      "references": [
+        "assets/dossier_curien/g_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded down input without action; reused for low guard if dedicated low-guard art is absent."
+      }
+    },
+    {
+      "id": "chariot_block",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        21,
+        1228,
+        1254
+      ],
+      "visible_bbox": [
+        76,
+        27,
+        1210,
+        1221
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        75,
+        26,
+        1211,
+        1221
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 929788,
+      "sha256": "8d17d0ab7bf7f29f009ccfb6148196fa3132ae68705cf8a0b5215a7f838aa198",
+      "pivot_px": [
+        540,
+        1221
+      ],
+      "standing_height_px": 1072.363,
+      "anchors_px": {
+        "left_sole": [
+          142,
+          1221
+        ],
+        "right_sole": [
+          990,
+          1220
+        ],
+        "left_weapon_grip": [
+          387,
+          558
+        ],
+        "right_weapon_grip": [
+          708,
+          403
+        ]
+      },
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Manual crown-to-chin/mask span 173 px versus reference 146 px. Standing-equivalent scale excludes weapon extents and low-pose silhouette height.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json",
+      "provenance_asset_id": "chariot_block",
+      "references": [
+        "assets/dossier_curien/chariot_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing standing blocked-impact timer, or stationary standing guard."
+      }
+    }
+  ]
+}

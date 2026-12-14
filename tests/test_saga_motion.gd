@@ -3,6 +3,34 @@ const Fighter := preload("res://src/dossier_curien/combatant.gd")
 const Painter := preload("res://src/dossier_curien/presentation.gd")
 const Motion := preload("res://src/dossier_curien/saga_motion.gd")
 const Arena := preload("res://src/dossier_curien/arena.gd")
+
+# Records the real presentation calls with real imported textures. This is a
+# geometry/dispatch probe, not a rendered screenshot or a replacement loader.
+class PaintRecorder:
+	extends RefCounted
+	const Fighter := preload("res://src/dossier_curien/combatant.gd")
+	var costumes := preload("res://src/dossier_curien/saga_costumes.gd").new()
+	var phase := "fight"
+	var resume_phase := ""
+	var case_id := "scarlet"
+	var preview := 6
+	var winner := -1
+	var stage := 0
+	var elapsed := 0
+	var finish_ticks := 72
+	var transform := Transform2D.IDENTITY
+	var drawings: Array = []
+	var flashes: Array = []
+	func clear() -> void:
+		drawings.clear()
+		flashes.clear()
+		transform = Transform2D.IDENTITY
+	func draw_set_transform_matrix(value: Transform2D) -> void: transform = value
+	func draw_texture_rect(texture: Texture2D, rectangle: Rect2, _tile: bool, _modulate := Color.WHITE) -> void:
+		drawings.append({"texture":texture, "rect":rectangle, "transform":transform})
+	func draw_line(_from: Vector2, _to: Vector2, _color: Color, _width := 1.0, _antialiased := false) -> void: pass
+	func draw_circle(position: Vector2, _radius: float, _color: Color) -> void: flashes.append(position)
+
 var checks := 0
 var failures := 0
 func check(ok: bool, label: String) -> void:
@@ -276,10 +304,111 @@ func lot7_runtime_poses() -> void:
 	check(painter.pose_suffix(kate,"kate_soiree")=="_crouch", "Kate reception down input selects her dedicated low pose")
 	check(is_equal_approx(painter.pose_height(kate,"kate_soiree","_crouch"),266.0), "Kate low pose uses anatomical calibration without extra shrink")
 	kate.step(-1,true,"",1000)
-	check(painter.pose_suffix(kate,"kate_soiree")=="_crouch", "Kate low guard keeps the crouched artwork while dedicated low-guard art is absent")
+	# Keep exercising the fallback even after a later lot supplies low-guard art.
+	painter.motion.entries.erase("kate_soiree_crouch_guard")
+	check(painter.pose_suffix(kate,"kate_soiree")=="_crouch", "Kate low guard keeps crouch art when dedicated low-guard art is unavailable")
 	check(not painter.motion.has_pose("kate","reload") and not painter.motion.has_pose("kate","crouch"), "Reception costume drawings never replace the base outfit")
 	kate.step(0,false,"",1000)
 	check(painter.pose_suffix(kate,"kate_soiree")=="", "Kate returns to the existing standing outfit after release")
+
+func lot8_runtime_visuals() -> void:
+	var painter := Painter.new()
+	painter.load_textures()
+	var canvas := PaintRecorder.new()
+	var additions = JSON.parse_string(FileAccess.get_file_as_string("res://data/assets/dossier_curien_motion_2026-12-14_lot8.json"))
+	for item in additions.assets:
+		var texture := painter.classic_art(item.id) if item.art_id in ["g","chariot"] else painter.saga_texture(item.id)
+		check(texture != null and texture.resource_path=="res://"+str(item.path), "Lot 8 real texture resolves through the presentation loader: "+str(item.id))
+		if item.has("legacy_replacement"):
+			check(ResourceLoader.exists("res://"+str(item.legacy_replacement.path)), "Corrected drawing retains the historical source resource: "+str(item.id))
+	canvas.phase = "select"
+	painter.illustration(canvas)
+	check(canvas.drawings.size()==1 and canvas.drawings[0].texture.resource_path.ends_with("motion_2026-12-14_lot8/kate_soiree_select.png"), "Actual reception selection layout consumes the corrected portrait")
+	canvas.costumes.preference[6] = 1
+	canvas.clear()
+	painter.illustration(canvas)
+	check(canvas.drawings.size()==1 and canvas.drawings[0].texture.resource_path.ends_with("saga/kate_select.png"), "Base-outfit selection keeps its own portrait")
+	canvas.costumes.preference[6] = 0
+	canvas.phase = "fight"
+	var kate := Fighter.new(6,400,1)
+	canvas.clear()
+	painter.draw_fighter(canvas,kate,0)
+	check(canvas.drawings.size()==1 and canvas.drawings[0].texture.resource_path.ends_with("motion_2026-12-14_lot8/kate_soiree_guard.png"), "Actual neutral fight draw uses corrected guard rather than selection art")
+	for facing in [-1,1]:
+		kate = Fighter.new(6,400,facing)
+		var other_x := 1000.0 if facing==1 else 0.0
+		kate.step(0,false,"special",other_x)
+		var seen := {}
+		var contact_count := 0
+		var emitter_matches_body := true
+		var flash_matches_muzzle := true
+		var authored_paths := true
+		var contact: Dictionary = painter.motion.get_entry("kate_soiree_contact")
+		var duration := int(kate.move_data().end)
+		for tick in duration:
+			canvas.clear()
+			var pose := painter.pose_suffix(kate,"kate_soiree")
+			seen[pose] = true
+			painter.draw_fighter(canvas,kate,0)
+			if pose in ["_windup","_contact","_recovery"]:
+				authored_paths = authored_paths and canvas.drawings.size()==1 and canvas.drawings[0].texture.resource_path.ends_with("motion_2026-12-14_lot8/kate_soiree"+pose+".png")
+			if pose=="_contact" and canvas.drawings.size()==1:
+				contact_count += 1
+				var drawing: Dictionary = canvas.drawings[0]
+				var muzzle: Vector2 = Vector2(contact.emitter_px[0],contact.emitter_px[1]) / drawing.texture.get_size()
+				var expected: Vector2 = drawing.transform * (drawing.rect.position + muzzle*drawing.rect.size)
+				var actual: Dictionary = painter.rendered_pose_emitters.get(0,{})
+				emitter_matches_body = emitter_matches_body and actual.get("pose","")=="_contact" and actual.get("position",Vector2.INF).is_equal_approx(expected)
+				flash_matches_muzzle = flash_matches_muzzle and canvas.flashes.size()==1 and canvas.flashes[0].is_equal_approx(expected)
+			kate.step(0,false,"",other_x)
+		check(seen.has("_windup") and seen.has("_contact") and seen.has("_recovery") and authored_paths, "Real Kate burst consumes corrected preparation, contact and new recovery: "+str(facing))
+		check(contact_count==9 and emitter_matches_body and flash_matches_muzzle, "All three real burst pulses originate at the MP7 rim in this facing: "+str(facing))
+		check(kate.action=="" and kate.ammo==9 and painter.pose_suffix(kate,"kate_soiree")=="", "Corrected burst retains three-round cost and returns to neutral: "+str(facing))
+	for identity in [1,6]:
+		var art_id: String = "g" if identity==1 else "kate_soiree"
+		for facing in [-1,1]:
+			var walker := Fighter.new(identity,400,facing)
+			var seen := {}
+			var native_geometry := true
+			for tick in 24:
+				walker.step(facing,false,"",1000.0 if facing==1 else 0.0)
+				var pose := painter.pose_suffix(walker,art_id)
+				seen[pose] = true
+				canvas.clear()
+				painter.draw_fighter(canvas,walker,0)
+				if pose in ["_walk1","_walk2"]:
+					var item: Dictionary = painter.motion.get_entry(art_id+pose)
+					var drawing: Dictionary = canvas.drawings[0]
+					var pivot: Vector2 = Vector2(item.pivot_px[0],item.pivot_px[1]) / drawing.texture.get_size()
+					var foot: Vector2 = drawing.transform * (drawing.rect.position+pivot*drawing.rect.size)
+					native_geometry = native_geometry and drawing.texture.resource_path==item.path and drawing.rect.size.is_equal_approx(Motion.canvas_size(item,float(walker.profile.height))) and foot.is_equal_approx(Vector2(walker.x,Painter.floor_y(0)))
+			check(seen.has("_walk1") and seen.has("_walk2") and native_geometry, "Actual walking paint preserves registered scale and planted pivot: "+art_id+" "+str(facing))
+	var agent_g := Fighter.new(1,400,1)
+	agent_g.step(0,true,"",1000)
+	canvas.clear()
+	painter.draw_fighter(canvas,agent_g,0)
+	var g_low: Dictionary = painter.motion.get_entry("g_crouch")
+	check(painter.pose_suffix(agent_g)=="_crouch" and canvas.drawings[0].texture.resource_path==g_low.path and canvas.drawings[0].rect.size.is_equal_approx(Motion.canvas_size(g_low,267.0)), "Real G down input paints calibrated crouch without the legacy extra shrink")
+	kate = Fighter.new(6,400,1)
+	kate.step(-1,true,"",1000)
+	canvas.clear()
+	painter.draw_fighter(canvas,kate,0)
+	check(kate.guarding and painter.pose_suffix(kate,"kate_soiree")=="_crouch_guard" and canvas.drawings[0].texture.resource_path.ends_with("motion_2026-12-14_lot8/kate_soiree_crouch_guard.png"), "Real reception down-back input consumes dedicated low guard")
+	var attacker := Fighter.new(0,470,-1)
+	attacker.begin("light")
+	attacker.tick = int(attacker.move_data().start)
+	kate = Fighter.new(6,400,1)
+	check(attacker.hit(kate), "Actual hit starts Kate's corrected damage reaction")
+	canvas.clear()
+	painter.draw_fighter(canvas,kate,0)
+	check(painter.pose_suffix(kate,"kate_soiree")=="_recoil" and canvas.drawings[0].texture.resource_path.ends_with("motion_2026-12-14_lot8/kate_soiree_recoil.png"), "Actual stun paints corrected reception recoil")
+	var chariot := Fighter.new(2,400,1)
+	chariot.step(-1,false,"",470)
+	attacker.connected = false
+	check(not attacker.hit(chariot) and chariot.block_ticks>0 and chariot.health==100, "Actual Chariot guard impact keeps existing damage rules")
+	canvas.clear()
+	painter.draw_fighter(canvas,chariot,0)
+	check(painter.pose_suffix(chariot)=="_block" and canvas.drawings[0].texture.resource_path.ends_with("motion_2026-12-14_lot8/chariot_block.png"), "Actual Chariot blocked impact consumes its new drawing")
 
 func press(arena, keycode: int) -> void:
 	var event := InputEventKey.new()
@@ -359,6 +488,9 @@ func rikiya_match_end_states() -> void:
 	# Match sheets defer their old controls' deletion; let the real scene tree
 	# complete that cleanup before closing this headless integration test.
 	await process_frame
+	# Audio playback references drain on the mixer thread after the player stops.
+	# Let that thread release the three hit voices before engine shutdown.
+	await create_timer(0.1).timeout
 
 func run() -> void:
 	manifest_validation()
@@ -366,6 +498,7 @@ func run() -> void:
 	pose_selection_and_scale()
 	rikiya_runtime_poses()
 	lot7_runtime_poses()
+	lot8_runtime_visuals()
 	await rikiya_match_end_states()
 	print("SAGA MOTION: %d checks, %d failures" % [checks,failures])
 	quit(0 if failures==0 else 1)

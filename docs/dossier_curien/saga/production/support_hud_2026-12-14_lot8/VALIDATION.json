@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "status": "passed",
+  "source_baseline_commit": "711a432",
+  "scope": "Targeted HOTD2 cartridge HUD binding, actual native texture, real fighter commands, gallery metadata and package syntax; not the full project or lot 8 motion validation",
+  "counts": {
+    "gallery_cards": 99,
+    "historical_character_cards": 93,
+    "support_cards": 6,
+    "hud_assets_enabled": 1,
+    "archive_only_supports": 5,
+    "new_fighters": 0,
+    "new_items_or_projectile_behaviors": 0,
+    "new_images": 0
+  },
+  "binding": {
+    "consumer": "dossier_curien_ammunition",
+    "case_id": "hotd2",
+    "edition_id": "",
+    "fighter_ids": [
+      "james",
+      "gary"
+    ],
+    "capacity": 6
+  },
+  "checks": [
+    {
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_hud.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 0.465,
+      "log": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/godot-hud.txt",
+      "name": "godot-hud",
+      "sha256": "cc15c280d038c6d4ee2315fe9ba5f4f0c8a82b87138b481ed277cd5409d3133a"
+    },
+    {
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_gallery.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 0.419,
+      "log": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/godot-gallery-fixtures.txt",
+      "name": "godot-gallery-fixtures",
+      "sha256": "84e0f85b3dcc886d631a6e8ce7bb33e90f863ad75ac573ee97968f253df72d1b"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/verify_dossier_curien_gallery.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 4.085,
+      "log": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/node-gallery.txt",
+      "name": "node-gallery",
+      "sha256": "ff86b3d13472d04b235f5a84bd52052a8fb723f49cc8f73052a39be9d41900d3"
+    },
+    {
+      "command": [
+        "node",
+        "scripts/verify_dossier_curien_gallery.mjs",
+        "--self-test"
+      ],
+      "exit_code": 0,
+      "seconds": 14.155,
+      "log": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/node-gallery-self-test.txt",
+      "name": "node-gallery-self-test",
+      "sha256": "9bfed285fa050bf2423e32bdaff085b3b08d51803c70cdc2f7e059d2825ccf41"
+    },
+    {
+      "command": [
+        "python3",
+        "docs/dossier_curien/saga/production/support_2026-12-14_lot7/build_manifest.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.425,
+      "log": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/manifest-check.txt",
+      "name": "manifest-check",
+      "sha256": "ed1114ff63719f094ca5d6aa82c693ff43ceb9d9ab20e3ba69975a0cd9d6d635"
+    },
+    {
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--check-only",
+        "--script",
+        "res://scripts/verify_dossier_curien_pack.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 0.316,
+      "log": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/pack-parser.txt",
+      "name": "pack-parser",
+      "sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd",
+      "raw_output_sha256_before_trailing_blank_line_normalization": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "log_normalization": "Trailing blank lines removed only; diagnostic content and exit code unchanged."
+    },
+    {
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--check-only",
+        "--script",
+        "res://scripts/build_dossier_curien_pack.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 0.315,
+      "log": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/standalone-parser.txt",
+      "name": "standalone-parser",
+      "sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd",
+      "raw_output_sha256_before_trailing_blank_line_normalization": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "log_normalization": "Trailing blank lines removed only; diagnostic content and exit code unchanged."
+    },
+    {
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--check-only",
+        "--script",
+        "res://scripts/build_dossier_curien_compat.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 0.215,
+      "log": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/compat-parser.txt",
+      "name": "compat-parser",
+      "sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd",
+      "raw_output_sha256_before_trailing_blank_line_normalization": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "log_normalization": "Trailing blank lines removed only; diagnostic content and exit code unchanged."
+    }
+  ],
+  "godot_hud_checks": 140,
+  "godot_hud_failures": 0,
+  "godot_fixture_checks": 64,
+  "node_fixture_cases": 54,
+  "tested_input_fingerprints": [
+    {
+      "path": "src/dossier_curien/saga_hud.gd",
+      "sha256": "61b551366b7a93f910bff17f4362babeed91ace274d45e0efbb80a35cf201699"
+    },
+    {
+      "path": "src/dossier_curien/presentation.gd",
+      "sha256": "7c661c0546eadae1792633c44ec9f196d12491e94070a7961f5e9bd4316369a4"
+    },
+    {
+      "path": "src/dossier_curien/saga_bestiary.gd",
+      "sha256": "749d32c05bfd815049dfdbac93f2847b074df0f8214b1a99b89f300a22a4b4d4"
+    },
+    {
+      "path": "tests/test_saga_hud.gd",
+      "sha256": "3c30a06344893429922d97906e0a769634b9b5513b6fc0d1ddd4f4e9cad00e20"
+    },
+    {
+      "path": "tests/test_saga_gallery.gd",
+      "sha256": "0b5ca577ea6d1f90db1a2bbb4724d65a4b35e3f10e78e44e1a90468c2c3344c6"
+    },
+    {
+      "path": "tests/test_saga_expansion.gd",
+      "sha256": "f33e0d6a593a3411dbb1afc546bab9396f100c7fc7667da4c6ceac1975faf75b"
+    },
+    {
+      "path": "data/assets/dossier_curien_support_2026-12-14_lot7.json",
+      "sha256": "5ec745a2a41fffa5c3f8542d5a034cd0364f6f5fe98e3239614419e3252d44e7"
+    },
+    {
+      "path": "scripts/verify_dossier_curien_pack.gd",
+      "sha256": "c8a2c13226834b69a5ede7d6f8f6f9deaea3827dc2fcea419eeb6fae828b8c99"
+    },
+    {
+      "path": "scripts/build_dossier_curien_pack.gd",
+      "sha256": "f98dea131dac9213034be5b76fab064ce35603c12cc14b124d9846c918e1bb46"
+    },
+    {
+      "path": "scripts/build_dossier_curien_compat.gd",
+      "sha256": "0cfec38b3737552d708c72ca462f05562ddcb62ba85dde2f630db9aa63e47fe5"
+    },
+    {
+      "path": "src/dossier_curien/combatant.gd",
+      "sha256": "2500c5f7ad6a5ccaf36d71a56ae6c2acbf3bfe5a4d4bf7da8963829a06a34826"
+    },
+    {
+      "path": "src/dossier_curien/saga.gd",
+      "sha256": "1009a17f2dd0a0752facdeb9cd654eef3c1e3f101d74a5a4033bfc2e54df66d2"
+    },
+    {
+      "path": "src/dossier_curien/saga_archives.gd",
+      "sha256": "c6118acf934f9b1aa3aaf2c5a3b1a7d12df3838d8dedbf75e4ebbefe033e4b95"
+    }
+  ],
+  "native_images": [
+    {
+      "id": "hotd2_bullet_round",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_bullet_round.png",
+      "sha256": "9dd12630bfb9139a6bfaf991f4dd8f370a942080beefda5a9641485f2c411634",
+      "unchanged_since_lot7": true
+    },
+    {
+      "id": "hotd2_chamber_plus2",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_chamber_plus2.png",
+      "sha256": "7c3b6bb79c68587ba313639b4f3be5faac08afb047258354282d1518c7ce8e7a",
+      "unchanged_since_lot7": true
+    },
+    {
+      "id": "hotd2_gem",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_gem.png",
+      "sha256": "92ae84f8fe88acc79b91617f8fd8e15a1b0906994b23b031eddeea302066fb88",
+      "unchanged_since_lot7": true
+    },
+    {
+      "id": "hotd2_life_flame",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_life_flame.png",
+      "sha256": "ff22a5f930820eb15de826ae2e6d1ec23cede8c6088c56171e87eae2b9076c92",
+      "unchanged_since_lot7": true
+    },
+    {
+      "id": "scarlet_dawn_drake_dagger",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/scarlet_dawn_drake_dagger.png",
+      "sha256": "af22e85e26cd8a3787ad1512e6b3c24b2fb13cf32d902d438d31e6bce256329c",
+      "unchanged_since_lot7": true
+    },
+    {
+      "id": "scarlet_dawn_life_case",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/scarlet_dawn_life_case.png",
+      "sha256": "f151c2c877982190334c7da4796f1b03ec496fe10c97aa8dd62d2d01b36e0dfb",
+      "unchanged_since_lot7": true
+    }
+  ],
+  "audio_shutdown_diagnosis": {
+    "baseline": "Unmodified lot 7 motion test at 711a432, in the existing imported temporary project",
+    "baseline_checks": 276,
+    "baseline_failures": 0,
+    "baseline_leaks": {
+      "AudioStreamWAV": 1,
+      "AudioStreamPlaybackWAV": 3
+    },
+    "candidate": "await create_timer(0.1).timeout immediately after the existing process_frame cleanup wait",
+    "candidate_checks": 276,
+    "candidate_failures": 0,
+    "candidate_warnings": [],
+    "checkout_test_modified_by_this_agent": false,
+    "temporary_test_restored": true,
+    "owner_integrating_fix": "integrate_motion",
+    "logs": [
+      {
+        "path": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/motion-audio-before.txt",
+        "sha256": "f29137a94152b0a58f1f7e59baa15dfbf543f833d76c795499bc53f31523b8e3"
+      },
+      {
+        "path": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/motion-audio-after-drain.txt",
+        "sha256": "bac5f5039f762d273965d9432e3ef13bf45304401969be6992d89ffa2437eadb"
+      }
+    ]
+  },
+  "initial_issue_resolved": {
+    "cause": "GDScript dictionary equality distinguishes JSON float capacity 6.0 from integer 6. Per-field comparison now accepts the same numeric value while requiring the exact key set.",
+    "log": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/qa_logs/godot-hud-before-binding-fix.txt",
+    "final_native_test_passed": true
+  },
+  "independent_review": {
+    "reviewer": "integrate_motion",
+    "scope": "Strict episode/edition/identity binding, no counter mutations, full native canvas and two HUD sides, retained motion scaling fix",
+    "concrete_defects_reported": 0
+  },
+  "limits": [
+    "The cartridge row adapts the existing 2D duel HUD; it does not reproduce the original arcade screen 1:1.",
+    "No interactive graphical or controller session, screenshot, new export or PCK build was performed.",
+    "No global import or global QA was run. Existing native texture imports were reused.",
+    "Only the cartridge has an active display binding; the other five supports remain archive-only.",
+    "The isolated HUD test does not certify the newly generated lot 8 motion images; those are validated separately by their owner."
+  ]
+}

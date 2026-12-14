@@ -1,5 +1,7 @@
 extends RefCounted
 
+const EpisodeHud := preload("res://src/dossier_curien/saga_hud.gd")
+
 const MANIFEST := "res://data/assets/dossier_curien_expansion.json"
 const GALLERY_MANIFEST := "res://data/assets/dossier_curien_gallery_2026-11-20.json"
 const ART_ROOT := "res://assets/dossier_curien/expansion/"
@@ -66,10 +68,12 @@ func _append_collection(path: String, art_root: String, ids: Dictionary, gallery
 	for item in parsed.assets:
 		if not item is Dictionary: continue
 		if item.get("gallery", true) == false: continue
-		if gallery_only and (item.get("gallery", false) != true or item.get("playable", true) != false or item.get("animation_complete", true) != false or item.get("runtime_role", "") != "bestiary"): continue
+		var bound_hud := EpisodeHud.is_ammunition_entry(item)
+		if gallery_only and (item.get("gallery", false) != true or item.get("playable", true) != false or item.get("animation_complete", true) != false or (item.get("runtime_role", "") != "bestiary" and not bound_hud)): continue
 		var support_asset := str(item.get("category", "")) in SUPPORT_CATEGORIES
 		if art_root == SUPPORT_ART_ROOT and not support_asset: continue
-		if support_asset and (art_root != SUPPORT_ART_ROOT or item.get("gameplay_enabled", true) != false or item.get("integration_status", "") != "archive_only"): continue
+		if support_asset and (art_root != SUPPORT_ART_ROOT or item.get("gameplay_enabled", true) != false): continue
+		if support_asset and not bound_hud and (item.get("integration_status", "") != "archive_only" or item.get("hud_enabled", false) != false): continue
 		var id := str(item.get("id", ""))
 		var asset_path := str(item.get("path", ""))
 		if not asset_path.begins_with("res://"): asset_path = "res://" + asset_path
@@ -185,7 +189,11 @@ func detail(a, index: int) -> void:
 	elif str(entry.get("category", "")) == "item_asset":
 		a.paragraph("Objet présenté séparément dans les archives. Son utilisation et ses effets en partie restent à intégrer.")
 	elif str(entry.get("category", "")) == "hud_asset":
-		a.paragraph("Élément d’interface consultable dans les archives. Son affichage dans le HUD de cet épisode reste à intégrer.")
+		if EpisodeHud.is_ammunition_entry(entry):
+			a.paragraph("Cartouche affichée dans le compteur de munitions de James et Gary, dans les duels du dossier HOTD2. Les emplacements suivent leurs tirs et leurs recharges.")
+			a.paragraph("Interface adaptée au combat 2D. Les autres dossiers et les épreuves des éditions dérivées conservent leur affichage.")
+		else:
+			a.paragraph("Élément d’interface consultable dans les archives. Son affichage dans le HUD de cet épisode reste à intégrer.")
 	else:
 		a.paragraph("Illustration de référence. Ce visuel n’est pas encore associé à une variante jouable dans le mode duel.")
 	if str(entry.get("category", "")) == "dialogue_portrait":

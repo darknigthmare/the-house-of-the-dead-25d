@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "source_baseline_commit": "711a432",
+  "scope": "Read-only ammunition display in the existing HOTD2 Dossier Curien duels; no new gameplay or rail-shooter episode",
+  "assets": [
+    {
+      "id": "hotd2_bullet_round",
+      "runtime_role": "bestiary_and_episode_hud",
+      "gameplay_enabled": false,
+      "hud_enabled": true,
+      "integration_status": "episode_hud",
+      "hud_binding": {
+        "consumer": "dossier_curien_ammunition",
+        "case_id": "hotd2",
+        "edition_id": "",
+        "fighter_ids": ["james", "gary"],
+        "capacity": 6
+      },
+      "limitations": [
+        "Cartouche utilisée pour le compteur existant de James et Gary dans le dossier HOTD2 du mode combat 2D ; les autres épisodes, invités et variantes conservent leur interface.",
+        "Les six emplacements suivent les munitions réelles, avec une cartouche atténuée pour chaque emplacement vide. Cette disposition adapte le HUD au duel ; elle ne reproduit pas l’écran original à l’identique.",
+        "La taille native générée est une reconstruction agrandie et ne constitue pas un pixel match de la capture."
+      ]
+    }
+  ]
+}

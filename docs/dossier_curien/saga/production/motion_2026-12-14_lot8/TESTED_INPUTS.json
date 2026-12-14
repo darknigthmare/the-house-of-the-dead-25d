@@ -1,0 +1,1377 @@
+{
+  "temporary_project": "/tmp/hotd-support-gallery-yptacn90",
+  "updated_files": [
+    "src/dossier_curien/saga_motion.gd",
+    "tests/test_saga_motion.gd",
+    "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+    "scripts/optimize_texture_imports.mjs",
+    "scripts/capture_dossier_curien_motion.gd.uid",
+    "scripts/verify_environment_assets.mjs",
+    "scripts/build_dossier_curien_pack.gd.uid",
+    "scripts/smoke_sequence_pacing.gd",
+    "scripts/build_sprite_contract_v3.mjs",
+    "scripts/smoke_dossier_curien.gd.uid",
+    "scripts/smoke_route_decisions.gd",
+    "scripts/assemble_directional_atlases.py",
+    "scripts/verify_campaign_routes.mjs",
+    "scripts/smoke_spawn_density.gd.uid",
+    "scripts/smoke_sequence_pacing.gd.uid",
+    "scripts/package_release.ps1",
+    "scripts/verify_route_graph_integrity.mjs",
+    "scripts/review_motion_alignment.py",
+    "scripts/package_dossier_curien_expansion.py",
+    "scripts/smoke_hud_text.gd",
+    "scripts/verify_dossier_curien_gallery.mjs",
+    "scripts/smoke_score_qa.gd",
+    "scripts/build_dossier_curien_compat.gd.uid",
+    "scripts/smoke_directional_sprites.gd.uid",
+    "scripts/build_animated_effects.py",
+    "scripts/smoke_gameplay.gd",
+    "scripts/catalogue_dossier_curien_motion.py",
+    "scripts/patch-web-accessibility.mjs",
+    "scripts/smoke_dossier_saga.gd",
+    "scripts/parse_runtime.gd.uid",
+    "scripts/verify_sprite_atlas_v3.mjs",
+    "scripts/verify_dossier_curien_pack.gd.uid",
+    "scripts/qa.mjs",
+    "scripts/verify-web-build.mjs",
+    "scripts/smoke_curien_finale.gd.uid",
+    "scripts/smoke_dossier_curien.gd",
+    "scripts/enrich_campaign_assets.mjs",
+    "scripts/verify_dossier_curien_motion.mjs",
+    "scripts/build_sprite_contract_v2.mjs",
+    "scripts/verify_dossier_curien_assets.mjs",
+    "scripts/smoke_directional_sprites.gd",
+    "scripts/smoke_initials.gd.uid",
+    "scripts/normalize_generated_atlases.mjs",
+    "scripts/audit_content_families.mjs",
+    "scripts/verify_sprite_atlas_v2.mjs",
+    "scripts/verify_gameplay_support_assets.mjs",
+    "scripts/smoke_gameplay.gd.uid",
+    "scripts/build_environment_assets.py",
+    "scripts/smoke_spawn_density.gd",
+    "scripts/smoke_hud_text.gd.uid",
+    "scripts/verify_dossier_curien_art.mjs",
+    "scripts/smoke_dossier_saga.gd.uid",
+    "scripts/capture_dossier_curien_motion.gd",
+    "scripts/verify_animated_effects.mjs",
+    "scripts/smoke_campaign.gd",
+    "scripts/smoke_initials.gd",
+    "scripts/verify_dossier_curien_expansion.mjs",
+    "scripts/smoke_curien_finale.gd",
+    "scripts/build_gameplay_support_assets.py",
+    "scripts/smoke_score_qa.gd.uid",
+    "scripts/smoke_route_decisions.gd.uid",
+    "scripts/smoke_campaign.gd.uid",
+    "scripts/verify_enemy_roster.mjs",
+    "scripts/parse_runtime.gd",
+    "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_select.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+    "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png"
+  ],
+  "tested_input_fingerprints": [
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+      "sha256": "8d17d0ab7bf7f29f009ccfb6148196fa3132ae68705cf8a0b5215a7f838aa198"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+      "sha256": "ff8ba54e319a7c1cd392ca99a3ee1583691d693897570d9ddc3cccf80ce5dda0"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+      "sha256": "d20ae72808a02fbd546be2539c2b6620655321baecae22916f053edcfd529aa1"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+      "sha256": "26df4a85584a482248d114f73e530b3933190993c1fb2e421451efe540032605"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+      "sha256": "b155f0dd50c7cc29e22e070189b29078a2aeb1322259c36029c6a55cb5b5eaf3"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png",
+      "sha256": "3e47e2f5f87b4ae1e5d93fd8fff5d5b26816c8b46142d95c9aca6c38682d08be"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+      "sha256": "040597ac196c7198dd501da832375e689af180d430fe5cbaa46c41b430e2edff"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+      "sha256": "05eb1c349a282363540eefe332ba80791173457d1de6f83387d80414a9a5ab50"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+      "sha256": "48270963a420fa570ec89046b896ae0ec6fb887727338b26c667efb9f98cc299"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_select.png",
+      "sha256": "80c007a97d4240bac3b03d1b0641dba9d2c928f346976b175ceeff74606a8bfd"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+      "sha256": "5530c334656edcb11fdc6f67d61b5a1c9f30628e0fb122b407cf0f380f5a7618"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+      "sha256": "bb0ca0bcaa1894e528742c86d04513d2f730f25f3686c85f302af93103314592"
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+      "sha256": "e341ff3bc5e60506684ad8abf56d494ea5a4ec1201ae3a57ad281d0875af74df"
+    },
+    {
+      "path": "assets/dossier_curien/saga/kate_soiree_contact.png",
+      "sha256": "a1ed59c8d37f4afae1fc9a97825fe3adb18ac3fa2e6172064a839e431c4ffa16"
+    },
+    {
+      "path": "assets/dossier_curien/saga/kate_soiree_guard.png",
+      "sha256": "179f6d14ce38296e6efe04150d33d5d1d9ffa2eddb6c6d7a6fe31a4d5df01b03"
+    },
+    {
+      "path": "assets/dossier_curien/saga/kate_soiree_recoil.png",
+      "sha256": "72a5e2b8cc27ee5419293b66c326a7ce36eb5a2c241817f814167be9440a985f"
+    },
+    {
+      "path": "assets/dossier_curien/saga/kate_soiree_select.png",
+      "sha256": "1007e46b09e1f33a08180468d8a8bbf6be3f3201a7debe954061e1aa3710c3e1"
+    },
+    {
+      "path": "assets/dossier_curien/saga/kate_soiree_walk1.png",
+      "sha256": "8f8f2148496c0d216a929202f23ff9270ce8e409035f9fbe510faa2c493cb8b5"
+    },
+    {
+      "path": "assets/dossier_curien/saga/kate_soiree_walk2.png",
+      "sha256": "41c9cf07fa04929bbda6d236cd4825836763ddedeb1c666516de8b08060c2c1b"
+    },
+    {
+      "path": "assets/dossier_curien/saga/kate_soiree_windup.png",
+      "sha256": "4f6e19b559150ce3d73f2f069146e9f2c6748edd869323e2936ff42aeb28a961"
+    },
+    {
+      "path": "data/assets/actor_visual_profiles.json",
+      "sha256": "76abd93d15927d6e0364c4e588be156d385e85b900d89a3e84694344bc65b360"
+    },
+    {
+      "path": "data/assets/animated_effect_generation_provenance.json",
+      "sha256": "88fe20d0e2460f24805ef9976652edcc7932d65430c354730359741278cac7a1"
+    },
+    {
+      "path": "data/assets/dossier_curien_additions.json",
+      "sha256": "eff6dd2267562179832d37e5042409891e22f5b788692e89101cc5b9539259b3"
+    },
+    {
+      "path": "data/assets/dossier_curien_expansion.json",
+      "sha256": "179a4c7d128818759e33490584dc070a68c055d17e6db0ed1ebba6fd211c403d"
+    },
+    {
+      "path": "data/assets/dossier_curien_gallery_2026-11-20.json",
+      "sha256": "1db5a09a799ea552ad66b422723d81c84e08cb55e7647b715be683cc4ebb7ced"
+    },
+    {
+      "path": "data/assets/dossier_curien_gallery_2026-11-20_lot2.json",
+      "sha256": "a80c3334963f8ee613cb125fe741a83a877162bd10997e6fa4ceb1578763b740"
+    },
+    {
+      "path": "data/assets/dossier_curien_gallery_2026-11-20_lot3.json",
+      "sha256": "a6bffd23ba1b368ac9f5bfa6f9c54d2cb87125fa797ced24bdc0fe2564efb62a"
+    },
+    {
+      "path": "data/assets/dossier_curien_gallery_2026-11-20_lot4.json",
+      "sha256": "c1f970994f8a6eb7c6dd1de2ddc22e9eb74bf5040a6ad18f295daecd9d3a0df2"
+    },
+    {
+      "path": "data/assets/dossier_curien_gallery_2026-11-20_lot5.json",
+      "sha256": "099c00aa5e7b6fbcee6134b96c407198d368422e22957b464a30be6deaed17e1"
+    },
+    {
+      "path": "data/assets/dossier_curien_gallery_2026-11-20_lot6.json",
+      "sha256": "07a373c54206c90255ce8b3aeab657bc9ab698dd16b7be7123a346cc585bed48"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion.json",
+      "sha256": "d1eb9878ecb1d55a63a71ec544d3e4e888954f08a1e77f123976427551618270"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+      "sha256": "10e88a6fbd0c29b438e2516222a0b78086d0a53ac6d96ca0e43b4018bdd47b7e"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+      "sha256": "4e76019f3221c5d4105ad3579f36125380000b2370afa33448477814dfe4200b"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+      "sha256": "32de1118c8109313ec3012dcf0e6e94297c9d837aea5e2de2bdb7dbca47542ac"
+    },
+    {
+      "path": "data/assets/dossier_curien_support_2026-12-14_lot7.json",
+      "sha256": "5ec745a2a41fffa5c3f8542d5a034cd0364f6f5fe98e3239614419e3252d44e7"
+    },
+    {
+      "path": "data/assets/environment_generation_provenance.json",
+      "sha256": "c218e97500894b2bf4e637286ab818129fea4089045eb569c8076c28b349503e"
+    },
+    {
+      "path": "data/assets/environment_manifest.json",
+      "sha256": "7f5d5f0ae9531205e195d2c87e51bd1dbef1bc463b7c262ef199ede68d35cbed"
+    },
+    {
+      "path": "data/assets/gameplay_support_manifest.json",
+      "sha256": "84b1a33ad6f0ba05421aad259478e3052605c311656bf779548781cc82a5d7f1"
+    },
+    {
+      "path": "data/assets/sprite_generation_provenance.json",
+      "sha256": "0a5ebd8c348b71904db37990a307f4a9b6c93e7ac94613525265ac169c830f3c"
+    },
+    {
+      "path": "data/assets/sprite_generation_provenance_v3.json",
+      "sha256": "aafac611b671d495105047911fe275c2d3cef8d5808e955a6d1db582932440ff"
+    },
+    {
+      "path": "data/assets/sprite_manifest.json",
+      "sha256": "870b8237de5f5d999790213b99c4ee664d6225ba7a2c225f0ccc8d8dbc8b16cc"
+    },
+    {
+      "path": "data/assets/sprite_manifest_v3.json",
+      "sha256": "aaf22047a30877a3837b94c9c6d001b523678f7135ab80b58164f3843ce99d4b"
+    },
+    {
+      "path": "data/audio/audio_cues.json",
+      "sha256": "71330125bbaa22d57cafec292c35e3ca197e6028d3fd91c275e14babb80c8a04"
+    },
+    {
+      "path": "data/bosses/boss_profiles.json",
+      "sha256": "70da4c079a949bf799c915bdb02f94f2a62840e6c8928c45405dcadd4917ff2f"
+    },
+    {
+      "path": "data/chapters/chapter_01.json",
+      "sha256": "a36654edbbe6e6871e24e672a5dd581c1a83ec02c3495c1999d32c4dde7076dc"
+    },
+    {
+      "path": "data/chapters/chapter_02.json",
+      "sha256": "6a62b6db4776935f105c0775b8bbeb8960de825b4c0dcc452e6aac270d27ffbe"
+    },
+    {
+      "path": "data/chapters/chapter_03.json",
+      "sha256": "442a82b061766cf7f63104f016b3c3acd415a9d5b1745f5936ffa55d22e5e885"
+    },
+    {
+      "path": "data/chapters/chapter_04.json",
+      "sha256": "fe1b4774614c80c8f3b5bf9ad991dc832aa2041400aad4b240c5bf1e1d7ae0d3"
+    },
+    {
+      "path": "data/enemies/enemy_profiles.json",
+      "sha256": "8a1717bfbf9d7c17cd881213e532c26e7d026fb84bad40d2e43f941c00dddb02"
+    },
+    {
+      "path": "data/routes/chapter_01_route_graph.json",
+      "sha256": "fffe251c6d8d721752f6e62162176dee2cbe90c667b155f11f4375894b5057eb"
+    },
+    {
+      "path": "data/routes/chapter_01_route_graph.tres",
+      "sha256": "47032e65208e4d1a133986681c994a2b9eb084d2d9fc67432f8c9ac059a8dffe"
+    },
+    {
+      "path": "data/routes/chapter_02_route_graph.json",
+      "sha256": "1d35851d52afd3ab857cec4b8448083b890e4eaee17006b2a1b15aa5c467f251"
+    },
+    {
+      "path": "data/routes/chapter_02_route_graph.tres",
+      "sha256": "3cf19bcc1ccdcad0b7e136122e0082ba002b6753be69ca3bcf6ce4d265ff0806"
+    },
+    {
+      "path": "data/routes/chapter_03_route_graph.json",
+      "sha256": "448069b3b5686647c4eda251d46264e5cdc57b13635d487f2c8daa85e0c47802"
+    },
+    {
+      "path": "data/routes/chapter_03_route_graph.tres",
+      "sha256": "8905120201986cc5cf70551002e31e274ff232884e7cda5aae1ef8cb6c9bddbd"
+    },
+    {
+      "path": "data/routes/chapter_04_route_graph.json",
+      "sha256": "d78d5f67fa2e5a04056801ce56c8289178481a6361e1984f809d74640d1614fa"
+    },
+    {
+      "path": "data/routes/chapter_04_route_graph.tres",
+      "sha256": "b60f20d325be147e90255a658234f294a03fb19a171031ab82de012cf30a6bbe"
+    },
+    {
+      "path": "data/runtime/campaign_timeline.json",
+      "sha256": "0c5301f5998b38b90e0dde30f48a90a7fd4702cb05835a5d6135cf2c7523b7f2"
+    },
+    {
+      "path": "scenes/gameplay/gameplay.tscn",
+      "sha256": "542e52adca44114e2909db57cdf74847ccf83b211efb84599282dc72e3325e95"
+    },
+    {
+      "path": "scenes/main.tscn",
+      "sha256": "980ce3339717f08b102aaabe4fe9a0f168acf4392f87588fdfbc3745e685dff7"
+    },
+    {
+      "path": "scripts/assemble_directional_atlases.py",
+      "sha256": "f3bc8e57503aebfb7357a29dab916e2c01a1797a0c3edf598d04b97adcbe7b7e"
+    },
+    {
+      "path": "scripts/audit_content_families.mjs",
+      "sha256": "a532b9cfec03e19ae1359042cda46e2842014a7625ec363ebb3766ea2754616c"
+    },
+    {
+      "path": "scripts/build_animated_effects.py",
+      "sha256": "c52f4baa17ed09775a0fb6fb0aa663b0ae9bce899fd433788dce410af43dc7f2"
+    },
+    {
+      "path": "scripts/build_dossier_curien_compat.gd",
+      "sha256": "0cfec38b3737552d708c72ca462f05562ddcb62ba85dde2f630db9aa63e47fe5"
+    },
+    {
+      "path": "scripts/build_dossier_curien_compat.gd.uid",
+      "sha256": "90b96f8a26d60c904d60af45f0be36e06d8ece2cd59732a43ab43de8fce516aa"
+    },
+    {
+      "path": "scripts/build_dossier_curien_pack.gd",
+      "sha256": "f98dea131dac9213034be5b76fab064ce35603c12cc14b124d9846c918e1bb46"
+    },
+    {
+      "path": "scripts/build_dossier_curien_pack.gd.uid",
+      "sha256": "020d3237b432055d285185bdf56b9f2af83e09f170abe0d5efa88e4b39a98f5f"
+    },
+    {
+      "path": "scripts/build_environment_assets.py",
+      "sha256": "554e6a235a93312ee779539579fb25b344b88cbb6da128970de96430eb73ef85"
+    },
+    {
+      "path": "scripts/build_gameplay_support_assets.py",
+      "sha256": "56d4bbe11c21c228718fe00b8586dff2c7d56f75b4327198f20450d6dde13aa8"
+    },
+    {
+      "path": "scripts/build_sprite_contract_v2.mjs",
+      "sha256": "484c994c32eb6fee9ba3ca386e67a77d9e3673d284682f2df77490f6a1006d7f"
+    },
+    {
+      "path": "scripts/build_sprite_contract_v3.mjs",
+      "sha256": "d2b607159d4bb76bdcee26ce232e3fa91fd9b75c5397797a932c9892bbeeb2b5"
+    },
+    {
+      "path": "scripts/capture_dossier_curien_motion.gd",
+      "sha256": "bb6fc4755293646413068394665525e7a363a0a25727bc80482182ae7b2e5b45"
+    },
+    {
+      "path": "scripts/capture_dossier_curien_motion.gd.uid",
+      "sha256": "2f727b248135ce2dfdc5d8bdc4b3bd63ea0b30ab1a3157a2fc860200e68549c9"
+    },
+    {
+      "path": "scripts/catalogue_dossier_curien_motion.py",
+      "sha256": "5d05cb6e113deef646fdd063cd91f626c411bbb422581f030bf2ae70166dfb0b"
+    },
+    {
+      "path": "scripts/enrich_campaign_assets.mjs",
+      "sha256": "e06283e1e91b3be019726dbc5b662ecf2df78bfca8d5c890fcf28791f5067167"
+    },
+    {
+      "path": "scripts/normalize_generated_atlases.mjs",
+      "sha256": "80150c1a8f3c1dca2fc3539f0ada8f5e5d035317e108e8bc680a7f2b7f2ae630"
+    },
+    {
+      "path": "scripts/optimize_texture_imports.mjs",
+      "sha256": "fbfce253be86c9ec980652005d7c03517b7e98aa95bea97e7bfcafa0d6ed3a1b"
+    },
+    {
+      "path": "scripts/package_dossier_curien_expansion.py",
+      "sha256": "a03fff875479d6f25fce3ad2db848bd6881a5bbb587c6f51f5674b6ba5c300d1"
+    },
+    {
+      "path": "scripts/package_release.ps1",
+      "sha256": "3f2a91756e35b9543a685451eac898c000e2598b56df2c70b216d8013a181489"
+    },
+    {
+      "path": "scripts/parse_runtime.gd",
+      "sha256": "58fd428d2466a1a664beb246df2a3075c948199d3ea8848a32b51117976ec1ca"
+    },
+    {
+      "path": "scripts/parse_runtime.gd.uid",
+      "sha256": "2a1270bfe87a08ce03fca903a0dd77c2b4c47af172483ab6350ce0e3299e0591"
+    },
+    {
+      "path": "scripts/patch-web-accessibility.mjs",
+      "sha256": "3974dbe12b806439454e22b2a210c576e0a052e3dd143b8b261219f00047fb9e"
+    },
+    {
+      "path": "scripts/qa.mjs",
+      "sha256": "b22bd6568ac56a6203892bae2b8d18cca8aa4587d109c53b1a0ad546944278e4"
+    },
+    {
+      "path": "scripts/review_motion_alignment.py",
+      "sha256": "4c7404a5e631af3ab0f160c9d1ab8073a107a2851c1ad234f2a94067df1823be"
+    },
+    {
+      "path": "scripts/smoke_campaign.gd",
+      "sha256": "146d0149629a51ee59cb4c53ee90ff8694ce463d7a82c040d9f62114cf7624e7"
+    },
+    {
+      "path": "scripts/smoke_campaign.gd.uid",
+      "sha256": "e776d4f9ca52b5a4f86c0affc1542720ada752115d06de384bb6424a67ca2c1d"
+    },
+    {
+      "path": "scripts/smoke_curien_finale.gd",
+      "sha256": "13cdf440b34eaac4aacdb947bacbd1e793762db45602f543ccaf2c8e1a869cb9"
+    },
+    {
+      "path": "scripts/smoke_curien_finale.gd.uid",
+      "sha256": "2b45dcf9221dec0315c49efd134300df1fbd6bb4688ed450be7b6a3f963ab4f3"
+    },
+    {
+      "path": "scripts/smoke_directional_sprites.gd",
+      "sha256": "bf34168df5bd79aa0c8c6f342239f821300472b0a147662f933bf920d72a2588"
+    },
+    {
+      "path": "scripts/smoke_directional_sprites.gd.uid",
+      "sha256": "7e1793a3a12abb9c6ab20dfdfe3e484ada55427e8a47ec5fb3a2b4a8ed8a8d16"
+    },
+    {
+      "path": "scripts/smoke_dossier_curien.gd",
+      "sha256": "17a798a34ed7a8dafbf90215e1c3e1c02f9cf421c79df7fbfc16eb1276ae2728"
+    },
+    {
+      "path": "scripts/smoke_dossier_curien.gd.uid",
+      "sha256": "daa3c54432dca7fcb2b75d410e0e7024073bf491bee1e8d38953c29f1df8d79b"
+    },
+    {
+      "path": "scripts/smoke_dossier_saga.gd",
+      "sha256": "f380c022d2fe1f5e6bac265b683839d1e9ec8b0cd4892654bf46d89e034712fb"
+    },
+    {
+      "path": "scripts/smoke_dossier_saga.gd.uid",
+      "sha256": "7e0cc261cf74e09d9354e2b21c45d1933ed248e568eefb50352c162b19150f5e"
+    },
+    {
+      "path": "scripts/smoke_gameplay.gd",
+      "sha256": "8d0ee752b9c7ab17ccacc9a6bda440e3fc2a370ee2a378ccf197a8d657949f15"
+    },
+    {
+      "path": "scripts/smoke_gameplay.gd.uid",
+      "sha256": "26058a33dc38b28e75f92d7f8b1819c8a71e505670509c80f24ea99454c488b3"
+    },
+    {
+      "path": "scripts/smoke_hud_text.gd",
+      "sha256": "8699e07e9c47d00fa36aefe79e875e268c6ea43d187ed187efba74697e6353ad"
+    },
+    {
+      "path": "scripts/smoke_hud_text.gd.uid",
+      "sha256": "e5f7c66884c8156cb22b992bb64de72e435ee1556e7c601234e722dd3b94e63f"
+    },
+    {
+      "path": "scripts/smoke_initials.gd",
+      "sha256": "c267a15868ffb1d61145ddeeb00d185177d2a43d18e118196ed8515b2bb41f05"
+    },
+    {
+      "path": "scripts/smoke_initials.gd.uid",
+      "sha256": "2df5b1f38048a8db13bb7c3e6d16493b84c5aa095596c59995b692876bea1b22"
+    },
+    {
+      "path": "scripts/smoke_route_decisions.gd",
+      "sha256": "dc6f36583c70d1a12a41f6737a39a184f6c6679c2311e0a80bf5456a513751cf"
+    },
+    {
+      "path": "scripts/smoke_route_decisions.gd.uid",
+      "sha256": "c631c38e38320641907fe869487f7bb980f5f613362c2162d1939540b6fa5dba"
+    },
+    {
+      "path": "scripts/smoke_score_qa.gd",
+      "sha256": "a49345d3d1dc43ccdefa67bb3af9fac3400e5953784554cfbb87aafb324d1761"
+    },
+    {
+      "path": "scripts/smoke_score_qa.gd.uid",
+      "sha256": "fbda2e9b1ecd4729960fbc38d66c3edff8223bb256ff91ea9aa2a7243f9927f4"
+    },
+    {
+      "path": "scripts/smoke_sequence_pacing.gd",
+      "sha256": "ced3188e0a8268eaa82f5bbe6afcb87aa1fa85634bb6796779c2518f323303a6"
+    },
+    {
+      "path": "scripts/smoke_sequence_pacing.gd.uid",
+      "sha256": "0fffd5b6f71a6064f76b28a39d8385d3245d200abe65266755f4e99993a0439d"
+    },
+    {
+      "path": "scripts/smoke_spawn_density.gd",
+      "sha256": "50f7f352f56afb13c797a491bdfebade468eb458ac7f0047896ee4592df7aa08"
+    },
+    {
+      "path": "scripts/smoke_spawn_density.gd.uid",
+      "sha256": "206971a53776aef981293b2690523e6f73e897540c58041c4e4c81e00b774120"
+    },
+    {
+      "path": "scripts/verify-web-build.mjs",
+      "sha256": "42dddde65d6f9d065cc6ea0033b3cd7e9c8cacf02cd35dd8c3e1deb9d11c241c"
+    },
+    {
+      "path": "scripts/verify_animated_effects.mjs",
+      "sha256": "17632bfea583eaaa79bf7b1dd841941069ce9cb70001b532bb33947cf0f39e51"
+    },
+    {
+      "path": "scripts/verify_campaign_routes.mjs",
+      "sha256": "87e4e713a9884afa3f209fafb86ff5809ef7a2a94574ad6caddb511a40ef2d4b"
+    },
+    {
+      "path": "scripts/verify_dossier_curien_art.mjs",
+      "sha256": "6a79b24b2edc1e4ae794e40d66bebf813326d388e113c81342b200e6d46dca0b"
+    },
+    {
+      "path": "scripts/verify_dossier_curien_assets.mjs",
+      "sha256": "eb255e240b4e8be2b3b0d0d17fc147a27c12a7b2f75bd0f6672291ced029d54a"
+    },
+    {
+      "path": "scripts/verify_dossier_curien_expansion.mjs",
+      "sha256": "6c138639fd61362158aa8f0e5e3be0d199877d5d94752837ecc60e8e198017e5"
+    },
+    {
+      "path": "scripts/verify_dossier_curien_gallery.mjs",
+      "sha256": "b44a8b645468a281e2094acc257e9ffdb6fd076071a4294dae31d973921b62de"
+    },
+    {
+      "path": "scripts/verify_dossier_curien_motion.mjs",
+      "sha256": "6596f1695fd27a7d37a3b7c3b03ce391995c7b083be253b00c171d0cb25a5147"
+    },
+    {
+      "path": "scripts/verify_dossier_curien_pack.gd",
+      "sha256": "c8a2c13226834b69a5ede7d6f8f6f9deaea3827dc2fcea419eeb6fae828b8c99"
+    },
+    {
+      "path": "scripts/verify_dossier_curien_pack.gd.uid",
+      "sha256": "51a3cd1b03b475f96eecd6df7a303f05d845343f329ee834c00ab9cd1e07d9c7"
+    },
+    {
+      "path": "scripts/verify_enemy_roster.mjs",
+      "sha256": "ed573884cb8579f1cb952bc1582302b428a80e088fa7906b06a3a48f3f71cf37"
+    },
+    {
+      "path": "scripts/verify_environment_assets.mjs",
+      "sha256": "4f623dea57a73f2b5b4337c67b3211cc7372ca03803daab16198721652966fed"
+    },
+    {
+      "path": "scripts/verify_gameplay_support_assets.mjs",
+      "sha256": "3adc8d241545afb0db19a8a2f2a150aa4e004aa7915cb352bc3443c8addee6d8"
+    },
+    {
+      "path": "scripts/verify_route_graph_integrity.mjs",
+      "sha256": "2ae34805ff557001419f091edafeaeaf58557637857d378a820f2ca98aed0484"
+    },
+    {
+      "path": "scripts/verify_sprite_atlas_v2.mjs",
+      "sha256": "b799349e3c6badf7d683f19b031bf4e9d17fbdc141014d88ccbfed86d129f54a"
+    },
+    {
+      "path": "scripts/verify_sprite_atlas_v3.mjs",
+      "sha256": "81a7fe5a51dba4232c074395530fbfaceaf14377ec17c879c36c639cc1783a84"
+    },
+    {
+      "path": "src/audio/audio_cue_library.gd",
+      "sha256": "a7a088596b5a10b6046c2633c38617f8cb0e9603d3472dcf95a578dd115c159d"
+    },
+    {
+      "path": "src/audio/audio_cue_library.gd.uid",
+      "sha256": "b69eb88bacb531e0f4286ab2ccd5073e69c660322544dcaf815d91853af35fec"
+    },
+    {
+      "path": "src/audio/procedural_sfx.gd",
+      "sha256": "399f24b558211e33be97a6c283947ed3b96c36fbc48eeda39f31832d40ca628e"
+    },
+    {
+      "path": "src/audio/procedural_sfx.gd.uid",
+      "sha256": "cf230486d69af35ff862a1ba5d583708f35a1cd6761e9cb37b4dfec7bf9a6cf9"
+    },
+    {
+      "path": "src/core/ammo_controller.gd",
+      "sha256": "fa5ab9de898f68b0654fa8ef8371bd2d3b4f32f37ad67b6729ec72b08bee8f9f"
+    },
+    {
+      "path": "src/core/ammo_controller.gd.uid",
+      "sha256": "64935544519a7f065ceafd21764189157d7f709ae5048543567b9575c2c10517"
+    },
+    {
+      "path": "src/core/arcade_rule_set.gd",
+      "sha256": "decc90d10bf2ee18b478e69220bdd78ee9dedc5ea5b0bc0553903b730950d12c"
+    },
+    {
+      "path": "src/core/arcade_rule_set.gd.uid",
+      "sha256": "a23b57b4e0d9f8d56dbf1f73541a2f9567f58fa578e5a673c1aa282acbbec4a5"
+    },
+    {
+      "path": "src/core/credit_continue_manager.gd",
+      "sha256": "836fc7b9e00aab50cf132206888aa1029caca97e10f31e237ddb6485051570fc"
+    },
+    {
+      "path": "src/core/credit_continue_manager.gd.uid",
+      "sha256": "15c25d4d8fed3397ac75351c5796835b25df6d07ff1e26ed7c6671b03bd8bc1d"
+    },
+    {
+      "path": "src/core/ending_resolver.gd",
+      "sha256": "aa037faebb6d5d1eddb33666f6c271893131e7dce3f8eccdad57145d38e29645"
+    },
+    {
+      "path": "src/core/ending_resolver.gd.uid",
+      "sha256": "15b237edffee7aae60061402ae67119d37c43afafae0a4b6e20b7c4d6ee954e0"
+    },
+    {
+      "path": "src/core/game_session.gd",
+      "sha256": "5689d2ad9487312bdffaaee295329212dae748039783f360e4f06f66cfed7183"
+    },
+    {
+      "path": "src/core/game_session.gd.uid",
+      "sha256": "2ed4c73806c373cf492a6d9177d5e466a0630bf89bf61a54d970b57ce788a5e1"
+    },
+    {
+      "path": "src/core/health_manager.gd",
+      "sha256": "6c790ddcc8f6ad6c44ac24df6f77920979f4e2723a78be7c9de237b20c0170b6"
+    },
+    {
+      "path": "src/core/health_manager.gd.uid",
+      "sha256": "b00fb8a63a5d3e2e2a5b37b4f14b4872639ff5379c6e3361f3baca135df3d3b3"
+    },
+    {
+      "path": "src/core/localization_manager.gd",
+      "sha256": "048a95555197536ef1629ef26eef9b66006ae7a88f7f9641dd5cf944f9b1e052"
+    },
+    {
+      "path": "src/core/localization_manager.gd.uid",
+      "sha256": "3aece2cffbe4751f785a6d4f2ad326df0294eaa7d675fdcd64132504db7ad2b1"
+    },
+    {
+      "path": "src/core/player_gun_controller.gd",
+      "sha256": "da810828e9dc8e78b21948aa1aa9d69b4c2bf4994ee7fa8d2ca5bc4c4c1218ee"
+    },
+    {
+      "path": "src/core/player_gun_controller.gd.uid",
+      "sha256": "72692794d8dcfd9fd818832e9a7d3615c8ceb06016736c0e10ae2bf8f16bccc2"
+    },
+    {
+      "path": "src/core/player_input_router.gd",
+      "sha256": "6c5bf4668cf8d3a2ed77f71cea6eaa1baa25d53435d25fcc39edfb1eb3161bf5"
+    },
+    {
+      "path": "src/core/player_input_router.gd.uid",
+      "sha256": "3b38610b393ddc7c1e656f3ef6a9bb9d28a3ccec9f3096339ef82ebb28744f1c"
+    },
+    {
+      "path": "src/core/raw_light_gun_input.gd",
+      "sha256": "8d38e8907adc45cb219de76a29aa2126a7cd94543cfca84c18decb602002c669"
+    },
+    {
+      "path": "src/core/raw_light_gun_input.gd.uid",
+      "sha256": "a8d6fc1c14b25884faea190819dc496c40fbe81c303942f64bd59fa5dd61fbb5"
+    },
+    {
+      "path": "src/core/save_manager.gd",
+      "sha256": "1fc4032043582052a45ad25a9338a2729a1b4617a14737184c811c578a5241c3"
+    },
+    {
+      "path": "src/core/save_manager.gd.uid",
+      "sha256": "25f67e9da032ddda08c1e4d82165e5f527a14fb29fcdde47d5f6cfe056bce8ae"
+    },
+    {
+      "path": "src/core/score_manager.gd",
+      "sha256": "dbd55ebdbf43b1c29c4bdae2f51e85935bbdba4e99c9361d0531e4e13c391271"
+    },
+    {
+      "path": "src/core/score_manager.gd.uid",
+      "sha256": "006bf03e3d99b333b5b6d2dc29d26086b93b6a864a1e59b9165f55b25a28875a"
+    },
+    {
+      "path": "src/core/settings_manager.gd",
+      "sha256": "8f8dea89293bf676577455ce9b8e772b1ebe97131516be29196205e4c59da37b"
+    },
+    {
+      "path": "src/core/settings_manager.gd.uid",
+      "sha256": "fe606c13e9d36eebb5066f52e20f1df1712daac2ecc336b6fc4392b5e66a95f9"
+    },
+    {
+      "path": "src/dossier_curien/arena.gd",
+      "sha256": "e0d849075b4a48b612cefccc300125e53bc1ce90abd9166f6b25302ae8d901be"
+    },
+    {
+      "path": "src/dossier_curien/arena.gd.uid",
+      "sha256": "ae32571fa186738c278d4e8f19870021a12f0855a258456097c98b0be90420f5"
+    },
+    {
+      "path": "src/dossier_curien/combatant.gd",
+      "sha256": "2500c5f7ad6a5ccaf36d71a56ae6c2acbf3bfe5a4d4bf7da8963829a06a34826"
+    },
+    {
+      "path": "src/dossier_curien/combatant.gd.uid",
+      "sha256": "f9f85219ebb9acd76fab48cf7eb537161fad0049dec24a56487c8ded9ead8b92"
+    },
+    {
+      "path": "src/dossier_curien/presentation.gd",
+      "sha256": "7c661c0546eadae1792633c44ec9f196d12491e94070a7961f5e9bd4316369a4"
+    },
+    {
+      "path": "src/dossier_curien/presentation.gd.uid",
+      "sha256": "61fbca751bbb509fdba7a17f052457d8f803e219a70d4f454b13cef553bf5734"
+    },
+    {
+      "path": "src/dossier_curien/saga.gd",
+      "sha256": "1009a17f2dd0a0752facdeb9cd654eef3c1e3f101d74a5a4033bfc2e54df66d2"
+    },
+    {
+      "path": "src/dossier_curien/saga.gd.uid",
+      "sha256": "126aaa0e1f4ed0442342d09d961c08ac4396ffae6ee53142287ecb7fc84d00e3"
+    },
+    {
+      "path": "src/dossier_curien/saga_archives.gd",
+      "sha256": "c6118acf934f9b1aa3aaf2c5a3b1a7d12df3838d8dedbf75e4ebbefe033e4b95"
+    },
+    {
+      "path": "src/dossier_curien/saga_archives.gd.uid",
+      "sha256": "699043d87758d57507ec88dbf575cd53d6f7aba65f5b67e554a8e8605a634d5d"
+    },
+    {
+      "path": "src/dossier_curien/saga_bestiary.gd",
+      "sha256": "749d32c05bfd815049dfdbac93f2847b074df0f8214b1a99b89f300a22a4b4d4"
+    },
+    {
+      "path": "src/dossier_curien/saga_bestiary.gd.uid",
+      "sha256": "456e11e37ac1be55e1b9af908b07209e486f45d6fa3c202a8ce04f1d3ebdc611"
+    },
+    {
+      "path": "src/dossier_curien/saga_costumes.gd",
+      "sha256": "ff8be1645e4677569013f3df533cc657a36e20e7bb56722045f477e06cafff2d"
+    },
+    {
+      "path": "src/dossier_curien/saga_costumes.gd.uid",
+      "sha256": "fd27052ca00d5fca943784c04efe24e49b403ece4a631b4979982ac6b17e0f96"
+    },
+    {
+      "path": "src/dossier_curien/saga_hud.gd",
+      "sha256": "61b551366b7a93f910bff17f4362babeed91ace274d45e0efbb80a35cf201699"
+    },
+    {
+      "path": "src/dossier_curien/saga_lab.gd",
+      "sha256": "ff56af2ca3091be0e8546b1cad0a094161b8ca54e045f68c04dcbaf973d6e6c8"
+    },
+    {
+      "path": "src/dossier_curien/saga_lab.gd.uid",
+      "sha256": "f2931ab400572a5e2418c72567f004c95ec439c43d1235d5bb57d925ae58ba6f"
+    },
+    {
+      "path": "src/dossier_curien/saga_motion.gd",
+      "sha256": "e6677fab019e5a6a382ca1e896811f74aa205b7ae2309373f6dce7866be9e230"
+    },
+    {
+      "path": "src/dossier_curien/saga_motion.gd.uid",
+      "sha256": "123502f3ed1dc360c9be409cd8bc953259ccbd2d1d45790241c29bd3c98c5d9d"
+    },
+    {
+      "path": "src/dossier_curien/saga_rush.gd",
+      "sha256": "1afc19c3158ae4b749f58aaf1b53dac7cd523bdbc78ea271ebcb5c0748e0ad8d"
+    },
+    {
+      "path": "src/dossier_curien/saga_rush.gd.uid",
+      "sha256": "bc6302c0ef70f3d12c87b4c56da1db9357be14eafb749ee2a79a474b3cb4e3d0"
+    },
+    {
+      "path": "src/dossier_curien/saga_stage.gd",
+      "sha256": "ad291b62019b7e1c65a35904919e9d4e7c3b6d0a6c2babe7cd31333999362ab0"
+    },
+    {
+      "path": "src/dossier_curien/saga_stage.gd.uid",
+      "sha256": "d4bc43043611e39f8c9648d5abdcd4418482148fded7d262e1042812da4427d8"
+    },
+    {
+      "path": "src/gameplay/audio_director.gd",
+      "sha256": "dd9edea2ca891b689ed18903dbf7583dea5ada31aff6f534bce7995266607b06"
+    },
+    {
+      "path": "src/gameplay/audio_director.gd.uid",
+      "sha256": "8e052e46b2aa5c3c29561662014ba6de3477a5add4f0584f5152ace302804448"
+    },
+    {
+      "path": "src/gameplay/boss_controller.gd",
+      "sha256": "23a21a00a2312a6ec0730be89433ec24c213b3c6b4a9345a43c5381256df6e4c"
+    },
+    {
+      "path": "src/gameplay/boss_controller.gd.uid",
+      "sha256": "ce7b6e3a64bfa3b90765f3baafa7e5034885506f7ec350c89c3528ced2e40e09"
+    },
+    {
+      "path": "src/gameplay/breakable_object.gd",
+      "sha256": "ff1888c90e481361bfb8feeaa5683e1b02659265a8dcb5b020980bc9123e6d48"
+    },
+    {
+      "path": "src/gameplay/breakable_object.gd.uid",
+      "sha256": "2507673fa3eaa2d3c64ef8ad576f9305c9a5cbd6831b04385ee7caaf7d72552d"
+    },
+    {
+      "path": "src/gameplay/chapter_controller.gd",
+      "sha256": "4944509a7affac9fdeaebacb21efc7d35e43fd6cbedbf630afd3a29253bfb4d0"
+    },
+    {
+      "path": "src/gameplay/chapter_controller.gd.uid",
+      "sha256": "575e0c9205833f73a015e1c19bf69a152ae4338993cc0b993104537daed32dd8"
+    },
+    {
+      "path": "src/gameplay/civilian_controller.gd",
+      "sha256": "ab9d2e1ae35248aaa8e99057dc734b7354d8fb64fca0962d6bd84eecb19315ed"
+    },
+    {
+      "path": "src/gameplay/civilian_controller.gd.uid",
+      "sha256": "7695b8e1e6469c166c2b798240b5a1ffca4b468896464b8a5bd374a258d02748"
+    },
+    {
+      "path": "src/gameplay/dialogue_timeline.gd",
+      "sha256": "bc44e2f3ec22aceabe0d86c8599b1ac6a55581bc3d25b508cd2e5f7b2b30387a"
+    },
+    {
+      "path": "src/gameplay/dialogue_timeline.gd.uid",
+      "sha256": "27e2294884fe931da674dd3a8716b7185950c429d20926f77fff67023bef13cb"
+    },
+    {
+      "path": "src/gameplay/directional_clip_player_v3.gd",
+      "sha256": "7d3b39c50d95434ad8b1f6485db446480f4593976f663c4bd64d6492bc598bae"
+    },
+    {
+      "path": "src/gameplay/directional_clip_player_v3.gd.uid",
+      "sha256": "4253f0391a0282c772dcf012df6d332173fff2893037dffe3958210727fd7dfc"
+    },
+    {
+      "path": "src/gameplay/directional_sprite_resolver.gd",
+      "sha256": "e2b510881a76529e4da7f34e09762ac0e9e71ef68d054469f3944b364f5a5f63"
+    },
+    {
+      "path": "src/gameplay/directional_sprite_resolver.gd.uid",
+      "sha256": "2435396ddd279d9d6cac7b69c7108eb75d85d91d95c26705506c15f71d86c7c9"
+    },
+    {
+      "path": "src/gameplay/dismemberment_controller.gd",
+      "sha256": "387e0301e81a2b04de7c5838799f0481b3b0d9ade76f91597edd2c5dfa407160"
+    },
+    {
+      "path": "src/gameplay/dismemberment_controller.gd.uid",
+      "sha256": "5f35b5239a8581441527652931ed1a79c7d11f4a05ba8b044f8b6cbdbcc376a3"
+    },
+    {
+      "path": "src/gameplay/encounter_director.gd",
+      "sha256": "ad56bd83a7269c68cafe22cbb96208f77f2102fc1df795511825369ea0c5563f"
+    },
+    {
+      "path": "src/gameplay/encounter_director.gd.uid",
+      "sha256": "7c890bde29afad56de23498fdc341c8d1fe1a58831161818e5ed3faa6ffed17c"
+    },
+    {
+      "path": "src/gameplay/enemy_profile_library.gd",
+      "sha256": "ceea86cc4b079a1361104949cf565849bb08f653571007fc04197d52895c7f97"
+    },
+    {
+      "path": "src/gameplay/enemy_profile_library.gd.uid",
+      "sha256": "06accb2eb8696748aead53412470a751e7cb2375fc386f11bfdc6562849e8446"
+    },
+    {
+      "path": "src/gameplay/enemy_pursuit_controller.gd",
+      "sha256": "a50778a0e48bfd5c84c42821c12fbf9c2362a88c634d4fa70dbf3c0e447d243f"
+    },
+    {
+      "path": "src/gameplay/enemy_pursuit_controller.gd.uid",
+      "sha256": "6571a0630c2fc338f8ec987dda73bb9cbfd1bb837ee19b49b9413bebe8a360a9"
+    },
+    {
+      "path": "src/gameplay/enemy_spawn_event.gd",
+      "sha256": "e3854b6d5b37b338fe4ccb649ad9f21f494c776a8b51180b33ca71e6a1f367e3"
+    },
+    {
+      "path": "src/gameplay/enemy_spawn_event.gd.uid",
+      "sha256": "7dcb144e4f40298aa05cdfebb707bb42159c9151d3c844c629c84b26a92344e8"
+    },
+    {
+      "path": "src/gameplay/environment_asset_library.gd",
+      "sha256": "1afb25e17b2ca19f1b3844f19a44a1fe0ef444a05ec35ccfd39aedddf935a11f"
+    },
+    {
+      "path": "src/gameplay/environment_asset_library.gd.uid",
+      "sha256": "f526ca6d40c1469f33e7afe2955158cef195ce0d9cb029f6e3e612e0c78c7a6b"
+    },
+    {
+      "path": "src/gameplay/environment_layout_classifier.gd",
+      "sha256": "19f64cb6aa77024f0c0b9184b317dee5aa7b9a8742adae064aa9c20d903d97ba"
+    },
+    {
+      "path": "src/gameplay/environment_layout_classifier.gd.uid",
+      "sha256": "ad019ed9a69ad805b98a1f8639cd303d4c872d7558b4fc75622376e41714d0e4"
+    },
+    {
+      "path": "src/gameplay/environment_motion_controller.gd",
+      "sha256": "c6bba22f0e02b2c2a291a7995c558c971c82ad341cb8093723c84f5f0b7a5bda"
+    },
+    {
+      "path": "src/gameplay/environment_motion_controller.gd.uid",
+      "sha256": "71092b14cbb1a4defe9f666b3f0645505abd79caad9d825ca37ee36c5479d900"
+    },
+    {
+      "path": "src/gameplay/environment_prop_state_controller.gd",
+      "sha256": "4dd0e8fdf96e86f9acd2517cddb1729b8ce5ae41e50679022604add352041244"
+    },
+    {
+      "path": "src/gameplay/environment_prop_state_controller.gd.uid",
+      "sha256": "a2716d800ac2160ef62979cf692226f1aad32fb49ef4fca4e37a26634387c946"
+    },
+    {
+      "path": "src/gameplay/environment_scene_lifecycle.gd",
+      "sha256": "d34c837ba4d10555a7b131bedcb1b8ef79c5319425649568dab01f495aebe098"
+    },
+    {
+      "path": "src/gameplay/environment_scene_lifecycle.gd.uid",
+      "sha256": "dbe50ac8149924c6d1f8cebf2f592a61204353c15fa3f84316095b343d7daeb7"
+    },
+    {
+      "path": "src/gameplay/gameplay_controller.gd",
+      "sha256": "f64c4ca9d5dd8914601dee1362dbf3145efba24547f6f955d7a7f0afad315abb"
+    },
+    {
+      "path": "src/gameplay/gameplay_controller.gd.uid",
+      "sha256": "2dea4647add7075c0daccdba2a893e355560583f756062325fa308b722c9f78b"
+    },
+    {
+      "path": "src/gameplay/gameplay_runtime_base.gd",
+      "sha256": "cac54b11f516257c30842310a57818b89d22c7b5244720768609cb89b0f242af"
+    },
+    {
+      "path": "src/gameplay/gameplay_runtime_base.gd.uid",
+      "sha256": "5f1aa99c59ec69c850929e94926ceb9f76ca752359fde96d34f7f37d0d606c31"
+    },
+    {
+      "path": "src/gameplay/gameplay_runtime_combat.gd",
+      "sha256": "d8466aed8660c8554fd02abc590803b19d187fb167846baa4b2e97ccc14c829f"
+    },
+    {
+      "path": "src/gameplay/gameplay_runtime_combat.gd.uid",
+      "sha256": "a98e090cdad9457476be860c341067822b1fcb9dfd1acdddeacefdfbcc43bef5"
+    },
+    {
+      "path": "src/gameplay/gameplay_runtime_final.gd",
+      "sha256": "66c3e0655237662c9cf67859e95706e72a201375a71e81ca1382d9ff28027397"
+    },
+    {
+      "path": "src/gameplay/gameplay_runtime_final.gd.uid",
+      "sha256": "7fe7299f38dbbeb3f1a19b5d2ff00739c90edc5394acb0160af684da6c794206"
+    },
+    {
+      "path": "src/gameplay/gameplay_runtime_flow.gd",
+      "sha256": "ef65a3b3b5c335404e4b0ba897ce60faee7ab8df4cf4b152b01eb0fdbc1de9ab"
+    },
+    {
+      "path": "src/gameplay/gameplay_runtime_flow.gd.uid",
+      "sha256": "f0d7c386fb134d27f6c721cfa896c6b3789ac7897039265ddfe4a826418ea2fa"
+    },
+    {
+      "path": "src/gameplay/gameplay_runtime_presentation.gd",
+      "sha256": "a392a346781ed4d526b82b6ea53c821de9c5cc43017b2afee9ba49335cd29aad"
+    },
+    {
+      "path": "src/gameplay/gameplay_runtime_presentation.gd.uid",
+      "sha256": "fe0c9cd3658f2294c906c65308e9d2b4a0b62492c02691892b654e42c3531f9b"
+    },
+    {
+      "path": "src/gameplay/gameplay_support_library.gd",
+      "sha256": "657e24f04225c2847490b5ea530277ae958c9445634c34676ffa5f2869ab5d94"
+    },
+    {
+      "path": "src/gameplay/gameplay_support_library.gd.uid",
+      "sha256": "ea44f478f85406764ae21551164a3aaa19d82c1eb1422381178deee8860d0c51"
+    },
+    {
+      "path": "src/gameplay/hit_zone_controller.gd",
+      "sha256": "73c7d17446345fce2cfb7dc1fdc183b62cfe56b7cfc88f41364dd0bf703a695d"
+    },
+    {
+      "path": "src/gameplay/hit_zone_controller.gd.uid",
+      "sha256": "8d4d322baaccbe06943cc08f18f2a8c2bc046773ff19588a38f93b8af9f13421"
+    },
+    {
+      "path": "src/gameplay/pickup_controller.gd",
+      "sha256": "1305512aefa9f42a0384b41efab5c499f86f56a0b72d5583a44514904ace9eaf"
+    },
+    {
+      "path": "src/gameplay/pickup_controller.gd.uid",
+      "sha256": "e167cffa70b24e11908d519728d85b0fb6af7ab7029501da5d06f47a162579bf"
+    },
+    {
+      "path": "src/gameplay/sprite_actor_3d.gd",
+      "sha256": "481e2aa3457ced83c9f9ffad00aa140ecc82c6579d8eb1ca828bf032e347f5d9"
+    },
+    {
+      "path": "src/gameplay/sprite_actor_3d.gd.uid",
+      "sha256": "a45de379b507a7264aec900d8a9064249b8cc3c6a9b9c3d129b8c56268742a47"
+    },
+    {
+      "path": "src/gameplay/sprite_animation_controller.gd",
+      "sha256": "f2058cb15e654099c2c8e137131e81643ffc910c35907b0d5ba06ff3cc819fe2"
+    },
+    {
+      "path": "src/gameplay/sprite_animation_controller.gd.uid",
+      "sha256": "2e49b59f255028d157ef0297cd658fe0c7ead0631f3b014a2852c1a747bd0dff"
+    },
+    {
+      "path": "src/gameplay/sprite_atlas_library.gd",
+      "sha256": "48beed2b490093bccd9874bcee4516fb489cde1a83ec4eea2215b66141a5e633"
+    },
+    {
+      "path": "src/gameplay/sprite_atlas_library.gd.uid",
+      "sha256": "9f6a753efa98dd25fecb8503a7cbc3b528021606fb79338ac5688697d806a7d6"
+    },
+    {
+      "path": "src/gameplay/sprite_clip_library_v3.gd",
+      "sha256": "ea418dba9faea21e1f0c64e2fc239bc30a6ae3bc9b75b204d8d20e4039140687"
+    },
+    {
+      "path": "src/gameplay/sprite_clip_library_v3.gd.uid",
+      "sha256": "8183e405daf3ca1c33292a45c0cb8a51fb626415bf190f55abcc6cb0a2817283"
+    },
+    {
+      "path": "src/gameplay/walkable_surface_resolver.gd",
+      "sha256": "257f6304672c2053573f18bb40dabb5ac0b457c4f03931783ad09b624b2024cd"
+    },
+    {
+      "path": "src/gameplay/walkable_surface_resolver.gd.uid",
+      "sha256": "9c813012844d567429a406482a01508da74ab6e7aaf55befa81ec4c63bdef289"
+    },
+    {
+      "path": "src/main.gd",
+      "sha256": "03cc03929ebed8008df7cd3f772eb7605ce68302b4b19d907ec3cb965655d370"
+    },
+    {
+      "path": "src/main.gd.uid",
+      "sha256": "27157bc0785b077a587fff4d6a3daa23b8effa6af9f733c1e12721e43387854b"
+    },
+    {
+      "path": "src/rail/camera_rail_continuity.gd",
+      "sha256": "c9ef6d9e9bbe187e3b814f2ea2810aa6d0b75c0a66f372304a32199686f7b85e"
+    },
+    {
+      "path": "src/rail/camera_rail_continuity.gd.uid",
+      "sha256": "8ee3c5957770fda74223a5ba9366c7c524d852a0e351a4d7e66d7654eb5b3b6e"
+    },
+    {
+      "path": "src/rail/camera_rail_controller.gd",
+      "sha256": "86bb023a3c5d79d381bd504a66352d927185edd2775054a840c6edd07fd0a39f"
+    },
+    {
+      "path": "src/rail/camera_rail_controller.gd.uid",
+      "sha256": "c234aa07004978c4c7ab20343a817dcf43b942d02a2644a4471d9c6a5d63a92c"
+    },
+    {
+      "path": "src/rail/camera_rail_path_sampler.gd",
+      "sha256": "985ac95ddc9b26a0c2085e42a4dce21863754447b54c14d505a500e7a68c7931"
+    },
+    {
+      "path": "src/rail/camera_rail_path_sampler.gd.uid",
+      "sha256": "b8555bc678a7d2cc664bbd3fdb2f861dd0e1d552140e0659986a71c94e21d417"
+    },
+    {
+      "path": "src/rail/encounter_spawn_timing_policy.gd",
+      "sha256": "794f32908b394b4df00b51358d7ecccb6aed82f893542e121f008f6f801e9f05"
+    },
+    {
+      "path": "src/rail/encounter_spawn_timing_policy.gd.uid",
+      "sha256": "25fc746a6598b8c2bb1138c06d00cc192e656d31d6ecb40c8a61adc7bc9986bd"
+    },
+    {
+      "path": "src/rail/rail_segment.gd",
+      "sha256": "828d9c2f4ce1ef3d8deba761c7c94b7cb231789496a5912ca5a3bc71581c9405"
+    },
+    {
+      "path": "src/rail/rail_segment.gd.uid",
+      "sha256": "1456471a47e376cddaada2d5c0a32a1b2232bac4e6acad113ad0306dca65135d"
+    },
+    {
+      "path": "src/rail/route_condition.gd",
+      "sha256": "bb938e640419cf3998b66100f8c72eb592513b07cdba51214013957dc61ad110"
+    },
+    {
+      "path": "src/rail/route_condition.gd.uid",
+      "sha256": "d0b21d6419c61f8d7975a275eea90b943d70b9d482cdecd78d9a16781cb6c950"
+    },
+    {
+      "path": "src/rail/route_graph.gd",
+      "sha256": "330c4f534091ed06aab7d3608e0ddc94684981895770f5c4103a685955d29c48"
+    },
+    {
+      "path": "src/rail/route_graph.gd.uid",
+      "sha256": "7188204f3369c46ce9eb238ffeb93632926c938d4ddec7ee749b423e86c0535a"
+    },
+    {
+      "path": "src/rail/route_outcome_policy.gd",
+      "sha256": "3a0be5fa86cafd3e7e5b0c928fbb546a16a867285e46699173179363d454a1eb"
+    },
+    {
+      "path": "src/rail/route_outcome_policy.gd.uid",
+      "sha256": "48e78c529c22cad355aa3787cc5804418f1ea7faadfaf34ae19347cab616b0e1"
+    },
+    {
+      "path": "src/rail/sequence_timing_policy.gd",
+      "sha256": "4eaf2a9b3229331c53009727f02c9bf22d29777f742c4ca0439107a881ad3a04"
+    },
+    {
+      "path": "src/rail/sequence_timing_policy.gd.uid",
+      "sha256": "955314ed2ee76bab0db1a88f592536dbe6c6ade60195ff1803d452c456e05364"
+    },
+    {
+      "path": "src/tools/debug_route_inspector.gd",
+      "sha256": "0fd18d3ab6508261bc6ad55b9521cd6e0b82ff23662c5493427ef47d994f64f1"
+    },
+    {
+      "path": "src/tools/debug_route_inspector.gd.uid",
+      "sha256": "11fef028c6b7f989b326d879fa27083aeb2e7ef660e8a1ba16da2f7469ef0ab3"
+    },
+    {
+      "path": "src/ui/crosshair_control.gd",
+      "sha256": "2450f3a0255e514f5c4478f202f3ace9b51f51dc48ed0198b9cca32d2b749106"
+    },
+    {
+      "path": "src/ui/crosshair_control.gd.uid",
+      "sha256": "d58f568f72cc126a5b49aaf362a2a0f2ceacb8a974bb407c160a9c35ee1722cb"
+    },
+    {
+      "path": "src/ui/ui_text_sanitizer.gd",
+      "sha256": "18e8254d65793c58f7b77ea1f1b63356a1e6a7c4fa608b061bd86ec2e7d889b3"
+    },
+    {
+      "path": "src/ui/ui_text_sanitizer.gd.uid",
+      "sha256": "5914a4996ef16b9b31b17a91f524a78d925c0b7765bf88969f671a6a01514b00"
+    },
+    {
+      "path": "tests/reference_checkpoints/README.md",
+      "sha256": "83b01b476ffd2b8290ecf85adb0d3614c95c9c384a8ee71d4411169b62d97b0b"
+    },
+    {
+      "path": "tests/test_camera_rail_continuity.gd",
+      "sha256": "3d959896dd321f02b03a245aa1532fa0d4c0627250240d7d98844551503c8c32"
+    },
+    {
+      "path": "tests/test_camera_rail_continuity.gd.uid",
+      "sha256": "4c99bb6b9eb2ad7194bbab93bbd874be74e8f67b6d99005641816c6720804b9c"
+    },
+    {
+      "path": "tests/test_directional_clip_player_v3.gd",
+      "sha256": "f5e806edcd21ef0dc6046d864f6d9372b41100c9289b09db5274646df2a7444c"
+    },
+    {
+      "path": "tests/test_directional_clip_player_v3.gd.uid",
+      "sha256": "b0c61eccd6484b1fc0b3fe216c803b23ee1a2293d63b7c8710adcb5b2c0ec4c8"
+    },
+    {
+      "path": "tests/test_directional_sprite_pipeline.gd",
+      "sha256": "beca733a525a5630a08848127c42d4376e70bd959a8b73a92766df863d178b5a"
+    },
+    {
+      "path": "tests/test_directional_sprite_pipeline.gd.uid",
+      "sha256": "d1ef36341417122698f8f962e463ba1146a65eb6139dcc72b9e3cd5d1b926c14"
+    },
+    {
+      "path": "tests/test_dossier_curien.gd",
+      "sha256": "fd9cca45e0c322510cd93e77044fa4c032fdc7c5710b94371ed3994e70b39a12"
+    },
+    {
+      "path": "tests/test_dossier_curien.gd.uid",
+      "sha256": "e5065a5591dc318784d13dc27b750fb614e5e7279cf1ac61b5bf543388806d07"
+    },
+    {
+      "path": "tests/test_encounter_spawn_timing_policy.gd",
+      "sha256": "e861a10779510f837262ab58638bfbee7ed3f74f7a1039681b93e2e2f0069a7b"
+    },
+    {
+      "path": "tests/test_encounter_spawn_timing_policy.gd.uid",
+      "sha256": "0dbba1939d59c5d9ee53c86b23b7af853eae792dc9bd52dcea3916f3e4f2ec21"
+    },
+    {
+      "path": "tests/test_enemy_profile_library.gd",
+      "sha256": "e4f011d6dc5cbd1941e08802d46d038d14f5f565deb027f3a9a99c5e18244bce"
+    },
+    {
+      "path": "tests/test_enemy_profile_library.gd.uid",
+      "sha256": "58cfd01236eacbda340cf3854fe9290371890afda770fe41b952a11520f80a6f"
+    },
+    {
+      "path": "tests/test_enemy_pursuit_controller.gd",
+      "sha256": "2fd2ccff2ebdabde116b5795a767d215f847f265942989a74c676fed4ac7cfc1"
+    },
+    {
+      "path": "tests/test_enemy_pursuit_controller.gd.uid",
+      "sha256": "f61e4f3b969ba202e0b73b4692e54a21d0c49dd3f2ac2762cbdb2713fe88b189"
+    },
+    {
+      "path": "tests/test_environment_asset_library.gd",
+      "sha256": "0bab623841f5299990d096f403ae72bf16462a7fde88601632668d21b0c1dafe"
+    },
+    {
+      "path": "tests/test_environment_asset_library.gd.uid",
+      "sha256": "36b27f43833157736ff177a689c58f5b42cb6fe0d29f353f5503d38e32830186"
+    },
+    {
+      "path": "tests/test_environment_layout_classifier.gd",
+      "sha256": "156e8f0b29656f2bbf51937b83244ce3b00ba43b9dcd4ba160226925abd5f8e5"
+    },
+    {
+      "path": "tests/test_environment_layout_classifier.gd.uid",
+      "sha256": "1ab74d704cb9a5ec4a9a1f59c431ded74cdace01ae32e9f8982831ebd50b7766"
+    },
+    {
+      "path": "tests/test_gameplay_support_library.gd",
+      "sha256": "98b36d260df7e3d0255633f4b35e30919edf9511421d75527fc161448630ca23"
+    },
+    {
+      "path": "tests/test_gameplay_support_library.gd.uid",
+      "sha256": "758ec8176b808256af98906acfa64cb8f7f6acacdaef577a3f94f5deef35c9da"
+    },
+    {
+      "path": "tests/test_procedural_audio.gd",
+      "sha256": "abdeb299f50a9afef8b57a540d813fe498696299ea97fca9c50a3e8e678598be"
+    },
+    {
+      "path": "tests/test_procedural_audio.gd.uid",
+      "sha256": "fe6c2ac806e4b01ad39fa8d0576ac6c936d2d552621e2be706efaa106f75f563"
+    },
+    {
+      "path": "tests/test_route_graph_resources.gd",
+      "sha256": "a24a56c521071bba3ce19b953dcfe21e9cd5968cbcca3298bbe7222f60785378"
+    },
+    {
+      "path": "tests/test_route_graph_resources.gd.uid",
+      "sha256": "26b12eb48de28fda57d8cfce351898242ca5372f8a723271c8c5b366a16ccdc1"
+    },
+    {
+      "path": "tests/test_route_outcome_policy.gd",
+      "sha256": "4d302071aeaf9bf2380c1cdd84b4e2415152dcc7f3405a927f0a0a3805f05502"
+    },
+    {
+      "path": "tests/test_route_outcome_policy.gd.uid",
+      "sha256": "2ed129e7a7c448fa08389b907b43b611e6c41566ca3e3f86789d0235ddbfd926"
+    },
+    {
+      "path": "tests/test_runner.gd",
+      "sha256": "8177dce83f77b54653706bcd4b3ef5e543a9b8238204d99dfc06512b1bea3207"
+    },
+    {
+      "path": "tests/test_runner.gd.uid",
+      "sha256": "965d6e869f630352d36ce32fb7e884dae696730bb8a1423f64a808b6a891546c"
+    },
+    {
+      "path": "tests/test_runtime_components.gd",
+      "sha256": "2b0e88710b56e4841cafb486470231a04a0b158fa8b70dfb67c20820bf5477ea"
+    },
+    {
+      "path": "tests/test_runtime_components.gd.uid",
+      "sha256": "3cde3d43fdce9adfb5f7b18fe3da41c178fffa93c6ad95695212d543b140b22f"
+    },
+    {
+      "path": "tests/test_saga_archives.gd",
+      "sha256": "9ff790514588ba0df88c684f4f1fff58858ffe49f8928847defd2c486916f50e"
+    },
+    {
+      "path": "tests/test_saga_archives.gd.uid",
+      "sha256": "47a7f923426e2ba741fb0737d8bbcbb07d9c58546e2c12e02ce814140f5b53da"
+    },
+    {
+      "path": "tests/test_saga_expansion.gd",
+      "sha256": "f33e0d6a593a3411dbb1afc546bab9396f100c7fc7667da4c6ceac1975faf75b"
+    },
+    {
+      "path": "tests/test_saga_expansion.gd.uid",
+      "sha256": "1e7effd900b4bdea5fcf0a7c4c114f9eaabb9f24a654625d5462c60be69187ab"
+    },
+    {
+      "path": "tests/test_saga_gallery.gd",
+      "sha256": "0b5ca577ea6d1f90db1a2bbb4724d65a4b35e3f10e78e44e1a90468c2c3344c6"
+    },
+    {
+      "path": "tests/test_saga_gallery.gd.uid",
+      "sha256": "1ea8450c3b60d527f6ca6c5f8a581d1adcc3b74a271f020e9d3ff609123536f6"
+    },
+    {
+      "path": "tests/test_saga_hud.gd",
+      "sha256": "3c30a06344893429922d97906e0a769634b9b5513b6fc0d1ddd4f4e9cad00e20"
+    },
+    {
+      "path": "tests/test_saga_lab.gd",
+      "sha256": "0cdc88b98ac33aeec6d21a43903bdc7ecf969baf77007b793bd4d3482647aa2d"
+    },
+    {
+      "path": "tests/test_saga_lab.gd.uid",
+      "sha256": "f2f378fddb89dd21a2f3aa7ce0137d9ad62ac1f4391d935cab4f102daa0bd8aa"
+    },
+    {
+      "path": "tests/test_saga_motion.gd",
+      "sha256": "2a7a44eaaec25022092509e457653e45d1f37c56435a6946a1c57da2905eff5a"
+    },
+    {
+      "path": "tests/test_saga_motion.gd.uid",
+      "sha256": "83aac6336b5e1837edca5561558b9f2014dcedd144a9b84db20c9a8d8354e239"
+    },
+    {
+      "path": "tests/test_saga_rush.gd",
+      "sha256": "084a15ed6e9168e56f0fd0bda3b87484f122b691f8ca54607fd78255f382c4ce"
+    },
+    {
+      "path": "tests/test_saga_rush.gd.uid",
+      "sha256": "df75ebc1460bb915cdef605326e035d681902fdab75509b122b94f82d121b479"
+    },
+    {
+      "path": "tests/test_sequence_timing_policy.gd",
+      "sha256": "06433a742497cf2c93ee9b8fa717c9a7e2b93a3bb474324760bf1aa31b01b275"
+    },
+    {
+      "path": "tests/test_sequence_timing_policy.gd.uid",
+      "sha256": "46fbcdf999bc9069690202795f81b508559b33a57e4987641e70dc47ca965500"
+    },
+    {
+      "path": "tests/test_sprite_actor_state_machine.gd",
+      "sha256": "8eea9d0cb6c058f0c5f091dec595905c9e41160308df42ed6172f6ff8a7d2c90"
+    },
+    {
+      "path": "tests/test_sprite_actor_state_machine.gd.uid",
+      "sha256": "bc84500e63c3374f1b8188749b6ed9df1f5b46720033a489c5345e7da46c7de1"
+    },
+    {
+      "path": "tests/test_sprite_atlas_library_atomic.gd",
+      "sha256": "7e6399018ff9f5da4e6c7bdf9cce5506bc9f5ebe6d3868f03ed827366d3750cf"
+    },
+    {
+      "path": "tests/test_sprite_atlas_library_atomic.gd.uid",
+      "sha256": "c5973ce61f2ab71aa7f879a68d364a84986aa5bfd36279eebff78993744d3a33"
+    },
+    {
+      "path": "tests/test_sprite_clip_library_v3_atomic.gd",
+      "sha256": "43235916c188fc2c9c309dcb54767c1891a5515bb64805d6ebc959efa4581f5d"
+    },
+    {
+      "path": "tests/test_sprite_clip_library_v3_atomic.gd.uid",
+      "sha256": "e4ec748862ec3bc7cac5fc03d9a0420ad6d1ef26ba526a4a0dcf001e3ea70375"
+    },
+    {
+      "path": "tests/test_sprite_manifest_v3_production.gd",
+      "sha256": "efac30b3625bc343ba0c3efb19774cdde341617897ec286cf8eabb12bc3a5010"
+    },
+    {
+      "path": "tests/test_sprite_manifest_v3_production.gd.uid",
+      "sha256": "747d218e26b4056ac4d891cd7ee56a27c1a0212568e4273d17b6ed01e3622263"
+    },
+    {
+      "path": "tests/test_walkable_surface_resolver.gd",
+      "sha256": "df863bbd6100a1efc3b43578fdea1afca47e1bc82fb4708a10ddba3b2ca993bd"
+    },
+    {
+      "path": "tests/test_walkable_surface_resolver.gd.uid",
+      "sha256": "d36b51fb87d4badb8f4fb35725a223bce8334a07e0ceacdfeefe25a2e12e7a41"
+    }
+  ],
+  "all_recorded_inputs_match_checkout_after_test": true
+}

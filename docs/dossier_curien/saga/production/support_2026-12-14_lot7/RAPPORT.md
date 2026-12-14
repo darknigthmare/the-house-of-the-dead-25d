@@ -1,5 +1,7 @@
 # Archives visuelles — objets, projectiles et interface, lot 7
 
+> État historique du lot 7. Le [raccord HUD du lot 8](../support_hud_2026-12-14_lot8/RAPPORT.md) utilise depuis la cartouche dans le compteur de James et Gary, uniquement dans les duels HOTD2 classiques. Les cinq autres supports restent archivés. Le reçu et les contrôles ci-dessous décrivent la livraison initiale ; les preuves de l’usage actuel figurent dans le rapport du lot 8.
+
 Six PNG natifs indépendants rejoignent les archives de Dossier Curien : **trois objets, deux éléments d’interface et un projectile**.
 
 Les **93 fiches historiques** restent présentes. Les six nouvelles archives portent le total à **99 fiches**, sans nouvel ajout de personnage, combattant ou costume sélectionnable. Les **24 profils jouables et 33 arènes** restent ceux de la base.

@@ -1,8 +1,16 @@
 # Continuation
 
+## Dossier Curien — lot 8, 2026-12-14
+
+This continuation adds **13 native PNGs (13,354,322 bytes)**: seven corrections of existing Kate reception visuals (six combat states and her unarmed selection portrait), plus six genuinely missing poses for Kate, G and Chariot. The named minimum pose gap matrix moves **260 → 254**; corrected existing drawings are not counted as resolved gaps. Historical source PNGs remain intact. The dated Motion collections now register 60 visuals, including one selection illustration.
+
+The HOTD2 bullet support now drives six ammunition slots for James and Gary in the classic HOTD2 Dossier Curien route only. It reads actual ammunition and reload state without changing combat rules. The visual archive remains at 99 cards; the other five support drawings retain their archive-only status.
+
+Use [the lot-8 report](docs/dossier_curien/saga/production/continuation_2026-12-14_lot8/BILAN_LOT.md), [motion validation](docs/dossier_curien/saga/production/motion_2026-12-14_lot8/VALIDATION.json), and [HUD validation](docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/VALIDATION.json) for the current receipts. These are authored key poses, not complete animation clips or certified canonical 1:1 frames. Kate's lot-7 reload/crouch still need the collar opening and necklace detail reconciled with the newly inspected official close-up. No new PCK/web export is included.
+
 ## Dossier Curien — lot 7, 2026-12-14
 
-The current continuation adds **14 native PNGs**: eight combat key poses (Rogan, G, Chariot and Kate reception) and six episode-specific visual-archive supports (three items, two HUD elements and Drake's separated dagger). The named minimum pose gap matrix moves **268 → 260**. Visual archives contain **99 entries**, including the six support records; these records do not activate pickups, HUD replacement or hostile-projectile gameplay.
+The historical lot-7 continuation added **14 native PNGs**: eight combat key poses (Rogan, G, Chariot and Kate reception) and six episode-specific visual-archive supports (three items, two HUD elements and Drake's separated dagger). Its named minimum pose gap matrix moved **268 → 260**. Its visual archives contained **99 entries**, including six support records that did not yet activate pickups, HUD replacement or hostile-projectile gameplay. The lot-8 section above supersedes the current bullet-HUD status.
 
 Use [the lot-7 report](docs/dossier_curien/saga/production/continuation_2026-12-14_lot7/BILAN_LOT.md), its two validation receipts and the dated motion/support manifests for current scope and remaining work. The eight additions are key poses, not complete animation clips. Kate's older reception states still need their weapon continuity reviewed. Canonical 1:1 fidelity and a new web/PCK export remain separate gates.
 

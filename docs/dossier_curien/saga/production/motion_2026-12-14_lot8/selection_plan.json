@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "source_baseline_commit": "711a432cacdb28c7d91e95ad20411faa040a0259",
+  "source_gap_matrix": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/MANQUANTS.json",
+  "scope": {
+    "assets": 13,
+    "existing_visual_corrections": 7,
+    "combat_corrections": 6,
+    "selection_portrait_corrections": 1,
+    "named_pose_gaps_to_resolve": 6,
+    "gaps_before": 260,
+    "gaps_after_target": 254
+  },
+  "replacement_policy": "Add new Motion entries ahead of the legacy saga path fallback. None of these seven identities occurs in older Motion manifests; historical PNGs remain unchanged and first-entry priority across Motion manifests is retained.",
+  "corrections": [
+    {
+      "id": "kate_soiree_guard",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "guard",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_guard.png",
+      "legacy_sha256": "179f6d14ce38296e6efe04150d33d5d1d9ffa2eddb6c6d7a6fe31a4d5df01b03",
+      "legacy_bytes": 463685,
+      "counts_as_named_pose_resolution": false,
+      "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+    },
+    {
+      "id": "kate_soiree_windup",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "windup",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_windup.png",
+      "legacy_sha256": "4f6e19b559150ce3d73f2f069146e9f2c6748edd869323e2936ff42aeb28a961",
+      "legacy_bytes": 517777,
+      "counts_as_named_pose_resolution": false,
+      "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+    },
+    {
+      "id": "kate_soiree_contact",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "contact",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_contact.png",
+      "legacy_sha256": "a1ed59c8d37f4afae1fc9a97825fe3adb18ac3fa2e6172064a839e431c4ffa16",
+      "legacy_bytes": 472209,
+      "counts_as_named_pose_resolution": false,
+      "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+    },
+    {
+      "id": "kate_soiree_recoil",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "recoil",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_recoil.png",
+      "legacy_sha256": "72a5e2b8cc27ee5419293b66c326a7ce36eb5a2c241817f814167be9440a985f",
+      "legacy_bytes": 385954,
+      "counts_as_named_pose_resolution": false,
+      "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+    },
+    {
+      "id": "kate_soiree_walk1",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_walk1.png",
+      "legacy_sha256": "8f8f2148496c0d216a929202f23ff9270ce8e409035f9fbe510faa2c493cb8b5",
+      "legacy_bytes": 661614,
+      "counts_as_named_pose_resolution": false,
+      "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+    },
+    {
+      "id": "kate_soiree_walk2",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_walk2.png",
+      "legacy_sha256": "41c9cf07fa04929bbda6d236cd4825836763ddedeb1c666516de8b08060c2c1b",
+      "legacy_bytes": 709783,
+      "counts_as_named_pose_resolution": false,
+      "reason": "Align the existing reception costume state with the official Scarlet Dawn weapon reference."
+    },
+    {
+      "id": "kate_soiree_select",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "select",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_select.png",
+      "legacy_sha256": "1007e46b09e1f33a08180468d8a8bbf6be3f3201a7debe954061e1aa3710c3e1",
+      "legacy_bytes": 751347,
+      "counts_as_named_pose_resolution": false,
+      "reason": "Portrait identity/official-reference alignment; previous bust has no visible weapon."
+    }
+  ],
+  "new_named_poses": [
+    {
+      "id": "kate_soiree_recovery",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "recovery",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "kate_soiree_crouch_guard",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch_guard",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "g_walk1",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "walk1",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "g_walk2",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "walk2",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "g_crouch",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "crouch",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "chariot_block",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "block",
+      "counts_as_named_pose_resolution": true
+    }
+  ]
+}

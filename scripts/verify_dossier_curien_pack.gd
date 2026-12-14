@@ -10,7 +10,8 @@ const MANIFEST_PATH := "res://data/assets/dossier_curien_expansion.json"
 const MOTION_MANIFEST_PATHS := [
 	"res://data/assets/dossier_curien_motion.json",
 	"res://data/assets/dossier_curien_motion_2026-11-20_lot6.json",
-	"res://data/assets/dossier_curien_motion_2026-12-14_lot7.json"
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot8.json"
 ]
 const ART_ROOT := "res://assets/dossier_curien/expansion/"
 const GALLERY_COLLECTIONS := [
@@ -25,7 +26,7 @@ const GALLERY_COLLECTIONS := [
 const SCRIPT_ROOT := "res://src/dossier_curien/"
 const REQUIRED_SCRIPTS := [
 	"arena.gd", "combatant.gd", "presentation.gd", "saga.gd", "saga_bestiary.gd",
-	"saga_archives.gd", "saga_costumes.gd", "saga_lab.gd", "saga_rush.gd", "saga_stage.gd", "saga_motion.gd"
+	"saga_archives.gd", "saga_costumes.gd", "saga_lab.gd", "saga_rush.gd", "saga_stage.gd", "saga_motion.gd", "saga_hud.gd"
 ]
 const HIDDEN_CATEGORIES := ["fighter_pose", "animation_pose"]
 
@@ -353,7 +354,8 @@ func _run() -> void:
 		for identity in additional.by_id:
 			_check(not collection.by_id.has(identity), "Gallery extension preserves distinct subject identities across every batch: " + str(identity))
 			var entry: Dictionary = additional.by_id[identity]
-			_check(entry.get("gallery", false) == true and entry.get("playable", true) == false and entry.get("animation_complete", true) == false and entry.get("runtime_role", "") == "bestiary", "Gallery subject remains explicitly non-playable: " + str(identity))
+			var bound_hud: bool = scripts.has("saga_hud.gd") and scripts["saga_hud.gd"].is_ammunition_entry(entry)
+			_check(entry.get("gallery", false) == true and entry.get("playable", true) == false and entry.get("animation_complete", true) == false and (entry.get("runtime_role", "") == "bestiary" or bound_hud), "Gallery subject remains explicitly non-playable: " + str(identity))
 		collection.by_id.merge(additional.by_id)
 		collection.expected_gallery.merge(additional.expected_gallery)
 	var linda_id := _game_contract(scripts)

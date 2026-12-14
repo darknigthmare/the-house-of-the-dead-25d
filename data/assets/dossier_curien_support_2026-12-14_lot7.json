@@ -12,6 +12,8 @@
     "playable_added": 0,
     "animation_complete": 0,
     "gameplay_assets_added": 0,
+    "hud_assets_enabled": 1,
+    "archive_only_entries": 5,
     "by_game": {
       "hotd2": 4,
       "scarlet_dawn": 2
@@ -25,7 +27,7 @@
       "static_reference_reviewed": 6
     }
   },
-  "scope": "Six independent native PNGs available in visual archives; gameplay remains unchanged.",
+  "scope": "Six native PNGs in visual archives; one also displays existing HOTD2 ammunition for James/Gary. Combat rules remain unchanged.",
   "source_baseline_commit": "d09741d5cd731762c28ee3f8383fee621d32c376",
   "historical_gallery_cards_preserved": 93,
   "total_gallery_cards_after": 99,
@@ -45,9 +47,9 @@
       "gallery": true,
       "playable": false,
       "animation_complete": false,
-      "runtime_role": "bestiary",
+      "runtime_role": "bestiary_and_episode_hud",
       "gameplay_enabled": false,
-      "integration_status": "archive_only",
+      "integration_status": "episode_hud",
       "sources": [
         "https://www.k-triggerhappy.com/hod2/chapter6-7.jpg",
         "https://www.k-triggerhappy.com/hod2/chapter6.html"
@@ -83,9 +85,9 @@
       "provenance": "docs/dossier_curien/saga/production/support_2026-12-14_lot7/generation_inputs.json",
       "generation_inputs_sha256": "8f69c079b0816f070a5319db15955f1b7f98aaf49591c6ffce581cda8cb03e6a",
       "limitations": [
-        "Une icône de munition isolée ; le groupe de six cartouches, son placement et les états vide/recharge de l’interface restent à relier au HUD actif.",
+        "Cartouche utilisée pour le compteur existant de James et Gary dans le dossier HOTD2 du mode combat 2D ; les autres épisodes, invités et variantes conservent leur interface.",
+        "Les six emplacements suivent les munitions réelles, avec une cartouche atténuée pour chaque emplacement vide. Cette disposition adapte le HUD au duel ; elle ne reproduit pas l’écran original à l’identique.",
         "La taille native générée est une reconstruction agrandie et ne constitue pas un pixel match de la capture.",
-        "Archives visuelles uniquement : aucun effet, projectile hostile, objet ramassable ou remplacement du HUD actif ajouté.",
         "Aucune nouvelle identité jouable, tenue sélectionnable ou animation complète ajoutée par ces visuels.",
         "La fidélité canonique 1:1 n’est pas certifiée ; les réserves propres à chaque référence restent ouvertes.",
         "PNG natif conservé octet pour octet : aucune découpe, retouche, mise à l’échelle ni réencodage."
@@ -152,7 +154,20 @@
         "alpha_channel_inspected": true,
         "canonical_1_to_1_certified": false,
         "animation_complete": false
-      }
+      },
+      "hud_enabled": true,
+      "hud_binding": {
+        "consumer": "dossier_curien_ammunition",
+        "case_id": "hotd2",
+        "edition_id": "",
+        "fighter_ids": [
+          "james",
+          "gary"
+        ],
+        "capacity": 6
+      },
+      "integration_provenance": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/integration.json",
+      "integration_sha256": "59d6231bd589caa31b70f8bd8535d546472c311e8cfc59bd5b9270a508c734aa"
     },
     {
       "id": "hotd2_chamber_plus2",
@@ -756,5 +771,10 @@
         "animation_complete": false
       }
     }
-  ]
+  ],
+  "runtime_revision": "support_hud_2026-12-14_lot8",
+  "runtime_input": {
+    "path": "docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/integration.json",
+    "sha256": "59d6231bd589caa31b70f8bd8535d546472c311e8cfc59bd5b9270a508c734aa"
+  }
 }

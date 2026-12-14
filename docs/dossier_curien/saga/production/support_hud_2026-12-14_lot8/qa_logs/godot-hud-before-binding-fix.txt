@@ -1,0 +1,16 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: The actual support manifest authorizes one HOTD2 ammunition display
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_saga_hud.gd:49)
+       [1] run (res://tests/test_saga_hud.gd:68)
+ERROR: HUD consumes the native imported cartridge resource
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_saga_hud.gd:49)
+       [1] run (res://tests/test_saga_hud.gd:69)
+SCRIPT ERROR: Cannot call method 'get_size' on a null value.
+          at: run (res://tests/test_saga_hud.gd:70)
+          GDScript backtrace (most recent call first):
+              [0] run (res://tests/test_saga_hud.gd:70)
