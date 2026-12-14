@@ -1,0 +1,1839 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "repository": "darknigthmare/the-house-of-the-dead-25d",
+  "source_commit": "064520290fe779cffc47926ff12feae013cd3f51",
+  "historical_manifests": [
+    {
+      "path": "data/assets/dossier_curien_motion.json",
+      "sha256": "d1eb9878ecb1d55a63a71ec544d3e4e888954f08a1e77f123976427551618270"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+      "sha256": "10e88a6fbd0c29b438e2516222a0b78086d0a53ac6d96ca0e43b4018bdd47b7e"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+      "sha256": "4e76019f3221c5d4105ad3579f36125380000b2370afa33448477814dfe4200b"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+      "sha256": "32de1118c8109313ec3012dcf0e6e94297c9d837aea5e2de2bdb7dbca47542ac"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot9.json",
+      "sha256": "ccae67d82cced795c2cae1ebf4a3b7db19f272ec271278c56817568e9506ccf7"
+    }
+  ],
+  "scope": "Twelve corrected legacy James/Gary combat drawings, two corrected selection portraits, and four genuinely missing guard poses. Historical PNGs and manifests remain unchanged; no new fighter or complete animation.",
+  "provisional": false,
+  "summary": {
+    "assets": 18,
+    "bytes": 15935526,
+    "unique_sha256": 18,
+    "corrected_existing_visuals": 14,
+    "combat_corrections": 12,
+    "selection_portrait_corrections": 2,
+    "revised_registered_visuals": 0,
+    "resolved_named_pose_gaps": 4,
+    "selection_illustrations": 2,
+    "by_origin": {
+      "generated_imagegen_native": 18
+    }
+  },
+  "registry_after_lot": {
+    "source_entries": 92,
+    "active_visuals": 90,
+    "registered_revisions": 2,
+    "active_combat_poses": 87,
+    "active_selection_portraits": 3
+  },
+  "assets": [
+    {
+      "id": "james_guard",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1226,
+        1254
+      ],
+      "visible_bbox": [
+        300,
+        69,
+        955,
+        1174
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        300,
+        68,
+        956,
+        1175
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 715265,
+      "sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0",
+      "pivot_px": [
+        625,
+        1174
+      ],
+      "standing_height_px": 1132.789,
+      "anchors_px": {
+        "left_shoe_support": [
+          351,
+          1174
+        ],
+        "right_shoe_support": [
+          852,
+          1172
+        ],
+        "barrel_review": [
+          894,
+          267
+        ]
+      },
+      "reference_id": "james",
+      "head_crown_y_px": 69,
+      "chin_y_px": 253,
+      "measured_head_landmark_span_px": 184,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 184.000 px versus lot-9 reference 147 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "james_guard",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Default standing combat art and neutral fallback for this HOTD2 character."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/james_guard.png",
+        "sha256": "610078facb3648f328a5440a027ed7e01db9378551d519984872090dda7b19e3",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      }
+    },
+    {
+      "id": "james_windup",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        55,
+        55,
+        1216,
+        1214
+      ],
+      "visible_bbox": [
+        263,
+        127,
+        990,
+        1157
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        263,
+        127,
+        990,
+        1158
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 742990,
+      "sha256": "d8cf4d75c36782f65190a49ced376719fc0e34af1b2bef557957c95e1afc62ac",
+      "pivot_px": [
+        620,
+        1157
+      ],
+      "standing_height_px": 1157.415,
+      "anchors_px": {
+        "left_shoe_support": [
+          331,
+          1157
+        ],
+        "right_shoe_support": [
+          878,
+          1150
+        ],
+        "barrel_review": [
+          919,
+          279
+        ]
+      },
+      "reference_id": "james",
+      "head_crown_y_px": 127,
+      "chin_y_px": 315,
+      "measured_head_landmark_span_px": 188,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 188.000 px versus lot-9 reference 147 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "james_windup",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "assets/dossier_curien/saga/james_windup.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing special-action preparation before its contact window."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/james_windup.png",
+        "sha256": "99a687a4d5f6b88c087d658f7171a667427580696b4d7cea070a75dcb92ad448",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      }
+    },
+    {
+      "id": "james_contact",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+      "dimensions": [
+        1274,
+        1235
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1242,
+        1235
+      ],
+      "visible_bbox": [
+        261,
+        109,
+        1184,
+        1156
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        260,
+        108,
+        1185,
+        1157
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 747080,
+      "sha256": "8d0953894861eb63110f695a4a5d1a9989fb0468c8ac43c15949bc911b734966",
+      "pivot_px": [
+        634,
+        1156
+      ],
+      "standing_height_px": 1114.32,
+      "anchors_px": {
+        "left_shoe_support": [
+          313,
+          1156
+        ],
+        "right_shoe_support": [
+          899,
+          1153
+        ],
+        "barrel_review": [
+          1183,
+          238
+        ]
+      },
+      "reference_id": "james",
+      "head_crown_y_px": 109,
+      "chin_y_px": 290,
+      "measured_head_landmark_span_px": 181,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 181.000 px versus lot-9 reference 147 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "james_contact",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "assets/dossier_curien/saga/james_contact.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing firing/contact window; the measured handgun muzzle anchors the separate runtime flash without changing action timing or ammunition."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/james_contact.png",
+        "sha256": "dbbe1d72fe7f9d758790c899f7118fa1bec08d400549ad462b208f0a51e77eae",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      },
+      "emitter_px": [
+        1183,
+        238
+      ]
+    },
+    {
+      "id": "james_recoil",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1185,
+        1312
+      ],
+      "visible_bbox": [
+        186,
+        102,
+        1052,
+        1211
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        186,
+        101,
+        1053,
+        1212
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 824740,
+      "sha256": "7dbc598be8f1076190bc4e1dc07d3afd6d14bb7e0828e77f059daa28dd6d582e",
+      "pivot_px": [
+        620,
+        1211
+      ],
+      "standing_height_px": 1181.688,
+      "anchors_px": {
+        "left_shoe_support": [
+          282,
+          1211
+        ],
+        "right_shoe_support": [
+          946,
+          1205
+        ],
+        "barrel_review": [
+          677,
+          259
+        ]
+      },
+      "reference_id": "james",
+      "head_crown_y_px": 102,
+      "chin_y_px": 271,
+      "measured_head_landmark_span_px": 191.94269978303421,
+      "head_span_method": "euclidean_head_axis",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed euclidean_head_axis span 191.943 px versus lot-9 reference 147 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "james_recoil",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "assets/dossier_curien/saga/james_recoil.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Positive stun timer takes precedence over ordinary action art."
+      },
+      "head_axis_px": [
+        [
+          280,
+          102
+        ],
+        [
+          371,
+          271
+        ]
+      ],
+      "measurement_note": "The tilted cranial axis is measured from the crown to the chin in 2D. Its vertical projection alone would underscale anatomical height and enlarge the drawn body.",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/james_recoil.png",
+        "sha256": "baf328a8afe7609ea7e569439c121d0bf7ccc033e7b94316caba49e6fd18982b",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      }
+    },
+    {
+      "id": "james_walk1",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        25,
+        21,
+        1230,
+        1254
+      ],
+      "visible_bbox": [
+        218,
+        68,
+        991,
+        1172
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        218,
+        68,
+        991,
+        1173
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 706704,
+      "sha256": "5d1c0fa8224ed0cf040acc80407a5c578c6b1f619472cdb7aede0163a6cfe257",
+      "pivot_px": [
+        622,
+        1172
+      ],
+      "standing_height_px": 1145.102,
+      "anchors_px": {
+        "trailing_toe_support": [
+          327,
+          1165
+        ],
+        "leading_sole_support": [
+          865,
+          1172
+        ],
+        "barrel_review": [
+          905,
+          267
+        ]
+      },
+      "reference_id": "james",
+      "head_crown_y_px": 68,
+      "chin_y_px": 254,
+      "measured_head_landmark_span_px": 186,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 186.000 px versus lot-9 reference 147 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "james_walk1",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "assets/dossier_curien/saga/james_walk1.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded movement with both authored walk drawings available; first existing gait slot."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/james_walk1.png",
+        "sha256": "ba39d3957ac2dd428ee872af76614ce05fe61642eaa8ef38ab2e04e2f91b0a58",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      }
+    },
+    {
+      "id": "james_walk2",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        28,
+        1220,
+        1254
+      ],
+      "visible_bbox": [
+        159,
+        74,
+        1039,
+        1176
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        158,
+        73,
+        1040,
+        1177
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 712368,
+      "sha256": "9cc68b5f7f0dd42e6468627fc013eb24a0b694c61cf88aed10371c67f619a4cd",
+      "pivot_px": [
+        599,
+        1176
+      ],
+      "standing_height_px": 1151.259,
+      "anchors_px": {
+        "trailing_toe_support": [
+          264,
+          1170
+        ],
+        "leading_sole_support": [
+          926,
+          1176
+        ],
+        "barrel_review": [
+          922,
+          270
+        ]
+      },
+      "reference_id": "james",
+      "head_crown_y_px": 74,
+      "chin_y_px": 261,
+      "measured_head_landmark_span_px": 187,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 187.000 px versus lot-9 reference 147 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "james_walk2",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "assets/dossier_curien/saga/james_walk2.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded movement with both authored walk drawings available; second existing gait slot."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/james_walk2.png",
+        "sha256": "648ca26c6b5893d68ac25d4ab8e8030f0032ed88e88da79789257830e30391d4",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      }
+    },
+    {
+      "id": "gary_guard",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        17,
+        37,
+        1202,
+        1238
+      ],
+      "visible_bbox": [
+        305,
+        68,
+        950,
+        1176
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        304,
+        68,
+        951,
+        1177
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 687026,
+      "sha256": "9d499d91059774a4f505e74f7474de6178d5079087b3bd932b7ff67dffa53f72",
+      "pivot_px": [
+        627,
+        1176
+      ],
+      "standing_height_px": 1090.959,
+      "anchors_px": {
+        "left_shoe_support": [
+          358,
+          1176
+        ],
+        "right_shoe_support": [
+          846,
+          1174
+        ],
+        "barrel_review": [
+          878,
+          277
+        ]
+      },
+      "reference_id": "gary",
+      "head_crown_y_px": 68,
+      "chin_y_px": 244,
+      "measured_head_landmark_span_px": 176,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 176.000 px versus lot-9 reference 146 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "gary_guard",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Default standing combat art and neutral fallback for this HOTD2 character."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_guard.png",
+        "sha256": "a711392dcee59836a07fec7f342263a3752521c88a6df30b013b0d20b97e9afe",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      }
+    },
+    {
+      "id": "gary_windup",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        47,
+        37,
+        1234,
+        1254
+      ],
+      "visible_bbox": [
+        246,
+        146,
+        1015,
+        1173
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        245,
+        145,
+        1015,
+        1174
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 725311,
+      "sha256": "0f75686cf6ddf2b105c412dd3441a4ee01a72fefe756c9bb9a894748630512ab",
+      "pivot_px": [
+        627,
+        1173
+      ],
+      "standing_height_px": 1239.726,
+      "anchors_px": {
+        "left_shoe_support": [
+          322,
+          1173
+        ],
+        "right_shoe_support": [
+          926,
+          1170
+        ],
+        "barrel_review": [
+          718,
+          445
+        ]
+      },
+      "reference_id": "gary",
+      "head_crown_y_px": 146,
+      "chin_y_px": 346,
+      "measured_head_landmark_span_px": 200,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 200.000 px versus lot-9 reference 146 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "gary_windup",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "assets/dossier_curien/saga/gary_windup.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing special-action preparation before its contact window."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_windup.png",
+        "sha256": "04f97e70e4abcc000597f37ff7c259863263db4712d23a54f598890108002a85",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      }
+    },
+    {
+      "id": "gary_contact",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1216,
+        1214
+      ],
+      "visible_bbox": [
+        272,
+        90,
+        1146,
+        1175
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        271,
+        89,
+        1147,
+        1175
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 687430,
+      "sha256": "51c9e57421634ad76a86ddbd77a310f5fa12dc021037556c8e4dd122638a09b2",
+      "pivot_px": [
+        627,
+        1175
+      ],
+      "standing_height_px": 1128.151,
+      "anchors_px": {
+        "left_shoe_support": [
+          333,
+          1175
+        ],
+        "right_shoe_support": [
+          887,
+          1174
+        ],
+        "barrel_review": [
+          1145,
+          234
+        ]
+      },
+      "reference_id": "gary",
+      "head_crown_y_px": 90,
+      "chin_y_px": 272,
+      "measured_head_landmark_span_px": 182,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 182.000 px versus lot-9 reference 146 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "gary_contact",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "assets/dossier_curien/saga/gary_contact.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing firing/contact window; the measured handgun muzzle anchors the separate runtime flash without changing action timing or ammunition."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_contact.png",
+        "sha256": "69e9ee98336c5c9fb01bfd65254a6f02ce83c0bdec2259442295ffdfd79d1045",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      },
+      "emitter_px": [
+        1145,
+        234
+      ]
+    },
+    {
+      "id": "gary_recoil",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        21,
+        1224,
+        1254
+      ],
+      "visible_bbox": [
+        306,
+        119,
+        925,
+        1175
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        305,
+        118,
+        926,
+        1176
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 752641,
+      "sha256": "378f1ff9cfb49124da1e5647a32018b805106f69ddc44f9b769de0d39ec73f42",
+      "pivot_px": [
+        627,
+        1175
+      ],
+      "standing_height_px": 1155.808,
+      "anchors_px": {
+        "left_shoe_support": [
+          393,
+          1175
+        ],
+        "right_shoe_support": [
+          819,
+          1167
+        ],
+        "barrel_review": [
+          543,
+          765
+        ]
+      },
+      "reference_id": "gary",
+      "head_crown_y_px": 156,
+      "chin_y_px": 228,
+      "measured_head_landmark_span_px": 186.46179233290664,
+      "head_span_method": "euclidean_head_axis",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed euclidean_head_axis span 186.462 px versus lot-9 reference 146 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "gary_recoil",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "assets/dossier_curien/saga/gary_recoil.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Positive stun timer takes precedence over ordinary action art."
+      },
+      "head_axis_px": [
+        [
+          376,
+          156
+        ],
+        [
+          548,
+          228
+        ]
+      ],
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_recoil.png",
+        "sha256": "468d838d846945b653348d68a242fe96bb1b1bce65184ddf6a1cbbc13aeb3f46",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      }
+    },
+    {
+      "id": "gary_walk1",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        39,
+        69,
+        1240,
+        1238
+      ],
+      "visible_bbox": [
+        188,
+        82,
+        1075,
+        1173
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        187,
+        82,
+        1076,
+        1174
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 598519,
+      "sha256": "b2c0f59f01b59c46e4f683dba99ee657c8caa1eebe2dd41252bed240b4f1d288",
+      "pivot_px": [
+        627,
+        1173
+      ],
+      "standing_height_px": 1053.767,
+      "anchors_px": {
+        "rear_toe_support": [
+          278,
+          1173
+        ],
+        "front_heel_support": [
+          917,
+          1171
+        ],
+        "barrel_review": [
+          854,
+          307
+        ]
+      },
+      "reference_id": "gary",
+      "head_crown_y_px": 82,
+      "chin_y_px": 252,
+      "measured_head_landmark_span_px": 170,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 170.000 px versus lot-9 reference 146 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "gary_walk1",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "assets/dossier_curien/saga/gary_walk1.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded movement with both authored walk drawings available; first existing gait slot."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_walk1.png",
+        "sha256": "f9929b2a7a2ca5df4ef861772ca7e3bfb1b9ddb896793d1845af4a1023f47576",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      }
+    },
+    {
+      "id": "gary_walk2",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        33,
+        39,
+        1210,
+        1182
+      ],
+      "visible_bbox": [
+        449,
+        69,
+        841,
+        1173
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        448,
+        68,
+        841,
+        1173
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 516138,
+      "sha256": "643f3aa17327781e67a880776a5b51ef1c7c0e345251ab7031687095a85b2d72",
+      "pivot_px": [
+        627,
+        1173
+      ],
+      "standing_height_px": 1078.562,
+      "anchors_px": {
+        "planted_shoe_support": [
+          628,
+          1173
+        ],
+        "raised_rear_shoe": [
+          486,
+          1008
+        ],
+        "barrel_review": [
+          837,
+          272
+        ]
+      },
+      "reference_id": "gary",
+      "head_crown_y_px": 69,
+      "chin_y_px": 243,
+      "measured_head_landmark_span_px": 174,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 174.000 px versus lot-9 reference 146 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "gary_walk2",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "assets/dossier_curien/saga/gary_walk2.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded movement with both authored walk drawings available; second existing gait slot."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_walk2.png",
+        "sha256": "b4ed8969429f20bf29aa9c10f77732c608e92870c3da9eace15c7bd7cc4905cd",
+        "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+      }
+    },
+    {
+      "id": "james_select",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "select",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_select.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        31,
+        1154,
+        1226
+      ],
+      "visible_bbox": [
+        198,
+        42,
+        1064,
+        1222
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        197,
+        42,
+        1065,
+        1222
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 1494503,
+      "sha256": "0471ceaec22deb3f0dc709d9f4e1a45aa898bc32b16d372a0728d83720c25089",
+      "pivot_px": [
+        627,
+        1222
+      ],
+      "standing_height_px": 2444.116,
+      "anchors_px": {
+        "eye_line": [
+          660,
+          264
+        ],
+        "collar_centre": [
+          666,
+          480
+        ]
+      },
+      "reference_id": "james",
+      "head_crown_y_px": 42,
+      "chin_y_px": 439,
+      "measured_head_landmark_span_px": 397,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "selection_illustration",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "intentional_bust_crop_at_lower_jacket_with_visible_margins",
+      "calibration_used_by_runtime": false,
+      "calibration_notes": "Selection layout fits the native canvas into its existing frame; anatomical scale, pivot and anchors are retained as review data and do not drive portrait layout.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "james_select",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "assets/dossier_curien/saga/james_select.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:illustration",
+        "condition": "Selection illustration for this HOTD2 character, fitted into the existing portrait frame; never selected as combat action art."
+      },
+      "measurement_note": "Portrait-only metadata; native canvas is fitted to the existing selection frame. Body-scale and ground pivot are not used in combat. Lower jacket crop is intentional.",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/james_select.png",
+        "sha256": "915f0cdebbb7dcc52fa2da8c9e3c93281d583c07fbf57d71264a088df10f355d",
+        "reason": "Harmonize this existing HOTD2 selection portrait with the supplied SEGA character render and corrected combat appearance. Preserve the historical portrait unchanged; this illustration resolves no named-pose gap."
+      }
+    },
+    {
+      "id": "gary_select",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "select",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_select.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        23,
+        1234,
+        1230
+      ],
+      "visible_bbox": [
+        26,
+        112,
+        1228,
+        1202
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        26,
+        112,
+        1228,
+        1203
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 1407605,
+      "sha256": "c91b117b8bd4f4b5fa79228095c252aa704e2e3ccc725c1ded0a3c645ed24d07",
+      "pivot_px": [
+        627,
+        1202
+      ],
+      "standing_height_px": 4084.897,
+      "anchors_px": {
+        "eye_line": [
+          855,
+          503
+        ],
+        "collar_centre": [
+          733,
+          885
+        ]
+      },
+      "reference_id": "gary",
+      "head_crown_y_px": 112,
+      "chin_y_px": 771,
+      "measured_head_landmark_span_px": 659,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "selection_illustration",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "framing": "unarmed_head_and_shoulders_bust_with_intentional_chest_crop_inside_canvas",
+      "calibration_used_by_runtime": false,
+      "calibration_notes": "Selection layout fits the native canvas into its existing frame; anatomical scale, pivot and anchors are retained as review data and do not drive portrait layout.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "gary_select",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "assets/dossier_curien/saga/gary_select.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:illustration",
+        "condition": "Selection illustration for this HOTD2 character, fitted into the existing portrait frame; never selected as combat action art."
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_select.png",
+        "sha256": "0ef3816f8882c7f43630c34c3ebdc085c3004b9cffe81d188df9bc173dfa64b9",
+        "reason": "Harmonize this existing HOTD2 selection portrait with the supplied SEGA character render and corrected combat appearance. Preserve the historical portrait unchanged; this illustration resolves no named-pose gap."
+      }
+    },
+    {
+      "id": "james_block",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        0,
+        16,
+        1020,
+        1536
+      ],
+      "visible_bbox": [
+        96,
+        119,
+        907,
+        1434
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        95,
+        118,
+        907,
+        1434
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 1628183,
+      "sha256": "a42b1068489a3c50a7c76e5c30e20a9cd302f1bd03cf7f24561b15fa229de274",
+      "pivot_px": [
+        501,
+        1434
+      ],
+      "standing_height_px": 1329.796,
+      "anchors_px": {
+        "left_shoe_support": [
+          159,
+          1434
+        ],
+        "right_shoe_support": [
+          789,
+          1426
+        ],
+        "barrel_review": [
+          647,
+          363
+        ],
+        "blocking_fist": [
+          648,
+          210
+        ]
+      },
+      "reference_id": "james",
+      "head_crown_y_px": 119,
+      "chin_y_px": 335,
+      "measured_head_landmark_span_px": 216,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 216.000 px versus lot-9 reference 147 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "james_block",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing standing blocked-impact timer, or stationary standing guard."
+      }
+    },
+    {
+      "id": "james_crouch_guard",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png",
+      "dimensions": [
+        1225,
+        1284
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        19,
+        1173,
+        1284
+      ],
+      "visible_bbox": [
+        128,
+        191,
+        1012,
+        1187
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        128,
+        190,
+        1013,
+        1188
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 1038875,
+      "sha256": "bd0165761d759f04d4234c338e148fb121af8430eec599c1642448337c505768",
+      "pivot_px": [
+        569,
+        1187
+      ],
+      "standing_height_px": 1508.333,
+      "anchors_px": {
+        "rear_shoe_support": [
+          206,
+          1184
+        ],
+        "front_shoe_support": [
+          906,
+          1185
+        ],
+        "knee_support": [
+          464,
+          1187
+        ],
+        "barrel_review": [
+          836,
+          533
+        ],
+        "blocking_fist": [
+          791,
+          239
+        ]
+      },
+      "reference_id": "james",
+      "head_crown_y_px": 239,
+      "chin_y_px": 484,
+      "measured_head_landmark_span_px": 245,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 245.000 px versus lot-9 reference 147 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "james_crouch_guard",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded down-back input without action; dedicated low-guard drawing."
+      }
+    },
+    {
+      "id": "gary_block",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        31,
+        21,
+        1070,
+        1408
+      ],
+      "visible_bbox": [
+        130,
+        82,
+        938,
+        1378
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        129,
+        82,
+        939,
+        1379
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 899666,
+      "sha256": "add4489be0c26d49b861ca78dc8f9cbf61ad950443a207013a9997223393fa7f",
+      "pivot_px": [
+        534,
+        1378
+      ],
+      "standing_height_px": 1351.301,
+      "anchors_px": {
+        "left_shoe_support": [
+          198,
+          1378
+        ],
+        "right_shoe_support": [
+          825,
+          1373
+        ],
+        "shielding_hand": [
+          656,
+          155
+        ],
+        "barrel_review": [
+          714,
+          424
+        ]
+      },
+      "reference_id": "gary",
+      "head_crown_y_px": 82,
+      "chin_y_px": 300,
+      "measured_head_landmark_span_px": 218,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 218.000 px versus lot-9 reference 146 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "gary_block",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Existing standing blocked-impact timer, or stationary standing guard."
+      }
+    },
+    {
+      "id": "gary_crouch_guard",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png",
+      "dimensions": [
+        1377,
+        1142
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        49,
+        19,
+        1345,
+        1142
+      ],
+      "visible_bbox": [
+        229,
+        83,
+        1106,
+        1096
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        228,
+        82,
+        1107,
+        1097
+      ],
+      "opaque_edge_pixels": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "intentional_portrait_edge_contacts": [],
+      "bytes": 1050482,
+      "sha256": "654f33278104eba38791d6228f0e178c877ee501d8eec17c84b080832f89c4e0",
+      "pivot_px": [
+        645,
+        1096
+      ],
+      "standing_height_px": 1593.048,
+      "anchors_px": {
+        "rear_shoe_support": [
+          298,
+          1086
+        ],
+        "front_shoe_support": [
+          948,
+          1093
+        ],
+        "knee_support": [
+          569,
+          1096
+        ],
+        "shielding_hand": [
+          940,
+          184
+        ],
+        "barrel_review": [
+          891,
+          483
+        ]
+      },
+      "reference_id": "gary",
+      "head_crown_y_px": 83,
+      "chin_y_px": 340,
+      "measured_head_landmark_span_px": 257,
+      "head_span_method": "vertical_crown_to_chin",
+      "runtime_role": "fighter_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "framing": "full_body_and_equipment_inside_canvas",
+      "calibration_used_by_runtime": true,
+      "calibration_notes": "Reviewed vertical_crown_to_chin span 257.000 px versus lot-9 reference 146 px. Low silhouettes, weapons and canvas bounds do not define standing-equivalent scale.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json",
+      "provenance_asset_id": "gary_crouch_guard",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "Grounded down-back input without action; dedicated low-guard drawing."
+      }
+    }
+  ]
+}

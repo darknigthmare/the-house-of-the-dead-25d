@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "phase": "two_selection_portraits_imported",
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "project": "/tmp/hotd-support-gallery-yptacn90",
+  "existing_imports_reused": true,
+  "main_checkout_imported": false,
+  "native_images": [
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_select.png",
+      "sha256": "0471ceaec22deb3f0dc709d9f4e1a45aa898bc32b16d372a0728d83720c25089",
+      "bytes": 1494503,
+      "existed_in_fixture_before_copy": false,
+      "identical_after_copy": true,
+      "unchanged_after_import": true
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_select.png",
+      "sha256": "c91b117b8bd4f4b5fa79228095c252aa704e2e3ccc725c1ded0a3c645ed24d07",
+      "bytes": 1407605,
+      "existed_in_fixture_before_copy": false,
+      "identical_after_copy": true,
+      "unchanged_after_import": true
+    }
+  ],
+  "initial_sixteen_verified_unchanged": true,
+  "runtime_validation_started": false,
+  "previous_cache_files": 1000,
+  "previous_cache_files_with_unchanged_size_and_mtime": 1000,
+  "preexisting_cache_files_changed": [],
+  "new_cache_files": [
+    ".godot/imported/gary_select.png-17b66fdbd2996cf87330af95f8bf632f.ctex",
+    ".godot/imported/gary_select.png-17b66fdbd2996cf87330af95f8bf632f.md5",
+    ".godot/imported/james_select.png-623bbe5551d90f575a286a0c35832e0e.ctex",
+    ".godot/imported/james_select.png-623bbe5551d90f575a286a0c35832e0e.md5"
+  ],
+  "new_import_sidecars": [
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_select.png.import",
+      "sha256": "a74fbaa9f1cff01a2cbed625e6cc5421d18631015b715e81f13786691652e0d4",
+      "copied_back": true,
+      "cached_resource": ".godot/imported/james_select.png-623bbe5551d90f575a286a0c35832e0e.ctex",
+      "cached_resource_bytes": 939148,
+      "cache_source_md5_matches_native_png": true
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_select.png.import",
+      "sha256": "3fceedf441f739a63702f8a54c24b1218b53de1291c9cac849413031d3b1675e",
+      "copied_back": true,
+      "cached_resource": ".godot/imported/gary_select.png-17b66fdbd2996cf87330af95f8bf632f.ctex",
+      "cached_resource_bytes": 930344,
+      "cache_source_md5_matches_native_png": true
+    }
+  ]
+}

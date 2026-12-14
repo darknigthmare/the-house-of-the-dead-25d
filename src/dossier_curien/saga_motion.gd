@@ -7,14 +7,16 @@ const MANIFESTS := [
 	"res://data/assets/dossier_curien_motion_2026-11-20_lot6.json",
 	"res://data/assets/dossier_curien_motion_2026-12-14_lot7.json",
 	"res://data/assets/dossier_curien_motion_2026-12-14_lot8.json",
-	"res://data/assets/dossier_curien_motion_2026-12-14_lot9.json"
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot9.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot10.json"
 ]
 const ART_ROOTS := [
 	ART_ROOT,
 	"res://assets/dossier_curien/motion_2026-11-20_lot6/",
 	"res://assets/dossier_curien/motion_2026-12-14_lot7/",
 	"res://assets/dossier_curien/motion_2026-12-14_lot8/",
-	"res://assets/dossier_curien/motion_2026-12-14_lot9/"
+	"res://assets/dossier_curien/motion_2026-12-14_lot9/",
+	"res://assets/dossier_curien/motion_2026-12-14_lot10/"
 ]
 const POSES := ["guard","windup","contact","recoil","recovery","jump_rise","jump_fall","crouch","crouch_guard","block","throw","victory","taunt","finish","reload","walk1","walk2","slide_contact","select"]
 var entries := {}

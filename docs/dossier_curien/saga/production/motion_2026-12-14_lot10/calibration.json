@@ -1,0 +1,643 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "provisional": false,
+  "method": "Anatomical crown-to-chin scale relative to preserved historical James/Gary calibration. Use Euclidean head_axis_px for tilted recoil poses, otherwise the reviewed vertical landmark span; never the full silhouette bbox. Ground pivots and firearm bore positions are manually inspected in native pixels.",
+  "manual_landmark_uncertainty_px": 8,
+  "references": {
+    "james": {
+      "path": "assets/dossier_curien/saga/james_guard.png",
+      "standing_height_px": 905,
+      "head_crown_y_px": 58,
+      "chin_y_px": 205,
+      "head_landmark_span_px": 147,
+      "measurement_note": "Anatomical display-scale reference only; newer official reference details govern the new drawing.",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        247,
+        58,
+        778,
+        958
+      ],
+      "sha256": "610078facb3648f328a5440a027ed7e01db9378551d519984872090dda7b19e3"
+    },
+    "gary": {
+      "path": "assets/dossier_curien/saga/gary_guard.png",
+      "standing_height_px": 905,
+      "head_crown_y_px": 59,
+      "chin_y_px": 205,
+      "head_landmark_span_px": 146,
+      "measurement_note": "Anatomical display-scale reference only; newer official reference details govern the new drawing.",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        250,
+        57,
+        776,
+        959
+      ],
+      "sha256": "a711392dcee59836a07fec7f342263a3752521c88a6df30b013b0d20b97e9afe"
+    }
+  },
+  "limitations": [
+    "Manual landmarks carry 4–8 native-pixel uncertainty depending on pose; James defaults to 6 pixels.",
+    "The two recoil axes are approximate anatomical measurements in the image plane.",
+    "Palette and gestures are drawn adaptations, not certified original-game frames."
+  ],
+  "poses": {
+    "james_guard": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "guard",
+      "reference_id": "james",
+      "head_crown_y_px": 69,
+      "chin_y_px": 253,
+      "pivot_px": [
+        625,
+        1174
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          351,
+          1174
+        ],
+        "right_shoe_support": [
+          852,
+          1172
+        ],
+        "barrel_review": [
+          894,
+          267
+        ]
+      },
+      "head_landmark_span_px_review": 184
+    },
+    "james_block": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "block",
+      "reference_id": "james",
+      "head_crown_y_px": 119,
+      "chin_y_px": 335,
+      "pivot_px": [
+        501,
+        1434
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          159,
+          1434
+        ],
+        "right_shoe_support": [
+          789,
+          1426
+        ],
+        "barrel_review": [
+          647,
+          363
+        ],
+        "blocking_fist": [
+          648,
+          210
+        ]
+      },
+      "head_landmark_span_px_review": 216
+    },
+    "james_windup": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "windup",
+      "reference_id": "james",
+      "head_crown_y_px": 127,
+      "chin_y_px": 315,
+      "pivot_px": [
+        620,
+        1157
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          331,
+          1157
+        ],
+        "right_shoe_support": [
+          878,
+          1150
+        ],
+        "barrel_review": [
+          919,
+          279
+        ]
+      },
+      "head_landmark_span_px_review": 188
+    },
+    "james_contact": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "contact",
+      "reference_id": "james",
+      "head_crown_y_px": 109,
+      "chin_y_px": 290,
+      "pivot_px": [
+        634,
+        1156
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          313,
+          1156
+        ],
+        "right_shoe_support": [
+          899,
+          1153
+        ],
+        "barrel_review": [
+          1183,
+          238
+        ]
+      },
+      "emitter_px": [
+        1183,
+        238
+      ],
+      "head_landmark_span_px_review": 181
+    },
+    "james_recoil": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "recoil",
+      "reference_id": "james",
+      "head_crown_y_px": 102,
+      "chin_y_px": 271,
+      "head_axis_px": [
+        [
+          280,
+          102
+        ],
+        [
+          371,
+          271
+        ]
+      ],
+      "pivot_px": [
+        620,
+        1211
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          282,
+          1211
+        ],
+        "right_shoe_support": [
+          946,
+          1205
+        ],
+        "barrel_review": [
+          677,
+          259
+        ]
+      },
+      "measurement_note": "The tilted cranial axis is measured from the crown to the chin in 2D. Its vertical projection alone would underscale anatomical height and enlarge the drawn body.",
+      "head_landmark_span_px_review": 191.9427
+    },
+    "james_walk1": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "walk1",
+      "reference_id": "james",
+      "head_crown_y_px": 68,
+      "chin_y_px": 254,
+      "pivot_px": [
+        622,
+        1172
+      ],
+      "anchors_px": {
+        "trailing_toe_support": [
+          327,
+          1165
+        ],
+        "leading_sole_support": [
+          865,
+          1172
+        ],
+        "barrel_review": [
+          905,
+          267
+        ]
+      },
+      "head_landmark_span_px_review": 186
+    },
+    "james_walk2": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "walk2",
+      "reference_id": "james",
+      "head_crown_y_px": 74,
+      "chin_y_px": 261,
+      "pivot_px": [
+        599,
+        1176
+      ],
+      "anchors_px": {
+        "trailing_toe_support": [
+          264,
+          1170
+        ],
+        "leading_sole_support": [
+          926,
+          1176
+        ],
+        "barrel_review": [
+          922,
+          270
+        ]
+      },
+      "head_landmark_span_px_review": 187
+    },
+    "james_crouch_guard": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "crouch_guard",
+      "reference_id": "james",
+      "head_crown_y_px": 239,
+      "chin_y_px": 484,
+      "pivot_px": [
+        569,
+        1187
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          206,
+          1184
+        ],
+        "front_shoe_support": [
+          906,
+          1185
+        ],
+        "knee_support": [
+          464,
+          1187
+        ],
+        "barrel_review": [
+          836,
+          533
+        ],
+        "blocking_fist": [
+          791,
+          239
+        ]
+      },
+      "head_landmark_span_px_review": 245
+    },
+    "james_select": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "select",
+      "reference_id": "james",
+      "head_crown_y_px": 42,
+      "chin_y_px": 439,
+      "pivot_px": [
+        627,
+        1222
+      ],
+      "anchors_px": {
+        "eye_line": [
+          660,
+          264
+        ],
+        "collar_centre": [
+          666,
+          480
+        ]
+      },
+      "runtime_role": "selection_illustration",
+      "measurement_note": "Portrait-only metadata; native canvas is fitted to the existing selection frame. Body-scale and ground pivot are not used in combat. Lower jacket crop is intentional.",
+      "calibration_used_by_runtime": false
+    },
+    "gary_guard": {
+      "pose": "guard",
+      "head_crown_y_px": 68,
+      "chin_y_px": 244,
+      "pivot_px": [
+        627,
+        1176
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          358,
+          1176
+        ],
+        "right_shoe_support": [
+          846,
+          1174
+        ],
+        "barrel_review": [
+          878,
+          277
+        ]
+      },
+      "uncertainty_px": 4,
+      "visual_assessment": "Neutral two-handed ready stance preserved. Hair is chestnut; suit is muted navy; silver pistol with dark grip and red-brown shoes match the documented model families.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 176,
+      "standing_height_px_recommendation": 1090.959
+    },
+    "gary_windup": {
+      "pose": "windup",
+      "head_crown_y_px": 146,
+      "chin_y_px": 346,
+      "pivot_px": [
+        627,
+        1173
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          322,
+          1173
+        ],
+        "right_shoe_support": [
+          926,
+          1170
+        ],
+        "barrel_review": [
+          718,
+          445
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "Forward-coiled preparation silhouette retained, two hands separated, knees flexed. This state remains distinct from guard and contact.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 200,
+      "standing_height_px_recommendation": 1239.726
+    },
+    "gary_contact": {
+      "pose": "contact",
+      "head_crown_y_px": 90,
+      "chin_y_px": 272,
+      "pivot_px": [
+        627,
+        1175
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          333,
+          1175
+        ],
+        "right_shoe_support": [
+          887,
+          1174
+        ],
+        "barrel_review": [
+          1145,
+          234
+        ]
+      },
+      "emitter_px": [
+        1145,
+        234
+      ],
+      "emitter_uncertainty_px": 2,
+      "uncertainty_px": 4,
+      "visual_assessment": "Arms extended horizontally right and stance preserved; silver pistol muzzle fully within canvas. No painted flash, projectile, smoke or shell casing. The emitter is the visible upper bore at the front of the pistol, not the lower guide-rod circle.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 182,
+      "standing_height_px_recommendation": 1128.151
+    },
+    "gary_recoil": {
+      "pose": "recoil",
+      "head_crown_y_px": 156,
+      "chin_y_px": 228,
+      "head_axis_px": [
+        [
+          376,
+          156
+        ],
+        [
+          548,
+          228
+        ]
+      ],
+      "do_not_use_vertical_span_for_scale": true,
+      "uncertainty_px": 8,
+      "pivot_px": [
+        627,
+        1175
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          393,
+          1175
+        ],
+        "right_shoe_support": [
+          819,
+          1167
+        ],
+        "barrel_review": [
+          543,
+          765
+        ]
+      },
+      "visual_assessment": "Existing struck reaction retained: back arch, raised open left hand, pistol down in right hand. Hair top/front curl is not the anatomical crown under this backward head tilt. Use the measured oblique scalp-to-chin axis, excluding the projecting quiff, instead of its 72 px vertical projection.",
+      "calibration_reason": "The face is rotated backward. The point [376,156] lies on the upper-back scalp contour and [548,228] on the front chin contour in native pixels. Their Euclidean span is the approximate anatomical reference; each endpoint has manual 8 px uncertainty.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+      "measurement_method": "manual_oblique_anatomical_axis",
+      "head_landmark_span_px": 186.462,
+      "standing_height_px_recommendation": 1155.808
+    },
+    "gary_walk1": {
+      "pose": "walk1",
+      "head_crown_y_px": 82,
+      "chin_y_px": 252,
+      "pivot_px": [
+        627,
+        1173
+      ],
+      "anchors_px": {
+        "rear_toe_support": [
+          278,
+          1173
+        ],
+        "front_heel_support": [
+          917,
+          1171
+        ],
+        "barrel_review": [
+          854,
+          307
+        ]
+      },
+      "uncertainty_px": 4,
+      "visual_assessment": "Long walking stride retained; rear heel lifted and front leg extended. Gun remains compact near chest. Both shoes and their ground-contact points are visible.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 170,
+      "standing_height_px_recommendation": 1053.767
+    },
+    "gary_walk2": {
+      "pose": "walk2",
+      "head_crown_y_px": 69,
+      "chin_y_px": 243,
+      "pivot_px": [
+        627,
+        1173
+      ],
+      "anchors_px": {
+        "planted_shoe_support": [
+          628,
+          1173
+        ],
+        "raised_rear_shoe": [
+          486,
+          1008
+        ],
+        "barrel_review": [
+          837,
+          272
+        ]
+      },
+      "uncertainty_px": 4,
+      "visual_assessment": "Passing-step silhouette retained: one leg planted under hips, the other folded behind. Distinct from walk1 and neutral stance.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 174,
+      "standing_height_px_recommendation": 1078.562
+    },
+    "gary_block": {
+      "pose": "block",
+      "head_crown_y_px": 82,
+      "chin_y_px": 300,
+      "pivot_px": [
+        534,
+        1378
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          198,
+          1378
+        ],
+        "right_shoe_support": [
+          825,
+          1373
+        ],
+        "shielding_hand": [
+          656,
+          155
+        ],
+        "barrel_review": [
+          714,
+          424
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "New standing block clearly separates the raised protecting left arm from the right-hand pistol. Braced wide stance, head tucked, full face/hair readable. No firing effect.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 218,
+      "standing_height_px_recommendation": 1351.301
+    },
+    "gary_crouch_guard": {
+      "pose": "crouch_guard",
+      "head_crown_y_px": 83,
+      "chin_y_px": 340,
+      "pivot_px": [
+        645,
+        1096
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          298,
+          1086
+        ],
+        "front_shoe_support": [
+          948,
+          1093
+        ],
+        "knee_support": [
+          569,
+          1096
+        ],
+        "shielding_hand": [
+          940,
+          184
+        ],
+        "barrel_review": [
+          891,
+          483
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "New kneeling low block uses a protecting arm instead of the two-handed aim of the lot-9 crouch. Both shoes and the supporting knee are inside the transparent canvas.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 257,
+      "standing_height_px_recommendation": 1593.048
+    },
+    "gary_select": {
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "select",
+      "runtime_role": "selection_illustration",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_select.png",
+      "head_crown_y_px": 112,
+      "chin_y_px": 771,
+      "head_landmark_span_px": 659,
+      "standing_height_px_recommendation": 4084.897,
+      "pivot_px": [
+        627,
+        1202
+      ],
+      "anchors_px": {
+        "eye_line": [
+          855,
+          503
+        ],
+        "collar_centre": [
+          733,
+          885
+        ]
+      },
+      "uncertainty_px": 6,
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "calibration_used_by_runtime": false,
+      "calibration_notes": "Selection layout fits the native canvas into its existing frame; body-scale and pivot metadata do not drive this portrait.",
+      "intentional_portrait_edge_contacts": [],
+      "intentional_lower_bust_crop": true,
+      "lower_bust_crop_y_px": 1202,
+      "visual_assessment": "Original right-facing unarmed head-and-shoulders portrait preserved. Chestnut wavy parted hair, navy jacket and gray-green tie now agree with the corrected Gary model. No weapon, hand or prop introduced. Lower chest deliberately ends inside the canvas; all canvas borders remain transparent."
+    }
+  }
+}

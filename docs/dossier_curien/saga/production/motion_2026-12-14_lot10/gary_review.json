@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "scope": "Independent native art review, Gary lot10. Runtime integration and tests are handled by the parent.",
+  "status": "all_nine_outputs_visually_reviewed_and_alpha_checked",
+  "canonical_1_to_1_certified": false,
+  "animation_complete": false,
+  "reference": {
+    "id": "gary",
+    "path": "assets/dossier_curien/saga/gary_guard.png",
+    "sha256": "a711392dcee59836a07fec7f342263a3752521c88a6df30b013b0d20b97e9afe",
+    "standing_height_px": 905,
+    "head_crown_y_px": 59,
+    "chin_y_px": 205,
+    "head_landmark_span_px": 146,
+    "scope": "Display-scale reference only; authoritative SEGA image and corrected lot9 model govern details."
+  },
+  "calibration_policy": "Use anatomical head span, excluding gun, raised arms and low-pose silhouette height. Manual coordinates carry the listed uncertainty. Recoil requires Euclidean oblique-axis length; its vertical projection must not drive scale.",
+  "visual_checks": {
+    "native_pixels_unmodified": true,
+    "all_outputs_opened_with_view_image": true,
+    "alpha_channel_real_and_margins_clear": true,
+    "six_legacy_files_preserved": true,
+    "uniform_model_family": true,
+    "two_new_defensive_silhouettes_distinct": true,
+    "contact_effects_baked": false,
+    "all_face_right": true,
+    "local_pixel_edits_performed": false,
+    "combat_poses_full_body_and_equipment_inside_canvas": true,
+    "selection_portrait_retains_original_unarmed_bust": true
+  },
+  "poses": {
+    "gary_guard": {
+      "pose": "guard",
+      "head_crown_y_px": 68,
+      "chin_y_px": 244,
+      "pivot_px": [
+        627,
+        1176
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          358,
+          1176
+        ],
+        "right_shoe_support": [
+          846,
+          1174
+        ],
+        "barrel_review": [
+          878,
+          277
+        ]
+      },
+      "uncertainty_px": 4,
+      "visual_assessment": "Neutral two-handed ready stance preserved. Hair is chestnut; suit is muted navy; silver pistol with dark grip and red-brown shoes match the documented model families.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 176,
+      "standing_height_px_recommendation": 1090.959
+    },
+    "gary_windup": {
+      "pose": "windup",
+      "head_crown_y_px": 146,
+      "chin_y_px": 346,
+      "pivot_px": [
+        627,
+        1173
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          322,
+          1173
+        ],
+        "right_shoe_support": [
+          926,
+          1170
+        ],
+        "barrel_review": [
+          718,
+          445
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "Forward-coiled preparation silhouette retained, two hands separated, knees flexed. This state remains distinct from guard and contact.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 200,
+      "standing_height_px_recommendation": 1239.726
+    },
+    "gary_contact": {
+      "pose": "contact",
+      "head_crown_y_px": 90,
+      "chin_y_px": 272,
+      "pivot_px": [
+        627,
+        1175
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          333,
+          1175
+        ],
+        "right_shoe_support": [
+          887,
+          1174
+        ],
+        "barrel_review": [
+          1145,
+          234
+        ]
+      },
+      "emitter_px": [
+        1145,
+        234
+      ],
+      "emitter_uncertainty_px": 2,
+      "uncertainty_px": 4,
+      "visual_assessment": "Arms extended horizontally right and stance preserved; silver pistol muzzle fully within canvas. No painted flash, projectile, smoke or shell casing. The emitter is the visible upper bore at the front of the pistol, not the lower guide-rod circle.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 182,
+      "standing_height_px_recommendation": 1128.151
+    },
+    "gary_recoil": {
+      "pose": "recoil",
+      "head_crown_y_px": 156,
+      "chin_y_px": 228,
+      "head_axis_px": [
+        [
+          376,
+          156
+        ],
+        [
+          548,
+          228
+        ]
+      ],
+      "do_not_use_vertical_span_for_scale": true,
+      "uncertainty_px": 8,
+      "pivot_px": [
+        627,
+        1175
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          393,
+          1175
+        ],
+        "right_shoe_support": [
+          819,
+          1167
+        ],
+        "barrel_review": [
+          543,
+          765
+        ]
+      },
+      "visual_assessment": "Existing struck reaction retained: back arch, raised open left hand, pistol down in right hand. Hair top/front curl is not the anatomical crown under this backward head tilt. Use the measured oblique scalp-to-chin axis, excluding the projecting quiff, instead of its 72 px vertical projection.",
+      "calibration_reason": "The face is rotated backward. The point [376,156] lies on the upper-back scalp contour and [548,228] on the front chin contour in native pixels. Their Euclidean span is the approximate anatomical reference; each endpoint has manual 8 px uncertainty.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+      "measurement_method": "manual_oblique_anatomical_axis",
+      "head_landmark_span_px": 186.462,
+      "standing_height_px_recommendation": 1155.808
+    },
+    "gary_walk1": {
+      "pose": "walk1",
+      "head_crown_y_px": 82,
+      "chin_y_px": 252,
+      "pivot_px": [
+        627,
+        1173
+      ],
+      "anchors_px": {
+        "rear_toe_support": [
+          278,
+          1173
+        ],
+        "front_heel_support": [
+          917,
+          1171
+        ],
+        "barrel_review": [
+          854,
+          307
+        ]
+      },
+      "uncertainty_px": 4,
+      "visual_assessment": "Long walking stride retained; rear heel lifted and front leg extended. Gun remains compact near chest. Both shoes and their ground-contact points are visible.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 170,
+      "standing_height_px_recommendation": 1053.767
+    },
+    "gary_walk2": {
+      "pose": "walk2",
+      "head_crown_y_px": 69,
+      "chin_y_px": 243,
+      "pivot_px": [
+        627,
+        1173
+      ],
+      "anchors_px": {
+        "planted_shoe_support": [
+          628,
+          1173
+        ],
+        "raised_rear_shoe": [
+          486,
+          1008
+        ],
+        "barrel_review": [
+          837,
+          272
+        ]
+      },
+      "uncertainty_px": 4,
+      "visual_assessment": "Passing-step silhouette retained: one leg planted under hips, the other folded behind. Distinct from walk1 and neutral stance.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 174,
+      "standing_height_px_recommendation": 1078.562
+    },
+    "gary_block": {
+      "pose": "block",
+      "head_crown_y_px": 82,
+      "chin_y_px": 300,
+      "pivot_px": [
+        534,
+        1378
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          198,
+          1378
+        ],
+        "right_shoe_support": [
+          825,
+          1373
+        ],
+        "shielding_hand": [
+          656,
+          155
+        ],
+        "barrel_review": [
+          714,
+          424
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "New standing block clearly separates the raised protecting left arm from the right-hand pistol. Braced wide stance, head tucked, full face/hair readable. No firing effect.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 218,
+      "standing_height_px_recommendation": 1351.301
+    },
+    "gary_crouch_guard": {
+      "pose": "crouch_guard",
+      "head_crown_y_px": 83,
+      "chin_y_px": 340,
+      "pivot_px": [
+        645,
+        1096
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          298,
+          1086
+        ],
+        "front_shoe_support": [
+          948,
+          1093
+        ],
+        "knee_support": [
+          569,
+          1096
+        ],
+        "shielding_hand": [
+          940,
+          184
+        ],
+        "barrel_review": [
+          891,
+          483
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "New kneeling low block uses a protecting arm instead of the two-handed aim of the lot-9 crouch. Both shoes and the supporting knee are inside the transparent canvas.",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 257,
+      "standing_height_px_recommendation": 1593.048
+    },
+    "gary_select": {
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "select",
+      "runtime_role": "selection_illustration",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "reference_id": "gary",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_select.png",
+      "head_crown_y_px": 112,
+      "chin_y_px": 771,
+      "head_landmark_span_px": 659,
+      "standing_height_px_recommendation": 4084.897,
+      "pivot_px": [
+        627,
+        1202
+      ],
+      "anchors_px": {
+        "eye_line": [
+          855,
+          503
+        ],
+        "collar_centre": [
+          733,
+          885
+        ]
+      },
+      "uncertainty_px": 6,
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "calibration_used_by_runtime": false,
+      "calibration_notes": "Selection layout fits the native canvas into its existing frame; body-scale and pivot metadata do not drive this portrait.",
+      "intentional_portrait_edge_contacts": [],
+      "intentional_lower_bust_crop": true,
+      "lower_bust_crop_y_px": 1202,
+      "visual_assessment": "Original right-facing unarmed head-and-shoulders portrait preserved. Chestnut wavy parted hair, navy jacket and gray-green tie now agree with the corrected Gary model. No weapon, hand or prop introduced. Lower chest deliberately ends inside the canvas; all canvas borders remain transparent."
+    }
+  },
+  "remaining_limitations": [
+    "Les références documentent les grandes formes et familles de couleur ; elles ne certifient pas une palette numérique exacte.",
+    "La gestuelle est adaptée au mode combat 2D et n’est pas une extraction image par image du jeu arcade.",
+    "La mécanique et le modèle réel du pistolet ne sont pas certifiés ; la silhouette visible et le fini métallique ont guidé le dessin.",
+    "Le calage moteur doit encore être contrôlé par l’intégrateur dans les deux orientations ; les nombres ci-dessus sont des repères manuels, pas un test de gameplay."
+  ]
+}

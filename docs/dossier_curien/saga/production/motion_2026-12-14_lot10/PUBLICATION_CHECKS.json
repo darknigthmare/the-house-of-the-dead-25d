@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "status": "passed_with_preserved_raw_log_blank_lines",
+  "tested_input_fingerprints_rechecked": 859,
+  "successful_run_logs_rechecked": 9,
+  "full_lot_diff_check": {
+    "baseline_local_commit": "a5c06f9780fc76eeabb3d397a6db161df7929b81",
+    "diagnostics": [
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/parse-build-compat.txt:2: new blank line at EOF.",
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/parse-build-pack.txt:2: new blank line at EOF.",
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/parse-verify-pack.txt:2: new blank line at EOF."
+    ],
+    "classification": "Only the three captured Godot parse logs end in their native empty output line. They remain byte-identical to their recorded SHA-256. The strict check passes on every other file; all remaining whitespace rules also pass on the three raw logs.",
+    "strict_check_excluding_exact_three_raw_logs_exit_code": 0,
+    "all_files_check_with_only_blank_at_eof_disabled_exit_code": 0
+  },
+  "local_report_links": "all_resolve",
+  "runtime_assets_or_code_changed_after_tests": false
+}
