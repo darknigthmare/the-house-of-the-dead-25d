@@ -52,6 +52,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Extension originale — campagne narrative en cinq actes](production/DESIGN_CAMPAGNE_ORIGINALE_2026-12-16.json)
 - [Extension originale — embranchements et conditions de fin](production/DESIGN_ROUTES_ORIGINALES_2026-12-16.json)
 - [Extension originale — dialogues français de campagne](production/DIALOGUES_CAMPAGNE_ORIGINALE_FR_2026-12-16.json)
+- [Extension originale — file des 130 ressources statiques](production/QUEUE_EXTENSION_ORIGINALE_2026-12-16.json)
 
 
 
