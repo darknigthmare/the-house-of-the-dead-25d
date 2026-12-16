@@ -22,6 +22,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Boss et phases](AUDIT_BOSS_PHASES_2026-12-16.md)
 - [Ennemis et apparitions runtime](AUDIT_ENNEMIS_RUNTIME_2026-12-16.md)
 - [Backlog directionnel V3](AUDIT_BACKLOG_V3_2026-12-16.md)
+- [Atlas directionnels V2](AUDIT_ATLAS_V2_2026-12-16.md)
 
 
 
