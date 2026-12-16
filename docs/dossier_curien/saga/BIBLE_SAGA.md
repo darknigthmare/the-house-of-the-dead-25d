@@ -46,6 +46,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Extension originale — design des vingt rencontres](production/DESIGN_RENCONTRES_ORIGINALES_2026-12-16.json)
 - [Extension originale — design des dix combattants](production/DESIGN_COMBATTANTS_ORIGINAUX_2026-12-16.json)
 - [Extension originale — supers, finishers et dialogues](production/DESIGN_SUPERS_FINISHERS_ORIGINAUX_2026-12-16.json)
+- [Extension originale — Tag Assist et supers duo](production/DESIGN_TAG_DUO_ORIGINAUX_2026-12-16.json)
 
 
 
