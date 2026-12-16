@@ -44,6 +44,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Index directeur des sept files de production](production/QUEUE_INDEX_2026-12-16.json)
 - [Extension originale — concepts de 10 personnages et 20 rencontres](production/CONCEPT_EXTENSION_ORIGINALE_2026-12-16.json)
 - [Extension originale — design des vingt rencontres](production/DESIGN_RENCONTRES_ORIGINALES_2026-12-16.json)
+- [Extension originale — design des dix combattants](production/DESIGN_COMBATTANTS_ORIGINAUX_2026-12-16.json)
 
 
 
