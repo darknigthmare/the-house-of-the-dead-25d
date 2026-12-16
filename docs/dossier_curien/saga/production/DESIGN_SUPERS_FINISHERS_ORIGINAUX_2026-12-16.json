@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "canon": false,
+  "source_blob": "16f637986d5e74ef645b405ad587d5aa04f074b1",
+  "scope": "Proposed cinematic contracts; meter cost provisional; no runtime or assets.",
+  "tasks": [
+    {
+      "id": "oc_hero_1",
+      "name": "Mara Voss",
+      "super": {
+        "name": "Dernière extraction",
+        "meter_cost": 3,
+        "sequence": [
+          "anticipation",
+          "cinematic_attack",
+          "recovery"
+        ],
+        "counterplay": "block or evade before confirmed hit"
+      },
+      "finisher": {
+        "name": "Salve de couverture",
+        "trigger": "match victory only",
+        "sequence": [
+          "victory confirmation",
+          "unique stylized animation",
+          "result screen"
+        ],
+        "gameplay_damage": false
+      },
+      "dialogue": {
+        "intro": "Je ne laisse personne derrière.",
+        "victory": "La mission continue."
+      },
+      "required_assets": [
+        "super_start",
+        "super_effect",
+        "super_end",
+        "finisher_start",
+        "finisher_end",
+        "voice_intro",
+        "voice_victory"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_2",
+      "name": "Elias Ward",
+      "super": {
+        "name": "Ligne de défense",
+        "meter_cost": 3,
+        "sequence": [
+          "anticipation",
+          "cinematic_attack",
+          "recovery"
+        ],
+        "counterplay": "block or evade before confirmed hit"
+      },
+      "finisher": {
+        "name": "Percée finale",
+        "trigger": "match victory only",
+        "sequence": [
+          "victory confirmation",
+          "unique stylized animation",
+          "result screen"
+        ],
+        "gameplay_damage": false
+      },
+      "dialogue": {
+        "intro": "Reste derrière moi.",
+        "victory": "Le convoi est passé."
+      },
+      "required_assets": [
+        "super_start",
+        "super_effect",
+        "super_end",
+        "finisher_start",
+        "finisher_end",
+        "voice_intro",
+        "voice_victory"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_3",
+      "name": "Nadia Sorel",
+      "super": {
+        "name": "Protocole de secours",
+        "meter_cost": 3,
+        "sequence": [
+          "anticipation",
+          "cinematic_attack",
+          "recovery"
+        ],
+        "counterplay": "block or evade before confirmed hit"
+      },
+      "finisher": {
+        "name": "Dernière dose fictive",
+        "trigger": "match victory only",
+        "sequence": [
+          "victory confirmation",
+          "unique stylized animation",
+          "result screen"
+        ],
+        "gameplay_damage": false
+      },
+      "dialogue": {
+        "intro": "Je peux encore vous aider.",
+        "victory": "Il reste de l'espoir."
+      },
+      "required_assets": [
+        "super_start",
+        "super_effect",
+        "super_end",
+        "finisher_start",
+        "finisher_end",
+        "voice_intro",
+        "voice_victory"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_4",
+      "name": "Victor Hale",
+      "super": {
+        "name": "Bastion EFI",
+        "meter_cost": 3,
+        "sequence": [
+          "anticipation",
+          "cinematic_attack",
+          "recovery"
+        ],
+        "counterplay": "block or evade before confirmed hit"
+      },
+      "finisher": {
+        "name": "Rupture de garde",
+        "trigger": "match victory only",
+        "sequence": [
+          "victory confirmation",
+          "unique stylized animation",
+          "result screen"
+        ],
+        "gameplay_damage": false
+      },
+      "dialogue": {
+        "intro": "Cet ordre est annulé.",
+        "victory": "Le refuge est ouvert."
+      },
+      "required_assets": [
+        "super_start",
+        "super_effect",
+        "super_end",
+        "finisher_start",
+        "finisher_end",
+        "voice_intro",
+        "voice_victory"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_5",
+      "name": "Iris Chen",
+      "super": {
+        "name": "Réseau fantôme",
+        "meter_cost": 3,
+        "sequence": [
+          "anticipation",
+          "cinematic_attack",
+          "recovery"
+        ],
+        "counterplay": "block or evade before confirmed hit"
+      },
+      "finisher": {
+        "name": "Court-circuit",
+        "trigger": "match victory only",
+        "sequence": [
+          "victory confirmation",
+          "unique stylized animation",
+          "result screen"
+        ],
+        "gameplay_damage": false
+      },
+      "dialogue": {
+        "intro": "Les données ne disparaîtront pas.",
+        "victory": "Les preuves sont sauvegardées."
+      },
+      "required_assets": [
+        "super_start",
+        "super_effect",
+        "super_end",
+        "finisher_start",
+        "finisher_end",
+        "voice_intro",
+        "voice_victory"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_6",
+      "name": "Leon Mercer",
+      "super": {
+        "name": "Retour de mission",
+        "meter_cost": 3,
+        "sequence": [
+          "anticipation",
+          "cinematic_attack",
+          "recovery"
+        ],
+        "counterplay": "block or evade before confirmed hit"
+      },
+      "finisher": {
+        "name": "Contre décisif",
+        "trigger": "match victory only",
+        "sequence": [
+          "victory confirmation",
+          "unique stylized animation",
+          "result screen"
+        ],
+        "gameplay_damage": false
+      },
+      "dialogue": {
+        "intro": "Je connais vos méthodes.",
+        "victory": "Cette fois, je choisis."
+      },
+      "required_assets": [
+        "super_start",
+        "super_effect",
+        "super_end",
+        "finisher_start",
+        "finisher_end",
+        "voice_intro",
+        "voice_victory"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_7",
+      "name": "Rosa Vale",
+      "super": {
+        "name": "Instinct de survie",
+        "meter_cost": 3,
+        "sequence": [
+          "anticipation",
+          "cinematic_attack",
+          "recovery"
+        ],
+        "counterplay": "block or evade before confirmed hit"
+      },
+      "finisher": {
+        "name": "Dernier recours",
+        "trigger": "match victory only",
+        "sequence": [
+          "victory confirmation",
+          "unique stylized animation",
+          "result screen"
+        ],
+        "gameplay_damage": false
+      },
+      "dialogue": {
+        "intro": "Je rentre avec les autres.",
+        "victory": "Nous sommes encore là."
+      },
+      "required_assets": [
+        "super_start",
+        "super_effect",
+        "super_end",
+        "finisher_start",
+        "finisher_end",
+        "voice_intro",
+        "voice_victory"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_8",
+      "name": "Anton Weiss",
+      "super": {
+        "name": "Protocole zéro",
+        "meter_cost": 3,
+        "sequence": [
+          "anticipation",
+          "cinematic_attack",
+          "recovery"
+        ],
+        "counterplay": "block or evade before confirmed hit"
+      },
+      "finisher": {
+        "name": "Inhibition fictive",
+        "trigger": "match victory only",
+        "sequence": [
+          "victory confirmation",
+          "unique stylized animation",
+          "result screen"
+        ],
+        "gameplay_damage": false
+      },
+      "dialogue": {
+        "intro": "Ils devront répondre de leurs actes.",
+        "victory": "Le dossier est public."
+      },
+      "required_assets": [
+        "super_start",
+        "super_effect",
+        "super_end",
+        "finisher_start",
+        "finisher_end",
+        "voice_intro",
+        "voice_victory"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_9",
+      "name": "Keiko Mori",
+      "super": {
+        "name": "Angle mort",
+        "meter_cost": 3,
+        "sequence": [
+          "anticipation",
+          "cinematic_attack",
+          "recovery"
+        ],
+        "counterplay": "block or evade before confirmed hit"
+      },
+      "finisher": {
+        "name": "Interception finale",
+        "trigger": "match victory only",
+        "sequence": [
+          "victory confirmation",
+          "unique stylized animation",
+          "result screen"
+        ],
+        "gameplay_damage": false
+      },
+      "dialogue": {
+        "intro": "Je vous ai retrouvé.",
+        "victory": "La piste est confirmée."
+      },
+      "required_assets": [
+        "super_start",
+        "super_effect",
+        "super_end",
+        "finisher_start",
+        "finisher_end",
+        "voice_intro",
+        "voice_victory"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_10",
+      "name": "Silas Reed",
+      "super": {
+        "name": "Mémoire intacte",
+        "meter_cost": 3,
+        "sequence": [
+          "anticipation",
+          "cinematic_attack",
+          "recovery"
+        ],
+        "counterplay": "block or evade before confirmed hit"
+      },
+      "finisher": {
+        "name": "Rupture organique",
+        "trigger": "match victory only",
+        "sequence": [
+          "victory confirmation",
+          "unique stylized animation",
+          "result screen"
+        ],
+        "gameplay_damage": false
+      },
+      "dialogue": {
+        "intro": "Je sais encore qui je suis.",
+        "victory": "Je ne suis pas leur arme."
+      },
+      "required_assets": [
+        "super_start",
+        "super_effect",
+        "super_end",
+        "finisher_start",
+        "finisher_end",
+        "voice_intro",
+        "voice_victory"
+      ],
+      "status": "concept"
+    }
+  ]
+}
