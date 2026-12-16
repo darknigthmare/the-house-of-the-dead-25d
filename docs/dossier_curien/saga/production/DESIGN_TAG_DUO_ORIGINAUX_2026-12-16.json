@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "canon": false,
+  "status": "proposed",
+  "source_blob": "16f637986d5e74ef645b405ad587d5aa04f074b1",
+  "compatibility": "Existing Dossier Curien fighters require runtime review; no compatibility certified.",
+  "rules": {
+    "team_size": 2,
+    "assist_cooldown_seconds": 8,
+    "tag_cooldown_seconds": 5,
+    "duo_meter_cost": 3,
+    "assist_during_hitstun": false,
+    "tag_during_hitstun": false,
+    "duo_requires_both_alive": true,
+    "finisher": "victory cinematic only",
+    "fallback": "generic assist and duo for unregistered pair after validation"
+  },
+  "assists": [
+    {
+      "id": "oc_hero_1",
+      "name": "Mara Voss",
+      "assist": "cover_shot",
+      "required": [
+        "entry",
+        "action",
+        "exit",
+        "effect"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_2",
+      "name": "Elias Ward",
+      "assist": "cover_burst",
+      "required": [
+        "entry",
+        "action",
+        "exit",
+        "effect"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_3",
+      "name": "Nadia Sorel",
+      "assist": "limited_support",
+      "required": [
+        "entry",
+        "action",
+        "exit",
+        "effect"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_4",
+      "name": "Victor Hale",
+      "assist": "shield_intercept",
+      "required": [
+        "entry",
+        "action",
+        "exit",
+        "effect"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_5",
+      "name": "Iris Chen",
+      "assist": "drone_distraction",
+      "required": [
+        "entry",
+        "action",
+        "exit",
+        "effect"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_6",
+      "name": "Leon Mercer",
+      "assist": "melee_interrupt",
+      "required": [
+        "entry",
+        "action",
+        "exit",
+        "effect"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_7",
+      "name": "Rosa Vale",
+      "assist": "improvised_throw",
+      "required": [
+        "entry",
+        "action",
+        "exit",
+        "effect"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_8",
+      "name": "Anton Weiss",
+      "assist": "fictional_inhibitor",
+      "required": [
+        "entry",
+        "action",
+        "exit",
+        "effect"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_9",
+      "name": "Keiko Mori",
+      "assist": "precision_shot",
+      "required": [
+        "entry",
+        "action",
+        "exit",
+        "effect"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "oc_hero_10",
+      "name": "Silas Reed",
+      "assist": "body_block",
+      "required": [
+        "entry",
+        "action",
+        "exit",
+        "effect"
+      ],
+      "status": "concept"
+    }
+  ],
+  "duos": [
+    {
+      "id": "duo_0_1",
+      "members": [
+        "oc_hero_1",
+        "oc_hero_2"
+      ],
+      "name": "Extraction AMS",
+      "sequence": [
+        "lead_confirm",
+        "partner_entry",
+        "combined_action",
+        "partner_exit",
+        "recovery"
+      ],
+      "required": [
+        "lead_animation",
+        "partner_animation",
+        "shared_effect",
+        "camera_cue",
+        "audio_cue"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "duo_2_7",
+      "members": [
+        "oc_hero_3",
+        "oc_hero_8"
+      ],
+      "name": "Protocole de secours",
+      "sequence": [
+        "lead_confirm",
+        "partner_entry",
+        "combined_action",
+        "partner_exit",
+        "recovery"
+      ],
+      "required": [
+        "lead_animation",
+        "partner_animation",
+        "shared_effect",
+        "camera_cue",
+        "audio_cue"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "duo_3_5",
+      "members": [
+        "oc_hero_4",
+        "oc_hero_6"
+      ],
+      "name": "Bastion de rupture",
+      "sequence": [
+        "lead_confirm",
+        "partner_entry",
+        "combined_action",
+        "partner_exit",
+        "recovery"
+      ],
+      "required": [
+        "lead_animation",
+        "partner_animation",
+        "shared_effect",
+        "camera_cue",
+        "audio_cue"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "duo_4_8",
+      "members": [
+        "oc_hero_5",
+        "oc_hero_9"
+      ],
+      "name": "Réseau de surveillance",
+      "sequence": [
+        "lead_confirm",
+        "partner_entry",
+        "combined_action",
+        "partner_exit",
+        "recovery"
+      ],
+      "required": [
+        "lead_animation",
+        "partner_animation",
+        "shared_effect",
+        "camera_cue",
+        "audio_cue"
+      ],
+      "status": "concept"
+    },
+    {
+      "id": "duo_6_9",
+      "members": [
+        "oc_hero_7",
+        "oc_hero_10"
+      ],
+      "name": "Derniers survivants",
+      "sequence": [
+        "lead_confirm",
+        "partner_entry",
+        "combined_action",
+        "partner_exit",
+        "recovery"
+      ],
+      "required": [
+        "lead_animation",
+        "partner_animation",
+        "shared_effect",
+        "camera_cue",
+        "audio_cue"
+      ],
+      "status": "concept"
+    }
+  ]
+}

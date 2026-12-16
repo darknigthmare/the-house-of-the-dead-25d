@@ -1,0 +1,1023 @@
+{
+  "schema_version": 1,
+  "status": "proposed",
+  "canon": false,
+  "source_blob": "2df083fb2c1ce1954fc2d02c31f993ed187b383b",
+  "chapters": [
+    {
+      "id": "oc_encounter_1",
+      "stage": "Poste AMS condamné",
+      "boss": "Sentinel",
+      "objective": "Rétablir les communications",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Bureau radio",
+          "target": "Opérateur radio",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Garage de secours",
+          "target": "Journal des transmissions",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_2",
+      "stage": "Quai de quarantaine",
+      "boss": "Ferryman",
+      "objective": "Sécuriser le quai",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Entrepôt",
+          "target": "Docker réfugié",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Ponton",
+          "target": "Manifeste de cargaison",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_3",
+      "stage": "Clinique isolée",
+      "boss": "Suture",
+      "objective": "Évacuer les patients",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Aile médicale",
+          "target": "Patients isolés",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Couloir technique",
+          "target": "Registre clinique",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_4",
+      "stage": "Centre de tri",
+      "boss": "Compactor",
+      "objective": "Identifier les transferts",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Salle de tri",
+          "target": "Technicien",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Passerelle",
+          "target": "Bordereau de transfert",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_5",
+      "stage": "Archives souterraines",
+      "boss": "Archivist",
+      "objective": "Récupérer les dossiers",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Salle des dossiers",
+          "target": "Archiviste",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Local de sécurité",
+          "target": "Index expérimental",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_6",
+      "stage": "Station de pompage",
+      "boss": "Siphon",
+      "objective": "Rétablir le pompage",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Galerie sèche",
+          "target": "Agent de maintenance",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Passerelle hydraulique",
+          "target": "Journal des pompes",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_7",
+      "stage": "Serre expérimentale",
+      "boss": "Briar",
+      "objective": "Traverser la serre",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Serre principale",
+          "target": "Botaniste",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Annexe horticole",
+          "target": "Registre de culture",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_8",
+      "stage": "Dépôt ferroviaire",
+      "boss": "Switchback",
+      "objective": "Sécuriser le dépôt",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Quai de service",
+          "target": "Conducteur",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Atelier ferroviaire",
+          "target": "Plan des transferts",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_9",
+      "stage": "Parking effondré",
+      "boss": "Warden",
+      "objective": "Ouvrir une voie de sortie",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Rampe",
+          "target": "Survivant bloqué",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Escalier de secours",
+          "target": "Rapport de sécurité",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_10",
+      "stage": "Laboratoire cryogénique",
+      "boss": "Rime",
+      "objective": "Libérer les sujets non contaminés",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Salle froide",
+          "target": "Sujet non contaminé",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Poste de contrôle",
+          "target": "Journal cryogénique",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_11",
+      "stage": "Usine de filtration",
+      "boss": "Filter",
+      "objective": "Rétablir la filtration",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Galerie de filtration",
+          "target": "Opérateur",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Local de contrôle",
+          "target": "Relevés de filtration",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_12",
+      "stage": "Salle des générateurs",
+      "boss": "Dynamo",
+      "objective": "Isoler les générateurs",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Salle électrique",
+          "target": "Électricien",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Couloir isolé",
+          "target": "Journal des alarmes",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_13",
+      "stage": "Morgue industrielle",
+      "boss": "Pallbearer",
+      "objective": "Identifier les victimes",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Salle d'identification",
+          "target": "Employé",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Quai mortuaire",
+          "target": "Registre des victimes",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_14",
+      "stage": "Tour de surveillance",
+      "boss": "Watchtower",
+      "objective": "Rétablir la surveillance",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Escalier",
+          "target": "Guetteur",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Salle des moniteurs",
+          "target": "Enregistrement vidéo",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_15",
+      "stage": "Centre de télécommunications",
+      "boss": "Relay",
+      "objective": "Transmettre les preuves",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Salle radio",
+          "target": "Technicien radio",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Local serveur",
+          "target": "Copie des preuves",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_16",
+      "stage": "Atelier de prothèses",
+      "boss": "Artificer",
+      "objective": "Désactiver les machines",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Atelier",
+          "target": "Ingénieur",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Magasin de pièces",
+          "target": "Inventaire des prothèses",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_17",
+      "stage": "Tunnel de maintenance",
+      "boss": "Burrow",
+      "objective": "Ouvrir le tunnel",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Tunnel principal",
+          "target": "Équipe de secours",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Galerie latérale",
+          "target": "Plan du réseau",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_18",
+      "stage": "Réservoir biologique",
+      "boss": "Bloom",
+      "objective": "Isoler le réservoir",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Passerelle haute",
+          "target": "Chercheur",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Salle d'analyse",
+          "target": "Échantillon documentaire",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_19",
+      "stage": "Chambre de confinement",
+      "boss": "Lock",
+      "objective": "Libérer le confinement",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Sas principal",
+          "target": "Détenu non contaminé",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Poste de garde",
+          "target": "Journal de confinement",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    },
+    {
+      "id": "oc_encounter_20",
+      "stage": "Observatoire de recherche",
+      "boss": "Eclipse",
+      "objective": "Évacuer et transmettre les preuves",
+      "nodes": [
+        {
+          "id": "entry",
+          "next": [
+            "rescue_route",
+            "evidence_route"
+          ]
+        },
+        {
+          "id": "rescue_route",
+          "location": "Observatoire",
+          "target": "Derniers survivants",
+          "success_flag": "rescue",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "evidence_route",
+          "location": "Centre de transmission",
+          "target": "Archive finale",
+          "success_flag": "evidence",
+          "next": [
+            "merge"
+          ]
+        },
+        {
+          "id": "merge",
+          "next": [
+            "boss"
+          ]
+        },
+        {
+          "id": "boss",
+          "next": [
+            "exit"
+          ]
+        },
+        {
+          "id": "exit",
+          "next": []
+        }
+      ],
+      "policy": "Either route reaches boss; failure does not block campaign; replay may collect other objective."
+    }
+  ],
+  "ending_rules": {
+    "scope": "persistent chapter flags across replay",
+    "rescue_threshold": 15,
+    "evidence_threshold": 15,
+    "both": "complete",
+    "neither": "incomplete_debrief",
+    "thresholds_provisional": true
+  },
+  "tests": [
+    "all_nodes_reachable",
+    "both_branches_merge",
+    "boss_reachable_after_optional_failure",
+    "flags_idempotent",
+    "ending_conditions_exhaustive"
+  ]
+}

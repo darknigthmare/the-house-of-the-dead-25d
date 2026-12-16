@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "canon": false,
+  "status": "proposed",
+  "source_blob": "c35817902b609148b9e88e5a87537415c9feaee8",
+  "placement": "Standalone continuity pending Requiem/Absolution reconciliation",
+  "acts": [
+    {
+      "id": "act_1",
+      "name": "Quarantaine",
+      "premise": "Une transmission AMS révèle un réseau de sites abandonnés.",
+      "chapters": [
+        {
+          "id": "oc_encounter_1",
+          "stage": "Poste AMS condamné",
+          "boss": "Sentinel",
+          "enemy": "Agent contaminé",
+          "objective": "Rétablir les communications",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_2",
+          "stage": "Quai de quarantaine",
+          "boss": "Ferryman",
+          "enemy": "Docker mutant",
+          "objective": "Sécuriser le quai",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_3",
+          "stage": "Clinique isolée",
+          "boss": "Suture",
+          "enemy": "Patient perfusé",
+          "objective": "Évacuer les patients",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_4",
+          "stage": "Centre de tri",
+          "boss": "Compactor",
+          "enemy": "Ouvrier contaminé",
+          "objective": "Identifier les transferts",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        }
+      ]
+    },
+    {
+      "id": "act_2",
+      "name": "Sous la surface",
+      "premise": "Les survivants découvrent des transferts de sujets entre installations.",
+      "chapters": [
+        {
+          "id": "oc_encounter_5",
+          "stage": "Archives souterraines",
+          "boss": "Archivist",
+          "enemy": "Gardien aveugle",
+          "objective": "Récupérer les dossiers",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_6",
+          "stage": "Station de pompage",
+          "boss": "Siphon",
+          "enemy": "Mutant amphibie",
+          "objective": "Rétablir le pompage",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_7",
+          "stage": "Serre expérimentale",
+          "boss": "Briar",
+          "enemy": "Hôte végétal",
+          "objective": "Traverser la serre",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_8",
+          "stage": "Dépôt ferroviaire",
+          "boss": "Switchback",
+          "enemy": "Aiguilleur mutant",
+          "objective": "Sécuriser le dépôt",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        }
+      ]
+    },
+    {
+      "id": "act_3",
+      "name": "Protocole dormant",
+      "premise": "Les archives révèlent un programme fictif de confinement automatisé.",
+      "chapters": [
+        {
+          "id": "oc_encounter_9",
+          "stage": "Parking effondré",
+          "boss": "Warden",
+          "enemy": "Vigile blindé",
+          "objective": "Ouvrir une voie de sortie",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_10",
+          "stage": "Laboratoire cryogénique",
+          "boss": "Rime",
+          "enemy": "Sujet cryogénique",
+          "objective": "Libérer les sujets non contaminés",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_11",
+          "stage": "Usine de filtration",
+          "boss": "Filter",
+          "enemy": "Porteur de filtre",
+          "objective": "Rétablir la filtration",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_12",
+          "stage": "Salle des générateurs",
+          "boss": "Dynamo",
+          "enemy": "Technicien électrifié",
+          "objective": "Isoler les générateurs",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        }
+      ]
+    },
+    {
+      "id": "act_4",
+      "name": "Rupture",
+      "premise": "Les systèmes de sécurité et les sujets expérimentaux échappent au contrôle.",
+      "chapters": [
+        {
+          "id": "oc_encounter_13",
+          "stage": "Morgue industrielle",
+          "boss": "Pallbearer",
+          "enemy": "Brancardier mutant",
+          "objective": "Identifier les victimes",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_14",
+          "stage": "Tour de surveillance",
+          "boss": "Watchtower",
+          "enemy": "Guetteur mutant",
+          "objective": "Rétablir la surveillance",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_15",
+          "stage": "Centre de télécommunications",
+          "boss": "Relay",
+          "enemy": "Hôte câblé",
+          "objective": "Transmettre les preuves",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_16",
+          "stage": "Atelier de prothèses",
+          "boss": "Artificer",
+          "enemy": "Mutant prothétique",
+          "objective": "Désactiver les machines",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        }
+      ]
+    },
+    {
+      "id": "act_5",
+      "name": "Dernière lumière",
+      "premise": "Les agents doivent choisir entre extraction des survivants et récupération des preuves.",
+      "chapters": [
+        {
+          "id": "oc_encounter_17",
+          "stage": "Tunnel de maintenance",
+          "boss": "Burrow",
+          "enemy": "Rampant fouisseur",
+          "objective": "Ouvrir le tunnel",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_18",
+          "stage": "Réservoir biologique",
+          "boss": "Bloom",
+          "enemy": "Porteur de spores",
+          "objective": "Isoler le réservoir",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_19",
+          "stage": "Chambre de confinement",
+          "boss": "Lock",
+          "enemy": "Sujet cuirassé",
+          "objective": "Libérer le confinement",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        },
+        {
+          "id": "oc_encounter_20",
+          "stage": "Observatoire de recherche",
+          "boss": "Eclipse",
+          "enemy": "Hôte photosensible",
+          "objective": "Évacuer et transmettre les preuves",
+          "required": [
+            "intro",
+            "route",
+            "rescue_or_evidence",
+            "boss",
+            "outro"
+          ],
+          "optional_route": "alternate rescue or evidence path, to design"
+        }
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "id": "rescue",
+      "condition": "survivor objective prioritized",
+      "outcome": "survivors extracted"
+    },
+    {
+      "id": "evidence",
+      "condition": "evidence objective prioritized",
+      "outcome": "records transmitted"
+    },
+    {
+      "id": "complete",
+      "condition": "both objectives met",
+      "outcome": "survivors extracted and records transmitted"
+    }
+  ],
+  "limitations": "No dialogue scripts, runtime routes, assets or tests; ending thresholds to balance."
+}

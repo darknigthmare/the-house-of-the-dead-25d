@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "source_baseline_commit": "359cdff8c7a3140cee22d6dfb43582a1c17189eb",
+  "source_gap_matrix": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/MANQUANTS.json",
+  "scope": {
+    "native_pngs": 14,
+    "registered_revisions": 2,
+    "new_named_pose_resolutions": 12,
+    "remaining_before": 254,
+    "remaining_after": 242,
+    "raw_entries_after": 74,
+    "active_visuals_after": 72,
+    "active_combat_poses_after": 71,
+    "active_selection_portraits_after": 1
+  },
+  "revision_contract": {
+    "declaration": "replaces contains exactly the repository-relative path and SHA-256 of the previously accepted entry",
+    "identity": "same fighter_id, art_id and pose",
+    "unavailable_or_stale_target": "reject candidate, preserve prior active drawing",
+    "ordinary_duplicate": "first accepted identity wins",
+    "historical_sources": "retained unchanged in their dated manifests and native paths"
+  },
+  "revisions": [
+    {
+      "id": "kate_soiree_reload",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "reload",
+      "change_kind": "registered_fidelity_revision",
+      "counts_as_named_pose_resolution": false,
+      "previous_manifest": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+      "replaces": {
+        "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_reload.png",
+        "sha256": "acaba497e56d073a4057aee59d3d46495084d62010f2792e9befe7f2c82c2dfa"
+      },
+      "reason": "Align the collar opening and silver necklace with the approved lot-8 reception costume, retaining the corrected MP7. Keep the lot-7 PNG and manifest unchanged."
+    },
+    {
+      "id": "kate_soiree_crouch",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch",
+      "change_kind": "registered_fidelity_revision",
+      "counts_as_named_pose_resolution": false,
+      "previous_manifest": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+      "replaces": {
+        "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+        "sha256": "45e6a1a8b04d504aba5d1d5104228d60f74743ebe9a0e54bb8c5b98f152f7bd0"
+      },
+      "reason": "Align the collar opening and silver necklace with the approved lot-8 reception costume, retaining the corrected MP7. Keep the lot-7 PNG and manifest unchanged."
+    }
+  ],
+  "new_named_poses": [
+    {
+      "id": "james_recovery",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "recovery",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "james_reload",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "reload",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "james_crouch",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "crouch",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "gary_recovery",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "recovery",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "gary_reload",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "reload",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "gary_crouch",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "crouch",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "magician_walk1",
+      "fighter_id": "magician",
+      "art_id": "magician",
+      "pose": "walk1",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "magician_walk2",
+      "fighter_id": "magician",
+      "art_id": "magician",
+      "pose": "walk2",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "g_block",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "block",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "g_crouch_guard",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "crouch_guard",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "chariot_crouch",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "crouch",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "chariot_crouch_guard",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "crouch_guard",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    }
+  ],
+  "fidelity_followups_to_open": [
+    {
+      "art_id": "james",
+      "status": "open",
+      "counted_as_named_pose_gap": false,
+      "existing_poses_to_review": [
+        "guard",
+        "windup",
+        "contact",
+        "recoil",
+        "walk1",
+        "walk2"
+      ],
+      "reason": "The new HOTD2 poses follow the supplied official references with a silver pistol and shorter dark hairstyle. Existing six combat drawings still need harmonization; the new missing-pose count does not resolve these fidelity corrections."
+    },
+    {
+      "art_id": "gary",
+      "status": "open",
+      "counted_as_named_pose_gap": false,
+      "existing_poses_to_review": [
+        "guard",
+        "windup",
+        "contact",
+        "recoil",
+        "walk1",
+        "walk2"
+      ],
+      "reason": "The new HOTD2 poses follow the supplied official references with a silver pistol, brown hair and navy suit. Existing six combat drawings still need harmonization; the new missing-pose count does not resolve these fidelity corrections."
+    }
+  ]
+}

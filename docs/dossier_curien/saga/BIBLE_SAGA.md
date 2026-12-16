@@ -1,5 +1,61 @@
 # Dossier Curien — Anthologie de combat
 
+## Index de production — audit consolidé du 16 décembre 2026
+
+Les annexes suivantes distinguent présence déclarée, base statique, intégration, manque confirmé et référence requise. Les instantanés historiques ne sont pas des certifications 1:1.
+
+- [COUVERTURE](AUDIT_COUVERTURE_2026-12-15.md)
+- [CORPUS SUPPORTS V3](AUDIT_CORPUS_SUPPORTS_V3_2026-12-15.md)
+- [BESTIAIRES ARBRE](AUDIT_BESTIAIRES_ARBRE_2026-12-15.md)
+- [OVERKILL CREATURES](AUDIT_OVERKILL_CREATURES_2026-12-15.md)
+- [NIVEAUX ENVIRONNEMENTS](AUDIT_NIVEAUX_ENVIRONNEMENTS_2026-12-15.md)
+- [ARENES AUDIO](AUDIT_ARENES_AUDIO_2026-12-15.md)
+- [REAWAKENED](AUDIT_REAWAKENED_2026-12-15.md)
+- [MODES ARCHIVES](AUDIT_MODES_ARCHIVES_2026-12-15.md)
+- [Éditions, films et extensions originales](AUDIT_EDITIONS_EXTENSIONS_2026-12-16.md)
+- [Revalidation des arènes](AUDIT_REVALIDATION_ARENES_2026-12-16.md)
+- [Movesets](AUDIT_MOVESETS_2026-12-16.md)
+- [HUD, VFX et arènes classiques](AUDIT_HUD_VFX_CLASSIQUES_2026-12-16.md)
+- [Backlog individuel des poses](AUDIT_BACKLOG_POSES_2026-12-16.md)
+- [Bases et costumes](AUDIT_BASES_COSTUMES_2026-12-16.md)
+- [Supports et consommateurs](AUDIT_SUPPORTS_CONSOMMATEURS_2026-12-16.md)
+- [Boss et phases](AUDIT_BOSS_PHASES_2026-12-16.md)
+- [Ennemis et apparitions runtime](AUDIT_ENNEMIS_RUNTIME_2026-12-16.md)
+- [Backlog directionnel V3](AUDIT_BACKLOG_V3_2026-12-16.md)
+- [Atlas directionnels V2](AUDIT_ATLAS_V2_2026-12-16.md)
+- [Familles de personnages ouvertes](AUDIT_FAMILLES_PERSONNAGES_2026-12-16.md)
+- [Props et interactions](AUDIT_PROPS_INTERACTIONS_2026-12-16.md)
+- [Backlog des arènes ouvertes](AUDIT_BACKLOG_ARENES_2026-12-16.md)
+- [Séquences de campagne](AUDIT_SEQUENCES_CAMPAGNE_2026-12-16.md)
+- [Registre directeur de production](REGISTRE_DIRECTEUR_PRODUCTION_2026-12-16.md)
+- [Réconciliation des poses](AUDIT_RECONCILIATION_POSES_2026-12-16.md)
+- [Réconciliation V3](AUDIT_RECONCILIATION_V3_2026-12-16.md)
+- [Réconciliation de la galerie](AUDIT_RECONCILIATION_GALERIE_2026-12-16.md)
+- [Réconciliation des ressources runtime](AUDIT_RECONCILIATION_RUNTIME_2026-12-16.md)
+- [Réconciliation des supports lot 7](AUDIT_RECONCILIATION_SUPPORTS_LOT7_2026-12-16.md)
+- [Contrôle des tailles de galerie](AUDIT_TAILLES_GALERIE_2026-12-16.md)
+- [File de production JSON — 349 tâches](production/QUEUE_ASSETS_2026-12-16.json)
+- [File de production des arènes — 37 tâches](production/QUEUE_ARENAS_2026-12-16.json)
+- [File de production des personnages — 25 familles](production/QUEUE_CHARACTERS_2026-12-16.json)
+- [File de production des boss — 36 bases](production/QUEUE_BOSSES_2026-12-16.json)
+- [File de production des supports — 70 tâches](production/QUEUE_SUPPORTS_2026-12-16.json)
+- [File de production des véhicules et machines — 29 entrées](production/QUEUE_VEHICLES_2026-12-16.json)
+- [File de production audio et VFX — 39 entrées](production/QUEUE_AUDIO_VFX_2026-12-16.json)
+- [Index directeur des sept files de production](production/QUEUE_INDEX_2026-12-16.json)
+- [Extension originale — concepts de 10 personnages et 20 rencontres](production/CONCEPT_EXTENSION_ORIGINALE_2026-12-16.json)
+- [Extension originale — design des vingt rencontres](production/DESIGN_RENCONTRES_ORIGINALES_2026-12-16.json)
+- [Extension originale — design des dix combattants](production/DESIGN_COMBATTANTS_ORIGINAUX_2026-12-16.json)
+- [Extension originale — supers, finishers et dialogues](production/DESIGN_SUPERS_FINISHERS_ORIGINAUX_2026-12-16.json)
+- [Extension originale — Tag Assist et supers duo](production/DESIGN_TAG_DUO_ORIGINAUX_2026-12-16.json)
+- [Extension originale — championnat Tag Team](production/DESIGN_CHAMPIONNAT_TAG_2026-12-16.json)
+- [Extension originale — archives interactives, bonus et QTE](production/DESIGN_ARCHIVES_BONUS_2026-12-16.json)
+- [Extension originale — campagne narrative en cinq actes](production/DESIGN_CAMPAGNE_ORIGINALE_2026-12-16.json)
+- [Extension originale — embranchements et conditions de fin](production/DESIGN_ROUTES_ORIGINALES_2026-12-16.json)
+- [Extension originale — dialogues français de campagne](production/DIALOGUES_CAMPAGNE_ORIGINALE_FR_2026-12-16.json)
+- [Extension originale — file des 130 ressources statiques](production/QUEUE_EXTENSION_ORIGINALE_2026-12-16.json)
+
+
+
 Bible de la saga · volume II · novembre 2026
 
 ## Actualisation du 20 novembre 2026 — six lots et poses de Rikiya

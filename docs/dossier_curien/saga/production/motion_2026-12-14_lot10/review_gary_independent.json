@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "reviewer": "hotd_audit",
+  "scope": "Independent visual review of all eight final Gary lot-10 PNGs against the retained SEGA promotional reference. Native files inspected individually; alpha measurements are read-only.",
+  "reference": {
+    "path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+    "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe",
+    "url": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+    "authorship": "SEGA promotional artwork",
+    "host": "Game Watch",
+    "edition": "The House of the Dead 2 & 3 Return; HOTD2 Gary"
+  },
+  "result": "No blocking visual defect observed for integration; final runtime validation remains separate.",
+  "blocking_visual_defects": [],
+  "palette_observations": [
+    "Brown/chestnut wavy hair is consistent across the eight outputs; highlights remain warmer/lighter than the small shaded promotional reference.",
+    "Navy-blue suit, white shirt, muted grey-green tie and reddish-brown shoes remain consistent across the reviewed set.",
+    "The visible metallic pistol parts are silver with a dark grip; the reference does not certify an exact real-world firearm model."
+  ],
+  "framing_observation": "All body parts and pistols are visible with alpha>16 silhouette margins. Four files have residual alpha-1 pixels at a canvas edge; this is not visible anatomical clipping and is not described as an entirely zero-alpha border.",
+  "files": [
+    {
+      "id": "gary_block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+      "sha256": "add4489be0c26d49b861ca78dc8f9cbf61ad950443a207013a9997223393fa7f",
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        129,
+        82,
+        939,
+        1379
+      ],
+      "margins_alpha_gt16": [
+        129,
+        82,
+        147,
+        69
+      ],
+      "max_border_alpha": 0,
+      "visually_inspected": true,
+      "observation": "Garde haute debout, avant-bras libre protégeant le front et arme maintenue près du torse ; distincte de guard et crouch_guard.",
+      "blocking_defect_observed": false
+    },
+    {
+      "id": "gary_contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+      "sha256": "51c9e57421634ad76a86ddbd77a310f5fa12dc021037556c8e4dd122638a09b2",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        271,
+        89,
+        1147,
+        1175
+      ],
+      "margins_alpha_gt16": [
+        271,
+        89,
+        107,
+        79
+      ],
+      "max_border_alpha": 1,
+      "visually_inspected": true,
+      "observation": "Deux bras tendus vers la droite, pistolet argenté avec bouche visible. Aucun flash, rayon, fumée ou projectile peint observé.",
+      "blocking_defect_observed": false
+    },
+    {
+      "id": "gary_crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png",
+      "sha256": "654f33278104eba38791d6228f0e178c877ee501d8eec17c84b080832f89c4e0",
+      "dimensions": [
+        1377,
+        1142
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        228,
+        82,
+        1107,
+        1097
+      ],
+      "margins_alpha_gt16": [
+        228,
+        82,
+        270,
+        45
+      ],
+      "max_border_alpha": 1,
+      "visually_inspected": true,
+      "observation": "Garde basse sur un genou, avant-bras libre au front et arme près du buste ; silhouette abaissée distincte du blocage debout.",
+      "blocking_defect_observed": false
+    },
+    {
+      "id": "gary_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+      "sha256": "9d499d91059774a4f505e74f7474de6178d5079087b3bd932b7ff67dffa53f72",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        304,
+        68,
+        951,
+        1177
+      ],
+      "margins_alpha_gt16": [
+        304,
+        68,
+        303,
+        77
+      ],
+      "max_border_alpha": 0,
+      "visually_inspected": true,
+      "observation": "Garde neutre debout, arme tenue à deux mains ; silhouette entière et costume cohérent.",
+      "blocking_defect_observed": false
+    },
+    {
+      "id": "gary_recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+      "sha256": "378f1ff9cfb49124da1e5647a32018b805106f69ddc44f9b769de0d39ec73f42",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        305,
+        118,
+        926,
+        1176
+      ],
+      "margins_alpha_gt16": [
+        305,
+        118,
+        328,
+        78
+      ],
+      "max_border_alpha": 1,
+      "visually_inspected": true,
+      "observation": "Réaction au coup lisible par l’extension du buste et la tête vers l’arrière, main libre ouverte et arme abaissée ; extrémités entières.",
+      "blocking_defect_observed": false
+    },
+    {
+      "id": "gary_walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+      "sha256": "b2c0f59f01b59c46e4f683dba99ee657c8caa1eebe2dd41252bed240b4f1d288",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        187,
+        82,
+        1076,
+        1174
+      ],
+      "margins_alpha_gt16": [
+        187,
+        82,
+        178,
+        80
+      ],
+      "max_border_alpha": 0,
+      "visually_inspected": true,
+      "observation": "Foulée étendue avec un pied avancé et l’autre en retrait ; dessin de déplacement distinct du passage walk2.",
+      "blocking_defect_observed": false
+    },
+    {
+      "id": "gary_walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+      "sha256": "643f3aa17327781e67a880776a5b51ef1c7c0e345251ab7031687095a85b2d72",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        448,
+        68,
+        841,
+        1173
+      ],
+      "margins_alpha_gt16": [
+        448,
+        68,
+        413,
+        81
+      ],
+      "max_border_alpha": 0,
+      "visually_inspected": true,
+      "observation": "Phase de passage avec une jambe fléchie et un pied d’appui ; ce dessin ne constitue pas un cycle complet ni un second contact opposé certifié.",
+      "blocking_defect_observed": false
+    },
+    {
+      "id": "gary_windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+      "sha256": "0f75686cf6ddf2b105c412dd3441a4ee01a72fefe756c9bb9a894748630512ab",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        245,
+        145,
+        1015,
+        1174
+      ],
+      "margins_alpha_gt16": [
+        245,
+        145,
+        239,
+        80
+      ],
+      "max_border_alpha": 1,
+      "visually_inspected": true,
+      "observation": "Préparation inclinée vers l’avant, arme rapprochée du torse, bras libre replié ; geste distinct de la garde.",
+      "blocking_defect_observed": false
+    }
+  ],
+  "limitations": [
+    "Stylized 2D reinterpretations; no canonical 1:1 certification of face, hairstyle geometry, proportions, hidden costume details or firearm mesh.",
+    "The official reference is a single promotional pose; it does not establish exact original block, crouch, recoil or walking animation frames.",
+    "Two distinct walk drawings do not establish a complete gait or original timing.",
+    "Native pivots, anatomical display scale, emitter coordinate selection and integration are not validated by this visual review.",
+    "No PNG edited, cropped, resized, recoloured, cleaned or re-encoded in this review."
+  ]
+}

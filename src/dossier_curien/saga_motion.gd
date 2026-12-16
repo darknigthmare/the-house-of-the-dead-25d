@@ -2,15 +2,32 @@ extends RefCounted
 
 const MANIFEST := "res://data/assets/dossier_curien_motion.json"
 const ART_ROOT := "res://assets/dossier_curien/motion_2026-11-19/"
-const MANIFESTS := [MANIFEST, "res://data/assets/dossier_curien_motion_2026-11-20_lot6.json"]
-const ART_ROOTS := [ART_ROOT, "res://assets/dossier_curien/motion_2026-11-20_lot6/"]
-const POSES := ["guard","windup","contact","recoil","recovery","jump_rise","jump_fall","crouch","crouch_guard","block","throw","victory","taunt","finish","reload","walk1","walk2","slide_contact"]
+const MANIFESTS := [
+	MANIFEST,
+	"res://data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot9.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot10.json",
+	"res://data/assets/dossier_curien_motion_2026-12-14_lot11.json"
+]
+const ART_ROOTS := [
+	ART_ROOT,
+	"res://assets/dossier_curien/motion_2026-11-20_lot6/",
+	"res://assets/dossier_curien/motion_2026-12-14_lot7/",
+	"res://assets/dossier_curien/motion_2026-12-14_lot8/",
+	"res://assets/dossier_curien/motion_2026-12-14_lot9/",
+	"res://assets/dossier_curien/motion_2026-12-14_lot10/",
+	"res://assets/dossier_curien/motion_2026-12-14_lot11/"
+]
+const POSES := ["guard","windup","contact","recoil","recovery","jump_rise","jump_fall","crouch","crouch_guard","block","throw","victory","taunt","finish","reload","walk1","walk2","slide_contact","select"]
 var entries := {}
 
 func load_manifest(path := "") -> bool:
 	entries.clear()
 	# Dated collections are additive. Missing or malformed additions must not
-	# discard the historical poses, and a duplicate never replaces their art.
+	# discard historical poses. Only an explicit revision bound to the exact
+	# active path/hash may replace a pose; ordinary duplicates keep the first.
 	var paths: Array = MANIFESTS if path.is_empty() else [path]
 	for manifest_path in paths:
 		if FileAccess.file_exists(manifest_path):
@@ -23,7 +40,7 @@ func load_data(data: Variant, require_resources := true) -> bool:
 
 func append_data(data: Variant, require_resources := true) -> bool:
 	if not data is Dictionary or data.get("schema_version") != 1 or not data.get("assets") is Array: return false
-	var previous_size := entries.size()
+	var accepted := {}
 	for item in data.assets:
 		if not item is Dictionary: continue
 		var fighter := str(item.get("fighter_id", ""))
@@ -32,8 +49,11 @@ func append_data(data: Variant, require_resources := true) -> bool:
 		var key := art_id + "_" + pose
 		var path := str(item.get("path", ""))
 		if not path.begins_with("res://"): path = "res://" + path
-		if not identifier(fighter) or not identifier(art_id) or pose not in POSES or entries.has(key): continue
+		if not identifier(fighter) or not identifier(art_id) or pose not in POSES or accepted.has(key): continue
 		if not safe_path(path): continue
+		if item.has("replaces") or item.get("change_kind") == "registered_fidelity_revision":
+			if not replacement_matches(item,entries.get(key,{}),path): continue
+		elif entries.has(key): continue
 		var dimensions = item.get("dimensions")
 		var pivot = item.get("pivot_px")
 		var height = item.get("standing_height_px")
@@ -55,7 +75,27 @@ func append_data(data: Variant, require_resources := true) -> bool:
 				if within(item.anchors_px[name],dimensions): anchors[name] = item.anchors_px[name]
 		entry.anchors_px = anchors
 		entries[key] = entry
-	return entries.size() > previous_size
+		accepted[key] = true
+	return not accepted.is_empty()
+
+static func replacement_matches(candidate: Dictionary, previous: Dictionary, new_path: String) -> bool:
+	if previous.is_empty() or candidate.get("change_kind") != "registered_fidelity_revision": return false
+	if typeof(candidate.get("counts_as_named_pose_resolution")) != TYPE_BOOL or candidate.counts_as_named_pose_resolution: return false
+	var target = candidate.get("replaces")
+	if not target is Dictionary or target.size() != 2 or not target.has("path") or not target.has("sha256"): return false
+	if not target.path is String or not sha256_hex(target.sha256) or not sha256_hex(candidate.get("sha256")): return false
+	# Revision declarations use repository-relative paths, just like manifests.
+	if target.path.begins_with("res://"): return false
+	var old_path: String = "res://"+target.path
+	if not safe_path(old_path) or old_path != previous.get("path") or new_path == old_path: return false
+	if target.sha256 != previous.get("sha256"): return false
+	return candidate.get("fighter_id") == previous.get("fighter_id") and candidate.get("art_id",candidate.get("fighter_id")) == previous.get("art_id") and candidate.get("pose") == previous.get("pose")
+
+static func sha256_hex(value: Variant) -> bool:
+	if not value is String or value.length() != 64: return false
+	for character in value:
+		if not (character >= "0" and character <= "9") and not (character >= "a" and character <= "f"): return false
+	return true
 
 func get_entry(key: String) -> Dictionary:
 	return entries.get(key,{})

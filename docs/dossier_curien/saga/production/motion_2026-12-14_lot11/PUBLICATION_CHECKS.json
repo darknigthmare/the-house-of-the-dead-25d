@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "recorded_at": "2026-12-14T16:31:26.393464+01:00",
+  "status": "passed_with_preserved_raw_log_blank_lines",
+  "source_baseline_commit": "334de2ade179ce40946988e4ff0b470afdb9cafc",
+  "tested_input_fingerprints_rechecked_against_staged_git_blobs": 948,
+  "successful_run_logs_rechecked_against_staged_git_blobs": 9,
+  "independent_review_artifacts_rechecked_against_staged_git_blobs": 69,
+  "review_final_sha256": "7306fb2b3cc61cd22c5a62ad7180f8f66972152024267caecd1932314d23348a",
+  "full_lot_diff_check": {
+    "diagnostics": [
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/parse-build-compat.txt:2: new blank line at EOF.",
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/parse-build-pack.txt:2: new blank line at EOF.",
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/parse-verify-pack.txt:2: new blank line at EOF."
+    ],
+    "classification": "Only the three captured Godot parse logs end in their native empty output line. They remain byte-identical to their recorded SHA-256. Every other staged file passes the strict whitespace check, and the three raw logs pass all remaining whitespace rules.",
+    "strict_check_excluding_exact_three_raw_logs_exit_code": 0,
+    "all_files_check_with_only_blank_at_eof_disabled_exit_code": 0
+  },
+  "local_report_links": {
+    "checked": 19,
+    "all_resolve": true,
+    "links": [
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../../../../../data/assets/dossier_curien_motion_2026-12-14_lot11.json"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../motion_2026-12-14_lot11/generation_inputs.json"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../motion_2026-12-14_lot11/NATIVE_CHECKS.json"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../motion_2026-12-14_lot11/calibration.json"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../motion_2026-12-14_lot11/isaac_independent_visual_review.json"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../motion_2026-12-14_lot11/lisa_independent_visual_review.json"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../../../sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../motion_2026-12-14_lot11/VALIDATION.json"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../motion_2026-12-14_lot11/IMPORT_CHECKS.json"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../motion_2026-12-14_lot11/TESTED_INPUTS.json"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../motion_2026-12-14_lot11/ROGAN_G_FIDELITY_FOLLOWUP.md"
+      },
+      {
+        "document": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+        "target": "../motion_2026-12-14_lot11/NARRATIVE_FIDELITE_FOLLOWUPS.json"
+      },
+      {
+        "document": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md",
+        "target": "../../saga/production/motion_2026-12-14_lot11/VALIDATION.json"
+      },
+      {
+        "document": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md",
+        "target": "../../saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+      },
+      {
+        "document": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md",
+        "target": "../../saga/production/motion_2026-12-14_lot11/calibration.json"
+      },
+      {
+        "document": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md",
+        "target": "../../saga/production/motion_2026-12-14_lot11/NATIVE_CHECKS.json"
+      },
+      {
+        "document": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md",
+        "target": "../../saga/production/motion_2026-12-14_lot11/isaac_independent_visual_review.json"
+      },
+      {
+        "document": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md",
+        "target": "../../saga/production/motion_2026-12-14_lot11/lisa_independent_visual_review.json"
+      },
+      {
+        "document": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md",
+        "target": "../../saga/production/motion_2026-12-14_lot11/ROGAN_G_FIDELITY_FOLLOWUP.md"
+      }
+    ]
+  },
+  "runtime_assets_or_code_changed_after_tests": false,
+  "reconnection_recovery": {
+    "retained_checkout_and_staged_inputs_rechecked": true,
+    "temporary_runtime_fixture_and_original_generation_paths_available_after_restart": false,
+    "prior_test_and_import_results_preserved_in_frozen_logs": true,
+    "repeat_runtime_execution_claimed": false
+  },
+  "publication_target": {
+    "repository": "darknigthmare/the-house-of-the-dead-25d",
+    "branch": "feat/hotd-fidelity-lot7-2026-12-14",
+    "pr": 9,
+    "expected_remote_parent": "334de2ade179ce40946988e4ff0b470afdb9cafc"
+  }
+}

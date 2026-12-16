@@ -1,0 +1,874 @@
+{
+  "schema_version": 1,
+  "scope": "Review and integration tasks, not confirmed missing files; owner-specific and shared assets may overlap.",
+  "sources": [
+    {
+      "path": "data/enemies/enemy_profiles.json",
+      "blob": "166ce4ad25af01153ef9e496825bfe0a42ba629e"
+    },
+    {
+      "path": "data/assets/gameplay_support_manifest.json",
+      "blob": "6bcac22097c25090bed6b604b1442ca175d2b40b"
+    },
+    {
+      "path": "data/assets/dossier_curien_support_2026-12-14_lot7.json",
+      "blob": "72ab6b888ac7b1c11fc0d7741f3fd1f7cfbdeea9"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "sam_a1:parts",
+      "kind": "parts",
+      "owner": "sam_a1",
+      "definition": {
+        "parts": [
+          "head",
+          "left_arm",
+          "right_arm",
+          "left_leg",
+          "right_leg"
+        ],
+        "behavior_change": "lost_arms_disable_corresponding_swipes"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "neil_a2:parts",
+      "kind": "parts",
+      "owner": "neil_a2",
+      "definition": {
+        "parts": [
+          "head",
+          "left_arm",
+          "right_arm",
+          "left_leg",
+          "right_leg"
+        ],
+        "behavior_change": "both_arms_lost_selects_headbutt"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "cyril_a3:weapon",
+      "kind": "weapon",
+      "owner": "cyril_a3",
+      "definition": {
+        "kind": "hand_axe",
+        "breakable": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "cyril_a3:projectile",
+      "kind": "projectile",
+      "owner": "cyril_a3",
+      "definition": {
+        "kind": "thrown_axe",
+        "destructible": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "cyril_a3:parts",
+      "kind": "parts",
+      "owner": "cyril_a3",
+      "definition": {
+        "parts": [
+          "head",
+          "left_arm",
+          "right_arm",
+          "left_leg",
+          "right_leg"
+        ],
+        "behavior_change": "weapon_arm_loss_disables_axe_attack"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "kageo_b1:parts",
+      "kind": "parts",
+      "owner": "kageo_b1",
+      "definition": {
+        "parts": [
+          "head",
+          "left_arm",
+          "right_arm"
+        ],
+        "behavior_change": "arm_loss_removes_corresponding_swipe"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "bourbon_b2:parts",
+      "kind": "parts",
+      "owner": "bourbon_b2",
+      "definition": {
+        "parts": [
+          "head",
+          "left_arm",
+          "right_arm"
+        ],
+        "behavior_change": "arm_loss_reduces_attack_options"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "ebitan_a_b3:parts",
+      "kind": "parts",
+      "owner": "ebitan_a_b3",
+      "definition": {
+        "parts": [
+          "head",
+          "left_arm",
+          "right_arm"
+        ],
+        "behavior_change": "arm_loss_reduces_attack_options"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "ebitan_b_b4:weapon",
+      "kind": "weapon",
+      "owner": "ebitan_b_b4",
+      "definition": {
+        "kind": "jagged_sword",
+        "breakable": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "ebitan_b_b4:projectile",
+      "kind": "projectile",
+      "owner": "ebitan_b_b4",
+      "definition": {
+        "kind": "vomit_burst",
+        "destructible": false
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "ebitan_b_b4:parts",
+      "kind": "parts",
+      "owner": "ebitan_b_b4",
+      "definition": {
+        "parts": [
+          "head",
+          "weapon_arm"
+        ],
+        "behavior_change": "weapon_arm_loss_disables_sword_slash"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "samson_c1:weapon",
+      "kind": "weapon",
+      "owner": "samson_c1",
+      "definition": {
+        "kind": "chainsaw",
+        "breakable": false,
+        "deflects_front_fire": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "samson_c1:parts",
+      "kind": "parts",
+      "owner": "samson_c1",
+      "definition": {
+        "parts": [
+          "head",
+          "weapon_arm",
+          "belly"
+        ],
+        "behavior_change": "weapon_arm_loss_disables_chainsaw_guard"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "bentley_c2:weapon",
+      "kind": "weapon",
+      "owner": "bentley_c2",
+      "definition": {
+        "kind": "barrel",
+        "breakable": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "bentley_c2:projectile",
+      "kind": "projectile",
+      "owner": "bentley_c2",
+      "definition": {
+        "kind": "thrown_barrel",
+        "destructible": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "bentley_c2:parts",
+      "kind": "parts",
+      "owner": "bentley_c2",
+      "definition": {
+        "parts": [
+          "head",
+          "left_arm",
+          "right_arm",
+          "belly"
+        ],
+        "behavior_change": "arm_loss_disables_barrel_throw"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "burner_c3:weapon",
+      "kind": "weapon",
+      "owner": "burner_c3",
+      "definition": {
+        "kind": "blowtorch",
+        "breakable": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "burner_c3:projectile",
+      "kind": "projectile",
+      "owner": "burner_c3",
+      "definition": {
+        "kind": "short_flame_jet",
+        "destructible": false
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "burner_c3:parts",
+      "kind": "parts",
+      "owner": "burner_c3",
+      "definition": {
+        "parts": [
+          "head",
+          "weapon_arm",
+          "belly"
+        ],
+        "behavior_change": "weapon_arm_loss_disables_flame_sweep"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "simon_d1:weapon",
+      "kind": "weapon",
+      "owner": "simon_d1",
+      "definition": {
+        "kind": "scene_object_or_civilian",
+        "breakable": false
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "simon_d1:projectile",
+      "kind": "projectile",
+      "owner": "simon_d1",
+      "definition": {
+        "kind": "thrown_barrel",
+        "destructible": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "simon_d1:parts",
+      "kind": "parts",
+      "owner": "simon_d1",
+      "definition": {
+        "parts": [
+          "head",
+          "left_arm",
+          "right_arm"
+        ],
+        "behavior_change": "arm_loss_disables_throw_attacks"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "gilmore_d2:weapon",
+      "kind": "weapon",
+      "owner": "gilmore_d2",
+      "definition": {
+        "kind": "sledgehammer",
+        "breakable": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "gilmore_d2:parts",
+      "kind": "parts",
+      "owner": "gilmore_d2",
+      "definition": {
+        "parts": [
+          "head",
+          "weapon_arm",
+          "off_arm"
+        ],
+        "behavior_change": "weapon_arm_loss_disables_hammer_attacks"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "harris_d3:weapon",
+      "kind": "weapon",
+      "owner": "harris_d3",
+      "definition": {
+        "kind": "ball_and_chain",
+        "breakable": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "harris_d3:parts",
+      "kind": "parts",
+      "owner": "harris_d3",
+      "definition": {
+        "parts": [
+          "head",
+          "weapon_arm",
+          "off_arm"
+        ],
+        "behavior_change": "weapon_arm_loss_disables_chain_attacks"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "robert_d4:weapon",
+      "kind": "weapon",
+      "owner": "robert_d4",
+      "definition": {
+        "kind": "metallic_arm",
+        "breakable": false,
+        "deflects_front_fire": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "robert_d4:parts",
+      "kind": "parts",
+      "owner": "robert_d4",
+      "definition": {
+        "parts": [
+          "head",
+          "organic_arm",
+          "left_leg",
+          "right_leg"
+        ],
+        "protected_parts": [
+          "metallic_arm"
+        ],
+        "behavior_change": "organic_arm_loss_reduces_attack_options"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "rubin_e1:weapon",
+      "kind": "weapon",
+      "owner": "rubin_e1",
+      "definition": {
+        "kind": "hand_claw",
+        "breakable": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "rubin_e1:parts",
+      "kind": "parts",
+      "owner": "rubin_e1",
+      "definition": {
+        "parts": [
+          "head",
+          "claw_arm",
+          "off_arm"
+        ],
+        "behavior_change": "claw_arm_loss_disables_claw_slash"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "drake_e2:weapon",
+      "kind": "weapon",
+      "owner": "drake_e2",
+      "definition": {
+        "kind": "dagger",
+        "breakable": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "drake_e2:projectile",
+      "kind": "projectile",
+      "owner": "drake_e2",
+      "definition": {
+        "kind": "thrown_dagger",
+        "destructible": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "drake_e2:parts",
+      "kind": "parts",
+      "owner": "drake_e2",
+      "definition": {
+        "parts": [
+          "head",
+          "left_arm",
+          "right_arm"
+        ],
+        "behavior_change": "throwing_arm_loss_disables_dagger_throw"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "moody_e3:weapon",
+      "kind": "weapon",
+      "owner": "moody_e3",
+      "definition": {
+        "kind": "tethered_iron_claw",
+        "breakable": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "moody_e3:projectile",
+      "kind": "projectile",
+      "owner": "moody_e3",
+      "definition": {
+        "kind": "launched_iron_claw",
+        "destructible": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "moody_e3:parts",
+      "kind": "parts",
+      "owner": "moody_e3",
+      "definition": {
+        "parts": [
+          "head",
+          "claw_arm",
+          "off_arm"
+        ],
+        "behavior_change": "claw_arm_loss_disables_projectile"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "parlor_e4:weapon",
+      "kind": "weapon",
+      "owner": "parlor_e4",
+      "definition": {
+        "kind": "laser_dagger_generator",
+        "breakable": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "parlor_e4:projectile",
+      "kind": "projectile",
+      "owner": "parlor_e4",
+      "definition": {
+        "kind": "laser_dagger",
+        "destructible": true,
+        "supply": "unlimited"
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "parlor_e4:parts",
+      "kind": "parts",
+      "owner": "parlor_e4",
+      "definition": {
+        "parts": [
+          "head",
+          "weapon_arm",
+          "off_arm"
+        ],
+        "behavior_change": "weapon_arm_loss_disables_projectile"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "kenfis_f1:parts",
+      "kind": "parts",
+      "owner": "kenfis_f1",
+      "definition": {
+        "parts": [],
+        "behavior_change": "none"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "saruzou_f2:parts",
+      "kind": "parts",
+      "owner": "saruzou_f2",
+      "definition": {
+        "parts": [],
+        "behavior_change": "none"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "bouere_f3:parts",
+      "kind": "parts",
+      "owner": "bouere_f3",
+      "definition": {
+        "parts": [],
+        "behavior_change": "none"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "devilon_f4:parts",
+      "kind": "parts",
+      "owner": "devilon_f4",
+      "definition": {
+        "parts": [],
+        "behavior_change": "none"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "murrer_g1:parts",
+      "kind": "parts",
+      "owner": "murrer_g1",
+      "definition": {
+        "parts": [],
+        "behavior_change": "none"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "name_g2:projectile",
+      "kind": "projectile",
+      "owner": "name_g2",
+      "definition": {
+        "kind": "organic_spit",
+        "destructible": true
+      },
+      "work": "verify independent sprite, pivot and runtime binding"
+    },
+    {
+      "id": "name_g2:parts",
+      "kind": "parts",
+      "owner": "name_g2",
+      "definition": {
+        "parts": [],
+        "behavior_change": "none"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "taran_g3:parts",
+      "kind": "parts",
+      "owner": "taran_g3",
+      "definition": {
+        "parts": [],
+        "behavior_change": "none"
+      },
+      "work": "verify detachable parts and behavior"
+    },
+    {
+      "id": "support:projectiles:thrown_axe",
+      "kind": "projectiles",
+      "definition": {
+        "id": "thrown_axe",
+        "path": "res://assets/gameplay_v2/projectiles/thrown_axe.png",
+        "source_sha256": "e708eb248dc212ca6ab31ec6a70c71719dfba5155f1e98bdc568191276711ef4",
+        "sha256": "ec0b472424b5c3d390f79bcc1f636cdf98493674efda38e9186a24444cb9ba8d",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:projectiles:thrown_dagger",
+      "kind": "projectiles",
+      "definition": {
+        "id": "thrown_dagger",
+        "path": "res://assets/gameplay_v2/projectiles/thrown_dagger.png",
+        "source_sha256": "beddc7f9d4924838ad485777e9ee83be8638bd0e15b4bcfc11d6792191bf6ac1",
+        "sha256": "1de9023c686b0082e9c70d823c17de03c0dde75b455d58c78396ab0c29e7829f",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:projectiles:thrown_barrel",
+      "kind": "projectiles",
+      "definition": {
+        "id": "thrown_barrel",
+        "path": "res://assets/gameplay_v2/projectiles/thrown_barrel.png",
+        "source_sha256": "7bdc63a9070a11abd5b2f90bda57fba7b68abf8d0853936a8356c1f654686db5",
+        "sha256": "23459a05670dd1afee79e2ca67b871dbe0a243ad31b7476d15b48f4de4c8ac57",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:projectiles:organic_spit",
+      "kind": "projectiles",
+      "definition": {
+        "id": "organic_spit",
+        "path": "res://assets/gameplay_v2/projectiles/organic_spit.png",
+        "source_sha256": "0f097d21e40381725e2759c206971a5973adb5f951b849f2c1944373bca4d9a1",
+        "sha256": "6290e867348dd5d45372745b9c4234021cef55ac8b4a8ff362da2084620dedb6",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:projectiles:iron_claw",
+      "kind": "projectiles",
+      "definition": {
+        "id": "iron_claw",
+        "path": "res://assets/gameplay_v2/projectiles/iron_claw.png",
+        "source_sha256": "febbb610ddc8953157163784791ff0f0d51be44458392bc021b51e47070c346b",
+        "sha256": "2738b09fdb56f3223d4bb0990c0932195ce918636fbb5e73d3b41fb4c37325ed",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:projectiles:hermit_web_ball",
+      "kind": "projectiles",
+      "definition": {
+        "id": "hermit_web_ball",
+        "path": "res://assets/gameplay_v2/projectiles/hermit_web_ball.png",
+        "source_sha256": "04eb820ab20db094354f5bab068aa7cb5639c44269dfc909d208712e629f3739",
+        "sha256": "e87b0344c633205cc8e32fd2c83a57b3a335fff1484aa63981eaa619047f8ca6",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:projectiles:magician_fireball",
+      "kind": "projectiles",
+      "definition": {
+        "id": "magician_fireball",
+        "path": "res://assets/gameplay_v2/projectiles/magician_fireball.png",
+        "source_sha256": "e8d5bc7a77e59d6be9932da99d2db9c7bcc1d424b2d5fc4d21e5b77bcfe1ef17",
+        "sha256": "cdd11ca04ad0649b44fb8fac948f90dc9163adf026c9dce35a6d05ce730d6570",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:pickups:medal",
+      "kind": "pickups",
+      "definition": {
+        "id": "medal",
+        "path": "res://assets/sprites/items/gold-coin.png",
+        "sha256": "6a13b0c4b4713310222dde436f631bce3f4c91bf23215cd21b8fb53f0ab94819",
+        "size": [
+          512,
+          512
+        ],
+        "score": 200
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:pickups:frog",
+      "kind": "pickups",
+      "definition": {
+        "id": "frog",
+        "path": "res://assets/sprites/items/golden-frog.png",
+        "sha256": "198e2238bc17d1d00d764c4cf42094f213d8f06f337070aca240275a573f2732",
+        "size": [
+          512,
+          512
+        ],
+        "score": 1000
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:pickups:life",
+      "kind": "pickups",
+      "definition": {
+        "id": "life",
+        "path": "res://assets/sprites/items/medical-kit.png",
+        "sha256": "450984112f546729cd01d94e0ab0a65c0c344cda6c044f2019840cd974932a3e",
+        "size": [
+          512,
+          512
+        ],
+        "life_delta": 1
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:ui:bullet_round",
+      "kind": "ui",
+      "definition": {
+        "id": "bullet_round",
+        "path": "res://assets/gameplay_v2/ui/bullet_round.png",
+        "source_sha256": "fb230d685948d076ea7be34deedbcfbcdee323da14075ed615114aac17a8ace7",
+        "sha256": "a5c4e379349d3b21d0bb2475ada4abbace66d0de6a4f63e0bdfe0b9d72995e83",
+        "size": [
+          256,
+          256
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:ui:reload_offscreen_icon",
+      "kind": "ui",
+      "definition": {
+        "id": "reload_offscreen_icon",
+        "path": "res://assets/gameplay_v2/ui/reload_offscreen_icon.png",
+        "source_sha256": "6502ce2df7600eacc91b9dff7b69d67c834ea2a36fdfc1562d1f23ab459dcdf9",
+        "sha256": "79efa890b110d1a07dd03135eeb8b57497e1f076efe890ae077613afd87145f3",
+        "size": [
+          256,
+          256
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:ui:life_torch",
+      "kind": "ui",
+      "definition": {
+        "id": "life_torch",
+        "path": "res://assets/gameplay_v2/ui/life_torch.png",
+        "source_sha256": "44cff730404765a0fd9992348c0ba8a1b6aaff685364d8b77d9a2528bd3abb7d",
+        "sha256": "11fe164b3463621488851ff4b7fb69e49b1e3bf28f6f51412b923cf09e0365bf",
+        "size": [
+          2048,
+          256
+        ],
+        "hframes": 8,
+        "fps": 9
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:weakpoints:chariot",
+      "kind": "weakpoints",
+      "definition": {
+        "id": "weakpoint_chariot",
+        "path": "res://assets/gameplay_v2/weakpoints/weakpoint_chariot.png",
+        "source_sha256": "9280fceba9bd8e1e8fec1e00a63a2c0f25c2ae8d5b0bda8c20cb1f7a6f17668c",
+        "sha256": "0bad2f1b5994ac1cf7b507f67b6e82f69043d5fbdcaa0895cbbc62b3b52b8e2f",
+        "size": [
+          384,
+          384
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:weakpoints:hangedman",
+      "kind": "weakpoints",
+      "definition": {
+        "id": "weakpoint_hangedman",
+        "path": "res://assets/gameplay_v2/weakpoints/weakpoint_hangedman.png",
+        "source_sha256": "8da67ade0a212fb86cfecf9a0744e756a7f712aac34fb8bb389cd7e8d6655c96",
+        "sha256": "a12cff3f93836431d65c4a61279a9ba98d74b46ea4be62cd12bb776123e03ea6",
+        "size": [
+          384,
+          384
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:weakpoints:hermit",
+      "kind": "weakpoints",
+      "definition": {
+        "id": "weakpoint_hermit",
+        "path": "res://assets/gameplay_v2/weakpoints/weakpoint_hermit.png",
+        "source_sha256": "02d843e7228828d5f9d5d8dd44bc4f2685a2c5fd813b10778ac6e709b4da5858",
+        "sha256": "c691bc8b41a804e7b3cc9f7c5f812f629a4dbb05652bbaa24c331e108fea2f96",
+        "size": [
+          384,
+          384
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "support:weakpoints:magician",
+      "kind": "weakpoints",
+      "definition": {
+        "id": "weakpoint_magician",
+        "path": "res://assets/gameplay_v2/weakpoints/weakpoint_magician.png",
+        "source_sha256": "d101980ed553684059395ebca0c6551a4b0cb57e90b31626913433c3b928a2bd",
+        "sha256": "e159fed1ba51b680c23084323ebf20640a8ab2dc36000a1bd3faa425b3d8e84d",
+        "size": [
+          384,
+          384
+        ]
+      },
+      "work": "verify visual and runtime integration"
+    },
+    {
+      "id": "episode:hotd2_bullet_round",
+      "kind": "episode_support",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_bullet_round.png",
+      "status": "episode_hud",
+      "work": "verify consumer or implement missing consumer"
+    },
+    {
+      "id": "episode:hotd2_chamber_plus2",
+      "kind": "episode_support",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_chamber_plus2.png",
+      "status": "archive_only",
+      "work": "verify consumer or implement missing consumer"
+    },
+    {
+      "id": "episode:hotd2_gem",
+      "kind": "episode_support",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_gem.png",
+      "status": "archive_only",
+      "work": "verify consumer or implement missing consumer"
+    },
+    {
+      "id": "episode:hotd2_life_flame",
+      "kind": "episode_support",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/hotd2_life_flame.png",
+      "status": "archive_only",
+      "work": "verify consumer or implement missing consumer"
+    },
+    {
+      "id": "episode:scarlet_dawn_drake_dagger",
+      "kind": "episode_support",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/scarlet_dawn_drake_dagger.png",
+      "status": "archive_only",
+      "work": "verify consumer or implement missing consumer"
+    },
+    {
+      "id": "episode:scarlet_dawn_life_case",
+      "kind": "episode_support",
+      "path": "assets/dossier_curien/support_2026-12-14_lot7/scarlet_dawn_life_case.png",
+      "status": "archive_only",
+      "work": "verify consumer or implement missing consumer"
+    }
+  ]
+}

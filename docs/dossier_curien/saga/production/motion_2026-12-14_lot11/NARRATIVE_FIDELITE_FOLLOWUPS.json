@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "reviewer": "independent /root/hotd_audit",
+  "scope": "Read-only inspection of six existing HOTD3/Overkill narrative images requested after combat/selection review. No further generation in lot11.",
+  "source_baseline_commit": "334de2ade179ce40946988e4ff0b470afdb9cafc",
+  "runtime_evidence": {
+    "selector": "src/dossier_curien/presentation.gd:illustration",
+    "selection": "For a non-Curien case and its lead character, load case_id + ending at result, otherwise case_id + intro/rival/final by route.",
+    "case_leads": {
+      "hotd3": {
+        "fighter_id": "lisa",
+        "index": 5
+      },
+      "overkill": {
+        "fighter_id": "isaac",
+        "index": 8
+      }
+    },
+    "paths_exist": true
+  },
+  "summary": {
+    "inspected_narrative_pngs": 6,
+    "confirmed_target_model_or_accessory_followups": 5,
+    "target_character_absent": 1,
+    "generated_or_modified_pngs": 0
+  },
+  "entries": [
+    {
+      "id": "hotd3_intro",
+      "fighter_id": "lisa",
+      "path": "assets/dossier_curien/saga/hotd3_intro.png",
+      "sha256": "e58d5cd50efaed012da9acedd5df37bc59796fcd162101fb79128ba1eb62ba4c",
+      "bytes": 2280051,
+      "visually_inspected": true,
+      "status": "legacy_model_details_still_present",
+      "findings": [
+        "Lisa still wears goggles on the head and a pocketed cargo trouser silhouette.",
+        "The dark smooth-barrel shotgun differs from the long ventilated final-game silhouette used in the corrected combat drawings."
+      ],
+      "modified": false,
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "hotd3_rival",
+      "fighter_id": "lisa",
+      "path": "assets/dossier_curien/saga/hotd3_rival.png",
+      "sha256": "f8f89814ec85fc0087a48591e3435e0c16a94245d710f2d574f7fc0192c5113a",
+      "bytes": 2336465,
+      "visually_inspected": true,
+      "status": "target_character_not_depicted",
+      "findings": [
+        "Scene depicts Death, with no Lisa visible. No Lisa costume discontinuity is claimed from this illustration. Boss fidelity was not evaluated in this follow-up."
+      ],
+      "modified": false,
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "hotd3_ending",
+      "fighter_id": "lisa",
+      "path": "assets/dossier_curien/saga/hotd3_ending.png",
+      "sha256": "563d58c90080fc65c693bc49e905e560e7a32342df56e99803bd9e22cbc8ca1d",
+      "bytes": 2189053,
+      "visually_inspected": true,
+      "status": "legacy_model_details_still_present",
+      "findings": [
+        "Lisa still has goggles on the head, pocketed cargo trousers and a short raised hem exposing the waist.",
+        "The shotgun resting in the foreground has the former smooth-barrel configuration rather than the corrected ventilated silhouette."
+      ],
+      "modified": false,
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "overkill_intro",
+      "fighter_id": "isaac",
+      "path": "assets/dossier_curien/saga/overkill_intro.png",
+      "sha256": "edda351cf3fc0e67a0d48c68e2bc5a0ab323ad5fa23f2ab120652058f15a026e",
+      "bytes": 2303983,
+      "visually_inspected": true,
+      "status": "visible_accessory_discontinuity_requires_followup",
+      "findings": [
+        "A close-up partial Isaac with cap/reflected face wears a black glove and a strapped/buckled sleeve cuff, whereas the source model and new combat drawings have bare hands and simple jacket cuffs.",
+        "His shirt and firearm are not visible here; no yellow-shirt or shotgun claim is made for this scene."
+      ],
+      "modified": false,
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "overkill_rival",
+      "fighter_id": "isaac",
+      "path": "assets/dossier_curien/saga/overkill_rival.png",
+      "sha256": "14d5d171dbe988a6a19ec803fc5bcd6df390c6509cc4c79b9b80a65c1fb2fda0",
+      "bytes": 2536561,
+      "visually_inspected": true,
+      "status": "legacy_model_details_still_present",
+      "findings": [
+        "Isaac wears a yellow collared button shirt instead of the white crew-neck shirt and visible chain.",
+        "He carries the old pump shotgun instead of the long silver handgun used in the corrected model."
+      ],
+      "modified": false,
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "overkill_ending",
+      "fighter_id": "isaac",
+      "path": "assets/dossier_curien/saga/overkill_ending.png",
+      "sha256": "7d1efcdf01a36e0a9e9f76f163362ac67433b1aac74342b72ba591da9be91ab7",
+      "bytes": 2257845,
+      "visually_inspected": true,
+      "status": "legacy_model_details_still_present",
+      "findings": [
+        "Isaac still wears the yellow collared button shirt and the former highly detailed lapelled jacket configuration.",
+        "No held firearm is visible; the confirmed mismatch here concerns clothing."
+      ],
+      "modified": false,
+      "counts_as_named_pose_resolution": false
+    }
+  ],
+  "conclusion": "Lot11 harmonizes combat and selection drawings only. Existing narrative illustrations remain outside this correction and several still show legacy model details; do not describe all cinematics as corrected.",
+  "later_work": "Revise affected narratives together against the approved per-character models and original-era sources in a later scoped lot. Preserve current native images and their hashes.",
+  "named_pose_gap_delta": 0,
+  "canonical_1_to_1_certified": false
+}

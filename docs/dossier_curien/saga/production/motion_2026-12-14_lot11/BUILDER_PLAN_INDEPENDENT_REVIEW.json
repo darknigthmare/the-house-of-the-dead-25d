@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "reviewer": "independent /root/hotd_audit",
+  "scope": "Read-only review; no builder execution or runtime tests.",
+  "reviewed_files": [
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/build_manifest.py",
+      "sha256": "5b5f05fe811e913443e259406a7a2d10a6b05bab7e981adc6817d39f9f520ab0"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/selection_plan.json",
+      "sha256": "57f0a195aeedcc543b5b271b3d4f3d11c4c0885b8390c4fbfe3967a2f6a4b490"
+    }
+  ],
+  "verified": [
+    "All nine new named-pose selections occur in lot10 MANQUANTS missing_poses.",
+    "All twelve declared legacy targets match their current SHA256 and byte count.",
+    "All six historical Motion manifests and anatomical reference source match plan hashes.",
+    "21 drawings = 12 corrections + 9 new poses; projected 113 sources / 111 active / 2 historical registered revisions; 106 combat + 5 selection illustrations.",
+    "Selection illustrations remain outside present_poses; Rogan/G proposals are asserted still missing; prior fidelity follow-ups remain inherited.",
+    "Reload consumption description agrees with existing combatant.gd: Lisa shell at tick18, Isaac refill at tick34.",
+    "Final patch records four separately open fidelity tasks, with hotd3_rival explicitly excluded from Lisa correction targets, preserves four historical closed tasks by equality, and does not change229 named-pose gaps."
+  ],
+  "found_issue": {
+    "description": "Initial metrics() edge check used >127 alpha while reviewed margin policy was >16, allowing visible antialias edge contact.",
+    "reported_to": "/root/publish_lot9",
+    "correction_reported": "Keep opaque edge counts and add review_edge_pixels_alpha_gt16 assertion; only explicitly declared portrait bottom may contact.",
+    "validation_limit": "Corrected alpha>16 source guard was read. Actual builder execution and runtime release validation are outside this independent static review."
+  },
+  "blocking_findings_remaining_in_static_review": [],
+  "previous_reviewed_file_snapshots": [
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/build_manifest.py",
+      "sha256": "aaadb57e09ee68f21789c35d640a63e850485999e10af74c33bfc26697a688ce"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/selection_plan.json",
+      "sha256": "d6813dc84c3dbb618feacdd03b3008f9bb448e9ad7c1c290eb7bc8ef7020d47e"
+    }
+  ],
+  "followup_read": "Final source hashes identify the reviewed atomic writer, alpha>16 border checks and the four open fidelity-followup append logic. No builder or tests executed by this reviewer.",
+  "review_history": [
+    {
+      "event": "Before adding four explicit open fidelity followups",
+      "reviewed_files": [
+        {
+          "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/build_manifest.py",
+          "sha256": "8311f1837d1a4b9ff9bddc89df1437c9a7169d09ff9bc1c889bd0d9c0124ea24"
+        },
+        {
+          "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/selection_plan.json",
+          "sha256": "d6813dc84c3dbb618feacdd03b3008f9bb448e9ad7c1c290eb7bc8ef7020d47e"
+        }
+      ],
+      "scope": "Alpha>16 guard and atomic write helper reviewed previously."
+    }
+  ],
+  "final_static_review_status": "accepted_no_blocking_findings",
+  "fidelity_followup_patch_review": {
+    "scope": "Static read of fidelity_followups(plan) and the main() append/counter block only; exact JSON/file hashes checked without executing builder or tests.",
+    "source_reviews": [
+      {
+        "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/ROGAN_G_FIDELITY_FOLLOWUP.json",
+        "sha256": "ebb805c512ed7f6f9681744c27635272e922589bd05708126a2645030f821487",
+        "path_and_hash_match": true,
+        "source_baseline_commit_matches": true,
+        "target_files_checked": 26,
+        "all_target_path_hashes_match": true
+      },
+      {
+        "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/NARRATIVE_FIDELITE_FOLLOWUPS.json",
+        "sha256": "61fc21a7961ce3e3bdebf56b19d6366eaed66da2efebbdcad77d4d9942c7b5c4",
+        "path_and_hash_match": true,
+        "source_baseline_commit_matches": true,
+        "target_files_checked": 6,
+        "all_target_path_hashes_match": true
+      }
+    ],
+    "new_open_ids": [
+      "rogan_base_model_fidelity",
+      "g_base_model_fidelity",
+      "lisa_narrative_fidelity",
+      "isaac_narrative_fidelity"
+    ],
+    "historical_preservation": "Four historical records must have addressed_for_listed_poses status; append uses a copy and asserts exact equality of the first four records against the lot10 baseline. No historical closure is changed.",
+    "counting": "All four new records have counted_as_named_pose_gap=false. Named-pose counter is recomputed only from characters.missing_poses, and delta238→229/resolved9 assertions remain unchanged. No followup contributes to that counter.",
+    "lisa_targets": [
+      "hotd3_intro",
+      "hotd3_ending"
+    ],
+    "lisa_explicitly_excluded_reviewed_image": "hotd3_rival",
+    "isaac_targets": [
+      "overkill_intro",
+      "overkill_rival",
+      "overkill_ending"
+    ],
+    "narrative_precision": "Per-image audit entries are carried directly into review_targets/excluded_reviewed_images, including exact path/hash and the observation limits: Overkill intro does not claim an unseen shirt or firearm; ending mismatch concerns clothing.",
+    "evidence_precision": "Both source audit JSON hashes match plan, with their baseline commit; all26 Rogan/G target PNG hashes and all6 inspected narrative PNG hashes match the audit. Conditional atlas evidence retains the original audit flags and Git-baseline hashes.",
+    "builder_executed_by_reviewer": false,
+    "runtime_or_release_tests_executed_by_reviewer": false,
+    "generated_MANQUANTS_reviewed": false,
+    "generated_MANQUANTS_note": "Not yet present at this static review. Actual builder output and runtime validation remain publish_lot9 responsibility.",
+    "blocking_findings": []
+  },
+  "advisory_document_review": {
+    "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md",
+    "scope_correct": true,
+    "notes_sent_to_root": [
+      "Combat plus selection scope is explicit; narrative images remain outside correction and no canonical1:1 certification is claimed.",
+      "Suggested wording veste portée sous le manteau instead of sous-vêtements de costume.",
+      "Runtime verification sentence must remain supported by actual VALIDATION results after test completion."
+    ],
+    "file_edited_by_reviewer": false
+  }
+}

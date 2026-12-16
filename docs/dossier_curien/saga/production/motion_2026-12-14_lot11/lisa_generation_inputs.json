@@ -1,0 +1,2403 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "artist_scope": "Lisa Rogan original HOTD3; lot11, 12 selected native PNGs",
+  "generation_status": "complete_native_outputs_copied_and_visually_reviewed",
+  "source_priority": {
+    "identity_and_game_weapon": "SEGA original in-game screenshots and manual silhouette",
+    "face_hair_and_colour": "Original promotional Lisa render; tan gloves visible in colour, grayscale manual not used as colour evidence",
+    "project_rendering_continuity": "Corrected lot11 Lisa guard, itself reviewed against the original-game sources",
+    "legacy_sprites": "Original action/style context only; obsolete costume and smooth full-stock gun explicitly rejected",
+    "typing2_and_remake_used": false
+  },
+  "assets": [
+    {
+      "id": "lisa_guard",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "guard",
+      "runtime_role": "combat_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+      "prompt": "Use case: identity-preserve correction. Create ONE independent native PNG full-body 2D game sprite of adult Lisa Rogan from the ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is the old sprite edit target: preserve its neutral ready stance, separated grounded feet, gently bent knees, upright torso, elbows bent and two-handed low-ready weapon position. Use image 1 ONLY for this gesture, right-facing camera and its detailed hand-drawn 2D pixel-art shading/contour style. Its costume and weapon contain errors that MUST be corrected. Images 2 and 3 are authoritative SEGA screenshots of the ORIGINAL in-game models; image 2 shows Lisa on the LEFT, image 3 shows G and the same game's weapon. Image 5 is the original SEGA manual, Lisa in the upper half, authoritative full-body silhouette. Image 4 is original promotional art: use only for Lisa's face, hair and clothing colours, not its differing promotional gun. Strict character identity: young adult woman, slim athletic build with natural proportions, fair skin, short straight layered dirty-blond asymmetrical bob, side-parted with longer cheek-framing front strands and a short slightly flicked nape; no long wavy mane and NO sunglasses or goggles anywhere. Fitted orange sleeveless zip-front vest with upright collar, dark grey piping at zip and collar, hem reaching/overlapping the waistband so no bare abdomen; silver dog tag on a thin dark neck cord. Plain dark desaturated blue-green trousers, moderately loose, legs tucked into tall mid-calf dark reddish-brown lace-up boots as seen in the in-game screenshot and manual. Light tan simple fitted gloves as seen in the original colour art, without bulky tactical knuckle pads. No large cargo pouches, thigh straps, holster, added armour or extra accessories. IMPORTANT WEAPON: use the long original in-game shotgun silhouette clearly visible in images 2/3: dark grey angular receiver and perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube and compact rear pistol-style grip. Do not retain the old smooth purple shotgun with its full shoulder stock. No added long buttstock, scope, magazine, rails, branding or invented model labels. Maintain visually plausible two-handed support and coherent continuous barrel geometry, complete gun entirely in the canvas. This is a ready stance, not firing and not a blocking gesture. Sprite craft: crisp controlled contour, richly shaded small-pixel clusters, restrained highlights, compatible with the project's detailed 2D fighter sprites, not a 3D render and not a miniature chibi. Entire head, both hands, whole weapon, boots and soles visible, generous clear transparent margins on ALL sides. Isolated single character with TRUE alpha transparency, also between limbs. No scenery, floor, cast shadow, vignette, haze, watermark, label, border or sheet; no muzzle flash, projectile, shell ejection, smoke, sparks, glow or speed lines. No additional characters.",
+      "references": [
+        "assets/dossier_curien/saga/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-4a4d6dad-a260-4e9d-bdd1-eb6dcd2b21b7.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/saga/lisa_guard.png",
+            "sha256": "9eae65e1f0b631527c575a522a78a890779ca4f5f1e587743075c9a329793ba2"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864",
+        "native_bytes": 1692669,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_pixels": 1153357,
+        "alpha_bbox": [
+          0,
+          23,
+          994,
+          1536
+        ],
+        "visible_bbox": [
+          154,
+          59,
+          909,
+          1471
+        ],
+        "review_bbox_alpha_gt16": [
+          153,
+          58,
+          909,
+          1472
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_guard.png",
+        "sha256": "9eae65e1f0b631527c575a522a78a890779ca4f5f1e587743075c9a329793ba2",
+        "bytes": 485820,
+        "reason": "Correct Lisa to original HOTD3: remove goggles, restore short blond bob, waist-covering orange vest, blue-green plain trousers, tall red-brown boots and original-game ventilated stockless shotgun. Preserve original native source."
+      }
+    },
+    {
+      "id": "lisa_windup",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "windup",
+      "runtime_role": "combat_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+      "prompt": "Use case: identity-preserve correction. Make ONE native transparent PNG 2D production sprite of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is the legacy pose edit target: preserve its gesture, action intent, limb placement and right-facing camera, while correcting its inaccurate character design. Image 2 is our inspected corrected Lisa guard and is the exact visual continuity reference for the model, materials and detailed 2D pixel-art shading. Images 3 and 4 are SEGA original in-game screenshots: Lisa is on the left of image 3; image 4 shows G and the game's same weapon. Image 5 is original promotional art for Lisa's face/hair/clothing colours ONLY; ignore its differing promotional weapon. Priorities: original-game identity and equipment, then the corrected 2D guard, then the old action pose. Copy the corrected guard's short straight layered dirty-blond asymmetrical bob with longer cheek-framing front strands, NO goggles/sunglasses; fair skin, slim athletic adult build; orange sleeveless upright-collar zip vest with dark grey piping reaching over the waistband and covering the abdomen, small silver dog tag on thin dark cord; plain dark desaturated blue-green trousers without bulky cargo pockets, tucked into mid-calf dark red-brown lace-up boots; simple fitted tan gloves without tactical knuckle pads. Use exactly the corrected guard's dark grey stockless original-game shotgun: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. Do not copy the old purple smooth shotgun or its long full shoulder stock. No added scope, magazine, rails, branding, jewellery, straps or equipment. Preserve natural coherent hands, two arms/two legs and continuous gun geometry. Whole head, hands, entire gun, both boots and soles must fit with generous clear margins. Crisp detailed hand-drawn 2D sprite rendering matching image 2, controlled pixel-cluster shading, not a 3D render. TRUE alpha transparency including gaps, one independent full-body frame only, no floor, background, cast shadow, vignette, halo, lettering, label, sheet or duplicate character. No muzzle flash, smoke, projectile, sparks, glow, blood, damage marks or ejected shell. POSE INVARIANT: Preserve the old WINDUP aiming preparation: knees flexed in a broad split stance, torso leans forward, both elbows lifted and bent, shotgun raised close to cheek height aimed horizontally to the right, focused eyes. There is NO shoulder buttstock; retain the support-hand position on the pump and trigger-hand grip of the stockless weapon. No firing effect.",
+      "references": [
+        "assets/dossier_curien/saga/lisa_windup.png",
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-e81224f1-06d1-402d-b561-518c6252bd1f.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_windup.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_windup.png",
+            "preserved_path": "assets/dossier_curien/saga/lisa_windup.png",
+            "sha256": "e1fb0e8b54a0e684ba3ca4ce1f97c4f5159e759f597e90a2d267ade9fb0bd835"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "f43b5efae1d871734b295b24fc07c088e736e955f1321fe8a515f3cef422a687",
+        "native_bytes": 794266,
+        "dimensions": [
+          1330,
+          1182
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1223244,
+        "alpha_bbox": [
+          0,
+          29,
+          1310,
+          1162
+        ],
+        "visible_bbox": [
+          287,
+          114,
+          1268,
+          1133
+        ],
+        "review_bbox_alpha_gt16": [
+          286,
+          113,
+          1269,
+          1134
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_windup.png",
+        "sha256": "e1fb0e8b54a0e684ba3ca4ce1f97c4f5159e759f597e90a2d267ade9fb0bd835",
+        "bytes": 576402,
+        "reason": "Correct Lisa to original HOTD3: remove goggles, restore short blond bob, waist-covering orange vest, blue-green plain trousers, tall red-brown boots and original-game ventilated stockless shotgun. Preserve original native source."
+      }
+    },
+    {
+      "id": "lisa_contact",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "contact",
+      "runtime_role": "combat_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+      "prompt": "Use case: identity-preserve correction. Make ONE native transparent PNG 2D production sprite of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is the legacy pose edit target: preserve its gesture, action intent, limb placement and right-facing camera, while correcting its inaccurate character design. Image 2 is our inspected corrected Lisa guard and is the exact visual continuity reference for the model, materials and detailed 2D pixel-art shading. Images 3 and 4 are SEGA original in-game screenshots: Lisa is on the left of image 3; image 4 shows G and the game's same weapon. Image 5 is original promotional art for Lisa's face/hair/clothing colours ONLY; ignore its differing promotional weapon. Priorities: original-game identity and equipment, then the corrected 2D guard, then the old action pose. Copy the corrected guard's short straight layered dirty-blond asymmetrical bob with longer cheek-framing front strands, NO goggles/sunglasses; fair skin, slim athletic adult build; orange sleeveless upright-collar zip vest with dark grey piping reaching over the waistband and covering the abdomen, small silver dog tag on thin dark cord; plain dark desaturated blue-green trousers without bulky cargo pockets, tucked into mid-calf dark red-brown lace-up boots; simple fitted tan gloves without tactical knuckle pads. Use exactly the corrected guard's dark grey stockless original-game shotgun: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. Do not copy the old purple smooth shotgun or its long full shoulder stock. No added scope, magazine, rails, branding, jewellery, straps or equipment. Preserve natural coherent hands, two arms/two legs and continuous gun geometry. Whole head, hands, entire gun, both boots and soles must fit with generous clear margins. Crisp detailed hand-drawn 2D sprite rendering matching image 2, controlled pixel-cluster shading, not a 3D render. TRUE alpha transparency including gaps, one independent full-body frame only, no floor, background, cast shadow, vignette, halo, lettering, label, sheet or duplicate character. No muzzle flash, smoke, projectile, sparks, glow, blood, damage marks or ejected shell. POSE INVARIANT: Preserve the old CONTACT firing-key attitude: broad planted split stance, torso leaning slightly backward from the shot, both arms extending the shotgun to the right at chest/face height, determined expression. Correct the weapon and explicitly REMOVE the old painted muzzle flash and every firing effect. The open muzzle must be clean and unobscured, without any light, trail, debris or projectile, so runtime effects can be placed separately.",
+      "references": [
+        "assets/dossier_curien/saga/lisa_contact.png",
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-99b0909b-6e4f-472b-adb7-fd3f1d72f107.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_contact.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_contact.png",
+            "preserved_path": "assets/dossier_curien/saga/lisa_contact.png",
+            "sha256": "eb21c6a20e79917f9fdb016159ed3095f7bcefc0ff33272625f90bf6be48745a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "337093e904afcdea63785b750e86c4597cd5bf4f1c33fc4910f75c35103f5631",
+        "native_bytes": 817754,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1226185,
+        "alpha_bbox": [
+          0,
+          7,
+          1222,
+          1254
+        ],
+        "visible_bbox": [
+          179,
+          135,
+          1102,
+          1189
+        ],
+        "review_bbox_alpha_gt16": [
+          178,
+          134,
+          1103,
+          1189
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_contact.png",
+        "sha256": "eb21c6a20e79917f9fdb016159ed3095f7bcefc0ff33272625f90bf6be48745a",
+        "bytes": 561622,
+        "reason": "Correct Lisa to original HOTD3: remove goggles, restore short blond bob, waist-covering orange vest, blue-green plain trousers, tall red-brown boots and original-game ventilated stockless shotgun. Preserve original native source. Remove the painted muzzle flash; runtime effects remain separate."
+      }
+    },
+    {
+      "id": "lisa_recoil",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "recoil",
+      "runtime_role": "combat_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+      "prompt": "Use case: identity-preserve correction. Make ONE native transparent PNG 2D production sprite of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is the legacy pose edit target: preserve its gesture, action intent, limb placement and right-facing camera, while correcting its inaccurate character design. Image 2 is our inspected corrected Lisa guard and is the exact visual continuity reference for the model, materials and detailed 2D pixel-art shading. Images 3 and 4 are SEGA original in-game screenshots: Lisa is on the left of image 3; image 4 shows G and the game's same weapon. Image 5 is original promotional art for Lisa's face/hair/clothing colours ONLY; ignore its differing promotional weapon. Priorities: original-game identity and equipment, then the corrected 2D guard, then the old action pose. Copy the corrected guard's short straight layered dirty-blond asymmetrical bob with longer cheek-framing front strands, NO goggles/sunglasses; fair skin, slim athletic adult build; orange sleeveless upright-collar zip vest with dark grey piping reaching over the waistband and covering the abdomen, small silver dog tag on thin dark cord; plain dark desaturated blue-green trousers without bulky cargo pockets, tucked into mid-calf dark red-brown lace-up boots; simple fitted tan gloves without tactical knuckle pads. Use exactly the corrected guard's dark grey stockless original-game shotgun: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. Do not copy the old purple smooth shotgun or its long full shoulder stock. No added scope, magazine, rails, branding, jewellery, straps or equipment. Preserve natural coherent hands, two arms/two legs and continuous gun geometry. Whole head, hands, entire gun, both boots and soles must fit with generous clear margins. Crisp detailed hand-drawn 2D sprite rendering matching image 2, controlled pixel-cluster shading, not a 3D render. TRUE alpha transparency including gaps, one independent full-body frame only, no floor, background, cast shadow, vignette, halo, lettering, label, sheet or duplicate character. No muzzle flash, smoke, projectile, sparks, glow, blood, damage marks or ejected shell. POSE INVARIANT: Preserve the old RECOIL hurt/reaction key pose: feet spread planted, hips forward, upper torso and head leaning backward, tense open-mouthed grimace, elbows bent retaining the shotgun low across the waist with muzzle toward the right. Keep the distinctive backward tilted head and torso rather than standing straight. No wounds or damage effects.",
+      "references": [
+        "assets/dossier_curien/saga/lisa_recoil.png",
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-174cced5-c62e-456e-9cc8-97ab461cc570.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_recoil.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_recoil.png",
+            "preserved_path": "assets/dossier_curien/saga/lisa_recoil.png",
+            "sha256": "e5692637d492354eb3377c235f0cf4f7f091c8d27f9079596fccc7f0015870d0"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "c162dd9602cb0980d18692e0195677887cf1c6b19b4092dd3187d6721d31c7fc",
+        "native_bytes": 788961,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1240632,
+        "alpha_bbox": [
+          25,
+          28,
+          1216,
+          1254
+        ],
+        "visible_bbox": [
+          203,
+          106,
+          1065,
+          1204
+        ],
+        "review_bbox_alpha_gt16": [
+          202,
+          105,
+          1066,
+          1204
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_recoil.png",
+        "sha256": "e5692637d492354eb3377c235f0cf4f7f091c8d27f9079596fccc7f0015870d0",
+        "bytes": 514508,
+        "reason": "Correct Lisa to original HOTD3: remove goggles, restore short blond bob, waist-covering orange vest, blue-green plain trousers, tall red-brown boots and original-game ventilated stockless shotgun. Preserve original native source."
+      }
+    },
+    {
+      "id": "lisa_walk1",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "walk1",
+      "runtime_role": "combat_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+      "prompt": "Use case: identity-preserve correction. Make ONE native transparent PNG 2D production sprite of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is the legacy pose edit target: preserve its gesture, action intent, limb placement and right-facing camera, while correcting its inaccurate character design. Image 2 is our inspected corrected Lisa guard and is the exact visual continuity reference for the model, materials and detailed 2D pixel-art shading. Images 3 and 4 are SEGA original in-game screenshots: Lisa is on the left of image 3; image 4 shows G and the game's same weapon. Image 5 is original promotional art for Lisa's face/hair/clothing colours ONLY; ignore its differing promotional weapon. Priorities: original-game identity and equipment, then the corrected 2D guard, then the old action pose. Copy the corrected guard's short straight layered dirty-blond asymmetrical bob with longer cheek-framing front strands, NO goggles/sunglasses; fair skin, slim athletic adult build; orange sleeveless upright-collar zip vest with dark grey piping reaching over the waistband and covering the abdomen, small silver dog tag on thin dark cord; plain dark desaturated blue-green trousers without bulky cargo pockets, tucked into mid-calf dark red-brown lace-up boots; simple fitted tan gloves without tactical knuckle pads. Use exactly the corrected guard's dark grey stockless original-game shotgun: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. Do not copy the old purple smooth shotgun or its long full shoulder stock. No added scope, magazine, rails, branding, jewellery, straps or equipment. Preserve natural coherent hands, two arms/two legs and continuous gun geometry. Whole head, hands, entire gun, both boots and soles must fit with generous clear margins. Crisp detailed hand-drawn 2D sprite rendering matching image 2, controlled pixel-cluster shading, not a 3D render. TRUE alpha transparency including gaps, one independent full-body frame only, no floor, background, cast shadow, vignette, halo, lettering, label, sheet or duplicate character. No muzzle flash, smoke, projectile, sparks, glow, blood, damage marks or ejected shell. POSE INVARIANT: Preserve the old WALK1 contact pose: right-facing travelling stride, forward foot grounded, trailing boot lifted at the heel, relaxed knees, almost upright torso, elbows bent holding shotgun across the abdomen angled slightly down right. Retain the target's leg ordering, foot positions and stride direction. This is a walking frame, not neutral guard.",
+      "references": [
+        "assets/dossier_curien/saga/lisa_walk1.png",
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-8614b8d2-b227-4f96-9673-46cd7713e197.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_walk1.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_walk1.png",
+            "preserved_path": "assets/dossier_curien/saga/lisa_walk1.png",
+            "sha256": "c19593f1ecd59a51e0d8270534c1beee4a369259011ee5f3ed803058d46f2fe9"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "7ddcf8f03e1ab145696f5215559c5065483fe3230db7acb2dd6bf2ff2dff2233",
+        "native_bytes": 721181,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1270891,
+        "alpha_bbox": [
+          23,
+          21,
+          1238,
+          1254
+        ],
+        "visible_bbox": [
+          199,
+          55,
+          1028,
+          1204
+        ],
+        "review_bbox_alpha_gt16": [
+          198,
+          55,
+          1029,
+          1205
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_walk1.png",
+        "sha256": "c19593f1ecd59a51e0d8270534c1beee4a369259011ee5f3ed803058d46f2fe9",
+        "bytes": 690567,
+        "reason": "Correct Lisa to original HOTD3: remove goggles, restore short blond bob, waist-covering orange vest, blue-green plain trousers, tall red-brown boots and original-game ventilated stockless shotgun. Preserve original native source."
+      }
+    },
+    {
+      "id": "lisa_walk2",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "walk2",
+      "runtime_role": "combat_pose",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+      "prompt": "Use case: identity-preserve correction. Make ONE native transparent PNG 2D production sprite of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is the legacy pose edit target: preserve its upper-body low-ready action and right-facing camera, while correcting its inaccurate character design. Intentionally REDESIGN the legs into a different walking passing phase as specified below; do not retain its long split stance. Image 2 is our inspected corrected Lisa guard and is the exact visual continuity reference for the model, materials and detailed 2D pixel-art shading. Images 3 and 4 are SEGA original in-game screenshots: Lisa is on the left of image 3; image 4 shows G and the game's same weapon. Image 5 is original promotional art for Lisa's face/hair/clothing colours ONLY; ignore its differing promotional weapon. Priorities: original-game identity and equipment, then the corrected 2D guard, then the old upper-body action pose. The explicitly requested new walking leg phase overrides the old leg placement. Copy the corrected guard's short straight layered dirty-blond asymmetrical bob with longer cheek-framing front strands, NO goggles/sunglasses; fair skin, slim athletic adult build; orange sleeveless upright-collar zip vest with dark grey piping reaching over the waistband and covering the abdomen, small silver dog tag on thin dark cord; plain dark desaturated blue-green trousers without bulky cargo pockets, tucked into mid-calf dark red-brown lace-up boots; simple fitted tan gloves without tactical knuckle pads. Use exactly the corrected guard's dark grey stockless original-game shotgun: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. Do not copy the old purple smooth shotgun or its long full shoulder stock. No added scope, magazine, rails, branding, jewellery, straps or equipment. Preserve natural coherent hands, two arms/two legs and continuous gun geometry. Whole head, hands, entire gun, both boots and soles must fit with generous clear margins. Crisp detailed hand-drawn 2D sprite rendering matching image 2, controlled pixel-cluster shading, not a 3D render. TRUE alpha transparency including gaps, one independent full-body frame only, no floor, background, cast shadow, vignette, halo, lettering, label, sheet or duplicate character. No muzzle flash, smoke, projectile, sparks, glow, blood, damage marks or ejected shell. REVISED WALK2 — CLEAR WALKING PASSING PHASE: show exactly ONE boot planted on the ground almost directly below the pelvis, carrying her weight with a nearly upright supporting leg. The opposite knee advances forward toward the RIGHT, bent, with that boot entirely off the ground and clearly separated from the support leg; the raised boot hangs below the bent knee, roughly at the lower-calf level of the supporting leg. It is an ordinary walking mid-step, with modest knee lift, not a wide lunge, a running jump or a kick. The body travels right, torso upright with a slight forward inclination, hips above the supporting foot. Keep both elbows bent and the shotgun stable low across the abdomen, muzzle angled slightly down-right. Keep the lifted sole visibly above the grounded sole, with a large transparent gap beneath the lifted boot. This distinct passing silhouette must complement the other walk drawing's long split contact stance. Entire raised foot, grounded boot and shotgun remain within margins.",
+      "references": [
+        "assets/dossier_curien/saga/lisa_walk2.png",
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-ce1313a9-5837-432b-8657-15c570492afa.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "second_completed_output_passing_phase",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_walk2.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_walk2.png",
+            "preserved_path": "assets/dossier_curien/saga/lisa_walk2.png",
+            "sha256": "0b4cf948e7813643f0d6a85c59a62c1b7192fe3dd47335b5b7a31d508a529150"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          }
+        ],
+        "superseded_attempts": [
+          {
+            "request": {
+              "id": "lisa_walk2",
+              "pose": "walk2",
+              "prompt": "Use case: identity-preserve correction. Make ONE native transparent PNG 2D production sprite of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is the legacy pose edit target: preserve its gesture, action intent, limb placement and right-facing camera, while correcting its inaccurate character design. Image 2 is our inspected corrected Lisa guard and is the exact visual continuity reference for the model, materials and detailed 2D pixel-art shading. Images 3 and 4 are SEGA original in-game screenshots: Lisa is on the left of image 3; image 4 shows G and the game's same weapon. Image 5 is original promotional art for Lisa's face/hair/clothing colours ONLY; ignore its differing promotional weapon. Priorities: original-game identity and equipment, then the corrected 2D guard, then the old action pose. Copy the corrected guard's short straight layered dirty-blond asymmetrical bob with longer cheek-framing front strands, NO goggles/sunglasses; fair skin, slim athletic adult build; orange sleeveless upright-collar zip vest with dark grey piping reaching over the waistband and covering the abdomen, small silver dog tag on thin dark cord; plain dark desaturated blue-green trousers without bulky cargo pockets, tucked into mid-calf dark red-brown lace-up boots; simple fitted tan gloves without tactical knuckle pads. Use exactly the corrected guard's dark grey stockless original-game shotgun: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. Do not copy the old purple smooth shotgun or its long full shoulder stock. No added scope, magazine, rails, branding, jewellery, straps or equipment. Preserve natural coherent hands, two arms/two legs and continuous gun geometry. Whole head, hands, entire gun, both boots and soles must fit with generous clear margins. Crisp detailed hand-drawn 2D sprite rendering matching image 2, controlled pixel-cluster shading, not a 3D render. TRUE alpha transparency including gaps, one independent full-body frame only, no floor, background, cast shadow, vignette, halo, lettering, label, sheet or duplicate character. No muzzle flash, smoke, projectile, sparks, glow, blood, damage marks or ejected shell. POSE INVARIANT: Preserve the old WALK2 stride exactly as a separate legacy drawing: long forward stride, leading boot planted ahead and trailing boot supported on toe, torso travelling right, elbows bent with shotgun low across abdomen. Retain this target's leg ordering and the differences from walk1 rather than inventing a gait cycle.",
+              "references": [
+                "assets/dossier_curien/saga/lisa_walk2.png",
+                "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+                "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+                "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+                "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+              ]
+            },
+            "output": {
+              "id": "lisa_walk2",
+              "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-7bb79229-fdf4-471e-b690-05ea85a3e8c5.png",
+              "qa": {
+                "sha256": "5ee9eb7eef821231e4651cafee36a635ed6d288b9022848aa09936a620390fa1",
+                "native_bytes": 699739,
+                "dimensions": [
+                  1254,
+                  1254
+                ],
+                "mode": "RGBA",
+                "alpha_extrema": [
+                  0,
+                  255
+                ],
+                "fully_transparent_pixels": 1274506,
+                "alpha_bbox": [
+                  0,
+                  31,
+                  1240,
+                  1222
+                ],
+                "visible_bbox": [
+                  189,
+                  69,
+                  1016,
+                  1191
+                ],
+                "review_bbox_alpha_gt16": [
+                  188,
+                  69,
+                  1017,
+                  1192
+                ],
+                "opaque_edge_pixels": {
+                  "top": 0,
+                  "bottom": 0,
+                  "left": 0,
+                  "right": 0
+                },
+                "source_bytes_unchanged": true,
+                "pillow_load_succeeded": true
+              }
+            },
+            "selected": false,
+            "reason": "Parent requested a distinct passing phase after independent review found first walk2 too similar to walk1.",
+            "preserved_as": "Native generated work source outside active asset directory; first contact attempt superseded by passing-phase walk2.",
+            "preserved_path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/work_sources/lisa_walk2_contact_attempt.png",
+            "sha256": "5ee9eb7eef821231e4651cafee36a635ed6d288b9022848aa09936a620390fa1",
+            "production_registry_member": false,
+            "counts_as_named_pose_resolution": false,
+            "canonical_reference": false
+          }
+        ],
+        "revision_authorization": "Parent /root explicitly requested a passing phase after independent visual review."
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "169c308f5c75d2e1b7bdae4983b414f660c6512e31787feaab8b8dc325f8e079",
+        "native_bytes": 1686770,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_pixels": 1188595,
+        "alpha_bbox": [
+          0,
+          0,
+          1004,
+          1504
+        ],
+        "visible_bbox": [
+          208,
+          54,
+          876,
+          1487
+        ],
+        "review_bbox_alpha_gt16": [
+          207,
+          54,
+          877,
+          1488
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_walk2.png",
+        "sha256": "0b4cf948e7813643f0d6a85c59a62c1b7192fe3dd47335b5b7a31d508a529150",
+        "bytes": 696011,
+        "reason": "Correct Lisa to original HOTD3: remove goggles, restore short blond bob, waist-covering orange vest, blue-green plain trousers, tall red-brown boots and original-game ventilated stockless shotgun. Preserve original native source. Parent requested a distinct passing phase after the first corrected drawing repeated walk1 contact; deliberate leg-phase change, not a missing-pose resolution."
+      }
+    },
+    {
+      "id": "lisa_recovery",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "recovery",
+      "runtime_role": "combat_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+      "prompt": "Use case: consistent character sprite extension. Create ONE independent native transparent PNG 2D key pose of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is our inspected corrected 2D Lisa model: preserve her identity, body proportions, clothing, equipment and rendering across this NEW pose. Image 2 is SEGA's original-game screenshot, Lisa is on the LEFT; image 3 is SEGA's original-game G screenshot for the same in-game shotgun. Image 4 is original promotional art for Lisa's face/hair and clothing COLOURS only, not its different promotional gun. Image 5 is the original SEGA manual, Lisa in upper half, for full-body silhouette. Use original-game references as authority and image 1 for 2D continuity. Young adult woman, slim athletic natural proportions, fair skin, short straight layered dirty-blond asymmetrical bob, side part, longer cheek-framing front strands, short flicked nape; no goggles or sunglasses. Orange sleeveless zip-front vest with upright collar, dark grey piping, hem overlapping waistband with covered abdomen; small silver dog tag on a thin dark cord. Plain dark desaturated blue-green trousers without cargo pouches or thigh straps, tucked into mid-calf dark reddish-brown lace-up boots. Simple fitted tan gloves without heavy tactical pads. Same stockless dark grey shotgun as image 1 and game screenshots: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. No full shoulder stock, scope, magazine, rails, branding, extra gear or weapon model lettering. Maintain coherent natural anatomy, both hands well attached, continuous plausible gun geometry. Crisp detailed hand-drawn 2D sprite style with controlled pixel-cluster shading, restrained highlights and clear contour matching image 1. Complete head, whole body, both hands, whole weapon, boots and soles all visible with generous transparent margins on every side. TRUE alpha transparency also between limbs. One character and one frame, no sheet, labels, logo, scenery, floor, cast shadow, halo, background, vignette, blur, muzzle flash, smoke, projectile, ejected shell, sparks, blood or speed lines. NEW POSE — RECOVERY: returning to ready after an attack. Weight settles onto the forward right-side boot, rear leg steps inward with heel slightly lifted, knees relaxed, torso recovering slightly forward. Draw both elbows in toward the ribs, retract the shotgun nearer the lower chest and lower its muzzle diagonally toward the lower right about twenty degrees. Head and eyes still alert to the right, expression composed. Make this a visibly settling/retracting gesture distinct from the wide upright neutral guard and from a backward hurt recoil.",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-a35f1fae-a365-4084-a13b-9546eed08be8.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "a304ee6c43369b885c7a3488a266b775c62e5363181f4257f6cf56ce593a5f34",
+        "native_bytes": 1691972,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_pixels": 1185358,
+        "alpha_bbox": [
+          35,
+          49,
+          994,
+          1491
+        ],
+        "visible_bbox": [
+          210,
+          70,
+          846,
+          1481
+        ],
+        "review_bbox_alpha_gt16": [
+          209,
+          70,
+          847,
+          1482
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "lisa_reload",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "reload",
+      "runtime_role": "combat_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+      "prompt": "Use case: consistent character sprite extension. Create ONE independent native transparent PNG 2D key pose of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is our inspected corrected 2D Lisa model: preserve her identity, body proportions, clothing, equipment and rendering across this NEW pose. Image 2 is SEGA's original-game screenshot, Lisa is on the LEFT; image 3 is SEGA's original-game G screenshot for the same in-game shotgun. Image 4 is original promotional art for Lisa's face/hair and clothing COLOURS only, not its different promotional gun. Image 5 is the original SEGA manual, Lisa in upper half, for full-body silhouette. Use original-game references as authority and image 1 for 2D continuity. Young adult woman, slim athletic natural proportions, fair skin, short straight layered dirty-blond asymmetrical bob, side part, longer cheek-framing front strands, short flicked nape; no goggles or sunglasses. Orange sleeveless zip-front vest with upright collar, dark grey piping, hem overlapping waistband with covered abdomen; small silver dog tag on a thin dark cord. Plain dark desaturated blue-green trousers without cargo pouches or thigh straps, tucked into mid-calf dark reddish-brown lace-up boots. Simple fitted tan gloves without heavy tactical pads. Same stockless dark grey shotgun as image 1 and game screenshots: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. No full shoulder stock, scope, magazine, rails, branding, extra gear or weapon model lettering. Maintain coherent natural anatomy, both hands well attached, continuous plausible gun geometry. Crisp detailed hand-drawn 2D sprite style with controlled pixel-cluster shading, restrained highlights and clear contour matching image 1. Complete head, whole body, both hands, whole weapon, boots and soles all visible with generous transparent margins on every side. TRUE alpha transparency also between limbs. One character and one frame, no sheet, labels, logo, scenery, floor, cast shadow, halo, background, vignette, blur, muzzle flash, smoke, projectile, ejected shell, sparks, blood or speed lines. NEW POSE — RELOAD: alert standing reload pause, feet staggered and grounded, torso mostly upright and slightly hunched over the weapon, gaze down-right at hands. Keep the shotgun close to the chest, muzzle tilted upward to the right about forty-five degrees. The right gloved hand holds the compact rear grip, index finger away from trigger. The left gloved hand is at the underside of the receiver with one small shotgun shell partly hidden between fingers, visually preparing to feed it into the receiver's loading area. The shell is held, never floating or ejected; red casing with small brass base, no extra cartridges. No detachable box magazine and no broken/open barrel. Convey a plausible stylised shotgun loading gesture without diagrams, labels or exploded mechanics.",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-54285278-7456-4087-9544-de4eaa6ee9dd.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé.",
+        "Le geste de cartouche tenue près de la zone de chargement est une adaptation plausible de fusil à pompe. Les références ne montrent pas une animation de rechargement complète ; emplacement interne et mécanique exacte non certifiés."
+      ],
+      "qa": {
+        "sha256": "684d1aaacc0176e2393a093a342aa981a76599f70fa49236ca4490699fded90a",
+        "native_bytes": 1803282,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_pixels": 1120859,
+        "alpha_bbox": [
+          0,
+          23,
+          1004,
+          1524
+        ],
+        "visible_bbox": [
+          174,
+          28,
+          911,
+          1515
+        ],
+        "review_bbox_alpha_gt16": [
+          174,
+          27,
+          912,
+          1516
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "lisa_crouch",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "crouch",
+      "runtime_role": "combat_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+      "prompt": "Use case: consistent character sprite extension. Create ONE independent native transparent PNG 2D key pose of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is our inspected corrected 2D Lisa model: preserve her identity, body proportions, clothing, equipment and rendering across this NEW pose. Image 2 is SEGA's original-game screenshot, Lisa is on the LEFT; image 3 is SEGA's original-game G screenshot for the same in-game shotgun. Image 4 is original promotional art for Lisa's face/hair and clothing COLOURS only, not its different promotional gun. Image 5 is the original SEGA manual, Lisa in upper half, for full-body silhouette. Use original-game references as authority and image 1 for 2D continuity. Young adult woman, slim athletic natural proportions, fair skin, short straight layered dirty-blond asymmetrical bob, side part, longer cheek-framing front strands, short flicked nape; no goggles or sunglasses. Orange sleeveless zip-front vest with upright collar, dark grey piping, hem overlapping waistband with covered abdomen; small silver dog tag on a thin dark cord. Plain dark desaturated blue-green trousers without cargo pouches or thigh straps, tucked into mid-calf dark reddish-brown lace-up boots. Simple fitted tan gloves without heavy tactical pads. Same stockless dark grey shotgun as image 1 and game screenshots: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. No full shoulder stock, scope, magazine, rails, branding, extra gear or weapon model lettering. Maintain coherent natural anatomy, both hands well attached, continuous plausible gun geometry. Crisp detailed hand-drawn 2D sprite style with controlled pixel-cluster shading, restrained highlights and clear contour matching image 1. Complete head, whole body, both hands, whole weapon, boots and soles all visible with generous transparent margins on every side. TRUE alpha transparency also between limbs. One character and one frame, no sheet, labels, logo, scenery, floor, cast shadow, halo, background, vignette, blur, muzzle flash, smoke, projectile, ejected shell, sparks, blood or speed lines. NEW POSE — CROUCH: low kneeling ready stance. Front boot planted flat to the right with its knee bent roughly ninety degrees; rear knee lowered close to the ground behind on the left, rear boot toes supporting. Torso inclined slightly forward but head upright looking right. Both hands hold the shotgun low and steady across the knees/upper thighs, muzzle horizontal toward the right. Forearms remain below the face, no raised shielding arm: this is a low ready pose, distinct from crouch_guard.",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-2e0b5d22-ae54-4ba1-aea9-dc871f17880b.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "6f8e2e46d342fa95808f426b545f3dc0db88695e6dc74fcb65f967a07f491bd0",
+        "native_bytes": 1705111,
+        "dimensions": [
+          1536,
+          1024
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_pixels": 1147638,
+        "alpha_bbox": [
+          49,
+          0,
+          1514,
+          1008
+        ],
+        "visible_bbox": [
+          301,
+          11,
+          1226,
+          1001
+        ],
+        "review_bbox_alpha_gt16": [
+          300,
+          11,
+          1227,
+          1001
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "lisa_block",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "block",
+      "runtime_role": "combat_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+      "prompt": "Use case: consistent character sprite extension. Create ONE independent native transparent PNG 2D key pose of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is our inspected corrected 2D Lisa model: preserve her identity, body proportions, clothing, equipment and rendering across this NEW pose. Image 2 is SEGA's original-game screenshot, Lisa is on the LEFT; image 3 is SEGA's original-game G screenshot for the same in-game shotgun. Image 4 is original promotional art for Lisa's face/hair and clothing COLOURS only, not its different promotional gun. Image 5 is the original SEGA manual, Lisa in upper half, for full-body silhouette. Use original-game references as authority and image 1 for 2D continuity. Young adult woman, slim athletic natural proportions, fair skin, short straight layered dirty-blond asymmetrical bob, side part, longer cheek-framing front strands, short flicked nape; no goggles or sunglasses. Orange sleeveless zip-front vest with upright collar, dark grey piping, hem overlapping waistband with covered abdomen; small silver dog tag on a thin dark cord. Plain dark desaturated blue-green trousers without cargo pouches or thigh straps, tucked into mid-calf dark reddish-brown lace-up boots. Simple fitted tan gloves without heavy tactical pads. Same stockless dark grey shotgun as image 1 and game screenshots: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. No full shoulder stock, scope, magazine, rails, branding, extra gear or weapon model lettering. Maintain coherent natural anatomy, both hands well attached, continuous plausible gun geometry. Crisp detailed hand-drawn 2D sprite style with controlled pixel-cluster shading, restrained highlights and clear contour matching image 1. Complete head, whole body, both hands, whole weapon, boots and soles all visible with generous transparent margins on every side. TRUE alpha transparency also between limbs. One character and one frame, no sheet, labels, logo, scenery, floor, cast shadow, halo, background, vignette, blur, muzzle flash, smoke, projectile, ejected shell, sparks, blood or speed lines. NEW POSE — STANDING BLOCK: a clear defensive blocking reaction. Feet planted in a moderately wide stance, knees flexed, torso compact and recoiling slightly, chin tucked. Left forearm raised diagonally in front of forehead and cheek to protect the head; the forearm and glove must be clearly readable. Right hand retains the shotgun's grip close to the right side of the chest, weapon tilted diagonally upward to the right, not aimed at a target. Keep the gun fully visible and clear of the head, with plausible single-hand support. This must read as shielding, distinctly different from neutral guard or firing. No impact effect.",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-d2d10166-3d5c-43db-a6d7-2cc04d839f88.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "c1b2f15cada68a4d38a6a50fc2d6c196a47269c87160c1e3cb82698f2381280c",
+        "native_bytes": 1852932,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_pixels": 1086395,
+        "alpha_bbox": [
+          0,
+          0,
+          996,
+          1536
+        ],
+        "visible_bbox": [
+          111,
+          83,
+          900,
+          1491
+        ],
+        "review_bbox_alpha_gt16": [
+          110,
+          82,
+          901,
+          1492
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "lisa_crouch_guard",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "crouch_guard",
+      "runtime_role": "combat_pose",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png",
+      "prompt": "Use case: consistent character sprite extension. Create ONE independent native transparent PNG 2D key pose of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is our inspected corrected 2D Lisa model: preserve her identity, body proportions, clothing, equipment and rendering across this NEW pose. Image 2 is SEGA's original-game screenshot, Lisa is on the LEFT; image 3 is SEGA's original-game G screenshot for the same in-game shotgun. Image 4 is original promotional art for Lisa's face/hair and clothing COLOURS only, not its different promotional gun. Image 5 is the original SEGA manual, Lisa in upper half, for full-body silhouette. Use original-game references as authority and image 1 for 2D continuity. Young adult woman, slim athletic natural proportions, fair skin, short straight layered dirty-blond asymmetrical bob, side part, longer cheek-framing front strands, short flicked nape; no goggles or sunglasses. Orange sleeveless zip-front vest with upright collar, dark grey piping, hem overlapping waistband with covered abdomen; small silver dog tag on a thin dark cord. Plain dark desaturated blue-green trousers without cargo pouches or thigh straps, tucked into mid-calf dark reddish-brown lace-up boots. Simple fitted tan gloves without heavy tactical pads. Same stockless dark grey shotgun as image 1 and game screenshots: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. No full shoulder stock, scope, magazine, rails, branding, extra gear or weapon model lettering. Maintain coherent natural anatomy, both hands well attached, continuous plausible gun geometry. Crisp detailed hand-drawn 2D sprite style with controlled pixel-cluster shading, restrained highlights and clear contour matching image 1. Complete head, whole body, both hands, whole weapon, boots and soles all visible with generous transparent margins on every side. TRUE alpha transparency also between limbs. One character and one frame, no sheet, labels, logo, scenery, floor, cast shadow, halo, background, vignette, blur, muzzle flash, smoke, projectile, ejected shell, sparks, blood or speed lines. NEW POSE — CROUCHING GUARD: compact deep defensive crouch, much lower than standing block. Both knees strongly flexed, front boot flat on the right, rear boot planted or on toes behind on left; hips lowered near the heels and torso curled forward. Left forearm raised across the brow to protect head, chin tucked behind it with part of the face still readable and eyes toward the right. Right hand keeps the shotgun tight beside the torso, muzzle diagonally up-right and entire weapon visible. This must be recognisably lower and more closed than standing block and visibly protective unlike the low ready crouch. No attack, impact, firing effect or scene.",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-ab9f1a3a-9d11-423b-b13f-e469288b2ebe.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+            "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "850d8f55804252a25f5d6d9d2592e27ebbfb81a427290f6e3f8f18516f1f2f27",
+        "native_bytes": 1483674,
+        "dimensions": [
+          1312,
+          1199
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 919363,
+        "alpha_bbox": [
+          0,
+          17,
+          1294,
+          1199
+        ],
+        "visible_bbox": [
+          142,
+          34,
+          1174,
+          1170
+        ],
+        "review_bbox_alpha_gt16": [
+          141,
+          33,
+          1175,
+          1171
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "lisa_select",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "select",
+      "runtime_role": "selection_illustration",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_select.png",
+      "prompt": "Use case: identity-preserve correction. Make ONE native transparent PNG 2D production sprite of adult Lisa Rogan from ORIGINAL The House of the Dead III, facing RIGHT. Image 1 is the legacy pose edit target: preserve its gesture, action intent, limb placement and right-facing camera, while correcting its inaccurate character design. Image 2 is our inspected corrected Lisa guard and is the exact visual continuity reference for the model, materials and detailed 2D pixel-art shading. Images 3 and 4 are SEGA original in-game screenshots: Lisa is on the left of image 3; image 4 shows G and the game's same weapon. Image 5 is original promotional art for Lisa's face/hair/clothing colours ONLY; ignore its differing promotional weapon. Priorities: original-game identity and equipment, then the corrected 2D guard, then the old action pose. Copy the corrected guard's short straight layered dirty-blond asymmetrical bob with longer cheek-framing front strands, NO goggles/sunglasses; fair skin, slim athletic adult build; orange sleeveless upright-collar zip vest with dark grey piping reaching over the waistband and covering the abdomen, small silver dog tag on thin dark cord; plain dark desaturated blue-green trousers without bulky cargo pockets, tucked into mid-calf dark red-brown lace-up boots; simple fitted tan gloves without tactical knuckle pads. Use exactly the corrected guard's dark grey stockless original-game shotgun: angular receiver, perforated/vented upper barrel shroud, black ribbed pump/fore-end, parallel lower tube, compact rear pistol grip. Do not copy the old purple smooth shotgun or its long full shoulder stock. No added scope, magazine, rails, branding, jewellery, straps or equipment. Preserve natural coherent hands, two arms/two legs and continuous gun geometry. Preserve the old selection portrait's armed bust framing and three-quarter right-facing angle; an intentional lower torso crop is permitted as in the original portrait. Head, shoulders, both hands and the ENTIRE shotgun must remain inside generous clear margins, no cropped muzzle. Crisp detailed hand-drawn 2D sprite rendering matching image 2, controlled pixel-cluster shading, not a 3D render. TRUE alpha transparency including gaps, one independent selection portrait only, no floor, background, cast shadow, vignette, halo, lettering, label, sheet or duplicate character. No muzzle flash, smoke, projectile, sparks, glow, blood, damage marks or ejected shell. POSE INVARIANT — SELECTION ILLUSTRATION: Keep the old portrait's three-quarter bust composition, alert head turned toward the right and both hands supporting the shotgun across the abdomen. Correct the face/hair and remove the old sunglasses. The vest must cover the waist completely. Preserve the armed bust character of the original; no legs added, no extra prop, no firing effect. Leave transparent margin around the head, shoulders, arms and muzzle; only the lower bust may end at an intentional straight crop.",
+      "references": [
+        "assets/dossier_curien/saga/lisa_select.png",
+        "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+        "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+      ],
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-8168b0e9-2e06-4128-964d-588f81a5ae92.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_select.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/lisa_select.png",
+            "preserved_path": "assets/dossier_curien/saga/lisa_select.png",
+            "sha256": "4a7b97b1f77eb446942fca73c5386a0c1d5671ca8259b01b253b9c2b214971b6"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+            "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+            "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+            "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+            "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "hotd3_lisa_original_game_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_lisa_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod23.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch; not Remake",
+          "authority_for": [
+            "original-game Lisa silhouette",
+            "orange waist-covering vest",
+            "blue-green trousers",
+            "high red-brown lace-up boots",
+            "in-game shotgun family"
+          ],
+          "limitation": "640 by 480 in-game image; small details and exact weapon mechanics cannot be certified from it.",
+          "sha256": "3e7f37b37be322fd955262e218f52dca3d87e26bcaba3fb1b74e6c4d5749db6b",
+          "bytes": 79520,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_g_original_game_weapon_sega_press",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_g_ingame_sega_press.jpg",
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod22.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA original-game screenshot distributed for HOTD2 & 3 Return and hosted by Game Watch",
+          "authority_for": [
+            "supplementary view of original-game shotgun silhouette"
+          ],
+          "limitation": "G is the pictured character; this image is not used as Lisa identity or costume reference.",
+          "sha256": "bc2343719598893762cc96eb8a27c18530921b0525ac72df5f21533f75c11c8a",
+          "bytes": 100476,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_lisa_colour_promotional_render",
+          "path": "docs/dossier_curien/sources_art/references-2026-11-20_lot5/characters/hotd3_g_lisa_art.jpg",
+          "url": "https://www.imfdb.org/images/9/9e/HodIII_GandLisa.jpg",
+          "page_url": "https://www.imfdb.org/wiki/The_House_of_the_Dead_III",
+          "kind": "Original promotional render rehosted; original publisher file not retrieved",
+          "authority_for": [
+            "Lisa face and short blond hair",
+            "orange vest colour",
+            "plain tan glove colour"
+          ],
+          "limitation": "Promotional weapon differs from the original in-game screenshots and is explicitly not used as weapon authority. Rehost provenance is retained without claiming a retrieved original publisher file.",
+          "sha256": "4bbd140e8c07d205432f74064d27f553077984b031203b1b86e685043d67b684",
+          "bytes": 70805,
+          "inspected_with_view_image": true
+        },
+        {
+          "id": "hotd3_manual_lisa_page7",
+          "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/lisa/hotd3_manual_page_09.png",
+          "url": "https://www.arcadeguns.com/download/HOD3_Manual.pdf",
+          "kind": "SEGA original PC manual archived; page image supplied by prior project research",
+          "pdf_page_index": 8,
+          "printed_page": 7,
+          "original_local_path": "/workspace/scratch/eaf7c0681a0b/references/hotd3_manual_page_09.png",
+          "authority_for": [
+            "full-body Lisa costume silhouette",
+            "absence of head goggles",
+            "dog tag",
+            "boot height"
+          ],
+          "limitation": "Grayscale reference. It does not determine glove, trouser or boot colour. Copied without image conversion.",
+          "sha256": "17e0aac907a977073a066bb476dc6c6f0dc5ceff15d6df900e80cd4f14a918f1",
+          "bytes": 630892,
+          "inspected_with_view_image": true
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+        "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+        "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé."
+      ],
+      "qa": {
+        "sha256": "fcfe110f379fb28d41b41efb90704d8c9fe8792a9f708a89f5c4230aca891f1b",
+        "native_bytes": 1391213,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 944181,
+        "alpha_bbox": [
+          0,
+          39,
+          1236,
+          1254
+        ],
+        "visible_bbox": [
+          90,
+          56,
+          1184,
+          1228
+        ],
+        "review_bbox_alpha_gt16": [
+          89,
+          55,
+          1184,
+          1229
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "review_edge_pixels_alpha_gt16": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "source_bytes_unchanged": true,
+        "pillow_load_succeeded": true,
+        "visual_inspection_completed": true,
+        "all_outputs_opened_with_view_image": true,
+        "alpha_channel_inspected": true,
+        "canonical_1_to_1_certified": false,
+        "local_pixel_edits_performed": false,
+        "framing": "armed_three_quarter_bust_with_intentional_lower_torso_crop_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true,
+        "intentional_portrait_edge_contacts": [],
+        "intentional_lower_bust_crop": true,
+        "lower_bust_crop_y_px": 1228
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_select.png",
+        "sha256": "4a7b97b1f77eb446942fca73c5386a0c1d5671ca8259b01b253b9c2b214971b6",
+        "bytes": 684536,
+        "reason": "Correct Lisa to original HOTD3: remove goggles, restore short blond bob, waist-covering orange vest, blue-green plain trousers, tall red-brown boots and original-game ventilated stockless shotgun. Preserve original native source. Preserve armed bust selection framing; never count this portrait as a combat pose."
+      },
+      "calibration_used_by_runtime": false
+    }
+  ],
+  "summary": {
+    "selected_png_count": 12,
+    "combat_pose_count": 11,
+    "selection_illustration_count": 1,
+    "legacy_correction_count": 7,
+    "legacy_combat_correction_count": 6,
+    "legacy_portrait_correction_count": 1,
+    "missing_named_pose_resolution_count": 5,
+    "missing_named_poses_resolved": [
+      "block",
+      "crouch",
+      "crouch_guard",
+      "recovery",
+      "reload"
+    ],
+    "native_bytes": 16429785,
+    "successful_image_generation_count": 13,
+    "superseded_work_output_count": 1,
+    "superseded_work_output_is_active_asset": false,
+    "original_legacy_sources_preserved": true,
+    "all_selected_native_bytes_unchanged": true,
+    "all_selected_outputs_pillow_load_succeeded": true,
+    "canonical_1_to_1_certified": false
+  },
+  "invocation_validation_notes": [
+    "One pre-generation tool validation error: max five reference paths. Omitted extra full-body promotional art; retained original-game screenshot and manual for silhouette."
+  ],
+  "storage_recovery_note": "After the shared filesystem briefly filled, all 12 chosen source/destination PNG pairs were re-read, SHA-checked and loaded with Pillow. Copies completed atomically; none is a partial write."
+}

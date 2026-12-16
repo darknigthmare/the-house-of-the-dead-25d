@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "scope": "12 selected Lisa lot11 PNGs: 11 combat drawings and 1 selection illustration; 5 named gaps resolved",
+  "status": "native_sources_reviewed_and_ready_for_integration",
+  "canonical_1_to_1_certified": false,
+  "animation_complete": false,
+  "reference": {
+    "id": "lisa",
+    "path": "assets/dossier_curien/saga/lisa_guard.png",
+    "sha256": "9eae65e1f0b631527c575a522a78a890779ca4f5f1e587743075c9a329793ba2",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "standing_height_px": 905,
+    "head_crown_y_px": 58,
+    "chin_y_px": 200,
+    "head_landmark_span_px": 142,
+    "uncertainty_px": 8,
+    "scope": "Display-scale reference only, shared with builder reference_calibration.json. Old clothing and weapon are not canonical authority."
+  },
+  "calibration_policy": "Scale from anatomical crown-to-chin, excluding raised arm/weapon and low-pose total bbox. Use the Euclidean oblique head axis for recoil. Native pixel coordinates are manual estimates with stated uncertainty. Ground pivots follow support anchors; airborne boots are explicitly labelled. Selection portrait uses a conventional lower-bust pivot only, never combat calibration.",
+  "visual_checks": {
+    "native_pixels_unmodified": true,
+    "all_outputs_opened_with_view_image": true,
+    "alpha_channel_real_and_margins_clear": true,
+    "review_alpha_gt16_edges_clear": true,
+    "seven_legacy_files_preserved": true,
+    "uniform_model_family": true,
+    "five_missing_pose_silhouettes_reviewed": true,
+    "standing_and_low_blocks_distinct": true,
+    "contact_effects_baked": false,
+    "all_face_right": true,
+    "local_pixel_edits_performed": false,
+    "combat_poses_full_body_and_equipment_inside_canvas": true,
+    "selection_portrait_retains_original_armed_bust": true,
+    "walk2_passing_phase_distinct_from_walk1": true
+  },
+  "poses": {
+    "lisa_guard": {
+      "head_crown_y_px": 59,
+      "chin_y_px": 263,
+      "pivot_px": [
+        478,
+        1471
+      ],
+      "anchors_px": {
+        "left_boot_support": [
+          221,
+          1471
+        ],
+        "right_boot_support": [
+          735,
+          1465
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "Neutral low-ready stance retained. Corrected short blond hair, covered waist, plain blue-green trousers, tall red-brown lace-up boots, tan gloves and original-game ventilated shotgun form the continuity model.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "guard",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 204,
+      "standing_height_px_recommendation": 1300.141,
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_windup": {
+      "head_crown_y_px": 114,
+      "chin_y_px": 307,
+      "pivot_px": [
+        608,
+        1133
+      ],
+      "anchors_px": {
+        "left_boot_support": [
+          353,
+          1133
+        ],
+        "right_boot_support": [
+          863,
+          1131
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Forward aiming preparation retains bent knees and lifted elbows. The weapon is fully inside the image. Chin is partly adjacent to the receiver; the head measurement carries greater uncertainty.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "windup",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 193,
+      "standing_height_px_recommendation": 1230.035,
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_contact": {
+      "head_crown_y_px": 135,
+      "chin_y_px": 328,
+      "pivot_px": [
+        608,
+        1189
+      ],
+      "anchors_px": {
+        "left_boot_support": [
+          240,
+          1189
+        ],
+        "right_boot_support": [
+          976,
+          1188
+        ],
+        "upper_barrel_muzzle": [
+          1099,
+          307
+        ]
+      },
+      "emitter_px": [
+        1099,
+        307
+      ],
+      "emitter_uncertainty_px": 3,
+      "emitter_notes": "Upper barrel bore at the front rim, not the lower parallel tube. No painted flash, glow, smoke, projectile or shell.",
+      "uncertainty_px": 5,
+      "visual_assessment": "Extended two-hand firing-key attitude and broad planted stance preserved. Clean upper muzzle is visible for separately rendered runtime effects; no baked firing effect remains.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "contact",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 193,
+      "standing_height_px_recommendation": 1230.035,
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_recoil": {
+      "head_crown_y_px": 107,
+      "chin_y_px": 263,
+      "head_axis_px": [
+        [
+          382,
+          107
+        ],
+        [
+          471,
+          263
+        ]
+      ],
+      "pivot_px": [
+        617,
+        1204
+      ],
+      "anchors_px": {
+        "left_boot_support": [
+          263,
+          1204
+        ],
+        "right_boot_support": [
+          970,
+          1202
+        ]
+      },
+      "uncertainty_px": 10,
+      "measurement_method": "manual_euclidean_oblique_crown_to_chin",
+      "do_not_use_vertical_span": true,
+      "head_axis_reason": "The head leans backward with the hurt/reaction pose. Anatomical crown and chin are horizontally offset; using only their vertical projection would reduce the head scale.",
+      "visual_assessment": "Backward torso/head reaction and tense expression preserved while the gun stays retained at waist level. Oblique head landmarks are estimated with explicit uncertainty; no wound or damage effect added.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "recoil",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+      "head_landmark_span_px": 179.60233851484227,
+      "standing_height_px_recommendation": 1144.649,
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_walk1": {
+      "head_crown_y_px": 55,
+      "chin_y_px": 235,
+      "pivot_px": [
+        571,
+        1204
+      ],
+      "anchors_px": {
+        "trailing_boot_toe_projection": [
+          307,
+          1189
+        ],
+        "leading_boot_support": [
+          835,
+          1204
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "Original extended contact stride retained, shotgun low and elbows bent. This is the long-contact drawing paired with the revised passing phase, not proof of a complete gait cycle.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "walk1",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 180,
+      "standing_height_px_recommendation": 1147.183,
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_walk2": {
+      "head_crown_y_px": 54,
+      "chin_y_px": 268,
+      "pivot_px": [
+        412,
+        1487
+      ],
+      "anchors_px": {
+        "weight_bearing_boot_support": [
+          412,
+          1487
+        ],
+        "lifted_boot_lowest_sole": [
+          626,
+          1264
+        ],
+        "advancing_knee": [
+          700,
+          852
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "Revised passing phase: one leg supports beneath the pelvis; opposite knee advances and boot is visibly airborne. Distinct from walk1. First contact attempt preserved only as non-active work source.",
+      "revision_from_legacy_pose_explicitly_authorized": true,
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "walk2",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 214,
+      "standing_height_px_recommendation": 1363.873,
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_recovery": {
+      "head_crown_y_px": 70,
+      "chin_y_px": 285,
+      "pivot_px": [
+        624,
+        1481
+      ],
+      "anchors_px": {
+        "forward_boot_support": [
+          624,
+          1481
+        ],
+        "rear_boot_airborne_lowest_sole": [
+          315,
+          1426
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "Settling/retracting recovery: muzzle lowered diagonally, elbows drawn inward, forward boot bears weight, rear boot is lifted in a small recovering step. Distinct from the wide neutral guard and hurt recoil.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "recovery",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 215,
+      "standing_height_px_recommendation": 1370.246,
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_reload": {
+      "head_crown_y_px": 28,
+      "chin_y_px": 261,
+      "pivot_px": [
+        456,
+        1515
+      ],
+      "anchors_px": {
+        "left_boot_support": [
+          255,
+          1515
+        ],
+        "right_boot_support_receding_plane": [
+          657,
+          1486
+        ],
+        "held_shell_centre": [
+          609,
+          354
+        ]
+      },
+      "uncertainty_px": 6,
+      "visual_assessment": "Shotgun tilted upward close to chest; one small red/brass shell is held at the receiver/fore-end loading area. No detachable box magazine, floating shell or ejection. Plausible stylised reload cue; exact loading-port geometry and animation are not certified.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "reload",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 233,
+      "standing_height_px_recommendation": 1484.965,
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_crouch": {
+      "head_crown_y_px": 11,
+      "chin_y_px": 244,
+      "pivot_px": [
+        669,
+        1001
+      ],
+      "anchors_px": {
+        "rear_boot_toe_support": [
+          364,
+          987
+        ],
+        "rear_knee_support": [
+          613,
+          997
+        ],
+        "forward_boot_support": [
+          974,
+          1001
+        ]
+      },
+      "uncertainty_px": 5,
+      "visual_assessment": "Low kneeling ready stance, shotgun horizontal at knee/thigh level and both forearms below face. Head, gun and boots remain complete. Upper margin is small but clear: visible crown at y11 and no alpha>16 edge contact.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "crouch",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 233,
+      "standing_height_px_recommendation": 1484.965,
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_block": {
+      "head_crown_y_px": 83,
+      "chin_y_px": 327,
+      "pivot_px": [
+        489,
+        1491
+      ],
+      "anchors_px": {
+        "left_boot_support": [
+          186,
+          1491
+        ],
+        "right_boot_support": [
+          791,
+          1478
+        ],
+        "shielding_glove": [
+          580,
+          151
+        ]
+      },
+      "uncertainty_px": 6,
+      "visual_assessment": "Standing defensive reaction with a raised left forearm/palm protecting the brow, bent knees and shotgun held close with muzzle up-right. Distinct from low-ready guard; no impact or attack effect.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "block",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 244,
+      "standing_height_px_recommendation": 1555.07,
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_crouch_guard": {
+      "head_crown_y_px": 34,
+      "chin_y_px": 353,
+      "pivot_px": [
+        520,
+        1170
+      ],
+      "anchors_px": {
+        "rear_boot_toe_support": [
+          211,
+          1170
+        ],
+        "forward_boot_support": [
+          829,
+          1168
+        ],
+        "shielding_glove": [
+          831,
+          132
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Compact deep defensive crouch. Raised forearm shields forehead; chin tucked, weapon tight beside torso. Considerably lower and more closed than standing block; protective arm distinguishes it from the low-ready crouch.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "crouch_guard",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 319,
+      "standing_height_px_recommendation": 2033.063,
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "runtime_role": "combat_pose"
+    },
+    "lisa_select": {
+      "head_crown_y_px": 56,
+      "chin_y_px": 413,
+      "pivot_px": [
+        627,
+        1228
+      ],
+      "anchors_px": {
+        "eye_line": [
+          748,
+          252
+        ],
+        "collar_centre": [
+          630,
+          457
+        ]
+      },
+      "uncertainty_px": 6,
+      "runtime_role": "selection_illustration",
+      "calibration_used_by_runtime": false,
+      "calibration_notes": "Selection layout fits native canvas into its existing frame; anatomical size and conventional lower-bust pivot do not drive combat scale.",
+      "intentional_portrait_edge_contacts": [],
+      "intentional_lower_bust_crop": true,
+      "lower_bust_crop_y_px": 1228,
+      "visual_assessment": "Armed three-quarter bust retained, head turned right; short blond hair without sunglasses, original-game clothing/weapon corrected. Complete head, shoulders, hands and muzzle. Lower torso deliberately cropped inside the canvas; no canvas edge is opaque.",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "select",
+      "reference_id": "lisa",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_select.png",
+      "measurement_method": "manual_vertical_crown_to_chin",
+      "head_landmark_span_px": 357,
+      "standing_height_px_recommendation": 2275.246,
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    }
+  },
+  "resolved_reference_questions": [
+    {
+      "question": "Tan versus dark gloves",
+      "resolution": "The grayscale manual renders gloves dark but does not establish colour. The inspected original colour promotional render clearly shows tan/taupe gloves. Tan retained; independent audit resolved this question after inspecting that source."
+    },
+    {
+      "question": "Promotional gun versus final original-game shotgun",
+      "resolution": "SEGA 2008 original-game screenshots supply the ventilated, compact-grip gun silhouette. Promotional renders are excluded as weapon authority. No exact real-world model claim."
+    },
+    {
+      "question": "Similar walk1/walk2 contact silhouettes",
+      "resolution": "Parent requested walk2 passing phase; final native version has one support under pelvis and an advancing raised boot. The discarded first attempt is preserved outside active assets and is not another named pose."
+    }
+  ],
+  "independent_review": {
+    "reviewer": "/root/hotd_audit",
+    "reported_final_walk2_sha256": "169c308f5c75d2e1b7bdae4983b414f660c6512e31787feaab8b8dc325f8e079",
+    "status": "independent visual review reported accepted for final walk2; other retained sources reviewed with no further generation requested"
+  },
+  "superseded_work_source": {
+    "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/work_sources/lisa_walk2_contact_attempt.png",
+    "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-7bb79229-fdf4-471e-b690-05ea85a3e8c5.png",
+    "sha256": "5ee9eb7eef821231e4651cafee36a635ed6d288b9022848aa09936a620390fa1",
+    "active": false,
+    "reason": "First corrected walk2 repeated the extended contact silhouette; replaced by a distinct passing phase at parent request."
+  },
+  "remaining_limitations": [
+    "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+    "Chaque PNG est une pose clé indépendante. Les intermédiaires, timings et transitions directionnelles complets restent à produire.",
+    "Les captures en jeu gouvernent la silhouette du fusil ; les rendus promotionnels gouvernent seulement le visage, les cheveux et les couleurs. Aucun modèle réel exact ni configuration mécanique n’est certifié.",
+    "La nouvelle séquence walk1/walk2 juxtapose un contact étendu et une phase de passage ; elle ne constitue pas un cycle de marche complet validé.",
+    "Reload depicts a plausible held-shell cue, not a source-verified mechanical sequence or exact loading-port reconstruction.",
+    "Manual landmarks and inferred joint support carry the listed pixel uncertainty; runtime review must assess final scale and temporal transitions."
+  ]
+}

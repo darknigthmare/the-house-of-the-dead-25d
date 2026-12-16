@@ -1,0 +1,19 @@
+{
+  "name": "node-motion-self-test",
+  "attempt": 1,
+  "command": [
+    "node",
+    "scripts/verify_dossier_curien_motion.mjs",
+    "--self-test"
+  ],
+  "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+  "started_at": "2026-12-14T16:19:10+01:00",
+  "exit_code": 0,
+  "seconds": 4.278,
+  "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/node-motion-self-test.txt",
+  "sha256": "a79088b2b6b8148457e93a9c7667fb75ee64d17e0d37c1dfa5f87bb98808d4b8",
+  "diagnostics": [],
+  "summary_lines": [
+    "SAGA MOTION MANIFEST SELF-TEST: 34 cases passed."
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "source_baseline_commit": "064520290fe779cffc47926ff12feae013cd3f51",
+  "tool": "Python Pillow read-only inspection; file byte comparisons and SHA-256",
+  "asset_count": 18,
+  "combat_poses": 16,
+  "selection_portraits": 2,
+  "native_bytes": 15935526,
+  "unique_sha256": 18,
+  "all_native_bytes_identical": true,
+  "all_visible_edges_clear": true,
+  "alpha_note": "Invisible RGB is not a background. Some alpha1 pixels reach canvas edges; no contour above alpha16 touches an edge. Portrait lower-jacket crops are intentional and are not full-body drawings.",
+  "assets": [
+    {
+      "id": "james_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-cb9dc073-3a89-4c55-b079-0dd44f55ff2b.png",
+      "sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0",
+      "source_sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0",
+      "native_bytes": 715265,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        300,
+        68,
+        956,
+        1175
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "james_block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-952c1ab7-8f36-4607-a025-4fe36a61be7d.png",
+      "sha256": "a42b1068489a3c50a7c76e5c30e20a9cd302f1bd03cf7f24561b15fa229de274",
+      "source_sha256": "a42b1068489a3c50a7c76e5c30e20a9cd302f1bd03cf7f24561b15fa229de274",
+      "native_bytes": 1628183,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "review_bbox_alpha_gt16": [
+        95,
+        118,
+        907,
+        1434
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "james_windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-615d3885-ccfc-48be-88b3-66021eebda5d.png",
+      "sha256": "d8cf4d75c36782f65190a49ced376719fc0e34af1b2bef557957c95e1afc62ac",
+      "source_sha256": "d8cf4d75c36782f65190a49ced376719fc0e34af1b2bef557957c95e1afc62ac",
+      "native_bytes": 742990,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        263,
+        127,
+        990,
+        1158
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "james_contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-0dd47aff-377a-4bf9-a5f2-cdfb1b2bb710.png",
+      "sha256": "8d0953894861eb63110f695a4a5d1a9989fb0468c8ac43c15949bc911b734966",
+      "source_sha256": "8d0953894861eb63110f695a4a5d1a9989fb0468c8ac43c15949bc911b734966",
+      "native_bytes": 747080,
+      "dimensions": [
+        1274,
+        1235
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        260,
+        108,
+        1185,
+        1157
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "james_recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-113e339b-a5af-4267-9219-e33651210d64.png",
+      "sha256": "7dbc598be8f1076190bc4e1dc07d3afd6d14bb7e0828e77f059daa28dd6d582e",
+      "source_sha256": "7dbc598be8f1076190bc4e1dc07d3afd6d14bb7e0828e77f059daa28dd6d582e",
+      "native_bytes": 824740,
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        186,
+        101,
+        1053,
+        1212
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "james_walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-c07e0f40-8ff3-44c3-8598-4bd1e464c5eb.png",
+      "sha256": "5d1c0fa8224ed0cf040acc80407a5c578c6b1f619472cdb7aede0163a6cfe257",
+      "source_sha256": "5d1c0fa8224ed0cf040acc80407a5c578c6b1f619472cdb7aede0163a6cfe257",
+      "native_bytes": 706704,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        218,
+        68,
+        991,
+        1173
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "james_walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-c2d07785-2c21-43f5-9749-5e22e7450322.png",
+      "sha256": "9cc68b5f7f0dd42e6468627fc013eb24a0b694c61cf88aed10371c67f619a4cd",
+      "source_sha256": "9cc68b5f7f0dd42e6468627fc013eb24a0b694c61cf88aed10371c67f619a4cd",
+      "native_bytes": 712368,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        158,
+        73,
+        1040,
+        1177
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "james_crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-c32a7af7-028e-4685-b575-9170f5869cc1.png",
+      "sha256": "bd0165761d759f04d4234c338e148fb121af8430eec599c1642448337c505768",
+      "source_sha256": "bd0165761d759f04d4234c338e148fb121af8430eec599c1642448337c505768",
+      "native_bytes": 1038875,
+      "dimensions": [
+        1225,
+        1284
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        128,
+        190,
+        1013,
+        1188
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "james_select",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_select.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-4107ff05-a642-40d0-9020-d07fcb49ee8f.png",
+      "sha256": "0471ceaec22deb3f0dc709d9f4e1a45aa898bc32b16d372a0728d83720c25089",
+      "source_sha256": "0471ceaec22deb3f0dc709d9f4e1a45aa898bc32b16d372a0728d83720c25089",
+      "native_bytes": 1494503,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        197,
+        42,
+        1065,
+        1222
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "intentional_bust_crop_at_lower_jacket_with_visible_margins"
+    },
+    {
+      "id": "gary_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-11e623c1-9d35-4dd4-a9c7-cc81579daab1.png",
+      "sha256": "9d499d91059774a4f505e74f7474de6178d5079087b3bd932b7ff67dffa53f72",
+      "source_sha256": "9d499d91059774a4f505e74f7474de6178d5079087b3bd932b7ff67dffa53f72",
+      "native_bytes": 687026,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        304,
+        68,
+        951,
+        1177
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "gary_windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-2930f85d-dba4-4118-9405-d96dfb3ad796.png",
+      "sha256": "0f75686cf6ddf2b105c412dd3441a4ee01a72fefe756c9bb9a894748630512ab",
+      "source_sha256": "0f75686cf6ddf2b105c412dd3441a4ee01a72fefe756c9bb9a894748630512ab",
+      "native_bytes": 725311,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        245,
+        145,
+        1015,
+        1174
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "gary_contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-7bdb767e-5d18-40f7-bd5b-e9adbcd7cd71.png",
+      "sha256": "51c9e57421634ad76a86ddbd77a310f5fa12dc021037556c8e4dd122638a09b2",
+      "source_sha256": "51c9e57421634ad76a86ddbd77a310f5fa12dc021037556c8e4dd122638a09b2",
+      "native_bytes": 687430,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        271,
+        89,
+        1147,
+        1175
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "gary_recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-caa331e2-f6d8-4235-9467-002e0d7feec5.png",
+      "sha256": "378f1ff9cfb49124da1e5647a32018b805106f69ddc44f9b769de0d39ec73f42",
+      "source_sha256": "378f1ff9cfb49124da1e5647a32018b805106f69ddc44f9b769de0d39ec73f42",
+      "native_bytes": 752641,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        305,
+        118,
+        926,
+        1176
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "gary_walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-6b461107-4306-4258-8f87-7a24db6d85c5.png",
+      "sha256": "b2c0f59f01b59c46e4f683dba99ee657c8caa1eebe2dd41252bed240b4f1d288",
+      "source_sha256": "b2c0f59f01b59c46e4f683dba99ee657c8caa1eebe2dd41252bed240b4f1d288",
+      "native_bytes": 598519,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        187,
+        82,
+        1076,
+        1174
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "gary_walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-93df861e-afda-4909-9ded-bad8c58e6307.png",
+      "sha256": "643f3aa17327781e67a880776a5b51ef1c7c0e345251ab7031687095a85b2d72",
+      "source_sha256": "643f3aa17327781e67a880776a5b51ef1c7c0e345251ab7031687095a85b2d72",
+      "native_bytes": 516138,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        448,
+        68,
+        841,
+        1173
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "gary_block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-8077ba38-3995-4d04-97de-cef38141f7d2.png",
+      "sha256": "add4489be0c26d49b861ca78dc8f9cbf61ad950443a207013a9997223393fa7f",
+      "source_sha256": "add4489be0c26d49b861ca78dc8f9cbf61ad950443a207013a9997223393fa7f",
+      "native_bytes": 899666,
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        129,
+        82,
+        939,
+        1379
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "gary_crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-058689f9-29ab-4cfb-b4c4-14e9c0500fea.png",
+      "sha256": "654f33278104eba38791d6228f0e178c877ee501d8eec17c84b080832f89c4e0",
+      "source_sha256": "654f33278104eba38791d6228f0e178c877ee501d8eec17c84b080832f89c4e0",
+      "native_bytes": 1050482,
+      "dimensions": [
+        1377,
+        1142
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        228,
+        82,
+        1107,
+        1097
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "full_body_and_equipment_inside_canvas"
+    },
+    {
+      "id": "gary_select",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_select.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-17168909-f610-4d89-94b2-159c4bd41709.png",
+      "sha256": "c91b117b8bd4f4b5fa79228095c252aa704e2e3ccc725c1ded0a3c645ed24d07",
+      "source_sha256": "c91b117b8bd4f4b5fa79228095c252aa704e2e3ccc725c1ded0a3c645ed24d07",
+      "native_bytes": 1407605,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        26,
+        112,
+        1228,
+        1203
+      ],
+      "visible_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "native_bytes_identical": true,
+      "framing": "unarmed_head_and_shoulders_bust_with_intentional_chest_crop_inside_canvas"
+    }
+  ]
+}

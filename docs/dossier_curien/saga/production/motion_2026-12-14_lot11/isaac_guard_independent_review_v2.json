@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "reviewer": "independent /root/hotd_audit",
+  "status": "accepted_as_reference_for_pose_propagation_with_limits",
+  "canonical_1_to_1_certified": false,
+  "reviewed_asset": {
+    "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+    "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938",
+    "bytes": 991645,
+    "dimensions": [
+      1199,
+      1312
+    ]
+  },
+  "previous_review_preserved": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/isaac_guard_independent_review.json",
+  "previous_asset_preserved": {
+    "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/isaac_guard_initial_weapon_review.png",
+    "sha256": "9bafdf973b27cc9c396097ea572ec0b826815304a2c18783582dc2a10e304337"
+  },
+  "visual_inspection_completed": true,
+  "alpha_check": {
+    "mode": "RGBA",
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox_gt16": [
+      218,
+      53,
+      970,
+      1259
+    ],
+    "visible_border_contact": false
+  },
+  "findings": [
+    "The handgun now has the longer silver upper, large squared fore-end and mass that distinguish it from the generic compact first attempt. The earlier weapon-shortening concern is resolved at the silhouette level.",
+    "Flat cap, goatee, brown leather jacket, white crew-neck shirt, chain, light jeans and ochre footwear remain consistent with the supplied original-era SEGA reference.",
+    "Full body, hands, firearm and feet fit within canvas. No painted muzzle flash, projectile, scene or floor observed."
+  ],
+  "blocking_findings": [],
+  "limitations": [
+    "This is a 2D reinterpretation, not a 1:1 match to the original render.",
+    "Specific mechanical model and every gun detail are not certified; acceptance concerns the visible silhouette and costume consistency.",
+    "No gameplay, runtime scale or import validation performed in this visual review."
+  ],
+  "pixels_modified": false
+}

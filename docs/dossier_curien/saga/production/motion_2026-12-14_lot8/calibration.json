@@ -1,0 +1,414 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "provisional": false,
+  "method": "Manual crown-to-chin landmarks on unchanged native PNGs. Standing-equivalent height = reference renderer calibration × pose crown-to-chin span / reference crown-to-chin span. The historical drawings use 905 source pixels per standing height in presentation.gd; preserving that basis keeps head size continuous across states. Neither weapon extents nor the height of a crouched silhouette defines anatomical scale. Pivots follow the pelvis axis and the lowest supporting sole; labelled sole and weapon landmarks are review data only.",
+  "manual_landmark_uncertainty_px": 4,
+  "references": {
+    "kate_soiree": {
+      "path": "assets/dossier_curien/saga/kate_soiree_guard.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        243,
+        58,
+        781,
+        957
+      ],
+      "standing_height_px": 905,
+      "head_crown_y_px": 58,
+      "chin_y_px": 205,
+      "head_landmark_span_px": 147
+    },
+    "g": {
+      "path": "assets/dossier_curien/g_guard.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        228,
+        57,
+        796,
+        958
+      ],
+      "standing_height_px": 905,
+      "head_crown_y_px": 57,
+      "chin_y_px": 187,
+      "head_landmark_span_px": 130
+    },
+    "chariot": {
+      "path": "assets/dossier_curien/chariot_guard.png",
+      "dimensions": [
+        1312,
+        1024
+      ],
+      "visible_bbox": [
+        381,
+        31,
+        1286,
+        960
+      ],
+      "standing_height_px": 905,
+      "head_crown_y_px": 132,
+      "chin_y_px": 278,
+      "head_landmark_span_px": 146,
+      "measurement_note": "Crown-to-bottom-of-mask span excludes the halberd. Its blade reaches above the helmet and must not be used to measure body height."
+    }
+  },
+  "limitations": [
+    "Named poses and a selection illustration only; no full animation or canonical 1:1 certification.",
+    "The legacy Kate guard is retained as anatomical display-scale reference; official Scarlet Dawn material governs corrected details.",
+    "Selection illustration uses the existing fit-to-frame layout; body pivot and anatomical height do not drive that UI layout."
+  ],
+  "poses": {
+    "kate_soiree_guard": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "guard",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 56,
+      "chin_y_px": 252,
+      "pivot_px": [
+        600,
+        1267
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          291,
+          1267
+        ],
+        "right_shoe_support": [
+          890,
+          1254
+        ],
+        "barrel_review": [
+          906,
+          414
+        ]
+      }
+    },
+    "kate_soiree_contact": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "contact",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 65,
+      "chin_y_px": 245,
+      "pivot_px": [
+        560,
+        1221
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          301,
+          1221
+        ],
+        "right_shoe_support": [
+          904,
+          1217
+        ],
+        "muzzle_rim": [
+          1041,
+          253
+        ]
+      },
+      "emitter_px": [
+        1041,
+        253
+      ],
+      "emitter_measurement_note": "Terminal barrel region alpha>127 spans x1010..1041, y245..260. Origin is the front rim at x1041 and centreline y253; no painted muzzle flash."
+    },
+    "kate_soiree_windup": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "windup",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 98,
+      "chin_y_px": 311,
+      "pivot_px": [
+        570,
+        1212
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          302,
+          1212
+        ],
+        "right_shoe_support": [
+          968,
+          1208
+        ],
+        "barrel_review": [
+          950,
+          481
+        ]
+      }
+    },
+    "kate_soiree_recoil": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "recoil",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 31,
+      "chin_y_px": 225,
+      "pivot_px": [
+        675,
+        1289
+      ],
+      "anchors_px": {
+        "support_sole": [
+          494,
+          1289
+        ],
+        "raised_sole": [
+          978,
+          1138
+        ],
+        "barrel_review": [
+          935,
+          345
+        ]
+      }
+    },
+    "kate_soiree_walk1": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "walk1",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 66,
+      "chin_y_px": 257,
+      "pivot_px": [
+        590,
+        1243
+      ],
+      "anchors_px": {
+        "leading_heel": [
+          801,
+          1243
+        ],
+        "leading_toe": [
+          917,
+          1241
+        ],
+        "trailing_toe": [
+          252,
+          1230
+        ],
+        "barrel_review": [
+          890,
+          422
+        ]
+      }
+    },
+    "kate_soiree_walk2": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "walk2",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 72,
+      "chin_y_px": 295,
+      "pivot_px": [
+        435,
+        1498
+      ],
+      "anchors_px": {
+        "support_toe": [
+          450,
+          1498
+        ],
+        "support_heel": [
+          355,
+          1487
+        ],
+        "raised_toe": [
+          571,
+          1310
+        ],
+        "barrel_review": [
+          804,
+          485
+        ]
+      }
+    },
+    "kate_soiree_select": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "select",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 14,
+      "chin_y_px": 616,
+      "pivot_px": [
+        630,
+        1233
+      ],
+      "anchors_px": {
+        "eye_line": [
+          767,
+          390
+        ],
+        "collar_centre": [
+          643,
+          746
+        ]
+      },
+      "calibration_role": "Layout metadata only: selection illustration is fitted by canvas size, not anatomical height or floor pivot."
+    },
+    "kate_soiree_recovery": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "recovery",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 53,
+      "chin_y_px": 268,
+      "pivot_px": [
+        480,
+        1500
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          151,
+          1500
+        ],
+        "right_shoe_support": [
+          837,
+          1495
+        ],
+        "barrel_review": [
+          857,
+          518
+        ]
+      }
+    },
+    "g_walk1": {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "walk1",
+      "reference_id": "g",
+      "head_crown_y_px": 83,
+      "chin_y_px": 245,
+      "pivot_px": [
+        600,
+        1163
+      ],
+      "anchors_px": {
+        "leading_heel": [
+          770,
+          1163
+        ],
+        "trailing_toe": [
+          395,
+          1153
+        ],
+        "barrel_review": [
+          913,
+          282
+        ]
+      }
+    },
+    "g_walk2": {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "walk2",
+      "reference_id": "g",
+      "head_crown_y_px": 68,
+      "chin_y_px": 228,
+      "pivot_px": [
+        565,
+        1166
+      ],
+      "anchors_px": {
+        "support_sole": [
+          514,
+          1166
+        ],
+        "raised_sole": [
+          693,
+          1028
+        ],
+        "barrel_review": [
+          845,
+          263
+        ]
+      }
+    },
+    "g_crouch": {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "crouch",
+      "reference_id": "g",
+      "head_crown_y_px": 186,
+      "chin_y_px": 410,
+      "pivot_px": [
+        560,
+        1139
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          333,
+          1135
+        ],
+        "front_shoe_support": [
+          865,
+          1127
+        ],
+        "knee_support": [
+          579,
+          1139
+        ],
+        "barrel_review": [
+          989,
+          415
+        ]
+      }
+    },
+    "kate_soiree_crouch_guard": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch_guard",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 67,
+      "chin_y_px": 353,
+      "pivot_px": [600, 1236],
+      "anchors_px": {
+        "rear_shoe_support": [213, 1216],
+        "front_shoe_support": [1048, 1226],
+        "folded_skirt_support": [536, 1236],
+        "barrel_review": [906, 199]
+      },
+      "measurement_note": "Lowest support is the folded skirt at the kneeling leg, nine to twenty pixels below the shoe soles. Compact bent arms and upward barrel distinguish low guard from the earlier aiming crouch."
+    },
+    "chariot_block": {
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "block",
+      "reference_id": "chariot",
+      "head_crown_y_px": 285,
+      "chin_y_px": 458,
+      "pivot_px": [
+        540,
+        1221
+      ],
+      "anchors_px": {
+        "left_sole": [
+          142,
+          1221
+        ],
+        "right_sole": [
+          990,
+          1220
+        ],
+        "left_weapon_grip": [
+          387,
+          558
+        ],
+        "right_weapon_grip": [
+          708,
+          403
+        ]
+      }
+    }
+  }
+}

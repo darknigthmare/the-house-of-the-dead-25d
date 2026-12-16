@@ -1,0 +1,24 @@
+{
+  "name": "godot-import-pixels",
+  "attempt": 1,
+  "command": [
+    "godot",
+    "--headless",
+    "--path",
+    "/tmp/hotd-support-gallery-yptacn90",
+    "--script",
+    "res://docs/dossier_curien/saga/production/motion_2026-12-14_lot11/verify_import_pixels.gd"
+  ],
+  "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+  "started_at": "2026-12-14T16:15:56+01:00",
+  "exit_code": 1,
+  "seconds": 0.59,
+  "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-import-pixels.txt",
+  "sha256": "79eedd72a072fe40d01af5f2b7e2ed993841aa2de6b0b05d09faa80ee241af78",
+  "diagnostics": [
+    "SCRIPT ERROR: Parse Error: Cannot infer the type of \"native_sha_matches\" variable because the value doesn't have a set type.",
+    "SCRIPT ERROR: Parse Error: Cannot infer the type of \"valid\" variable because the value doesn't have a set type.",
+    "ERROR: Failed to load script \"res://docs/dossier_curien/saga/production/motion_2026-12-14_lot11/verify_import_pixels.gd\" with error \"Parse error\"."
+  ],
+  "summary_lines": []
+}

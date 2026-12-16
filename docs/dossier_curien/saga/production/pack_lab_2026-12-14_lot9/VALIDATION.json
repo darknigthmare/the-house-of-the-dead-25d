@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "base_commit": "359cdff8c7a3140cee22d6dfb43582a1c17189eb",
+  "status": "targeted_checks_passed",
+  "scope": "Lab shutdown audio drain, packaging lists and pack verification contract for motion lot 9",
+  "lab": {
+    "checks": 229,
+    "exercises": 72,
+    "failures": 0,
+    "before": {
+      "command": [
+        "godot",
+        "--headless",
+        "--verbose",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_lab.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 2.48,
+      "log": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/lab_before_verbose.txt",
+      "source_files": [
+        {
+          "path": "tests/test_saga_lab.gd",
+          "sha256": "0cdc88b98ac33aeec6d21a43903bdc7ecf969baf77007b793bd4d3482647aa2d"
+        },
+        {
+          "path": "src/dossier_curien/arena.gd",
+          "sha256": "e0d849075b4a48b612cefccc300125e53bc1ce90abd9166f6b25302ae8d901be"
+        },
+        {
+          "path": "src/dossier_curien/saga_lab.gd",
+          "sha256": "ff56af2ca3091be0e8546b1cad0a094161b8ca54e045f68c04dcbaf973d6e6c8"
+        },
+        {
+          "path": "src/dossier_curien/combatant.gd",
+          "sha256": "2500c5f7ad6a5ccaf36d71a56ae6c2acbf3bfe5a4d4bf7da8963829a06a34826"
+        },
+        {
+          "path": "src/dossier_curien/presentation.gd",
+          "sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423"
+        },
+        {
+          "path": "src/dossier_curien/saga_motion.gd",
+          "sha256": "e6677fab019e5a6a382ca1e896811f74aa205b7ae2309373f6dce7866be9e230"
+        },
+        {
+          "path": "src/dossier_curien/saga_hud.gd",
+          "sha256": "61b551366b7a93f910bff17f4362babeed91ace274d45e0efbb80a35cf201699"
+        },
+        {
+          "path": "src/audio/audio_cue_library.gd",
+          "sha256": "a7a088596b5a10b6046c2633c38617f8cb0e9603d3472dcf95a578dd115c159d"
+        },
+        {
+          "path": "src/audio/procedural_sfx.gd",
+          "sha256": "399f24b558211e33be97a6c283947ed3b96c36fbc48eeda39f31832d40ca628e"
+        }
+      ]
+    },
+    "after": {
+      "command": [
+        "godot",
+        "--headless",
+        "--verbose",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_lab.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 3.31,
+      "log": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/lab_after_verbose.txt",
+      "temporary_patch": "await create_timer(0.1).timeout after stop, queue_free, process_frame",
+      "source_original_sha256": "0cdc88b98ac33aeec6d21a43903bdc7ecf969baf77007b793bd4d3482647aa2d",
+      "source_tested_sha256": "1c9b70ae1f3644410ce43befd34ae3abbdd6141469e53a56f4b1112bb037562b",
+      "temporary_source_restored": true
+    },
+    "before_leaked_instances": {
+      "AudioStreamWAV": 2,
+      "AudioStreamPlaybackWAV": 4
+    },
+    "after_leaked_instances": 0,
+    "after_diagnostics": [],
+    "checkout_test_sha256": "1c9b70ae1f3644410ce43befd34ae3abbdd6141469e53a56f4b1112bb037562b",
+    "experiment": "Only one await create_timer(0.1).timeout was added after stop, queue_free and process_frame. Temporary project restored after the experiment. The same tested source is now in the checkout."
+  },
+  "pack_scripts_parser": [
+    {
+      "script": "scripts/build_dossier_curien_compat.gd",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "/workspace/scratch/eaf7c0681a0b/hotd/scripts/build_dossier_curien_compat.gd",
+        "--check-only"
+      ],
+      "exit_code": 0,
+      "seconds": 0.32,
+      "log": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/parse-build_dossier_curien_compat.gd.txt",
+      "sha256": "6394104222471ab1dc7db66b0b81626da5438e780c509617b6a4aeef7735e939",
+      "log_sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd"
+    },
+    {
+      "script": "scripts/build_dossier_curien_pack.gd",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "/workspace/scratch/eaf7c0681a0b/hotd/scripts/build_dossier_curien_pack.gd",
+        "--check-only"
+      ],
+      "exit_code": 0,
+      "seconds": 0.32,
+      "log": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/parse-build_dossier_curien_pack.gd.txt",
+      "sha256": "5a8b6197eb4accff3397a156c3696ad490f1a09c2efc6e725d63802387709999",
+      "log_sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd"
+    },
+    {
+      "script": "scripts/verify_dossier_curien_pack.gd",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "/workspace/scratch/eaf7c0681a0b/hotd/scripts/verify_dossier_curien_pack.gd",
+        "--check-only"
+      ],
+      "exit_code": 0,
+      "seconds": 0.31,
+      "log": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/parse-verify_dossier_curien_pack.gd.txt",
+      "sha256": "5694af59f511b7bb9c2842b389e29abde1be900c22206beab537ec739529b903",
+      "log_sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd"
+    }
+  ],
+  "motion_review": {
+    "files": [
+      "src/dossier_curien/saga_motion.gd",
+      "scripts/verify_dossier_curien_motion.mjs",
+      "tests/test_saga_motion.gd"
+    ],
+    "findings": [],
+    "contract": [
+      "Only registered_fidelity_revision with counts_as_named_pose_resolution false can replace an active entry.",
+      "The exact active repository-relative old path and recorded SHA-256 must match; fighter_id, art_id and pose remain identical.",
+      "New source path is distinct, validated and loaded before replacing the active entry.",
+      "Ordinary duplicate identities retain the first accepted entry, including within a collection.",
+      "Raw source resources are retained and verified separately from active renderer identities."
+    ],
+    "consumer_audit_scope": [
+      "src/",
+      "scripts/",
+      "tests/",
+      ".github/workflows/qa.yml at HEAD"
+    ],
+    "old_assumptions_corrected": [
+      "tests/test_saga_motion.gd::rikiya_runtime_poses raw count vs active identities",
+      "tests/test_saga_motion.gd::lot7_runtime_poses historical PNG vs active revision",
+      "scripts/verify_dossier_curien_pack.gd::_motion historical resources vs active calibration"
+    ],
+    "additional_stale_kate_consumers_found": []
+  },
+  "hud_pack_guard": "The baseline PCK refresher now validates the exact HOTD2 ammunition binding using the current source saga_hud.gd validator; the previous bestiary-only role check rejected it. Other entries still require their existing non-playable bestiary contract.",
+  "pack_export_performed": false,
+  "global_import_performed": false,
+  "new_project_copy_created": false,
+  "limits": [
+    "No new PCK was exported or mounted during these targeted checks.",
+    "The updated pack verifier has been parsed; its final 74-source / 72-active lot9 run is pending delivery and import of all 14 images.",
+    "Pack target SHA-256 checks compare preserved manifest metadata; the Node release gate verifies actual source bytes before export.",
+    "The 100ms drain is teardown synchronization for headless tests, not a change to combat audio or gameplay.",
+    "The independent review was performed before final lot9 native calibration and image delivery."
+  ],
+  "logs": [
+    {
+      "path": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/lab_before_verbose.txt",
+      "sha256": "d278596e63356142130b48ca93f3e34d3079318999aee9328f41b72cceca3afa"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/lab_after_verbose.txt",
+      "sha256": "5f38ad36158291b56cf3a9f054b49b306b2c4b6bb431438e84ddeedb72598640"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/parse-build_dossier_curien_compat.gd.txt",
+      "sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/parse-build_dossier_curien_pack.gd.txt",
+      "sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/parse-verify_dossier_curien_pack.gd.txt",
+      "sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/hud_absolute_source.txt",
+      "sha256": "14ad1e4aad2bc41d62237623c82819a53ec31fa8769ace96a3fef9b298551473"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/hud_absolute_source_check.gd.txt",
+      "sha256": "6dd1da57047045e5690951a27f11442d4c17beba9c7619c1fc402d90fa597053"
+    }
+  ],
+  "pack_peer_review": {
+    "reviewer": "integrate_motion",
+    "findings": [],
+    "scope": [
+      "scripts/build_dossier_curien_pack.gd HUD source contract",
+      "scripts/verify_dossier_curien_pack.gd raw-source/active-revision separation"
+    ],
+    "additional_tests_run": false
+  },
+  "hud_absolute_source_check": {
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-hud-source-contract-8vw7cv_k",
+      "--script",
+      "res://verify_hud_absolute.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 0.32,
+    "micro_project": "/tmp/hotd-hud-source-contract-8vw7cv_k",
+    "source_script": "src/dossier_curien/saga_hud.gd",
+    "source_sha256": "61b551366b7a93f910bff17f4362babeed91ace274d45e0efbb80a35cf201699",
+    "manifest": "data/assets/dossier_curien_support_2026-12-14_lot7.json",
+    "manifest_sha256": "5ec745a2a41fffa5c3f8542d5a034cd0364f6f5fe98e3239614419e3252d44e7",
+    "source_outside_project": true,
+    "micro_project_png_files": 0,
+    "log": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/hud_absolute_source.txt",
+    "runner_sha256": "6dd1da57047045e5690951a27f11442d4c17beba9c7619c1fc402d90fa597053",
+    "result": {
+      "absolute_resource_path": "/workspace/scratch/eaf7c0681a0b/hotd/src/dossier_curien/saga_hud.gd",
+      "bullet_accepted": true,
+      "bullet_id": "hotd2_bullet_round",
+      "checks": 4,
+      "failures": 0,
+      "neighbour_id": "hotd2_life_flame",
+      "neighbour_refused": true,
+      "project_has_local_hud_copy": false,
+      "source_loaded": true
+    },
+    "runner": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/hud_absolute_source_check.gd.txt"
+  },
+  "task_storage_audit": {
+    "scope": "Current task directory; tracked paths and native PNGs are preserved; Git objects excluded from candidate scan.",
+    "mutation_performed": false,
+    "outside_checkout_directories_KiB": {
+      "generated_images": 47888,
+      "references": 28980
+    },
+    "checkout_non_git_major_directories_MiB": {
+      "assets": 524.32,
+      "docs": 117.03,
+      "data": 1.46
+    },
+    "untracked_or_ignored_files_over_1MiB_found": "Only newly generated lot9 native PNG assets. No large non-native task temporary identified.",
+    "workspace_free_MiB_observed": 832,
+    "tmp_free_GiB_observed": 3.0,
+    "conclusion": "No cleanup or move proposed among our files because there is no large disposable non-native temporary."
+  },
+  "log_format_normalization": [
+    {
+      "path": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/parse-build_dossier_curien_compat.gd.txt",
+      "original_sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "normalized_sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd",
+      "change": "Only terminal blank lines removed; diagnostic text unchanged."
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/parse-build_dossier_curien_pack.gd.txt",
+      "original_sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "normalized_sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd",
+      "change": "Only terminal blank lines removed; diagnostic text unchanged."
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/pack_lab_2026-12-14_lot9/parse-verify_dossier_curien_pack.gd.txt",
+      "original_sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "normalized_sha256": "6c536b7ab6a1ee8e7ac91fdd27709abb484073b092cabb70d205c4f987e47ddd",
+      "change": "Only terminal blank lines removed; diagnostic text unchanged."
+    }
+  ]
+}

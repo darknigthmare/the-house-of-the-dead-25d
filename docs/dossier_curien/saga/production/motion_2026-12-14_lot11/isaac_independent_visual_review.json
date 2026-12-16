@@ -1,0 +1,475 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "reviewer": "independent /root/hotd_audit",
+  "scope": "Independent visual review of all nine final Isaac native PNGs plus alpha/framing measurements. No image edits, runtime execution or claim of 1:1 original animation.",
+  "status": "all_nine_visually_reviewed_no_blocking_findings",
+  "canonical_1_to_1_certified": false,
+  "animation_complete": false,
+  "summary": {
+    "assets": 9,
+    "combat_pngs": 8,
+    "selection_portraits": 1,
+    "unique_sha256": 9,
+    "total_bytes": 10500247,
+    "visible_edge_contacts_gt16": 0,
+    "blocking_findings": 0
+  },
+  "references": [
+    {
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+      "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7",
+      "role": "Original SEGA color character render, Isaac on right; governs costume, face, cap and silver handgun silhouette.",
+      "visually_inspected": true
+    },
+    {
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_manual_characters_p18_19.png",
+      "sha256": "daaa25164d77a2d7266afafa8515d1013ad56074c686bff0f9faa52ccdbbf0ed",
+      "role": "Original Overkill manual character portrait corroborates cap, face/goatee, jacket and light crew-neck shirt; monochrome, so color authority remains promotional render.",
+      "visually_inspected": true
+    }
+  ],
+  "model_findings": [
+    "Gray flat cap, short goatee and mustache, brown leather jacket over white crew-neck shirt, gold chain, light blue jeans and ochre/brown footwear remain coherent across all nine drawings.",
+    "Long silver upper and large squared firearm front are preserved after the initial guard revision; no recurrence of the compact generic first weapon silhouette observed.",
+    "Contact remains free of a painted muzzle flash, projectile or scene. Runtime effect calibration is reviewed separately."
+  ],
+  "action_findings": [
+    "Guard, forward preparation, extended firing contact, pain recoil and lowered one-hand recovery have distinguishable gestures.",
+    "Walk1 and walk2 distinguish a long stride from a supported lifted-foot phase. Neither two opposite heel strikes nor a complete locomotion clip is certified.",
+    "Reload includes a separate magazine beneath the grip; no duplicate firearm or visible extra limb observed.",
+    "Selection is a bust and is intended only for the existing portrait selector. Its intentional crop does not touch the canvas border at alpha>16."
+  ],
+  "resolved_initial_issue": {
+    "first_review": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/isaac_guard_independent_review.json",
+    "followup_review": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/isaac_guard_independent_review_v2.json",
+    "resolution": "Second generated guard restored the long massive squared handgun silhouette before propagation. Initial generated PNG is preserved as a non-active work reference."
+  },
+  "assets": [
+    {
+      "id": "isaac_guard",
+      "pose": "guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+      "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938",
+      "bytes": 991645,
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        218,
+        53,
+        970,
+        1259
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Low ready two-hand pistol guard; longer squared silver firearm accepted after targeted second generation.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "isaac_windup",
+      "pose": "windup",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+      "sha256": "e8632a2d7c41a10f2850b475914d09bb252f09b9eaf369539cbd0296155ae8da",
+      "bytes": 1173841,
+      "dimensions": [
+        1312,
+        1199
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        183,
+        67,
+        1124,
+        1155
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Forward inclined torso and bent knees, weapon tucked low; visibly distinct from neutral guard.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "isaac_contact",
+      "pose": "contact",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+      "sha256": "4bc6b1c8d2462b0cb950481844ebfd59c23b819084769d8cd27f096d64178c8d",
+      "bytes": 1073049,
+      "dimensions": [
+        1377,
+        1142
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        156,
+        19,
+        1165,
+        1119
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Arms extended and upper body driven backward in a wide stance; long silver squared handgun, no painted muzzle flash.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "isaac_recoil",
+      "pose": "recoil",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+      "sha256": "6f17c51a0bb7f53b75eff7986a6ef3b69c9bcebfd634f1d3f9a9e0e9680f34f4",
+      "bytes": 986523,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        167,
+        96,
+        1088,
+        1178
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Head and torso tilted backward, pain expression and low gun; distinct from firing contact.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "isaac_recovery",
+      "pose": "recovery",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+      "sha256": "5f2a22c0e4518555ca97151a2ee95c4a2021a3480297c5077c774ad066d4d51d",
+      "bytes": 948463,
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        296,
+        28,
+        804,
+        1285
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "More upright narrow stance, gun lowered diagonally in one hand, support hand withdrawn toward chest.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "isaac_walk1",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+      "sha256": "a035865eb885d61300378ffb985050de7b6deb4cf81080ec14edecd71324ff28",
+      "bytes": 874548,
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        192,
+        45,
+        946,
+        1262
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Forward stride with front heel near baseline and rear heel raised; long gun maintained at low ready.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "isaac_walk2",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+      "sha256": "2bf97ac3036e1718f39f268d8047e46dec70f9bdf326266722a127dde318adb0",
+      "bytes": 1754816,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "review_bbox_alpha_gt16": [
+        224,
+        69,
+        841,
+        1468
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Single supporting leg under body and opposite foot lifted forward; clearly differs from the long contact stride, although this is not a complete gait.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "isaac_reload",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png",
+      "sha256": "d2d630e3e977a53bc341d21b52f8f7f9d5bd91370372cbd84927f69ea561d796",
+      "bytes": 937490,
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        251,
+        41,
+        937,
+        1267
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Head tilted downward toward the large silver gun; separate magazine held beneath grip, clear single reload action.",
+      "framing": "full_body_and_equipment_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    },
+    {
+      "id": "isaac_select",
+      "pose": "select",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_select.png",
+      "sha256": "505efa00f70944616b405fd36fd46fac30afabea4a3c4c5e01d6cb96f3fd8094",
+      "bytes": 1759872,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "review_bbox_alpha_gt16": [
+        81,
+        15,
+        1199,
+        1244
+      ],
+      "review_edge_pixels_alpha_gt16": {
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "visual_review_completed": true,
+      "status": "accepted_with_general_limits",
+      "pose_observation": "Three-quarter bust with the same cap, face, jacket, white shirt, chain and long silver gun; intentional lower torso crop inside the canvas, not combat art.",
+      "framing": "intentional_selection_bust_crop_inside_canvas",
+      "no_painted_muzzle_flash_observed": true,
+      "reference_model_consistency": "accepted_at_visible_silhouette_level",
+      "blocking_findings": []
+    }
+  ],
+  "limitations": [
+    "Visible model/costume/silhouette acceptance does not certify canonical 1:1 fidelity, original animation, exact weapon mechanisms or every fine detail.",
+    "PNG hashes identify this reviewed snapshot only; a later pixel change requires renewed review.",
+    "Alpha max254 on isaac_walk2 is valid transparency. Warm preview halo in fully transparent RGB is not a visible background; the alpha channel was checked.",
+    "No gameplay, runtime anatomical-scale, selection-role routing or import test is claimed by this visual report. These remain the integration validator scope."
+  ],
+  "pixels_modified": false,
+  "narrative_followup_outside_lot11": {
+    "report": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/NARRATIVE_FIDELITE_FOLLOWUPS.json",
+    "scope_statement": "Combat and selection harmonized; narrative images are unchanged and not certified corrected.",
+    "entries": [
+      {
+        "id": "overkill_intro",
+        "fighter_id": "isaac",
+        "path": "assets/dossier_curien/saga/overkill_intro.png",
+        "sha256": "edda351cf3fc0e67a0d48c68e2bc5a0ab323ad5fa23f2ab120652058f15a026e",
+        "bytes": 2303983,
+        "visually_inspected": true,
+        "status": "visible_accessory_discontinuity_requires_followup",
+        "findings": [
+          "A close-up partial Isaac with cap/reflected face wears a black glove and a strapped/buckled sleeve cuff, whereas the source model and new combat drawings have bare hands and simple jacket cuffs.",
+          "His shirt and firearm are not visible here; no yellow-shirt or shotgun claim is made for this scene."
+        ],
+        "modified": false,
+        "counts_as_named_pose_resolution": false
+      },
+      {
+        "id": "overkill_rival",
+        "fighter_id": "isaac",
+        "path": "assets/dossier_curien/saga/overkill_rival.png",
+        "sha256": "14d5d171dbe988a6a19ec803fc5bcd6df390c6509cc4c79b9b80a65c1fb2fda0",
+        "bytes": 2536561,
+        "visually_inspected": true,
+        "status": "legacy_model_details_still_present",
+        "findings": [
+          "Isaac wears a yellow collared button shirt instead of the white crew-neck shirt and visible chain.",
+          "He carries the old pump shotgun instead of the long silver handgun used in the corrected model."
+        ],
+        "modified": false,
+        "counts_as_named_pose_resolution": false
+      },
+      {
+        "id": "overkill_ending",
+        "fighter_id": "isaac",
+        "path": "assets/dossier_curien/saga/overkill_ending.png",
+        "sha256": "7d1efcdf01a36e0a9e9f76f163362ac67433b1aac74342b72ba591da9be91ab7",
+        "bytes": 2257845,
+        "visually_inspected": true,
+        "status": "legacy_model_details_still_present",
+        "findings": [
+          "Isaac still wears the yellow collared button shirt and the former highly detailed lapelled jacket configuration.",
+          "No held firearm is visible; the confirmed mismatch here concerns clothing."
+        ],
+        "modified": false,
+        "counts_as_named_pose_resolution": false
+      }
+    ]
+  },
+  "landmark_spot_review": {
+    "scope": "Manual visual spot-check against already inspected native images plus read-only pixel sampling; not runtime validation.",
+    "root_calibration_review": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/isaac_review.json",
+    "root_calibration_review_sha256": "1f6a6df2a1264520f998d64b5170fd437dfff2e2d35799365d5d67b25e50887f",
+    "findings": [
+      {
+        "id": "isaac_recoil",
+        "head_axis_px": [
+          [
+            297,
+            98
+          ],
+          [
+            386,
+            260
+          ]
+        ],
+        "euclidean_span_px": 184.838,
+        "finding": "Points align with cap crown and beard/chin; no discrepancy beyond the recorded manual uncertainty observed."
+      },
+      {
+        "id": "isaac_reload",
+        "head_axis_px": [
+          [
+            608,
+            44
+          ],
+          [
+            635,
+            255
+          ]
+        ],
+        "euclidean_span_px": 212.72,
+        "finding": "Points align with tilted cap crown and beard/chin; no discrepancy beyond the recorded manual uncertainty observed."
+      },
+      {
+        "id": "isaac_contact",
+        "emitter_px": [
+          1158,
+          181
+        ],
+        "native_rgba": [
+          9,
+          8,
+          8,
+          251
+        ],
+        "finding": "Point lies in the dark visible muzzle opening of the full handgun."
+      }
+    ]
+  }
+}

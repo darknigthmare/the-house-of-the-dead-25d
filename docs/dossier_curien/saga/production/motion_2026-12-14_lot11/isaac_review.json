@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "reviewer": "root",
+  "review_scope": "Nine final native Isaac images seen individually, compared to preserved references and legacy gestures; source/native byte equality and alpha measured.",
+  "manual_landmark_uncertainty_px": 8,
+  "provisional": false,
+  "poses": {
+    "isaac_guard": {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "guard",
+      "reference_id": "isaac",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+      "head_crown_y_px": 53,
+      "chin_y_px": 248,
+      "pivot_px": [
+        601,
+        1257
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          288,
+          1256
+        ],
+        "front_shoe_support": [
+          875,
+          1249
+        ],
+        "barrel_review": [
+          919,
+          488
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Modèle corrigé, garde deux mains ; la seconde sortie allonge et épaissit la silhouette argent de l’arme après relecture indépendante.",
+      "head_landmark_span_px_review": 195,
+      "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938"
+    },
+    "isaac_windup": {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "windup",
+      "reference_id": "isaac",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+      "head_crown_y_px": 67,
+      "chin_y_px": 295,
+      "pivot_px": [
+        653,
+        1152
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          275,
+          1152
+        ],
+        "front_shoe_support": [
+          997,
+          1138
+        ],
+        "barrel_review": [
+          872,
+          554
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Préparation penchée vers l’avant, genoux fléchis, arme compacte près de la taille ; distincte de la garde.",
+      "head_landmark_span_px_review": 228,
+      "sha256": "e8632a2d7c41a10f2850b475914d09bb252f09b9eaf369539cbd0296155ae8da"
+    },
+    "isaac_contact": {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "contact",
+      "reference_id": "isaac",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+      "head_crown_y_px": 19,
+      "chin_y_px": 224,
+      "pivot_px": [
+        653,
+        1116
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          232,
+          1116
+        ],
+        "front_shoe_support": [
+          1011,
+          1107
+        ],
+        "barrel_review": [
+          1158,
+          181
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Appuis larges, bras tendus vers la droite et arme entière ; aucun flash peint. Le repère de bouche est dans l’orifice sombre vérifié en pixels.",
+      "emitter_px": [
+        1158,
+        181
+      ],
+      "emitter_uncertainty_px": 2,
+      "head_landmark_span_px_review": 205,
+      "sha256": "4bc6b1c8d2462b0cb950481844ebfd59c23b819084769d8cd27f096d64178c8d"
+    },
+    "isaac_recoil": {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "recoil",
+      "reference_id": "isaac",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+      "head_crown_y_px": 98,
+      "chin_y_px": 260,
+      "pivot_px": [
+        629,
+        1175
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          236,
+          1175
+        ],
+        "front_shoe_support": [
+          963,
+          1164
+        ],
+        "barrel_review": [
+          830,
+          377
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Torse et tête rejetés vers l’arrière, expression de réaction, arme retenue ; tête oblique mesurée sur deux axes.",
+      "head_axis_px": [
+        [
+          297,
+          98
+        ],
+        [
+          386,
+          260
+        ]
+      ],
+      "measurement_note": "Axe oblique sommet de casquette–base du menton/barbe ; la référence historique porte la même famille de couvre-chef. La seule projection verticale sous-estimerait la portée anatomique.",
+      "head_landmark_span_px_review": 184.8378,
+      "sha256": "6f17c51a0bb7f53b75eff7986a6ef3b69c9bcebfd634f1d3f9a9e0e9680f34f4"
+    },
+    "isaac_recovery": {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "recovery",
+      "reference_id": "isaac",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+      "head_crown_y_px": 28,
+      "chin_y_px": 232,
+      "pivot_px": [
+        552,
+        1280
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          390,
+          1280
+        ],
+        "front_shoe_support": [
+          674,
+          1276
+        ],
+        "barrel_review": [
+          707,
+          671
+        ],
+        "returning_left_hand": [
+          676,
+          460
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Reprise d’appui, arme abaissée et main libre revenant vers la prise ; distincte de la garde et du recul.",
+      "head_landmark_span_px_review": 204,
+      "sha256": "5f2a22c0e4518555ca97151a2ee95c4a2021a3480297c5077c774ad066d4d51d"
+    },
+    "isaac_walk1": {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "walk1",
+      "reference_id": "isaac",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+      "head_crown_y_px": 45,
+      "chin_y_px": 237,
+      "pivot_px": [
+        569,
+        1258
+      ],
+      "anchors_px": {
+        "rear_toe_support": [
+          340,
+          1243
+        ],
+        "front_heel_support": [
+          752,
+          1258
+        ],
+        "barrel_review": [
+          930,
+          497
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Foulée étendue, talon avant abaissé et talon arrière levé ; deux chaussures lisibles.",
+      "head_landmark_span_px_review": 192,
+      "sha256": "a035865eb885d61300378ffb985050de7b6deb4cf81080ec14edecd71324ff28"
+    },
+    "isaac_walk2": {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "walk2",
+      "reference_id": "isaac",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+      "head_crown_y_px": 69,
+      "chin_y_px": 274,
+      "pivot_px": [
+        400,
+        1464
+      ],
+      "anchors_px": {
+        "planted_shoe_support": [
+          344,
+          1464
+        ],
+        "raised_front_sole": [
+          656,
+          1368
+        ],
+        "barrel_review": [
+          789,
+          560
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Phase de passage, une jambe porte et l’autre pied est soulevé ; distincte de la foulée, sans certification de cycle complet.",
+      "head_landmark_span_px_review": 205,
+      "sha256": "2bf97ac3036e1718f39f268d8047e46dec70f9bdf326266722a127dde318adb0"
+    },
+    "isaac_reload": {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "reload",
+      "reference_id": "isaac",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png",
+      "head_crown_y_px": 44,
+      "chin_y_px": 255,
+      "pivot_px": [
+        598,
+        1264
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          324,
+          1264
+        ],
+        "front_shoe_support": [
+          813,
+          1257
+        ],
+        "barrel_review": [
+          873,
+          227
+        ],
+        "magazine": [
+          726,
+          463
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Chargeur distinct dans la main libre près de la poignée ; geste de jeu lisible, aucun mécanisme interne dessiné.",
+      "head_axis_px": [
+        [
+          608,
+          44
+        ],
+        [
+          635,
+          255
+        ]
+      ],
+      "measurement_note": "Tête légèrement abaissée vers les mains ; portée mesurée sur l’axe oblique de la tête.",
+      "head_landmark_span_px_review": 212.7205,
+      "sha256": "d2d630e3e977a53bc341d21b52f8f7f9d5bd91370372cbd84927f69ea561d796"
+    },
+    "isaac_select": {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "select",
+      "reference_id": "isaac",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_select.png",
+      "head_crown_y_px": 15,
+      "chin_y_px": 399,
+      "pivot_px": [
+        627,
+        1243
+      ],
+      "anchors_px": {
+        "eye_line": [
+          636,
+          218
+        ],
+        "collar_centre": [
+          697,
+          530
+        ],
+        "barrel_review": [
+          1187,
+          817
+        ]
+      },
+      "uncertainty_px": 8,
+      "visual_assessment": "Buste armé harmonisé, tête et arme entières ; cadrage bas volontaire à l’intérieur du canvas, non utilisé en combat.",
+      "runtime_role": "selection_illustration",
+      "calibration_used_by_runtime": false,
+      "intentional_lower_bust_crop": true,
+      "intentional_portrait_edge_contacts": [],
+      "lower_bust_crop_y_px": 1243,
+      "measurement_note": "Le portrait est ajusté au cadre de sélection ; hauteur anatomique, pivot et repères ne pilotent pas son placement en combat.",
+      "head_landmark_span_px_review": 384,
+      "sha256": "505efa00f70944616b405fd36fd46fac30afabea4a3c4c5e01d6cb96f3fd8094"
+    }
+  },
+  "findings": {
+    "blocking": [],
+    "model_changes": [
+      "Checked cloth flat cap",
+      "Plain white crew-neck T-shirt and small gold chain",
+      "Simple brown jacket collar and chest seam",
+      "Washed blue jeans and ochre-brown shoes",
+      "Long angular silver handgun consistently replacing the unsupported old shotgun"
+    ],
+    "fidelity_limitations": [
+      "Adaptation peinte pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+      "Le rendu promotionnel et le manuel vérifient les détails visibles ; les poses ne sont pas des images extraites de l’animation originale.",
+      "Le grand pistolet argent reprend la silhouette de la référence ; son modèle mécanique exact et les détails cachés ne sont pas certifiés.",
+      "Les deux dessins de marche distinguent une foulée et un passage avec pied levé ; ils ne constituent pas un cycle complet.",
+      "Les anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+    ],
+    "first_guard_revision_reason": "The first completed guard had a short generic pistol. Its successor was independently checked and accepted as a closer match to the original long angular silhouette.",
+    "calibration_scope": "Approximate anatomical display scale relative to the preserved legacy guard, with manually inspected ground contacts. It is not a measurement of canonical real-world height.",
+    "alpha_note": "Some previews show colored RGB under zero alpha. All nine final PNG have transparent pixels and their alpha>16 contour stays inside the canvas. Walk2 has maximum alpha254; native pixels are preserved."
+  },
+  "runtime_tests_claimed": false,
+  "canonical_1_to_1_certified": false
+}

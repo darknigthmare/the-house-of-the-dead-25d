@@ -1,0 +1,738 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "reviewer": "independent /root/hotd_audit",
+  "status": "accepted_evidence_consistent_with_explicit_environment_limits",
+  "scope": "Final read-only consistency review of frozen lot-11 production evidence, retained source files, import sidecars, logs, manifests and two narrative reports. No test, Godot process, builder, generation, export, commit or publication was run by this review. Only this REVIEW_FINAL.json is written.",
+  "source_baseline_commit": "334de2ade179ce40946988e4ff0b470afdb9cafc",
+  "evidence_checked_at": "2026-12-14T16:28:07.381519+01:00",
+  "freeze_coordination": {
+    "owner": "/root/publish_lot9",
+    "freeze_confirmed_before_final_checks": true,
+    "supplied_frozen_sha256": {
+      "VALIDATION": "c0bf3dc9cec2a667e85d0b9fb5e05744cbd28d88dd6dac00083ba9fcc2930fac",
+      "IMPORT_CHECKS": "48c1f528334501ba88ab2ab4801efcf035aa4f2c6b922e5086439c91ae74a36c",
+      "TESTED_INPUTS": "6c67c0b917bf34b4867065ffd1e1aa494c599959c18801b177a0b45343ec6e46"
+    },
+    "subsequent_filesystem_review_matches_supplied_hashes": true
+  },
+  "blocking_findings": [],
+  "consistency_findings": [],
+  "snapshot_review": {
+    "checkout_fingerprints_verified": 948,
+    "checkout_size_and_sha256_mismatches": 0,
+    "before_after_fingerprint_arrays_identical": true,
+    "declared_fixture_inputs": 885,
+    "declared_nonfixture_inputs": 63,
+    "scope": "948 available checkout files were rehashed and their byte sizes checked against the frozen TESTED_INPUTS record. The before-validation snapshot has the identical fingerprint array. The list is an input envelope, not a per-file execution trace.",
+    "snapshot_recorded_at": "2026-12-14T16:18:50+01:00",
+    "final_phase": "after_final_validation",
+    "fixture_rehashed_in_this_final_review": false,
+    "historical_fixture_match_claim": "The test owner recorded identical checkout/fixture inputs before tests and unchanged inputs after the successful final run. That historical receipt is preserved; the fixture was unavailable during the final independent hash pass."
+  },
+  "native_outputs": {
+    "pngs": 21,
+    "bytes": 26930032,
+    "unique_sha256": 21,
+    "lisa": 12,
+    "isaac": 9,
+    "combat_drawings": 19,
+    "selection_illustrations": 2,
+    "legacy_fidelity_corrections": 12,
+    "combat_corrections": 10,
+    "selection_corrections": 2,
+    "missing_named_poses_resolved": 9,
+    "exact_manifest_png_inventory": true,
+    "original_legacy_targets_verified": 12,
+    "original_legacy_target_hashes_match": true,
+    "active_png_hashes_match_independent_visual_reviews": true,
+    "current_review_did_not_edit_or_reencode_pixels": true
+  },
+  "registry": {
+    "source_entries": 113,
+    "active": 111,
+    "registered_revisions": 2,
+    "active_combat_poses": 106,
+    "active_selection_portraits": 5,
+    "historical_manifest_hashes_verified": 6,
+    "remaining_named_pose_gaps": 229,
+    "prior_named_pose_gaps": 238,
+    "resolved_this_lot": 9,
+    "preserved_closed_fidelity_followups": 4,
+    "open_fidelity_followups": 4,
+    "open_followups_count_as_named_pose_gaps": false,
+    "five_deferred_rogan_g_poses_still_missing": true,
+    "hotd3_rival_excluded_from_lisa_narrative_targets": true
+  },
+  "recorded_execution_results": {
+    "independently_rerun": false,
+    "source": "Hash-verified raw logs and frozen VALIDATION.json.",
+    "local_godot_version": "4.7.2.stable.official.ed1daf0bf",
+    "suites": {
+      "godot-motion": {
+        "checks": 710,
+        "failures": 0
+      },
+      "smoke-saga": {
+        "checks": 854,
+        "failures": 0
+      },
+      "saga-hud": {
+        "checks": 140,
+        "failures": 0
+      }
+    },
+    "godot_total_checks": 1704,
+    "godot_total_failures": 0,
+    "recorded_final_run_exit_codes_all_zero": true,
+    "recorded_final_run_diagnostics": [],
+    "node_manifest_sources": 113,
+    "node_manifest_active_visuals": 111,
+    "node_manifest_superseded_sources": 2,
+    "node_self_test_cases": 34,
+    "node_log_matches_receipt": true,
+    "changed_pack_scripts_parse_only_successes": 3,
+    "pack_export_executed": false,
+    "final_validation_runs": 9,
+    "hash_verified_run_log_references": 34,
+    "raw_logs_preserved_and_hashed": 39
+  },
+  "import_review": {
+    "repository_png_hashes_verified": 21,
+    "repository_sidecar_hashes_verified": 21,
+    "repository_sidecars_retain_declared_normal_processing": true,
+    "normal_processing": {
+      "compress/mode": 0,
+      "mipmaps/generate": false,
+      "process/fix_alpha_border": true,
+      "process/premult_alpha": false,
+      "process/size_limit": 0
+    },
+    "native_source_md5_matches_sidecars": 21,
+    "expected_pixel_results_in_preserved_log": 21,
+    "pixel_log_matches_import_receipt": true,
+    "expected_pixel_rule": "Cached RGBA bytes were compared to native RGBA after normal Godot fix_alpha_edges() in memory. All recorded alpha channels and dimensions match. Raw unprocessed RGB equality is explicitly not claimed.",
+    "historical_microproject_only_settings": {
+      "editor/import/use_multiple_threads": false,
+      "rendering/textures/lossless_compression/force_png": true
+    },
+    "checkout_project_sha256": "21fe2a409986523b567b5b28acffec386f85eef0df7530da7a0c22c8c9f99943",
+    "checkout_project_identical_to_baseline": true,
+    "checkout_project_contains_force_png_override": false,
+    "fixture_project_restoration": "IMPORT_CHECKS records fixture restoration to the same project.godot hash before the final runtime tests. The published file still matches that hash; the fixture itself cannot be re-read after the restart.",
+    "current_cache_rehash_performed": false,
+    "standard_fresh_import_verified_locally": false,
+    "standard_import_sigkill_cause_confirmed": false,
+    "interrupted_runs_preserved": true,
+    "isaac_windup_late_sigkill_retained_in_record": true,
+    "no_global_checkout_import_claimed": true
+  },
+  "environment_restart_limit": {
+    "restart_occurred_during_final_review": true,
+    "fixture_path": "/tmp/hotd-support-gallery-yptacn90",
+    "fixture_exists_after_restart": false,
+    "microproject_path": "/tmp/hotd-lot11-micro-import-aqi4cisr",
+    "microproject_exists_after_restart": false,
+    "temporary_original_generation_paths_unavailable": 21,
+    "unavailable_generation_paths": [
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-4a4d6dad-a260-4e9d-bdd1-eb6dcd2b21b7.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-e81224f1-06d1-402d-b561-518c6252bd1f.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-99b0909b-6e4f-472b-adb7-fd3f1d72f107.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-174cced5-c62e-456e-9cc8-97ab461cc570.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-8614b8d2-b227-4f96-9673-46cd7713e197.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-ce1313a9-5837-432b-8657-15c570492afa.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-8168b0e9-2e06-4128-964d-588f81a5ae92.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-09c703f6-fae7-4f77-a8ce-d939415e0c93.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-18935be2-b24e-4dda-a87d-c0d7e17f4e06.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-f72abfb4-38ca-43ca-a555-2ede85c2b0aa.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-46563422-7998-4b5b-a27c-36d1e3a3078a.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-c9fe740c-f001-4b29-9c09-51e4f0f22aa1.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-a35f1fae-a365-4084-a13b-9546eed08be8.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-54285278-7456-4087-9544-de4eaa6ee9dd.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-2e0b5d22-ae54-4ba1-aea9-dc871f17880b.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-d2d10166-3d5c-43db-a6d7-2cc04d839f88.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-ab9f1a3a-9d11-423b-b13f-e469288b2ebe.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-6cbb6146-c807-4abd-8ec4-f3b6347f4a87.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-fe99d852-c004-41dd-b793-c69e942775d3.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-c66a3b77-ccb4-4c62-a696-ef26337a62d7.png",
+      "/workspace/scratch/97f858a2aec8/generated_images/exec-d94f586f-629d-41e4-91cb-0fcdc6b1d481.png"
+    ],
+    "retained_evidence": "All 21 integrated native PNGs, 21 import sidecars, generation/visual-review receipts and raw validation logs remain available and match their recorded SHA256 values. NATIVE_CHECKS and IMPORT_CHECKS preserve the successful pre-restart native-output comparison.",
+    "limitation": "This review does not newly compare disappeared generation originals, cache binaries or fixture files. Their prior byte/pixel equality and test execution are evidenced by preserved receipts and logs, not by a post-restart reread.",
+    "fixture_recreated": false,
+    "tests_repeated": false
+  },
+  "ci_scope": {
+    "workflow": ".github/workflows/qa.yml",
+    "triggers": [
+      "pull_request",
+      "push:main"
+    ],
+    "configured_godot_version": "4.7.1",
+    "configured_node_version": 22,
+    "full_standard_import_before_godot_suites": true,
+    "motion_saga_hud_present": true,
+    "node_motion_and_self_test_present": true,
+    "continue_on_error_configured": false,
+    "project_force_png_override_committed": false,
+    "remote_run_checked_by_this_review": false,
+    "statement": "The workflow already covers standard full import, Motion, smoke Saga and HUD. Its result must be tied to the published final lot-11 commit. Local 4.7.2 execution with recovered PNG-encoded caches does not establish a fresh standard 4.7.1 CI import."
+  },
+  "report_review": {
+    "documents": [
+      "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+      "docs/dossier_curien/sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md"
+    ],
+    "local_markdown_links_verified": 19,
+    "cross_review_hash_references_verified": 30,
+    "numeric_cumulative_inventory": {
+      "curien_pngs": 519,
+      "pngs_lots7_to11": 80,
+      "bytes_lots7_to11": 84892450
+    },
+    "scope_consistent": true,
+    "cross_read_by": "/root/gary_art",
+    "cross_reader_found_blocking_statement": false,
+    "conclusions": [
+      "Combat and selection harmonization is explicit; five narrative illustrations and Rogan/G model work remain open.",
+      "hotd3_rival shows Death without Lisa and is explicitly excluded from Lisa correction targets.",
+      "The two rejected generation attempts remain working references, not extra delivered sprites or gap resolutions.",
+      "Lisa walk2 is a distinct passing phase; two walking drawings do not certify a complete animation.",
+      "The reports distinguish 111 active visuals from 106 combat poses plus five selection portraits.",
+      "The reports preserve exact source hierarchy, source-color uncertainty, manual calibration uncertainty and lack of 1:1 or exact weapon-mechanism certification.",
+      "Headless draw-call tests are not presented as an interactive graphical playthrough.",
+      "No new PCK/web export, deployment or standard CI success is claimed."
+    ]
+  },
+  "reviewed_artifacts": [
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/diff-check.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-cache-expected-pixel-probe.txt",
+      "bytes": 279,
+      "sha256": "a0cd815e620dfe1dac1c15fff61797da9c76fd8515c615b7c0ecaf738c90281b",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-cache-pixel-probe.txt",
+      "bytes": 626,
+      "sha256": "cbf436f9265fdd9900972b9a150038ecc4ec5dd879414096c816a9ddb8fc6706",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-import-pixels-attempt2.txt",
+      "bytes": 6155,
+      "sha256": "9e52872c939004724860000c93cc1e8ade525732fee9565731aac6dacd39a9b8",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-import-pixels.txt",
+      "bytes": 772,
+      "sha256": "79eedd72a072fe40d01af5f2b7e2ed993841aa2de6b0b05d09faa80ee241af78",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-incremental-import-attempt2.txt",
+      "bytes": 4599,
+      "sha256": "6a6f11f58443986d9b3c2715c18e3b057b74877042462e39d53ba080cd150ca8",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-incremental-import.txt",
+      "bytes": 4599,
+      "sha256": "6a6f11f58443986d9b3c2715c18e3b057b74877042462e39d53ba080cd150ca8",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-interrupted-cache-probe.txt",
+      "bytes": 280,
+      "sha256": "cedb93bb7820f4c00d3d6d58a75f1b0517fa988b319ee72340c342f0ae1eb6e6",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-micro-import-probe.txt",
+      "bytes": 1014,
+      "sha256": "375d836470e9e46b076086f83c6c180bd2fa8fc9bb79a6ef42cb26a85d833f7d",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-micro-lossless-png-probe.txt",
+      "bytes": 1629,
+      "sha256": "b8212809aeb273b8ddc0464bef0ff6d5e10dcf75d243260901df4a7062e3aeef",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-motion.txt",
+      "bytes": 109,
+      "sha256": "b0662ba26dd5418b9b1d4fa5ebbb0ac1b45bcfd3205faa328de459993cf0d454",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/godot-native-decode-probe.txt",
+      "bytes": 173,
+      "sha256": "478562306eb345ebc231ec1de2774955ce32570e43a1b45b30235155ee26ed1f",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-isaac_contact.txt",
+      "bytes": 1631,
+      "sha256": "02b28e1f0ac87876b2c9431d3d8bd56158455d1e49a7f7de801d5cd62b0cf6c2",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-isaac_guard.txt",
+      "bytes": 1629,
+      "sha256": "5b22294f54ee91410cdd3c37ee2f4f9165d126ea68cb244fc6ba91f7b5544aa7",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-isaac_recoil.txt",
+      "bytes": 1630,
+      "sha256": "d6359a2af1213f055705de123101634d7e4399aa425ca7e4ffe2b0d54bb8ed57",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-isaac_recovery.txt",
+      "bytes": 1632,
+      "sha256": "47af86f25ea0d162aa1f6f03859ab5d303756444a24ddb45622638f1a136a303",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-isaac_reload.txt",
+      "bytes": 1630,
+      "sha256": "b2aa601608a9223ad709b2fdfe2d8c56e43e28a8218236d7cf99aec61690cf50",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-isaac_select.txt",
+      "bytes": 1630,
+      "sha256": "5fc4ed2b41e15bd8094643637f118bbad41dd4193a136b9caf74cb7bfc14ccec",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-isaac_walk1.txt",
+      "bytes": 1629,
+      "sha256": "d65edf29c7ea501896ca999dccee5ec09123bf8d46e215abf5453c18890345e0",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-isaac_walk2.txt",
+      "bytes": 1629,
+      "sha256": "f167429e70beb10762df40776cee8527d4fa29f5b6932d26006de4d07b9c6ddb",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-isaac_windup.txt",
+      "bytes": 1630,
+      "sha256": "82a5c0f6244ae208d12caa5cb0fc7e72930c480db7562073a3e514f75b0e0991",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_block.txt",
+      "bytes": 1628,
+      "sha256": "cda1b47c4c6206a20c50aa45e8aed461a6cefed7e8e918f4673ee2200161fe5f",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_contact.txt",
+      "bytes": 1630,
+      "sha256": "e7a12ef8e77ff604020fdbbb07eb30479ef030a85b8956d5bc804241b1d10c15",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_crouch.txt",
+      "bytes": 1629,
+      "sha256": "bbe8df4ca91db30a41bece8eeefb783cecd06018d4bb76912b766ab753a13b4d",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_crouch_guard.txt",
+      "bytes": 1635,
+      "sha256": "fbc69a0132d98620779d0c60003d289eccdf5eecc48edc4befebe1d02eaa5191",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_guard.txt",
+      "bytes": 1628,
+      "sha256": "691c7f8061604ba87c57a6715a3e83b5e5a6a39f547f380e3eff612dccf2ca6c",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_recoil.txt",
+      "bytes": 1629,
+      "sha256": "51bfa4ce7fa52b1c5a9c4b8c9b0ea91998343ca0d3dd3c111fe88cb083f0c339",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_recovery.txt",
+      "bytes": 1631,
+      "sha256": "fe4c0040c09994d8556016df848486a71b970d9a12d9d1b68e2425df83c5709b",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_reload.txt",
+      "bytes": 1629,
+      "sha256": "aabf965f0f0ae7102cae49629f8b93609af88fec83179f2bf6db93a94660e4be",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_select.txt",
+      "bytes": 1629,
+      "sha256": "8c3f31edc9a4c4f56da1e5a2a2854d1572f16804635dbf882284893609e025a1",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_walk1.txt",
+      "bytes": 1628,
+      "sha256": "cb3d6901e51c9c51b2be4cd36ef8e8caa36d810712e3d995df577e61e2a3977b",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/micro-import-lisa_walk2.txt",
+      "bytes": 1628,
+      "sha256": "e62c0a9b9078609569ee7e775e5c47150680b77393790be6c597d4bd85005363",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/node-motion-self-test.txt",
+      "bytes": 49,
+      "sha256": "a79088b2b6b8148457e93a9c7667fb75ee64d17e0d37c1dfa5f87bb98808d4b8",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/node-motion.txt",
+      "bytes": 813,
+      "sha256": "3ded331dedc9351088f89d99157d3298e4887520c417dd38165a2caa2cf61f5f",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/parse-build-compat.txt",
+      "bytes": 73,
+      "sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/parse-build-pack.txt",
+      "bytes": 73,
+      "sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/parse-verify-pack.txt",
+      "bytes": 73,
+      "sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/saga-hud.txt",
+      "bytes": 106,
+      "sha256": "cc15c280d038c6d4ee2315fe9ba5f4f0c8a82b87138b481ed277cd5409d3133a",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/smoke-saga.txt",
+      "bytes": 110,
+      "sha256": "dc4a5aff1fc84eeb52327d6ec4bfc6285ce1d5afa1dce7fb933620f676bd15ea",
+      "role": "raw_log"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/VALIDATION.json",
+      "bytes": 13447,
+      "sha256": "c0bf3dc9cec2a667e85d0b9fb5e05744cbd28d88dd6dac00083ba9fcc2930fac",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/IMPORT_CHECKS.json",
+      "bytes": 66631,
+      "sha256": "48c1f528334501ba88ab2ab4801efcf035aa4f2c6b922e5086439c91ae74a36c",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/TESTED_INPUTS.json",
+      "bytes": 293385,
+      "sha256": "6c67c0b917bf34b4867065ffd1e1aa494c599959c18801b177a0b45343ec6e46",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/NATIVE_CHECKS.json",
+      "bytes": 10823,
+      "sha256": "30536ca89f638da29d5cc04a7c45ef954e45c53e2d95b34b85344788fc71509b",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/MANQUANTS.json",
+      "bytes": 164555,
+      "sha256": "4de59a868b9d762bae6b894e61356b3d9f487c6fc1e976ac1f01a5d25593a17e",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/calibration.json",
+      "bytes": 30525,
+      "sha256": "171ffd082dba18f7b9a561691d4fa2aade7d7ff351a53c480f9a7291e4a1da9e",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json",
+      "bytes": 219339,
+      "sha256": "e5d6193f4d3404427e68260f116f45cddb30dd537c7afe1b69a07506ccdfeb03",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/isaac_generation_inputs.json",
+      "bytes": 64724,
+      "sha256": "50fa25b3ae873078509bb6c53f4e92cd19b299fb4ad767f74021a9429fdd0d69",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/lisa_generation_inputs.json",
+      "bytes": 161970,
+      "sha256": "58d42aec2242dd5418a13764d3528d5cf374c5695303af0256c10c5c67d25dc2",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/isaac_review.json",
+      "bytes": 11113,
+      "sha256": "1f6a6df2a1264520f998d64b5170fd437dfff2e2d35799365d5d67b25e50887f",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/lisa_review.json",
+      "bytes": 18660,
+      "sha256": "995e8007ee58f396a94a532ba8967dbb44b1d93b1e84a5e394dc3ceba2827cd1",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/isaac_independent_visual_review.json",
+      "bytes": 17087,
+      "sha256": "145366269b1dabbb21f5d26a16d99b5d20da620be67168ee663e572f477fb54a",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/lisa_independent_visual_review.json",
+      "bytes": 21052,
+      "sha256": "2c190c619081b301db705a1221405bb667fa2132c404379468edbe2cb58cf799",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/BUILDER_PLAN_INDEPENDENT_REVIEW.json",
+      "bytes": 6755,
+      "sha256": "de23c2eb7e597ed634fc1fe9266b7277d68db935b7ff421390b05850468c78cf",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/build_manifest.py",
+      "bytes": 30126,
+      "sha256": "5b5f05fe811e913443e259406a7a2d10a6b05bab7e981adc6817d39f9f520ab0",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/selection_plan.json",
+      "bytes": 14758,
+      "sha256": "57f0a195aeedcc543b5b271b3d4f3d11c4c0885b8390c4fbfe3967a2f6a4b490",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/NARRATIVE_FIDELITE_FOLLOWUPS.json",
+      "bytes": 5433,
+      "sha256": "61fc21a7961ce3e3bdebf56b19d6366eaed66da2efebbdcad77d4d9942c7b5c4",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/ROGAN_G_FIDELITY_FOLLOWUP.json",
+      "bytes": 29396,
+      "sha256": "ebb805c512ed7f6f9681744c27635272e922589bd05708126a2645030f821487",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/verify_import_pixels.gd",
+      "bytes": 2727,
+      "sha256": "7b8238bd99743290f8deb74091dfeafbb3b68831345aaecd4557bec946bb42e0",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/SOURCE_STORAGE_LINKS.json",
+      "bytes": 212484,
+      "sha256": "005fd2f2f715e762c61c3633a93b4727ed38f4dfcb442cd84e59085af96794b6",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/CACHE_TEMP_CLEANUP.json",
+      "bytes": 3109,
+      "sha256": "4d750d3a01fa3939ab18a3057b2bfe513a9790c883a2151989b785f7c37dc6d2",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/IMPORT_RECOVERY.json",
+      "bytes": 2438,
+      "sha256": "6d8df8aa1fd5969d7474ed45ebc43c926d4090430d846efe9e0cf4f0bfa262f5",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/MICRO_IMPORT_COMPLETE.json",
+      "bytes": 769,
+      "sha256": "2fb146a0a3140c3b0c0b6016a8e78484057b9c172a6dd1aa3aa3ae015c74a83a",
+      "role": "production_evidence"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/MICRO_IMPORT_PREPARATION.json",
+      "bytes": 1984,
+      "sha256": "de02daffb342588ae662b84956da81cf741876cc8a5332fa3e4a52b8bde0a23e",
+      "role": "production_evidence"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot11.json",
+      "bytes": 75302,
+      "sha256": "bfbc6341839a06076a2cdc3b9d9203c646dc9ffcd21ba713f1c82afeab430caa",
+      "role": "reviewed_source"
+    },
+    {
+      "path": "project.godot",
+      "bytes": 2330,
+      "sha256": "21fe2a409986523b567b5b28acffec386f85eef0df7530da7a0c22c8c9f99943",
+      "role": "reviewed_source"
+    },
+    {
+      "path": ".github/workflows/qa.yml",
+      "bytes": 2879,
+      "sha256": "8629f3ef1fc231d2e92c7b88a4ff3f7f20ef280d6d3893237cd496efa63a3a08",
+      "role": "reviewed_source"
+    },
+    {
+      "path": "package.json",
+      "bytes": 2645,
+      "sha256": "84753957b23dbe358d8140104fb16907988b3f9c1b975a7c22bcf92af7bdc71c",
+      "role": "reviewed_source"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot11/BILAN_LOT.md",
+      "bytes": 9472,
+      "sha256": "d05e36b3b0571cc146f8aebc99baba2b444a30ebc2be40f62078b5c6ea6b2ae1",
+      "role": "reviewed_source"
+    },
+    {
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/FIDELITE_LOT11.md",
+      "bytes": 8001,
+      "sha256": "e4e56430ce46795e97ad46b15ad88aa78cb35c3df19f0e8bbdd8bfa3599c1127",
+      "role": "reviewed_source"
+    }
+  ],
+  "exact_native_asset_snapshot": [
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+      "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864",
+      "bytes": 1692669
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+      "sha256": "f43b5efae1d871734b295b24fc07c088e736e955f1321fe8a515f3cef422a687",
+      "bytes": 794266
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+      "sha256": "337093e904afcdea63785b750e86c4597cd5bf4f1c33fc4910f75c35103f5631",
+      "bytes": 817754
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+      "sha256": "c162dd9602cb0980d18692e0195677887cf1c6b19b4092dd3187d6721d31c7fc",
+      "bytes": 788961
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+      "sha256": "7ddcf8f03e1ab145696f5215559c5065483fe3230db7acb2dd6bf2ff2dff2233",
+      "bytes": 721181
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+      "sha256": "169c308f5c75d2e1b7bdae4983b414f660c6512e31787feaab8b8dc325f8e079",
+      "bytes": 1686770
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_select.png",
+      "sha256": "fcfe110f379fb28d41b41efb90704d8c9fe8792a9f708a89f5c4230aca891f1b",
+      "bytes": 1391213
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+      "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938",
+      "bytes": 991645
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+      "sha256": "e8632a2d7c41a10f2850b475914d09bb252f09b9eaf369539cbd0296155ae8da",
+      "bytes": 1173841
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+      "sha256": "4bc6b1c8d2462b0cb950481844ebfd59c23b819084769d8cd27f096d64178c8d",
+      "bytes": 1073049
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+      "sha256": "6f17c51a0bb7f53b75eff7986a6ef3b69c9bcebfd634f1d3f9a9e0e9680f34f4",
+      "bytes": 986523
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_select.png",
+      "sha256": "505efa00f70944616b405fd36fd46fac30afabea4a3c4c5e01d6cb96f3fd8094",
+      "bytes": 1759872
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+      "sha256": "a304ee6c43369b885c7a3488a266b775c62e5363181f4257f6cf56ce593a5f34",
+      "bytes": 1691972
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+      "sha256": "684d1aaacc0176e2393a093a342aa981a76599f70fa49236ca4490699fded90a",
+      "bytes": 1803282
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+      "sha256": "6f8e2e46d342fa95808f426b545f3dc0db88695e6dc74fcb65f967a07f491bd0",
+      "bytes": 1705111
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+      "sha256": "c1b2f15cada68a4d38a6a50fc2d6c196a47269c87160c1e3cb82698f2381280c",
+      "bytes": 1852932
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png",
+      "sha256": "850d8f55804252a25f5d6d9d2592e27ebbfb81a427290f6e3f8f18516f1f2f27",
+      "bytes": 1483674
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+      "sha256": "5f2a22c0e4518555ca97151a2ee95c4a2021a3480297c5077c774ad066d4d51d",
+      "bytes": 948463
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+      "sha256": "a035865eb885d61300378ffb985050de7b6deb4cf81080ec14edecd71324ff28",
+      "bytes": 874548
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+      "sha256": "2bf97ac3036e1718f39f268d8047e46dec70f9bdf326266722a127dde318adb0",
+      "bytes": 1754816
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png",
+      "sha256": "d2d630e3e977a53bc341d21b52f8f7f9d5bd91370372cbd84927f69ea561d796",
+      "bytes": 937490
+    }
+  ],
+  "limits": [
+    "This is an evidence consistency review, not a repeat execution of the recorded suites.",
+    "The temporary fixture, microproject, imported cache binaries and original temporary generation outputs disappeared during the environment restart; final rehashing covers retained checkout files.",
+    "Preserved raw logs show successful prior tests on the recorded inputs; they do not prove an unexecuted new export, fresh standard import or interactive playthrough.",
+    "The CI uses Godot4.7.1; the preserved local logs use Godot4.7.2. No new remote CI result was queried in this review.",
+    "Visual fidelity, head landmarks and pose support are reviewed manually and do not certify canonical1:1 fidelity, full animation or weapon engineering."
+  ]
+}

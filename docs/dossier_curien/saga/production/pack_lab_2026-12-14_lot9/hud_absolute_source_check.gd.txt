@@ -1,0 +1,26 @@
+extends SceneTree
+
+func _initialize() -> void:
+	var source_path := "/workspace/scratch/eaf7c0681a0b/hotd/src/dossier_curien/saga_hud.gd"
+	var manifest_path := "/workspace/scratch/eaf7c0681a0b/hotd/data/assets/dossier_curien_support_2026-12-14_lot7.json"
+	var contract: Resource = ResourceLoader.load(source_path, "GDScript")
+	var source_loaded: bool = contract is GDScript and contract.can_instantiate()
+	if not source_loaded:
+		printerr("ABSOLUTE HUD SOURCE: script could not be instantiated")
+		quit(1)
+		return
+	var data: Dictionary = JSON.parse_string(FileAccess.get_file_as_string(manifest_path))
+	var bullet := {}
+	var neighbour := {}
+	for entry: Dictionary in data.assets:
+		if entry.id == "hotd2_bullet_round": bullet = entry
+		if entry.id == "hotd2_life_flame": neighbour = entry
+	var accepted: bool = not bullet.is_empty() and contract.is_ammunition_entry(bullet)
+	var refused: bool = not neighbour.is_empty() and not contract.is_ammunition_entry(neighbour)
+	var isolated: bool = not FileAccess.file_exists("res://src/dossier_curien/saga_hud.gd")
+	var result := {"source_loaded": source_loaded, "project_has_local_hud_copy": not isolated,
+		"absolute_resource_path": contract.resource_path, "bullet_id": bullet.get("id", ""),
+		"bullet_accepted": accepted, "neighbour_id": neighbour.get("id", ""),
+		"neighbour_refused": refused, "checks": 4, "failures": int(not source_loaded) + int(not isolated) + int(not accepted) + int(not refused)}
+	print("ABSOLUTE HUD SOURCE: " + JSON.stringify(result))
+	quit(0 if source_loaded and isolated and accepted and refused else 1)

@@ -1,0 +1,22 @@
+{
+  "name": "smoke-saga",
+  "attempt": 1,
+  "command": [
+    "godot",
+    "--headless",
+    "--path",
+    "/tmp/hotd-support-gallery-yptacn90",
+    "--script",
+    "res://scripts/smoke_dossier_saga.gd"
+  ],
+  "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+  "started_at": "2026-12-14T16:19:53+01:00",
+  "exit_code": 0,
+  "seconds": 9.542,
+  "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/qa_logs/smoke-saga.txt",
+  "sha256": "dc4a5aff1fc84eeb52327d6ec4bfc6285ce1d5afa1dce7fb933620f676bd15ea",
+  "diagnostics": [],
+  "summary_lines": [
+    "DOSSIER SAGA: 854 checks, 0 failures"
+  ]
+}

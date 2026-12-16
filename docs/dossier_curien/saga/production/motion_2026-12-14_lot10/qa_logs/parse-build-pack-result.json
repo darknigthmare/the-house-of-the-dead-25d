@@ -1,0 +1,19 @@
+{
+  "name": "parse-build-pack",
+  "command": [
+    "godot",
+    "--headless",
+    "--path",
+    "/tmp/hotd-support-gallery-yptacn90",
+    "--script",
+    "res://scripts/build_dossier_curien_pack.gd",
+    "--check-only"
+  ],
+  "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+  "exit_code": 0,
+  "seconds": 0.306,
+  "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/parse-build-pack.txt",
+  "sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+  "diagnostics": [],
+  "summary_lines": []
+}

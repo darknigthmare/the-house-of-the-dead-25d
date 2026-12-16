@@ -226,7 +226,9 @@ func invalid_gallery_data() -> void:
 
 func gallery_extension() -> void:
 	var extension_entries := []
-	for path: String in EXPECTED_GALLERY:
+	var expected_gallery: Dictionary = EXPECTED_GALLERY.duplicate()
+	expected_gallery[Bestiary.SUPPORT_MANIFEST] = ["hotd2_bullet_round", "hotd2_chamber_plus2", "hotd2_gem", "hotd2_life_flame", "scarlet_dawn_drake_dagger", "scarlet_dawn_life_case"]
+	for path: String in expected_gallery:
 		check(FileAccess.file_exists(path), "Every gallery manifest ships with the source project: " + path)
 		if not FileAccess.file_exists(path): continue
 		var parsed = JSON.parse_string(FileAccess.get_file_as_string(path))
@@ -235,10 +237,11 @@ func gallery_extension() -> void:
 		var declared := []
 		for entry in parsed.assets: declared.append(str(entry.id))
 		declared.sort()
-		check(declared == EXPECTED_GALLERY[path], "Every delivered subject is declared exactly once: " + path)
+		check(declared == expected_gallery[path], "Every delivered subject is declared exactly once: " + path)
 		extension_entries.append_array(parsed.assets)
 	a.bestiary.select_filter(a,0)
-	check(a.bestiary.assets.size() == 93, "Native gallery preserves the previous eighty-nine cards and adds four static Saturn/PC Mode studies")
+	var support_entries: Array = a.bestiary.assets.filter(func(entry): return str(entry.get("category", "")) in Bestiary.SUPPORT_CATEGORIES)
+	check(a.bestiary.assets.size() == 99 and support_entries.size() == 6 and a.bestiary.assets.size() - support_entries.size() == 93, "Native gallery keeps ninety-three historical character cards separate from six archival objects, projectiles and HUD assets")
 	var loaded := {}
 	var loaded_indices := {}
 	for index in a.bestiary.assets.size():
@@ -258,6 +261,11 @@ func gallery_extension() -> void:
 		if not loaded.has(entry.id): continue
 		var item: Dictionary = loaded[entry.id]
 		check(a.bestiary.fighter_id(item) < 0 and a.bestiary.role_label(item).contains("non jouable"), "New card remains explicitly non-playable: " + str(entry.id))
+		if str(item.get("category", "")) in Bestiary.SUPPORT_CATEGORIES:
+			if entry.id == "hotd2_bullet_round":
+				check(Bestiary.EpisodeHud.is_ammunition_entry(item), "Cartouche card declares only its reviewed HOTD2 ammunition display")
+			else:
+				check(item.get("gameplay_enabled", true) == false and item.get("integration_status", "") == "archive_only" and not item.get("hud_enabled", false), "Other support artwork remains archive-only: " + str(entry.id))
 		var texture: Texture2D = ResourceLoader.load(item.path)
 		check(texture is Texture2D, "Native gallery texture loads: " + str(entry.id))
 		if texture is Texture2D:
@@ -265,9 +273,13 @@ func gallery_extension() -> void:
 		games[a.bestiary.family(item)] = str(item.id)
 		a.bestiary.detail(a, int(loaded_indices[entry.id]))
 		var playable_button := false
+		var irrelevant_combat_copy := false
 		for child in a.box.get_children():
 			if child is Button and child.text.begins_with("Jouer"): playable_button = true
+			if child is Label and child.text.contains("animations de combat"): irrelevant_combat_copy = true
 		check(not playable_button and a.phase == "bestiary_detail", "Static subject opens its detail without a Play action: " + str(entry.id))
+		if str(item.get("category", "")) in Bestiary.SUPPORT_CATEGORIES:
+			check(not irrelevant_combat_copy, "Support details describe archival material instead of missing fighter animations: " + str(entry.id))
 		await verify_sheet_layout("Gallery detail " + str(entry.id))
 	a.bestiary.show(a)
 	for game in games:
