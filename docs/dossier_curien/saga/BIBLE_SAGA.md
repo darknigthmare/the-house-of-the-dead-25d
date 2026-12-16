@@ -34,6 +34,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Réconciliation des ressources runtime](AUDIT_RECONCILIATION_RUNTIME_2026-12-16.md)
 - [Réconciliation des supports lot 7](AUDIT_RECONCILIATION_SUPPORTS_LOT7_2026-12-16.md)
 - [Contrôle des tailles de galerie](AUDIT_TAILLES_GALERIE_2026-12-16.md)
+- [File de production JSON — 349 tâches](production/QUEUE_ASSETS_2026-12-16.json)
 
 
 
