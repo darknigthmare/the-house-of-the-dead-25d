@@ -24,6 +24,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Backlog directionnel V3](AUDIT_BACKLOG_V3_2026-12-16.md)
 - [Atlas directionnels V2](AUDIT_ATLAS_V2_2026-12-16.md)
 - [Familles de personnages ouvertes](AUDIT_FAMILLES_PERSONNAGES_2026-12-16.md)
+- [Props et interactions](AUDIT_PROPS_INTERACTIONS_2026-12-16.md)
 
 
 
