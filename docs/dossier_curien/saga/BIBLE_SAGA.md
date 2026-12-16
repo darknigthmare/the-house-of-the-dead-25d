@@ -19,6 +19,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Backlog individuel des poses](AUDIT_BACKLOG_POSES_2026-12-16.md)
 - [Bases et costumes](AUDIT_BASES_COSTUMES_2026-12-16.md)
 - [Supports et consommateurs](AUDIT_SUPPORTS_CONSOMMATEURS_2026-12-16.md)
+- [Boss et phases](AUDIT_BOSS_PHASES_2026-12-16.md)
 
 
 
