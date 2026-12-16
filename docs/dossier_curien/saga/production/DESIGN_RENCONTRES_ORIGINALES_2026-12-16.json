@@ -1,0 +1,1268 @@
+{
+  "schema_version": 1,
+  "canon": false,
+  "status": "proposed_design",
+  "source_blob": "c35817902b609148b9e88e5a87537415c9feaee8",
+  "encounters": [
+    {
+      "id": "oc_encounter_1",
+      "stage": {
+        "name": "Poste AMS condamné",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Agent contaminé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Sentinel",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "charge au bouclier",
+        "phase_2": "blindage frontal",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "flanc exposé",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "pression rapprochée",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_2",
+      "stage": {
+        "name": "Quai de quarantaine",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Docker mutant",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Ferryman",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "attaque depuis l'eau",
+        "phase_2": "immersion",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "branchies",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "contrôle de zone",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_3",
+      "stage": {
+        "name": "Clinique isolée",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Patient perfusé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Suture",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "bras extensibles",
+        "phase_2": "suture régénérante",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "nœuds organiques",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "attaque à distance",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_4",
+      "stage": {
+        "name": "Centre de tri",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Ouvrier contaminé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Compactor",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "presse mobile",
+        "phase_2": "compression du terrain",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "vérins",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "pression rapprochée",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_5",
+      "stage": {
+        "name": "Archives souterraines",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Gardien aveugle",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Archivist",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "échos sonores",
+        "phase_2": "obscurité",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "organe auditif",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "contrôle de zone",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_6",
+      "stage": {
+        "name": "Station de pompage",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Mutant amphibie",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Siphon",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "jets liquides",
+        "phase_2": "inondation",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "pompes",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "attaque à distance",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_7",
+      "stage": {
+        "name": "Serre expérimentale",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Hôte végétal",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Briar",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "lianes",
+        "phase_2": "croissance",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "bulbe",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "pression rapprochée",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_8",
+      "stage": {
+        "name": "Dépôt ferroviaire",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Aiguilleur mutant",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Switchback",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "changement de voie",
+        "phase_2": "wagon mobile",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "articulation",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "contrôle de zone",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_9",
+      "stage": {
+        "name": "Parking effondré",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Vigile blindé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Warden",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "charge lourde",
+        "phase_2": "blindage fissuré",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "dos",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "attaque à distance",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_10",
+      "stage": {
+        "name": "Laboratoire cryogénique",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Sujet cryogénique",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Rime",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "souffle froid",
+        "phase_2": "givre au sol",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "cœur thermique",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "pression rapprochée",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_11",
+      "stage": {
+        "name": "Usine de filtration",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Porteur de filtre",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Filter",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "nuage toxique fictif",
+        "phase_2": "filtration inversée",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "membrane",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "contrôle de zone",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_12",
+      "stage": {
+        "name": "Salle des générateurs",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Technicien électrifié",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Dynamo",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "arcs électriques",
+        "phase_2": "surcharge",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "isolateurs",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "attaque à distance",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_13",
+      "stage": {
+        "name": "Morgue industrielle",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Brancardier mutant",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Pallbearer",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "bras multiples",
+        "phase_2": "brancards mobiles",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "torse",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "pression rapprochée",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_14",
+      "stage": {
+        "name": "Tour de surveillance",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Guetteur mutant",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Watchtower",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "balayage lumineux",
+        "phase_2": "rotation",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "capteur",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "contrôle de zone",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_15",
+      "stage": {
+        "name": "Centre de télécommunications",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Hôte câblé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Relay",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "impulsions",
+        "phase_2": "relais multiples",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "antenne",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "attaque à distance",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_16",
+      "stage": {
+        "name": "Atelier de prothèses",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Mutant prothétique",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Artificer",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "prothèses interchangeables",
+        "phase_2": "perte de bras",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "connecteurs",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "pression rapprochée",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_17",
+      "stage": {
+        "name": "Tunnel de maintenance",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Rampant fouisseur",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Burrow",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "fouissement",
+        "phase_2": "émergence",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "tête",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "contrôle de zone",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_18",
+      "stage": {
+        "name": "Réservoir biologique",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Porteur de spores",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Bloom",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "spores fictives",
+        "phase_2": "floraison",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "sacs",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "attaque à distance",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_19",
+      "stage": {
+        "name": "Chambre de confinement",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Sujet cuirassé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Lock",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "verrouillage du terrain",
+        "phase_2": "rupture de carapace",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "jointures",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "pression rapprochée",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    },
+    {
+      "id": "oc_encounter_20",
+      "stage": {
+        "name": "Observatoire de recherche",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Hôte photosensible",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Eclipse",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      },
+      "boss_design": {
+        "phase_1": "ombre et lumière",
+        "phase_2": "alternance lumineuse",
+        "phase_3": "intensification avec fenêtre de vulnérabilité",
+        "weakpoint": "organe photosensible",
+        "telegraph": "signal visuel et sonore distinct",
+        "counterplay": "esquive ou interruption selon mode",
+        "parts_review": true
+      },
+      "stage_design": {
+        "parallax": [
+          "architecture lointaine",
+          "surface jouable et obstacles",
+          "éléments proches"
+        ],
+        "hazard_policy": "signal préalable, désactivable en tournoi",
+        "route": "entrée, rencontre ennemie, arène boss, sortie"
+      },
+      "enemy_design": {
+        "role": "contrôle de zone",
+        "states": [
+          "idle",
+          "locomotion",
+          "attack",
+          "hit",
+          "defeat"
+        ],
+        "detachable_parts": "à définir selon anatomie"
+      }
+    }
+  ]
+}
