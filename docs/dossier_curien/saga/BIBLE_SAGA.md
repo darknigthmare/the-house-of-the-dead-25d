@@ -41,6 +41,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [File de production des supports — 70 tâches](production/QUEUE_SUPPORTS_2026-12-16.json)
 - [File de production des véhicules et machines — 29 entrées](production/QUEUE_VEHICLES_2026-12-16.json)
 - [File de production audio et VFX — 39 entrées](production/QUEUE_AUDIO_VFX_2026-12-16.json)
+- [Index directeur des sept files de production](production/QUEUE_INDEX_2026-12-16.json)
 
 
 
