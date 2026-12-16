@@ -48,6 +48,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Extension originale — supers, finishers et dialogues](production/DESIGN_SUPERS_FINISHERS_ORIGINAUX_2026-12-16.json)
 - [Extension originale — Tag Assist et supers duo](production/DESIGN_TAG_DUO_ORIGINAUX_2026-12-16.json)
 - [Extension originale — championnat Tag Team](production/DESIGN_CHAMPIONNAT_TAG_2026-12-16.json)
+- [Extension originale — archives interactives, bonus et QTE](production/DESIGN_ARCHIVES_BONUS_2026-12-16.json)
 
 
 
