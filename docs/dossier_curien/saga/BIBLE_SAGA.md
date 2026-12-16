@@ -27,6 +27,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Props et interactions](AUDIT_PROPS_INTERACTIONS_2026-12-16.md)
 - [Backlog des arènes ouvertes](AUDIT_BACKLOG_ARENES_2026-12-16.md)
 - [Séquences de campagne](AUDIT_SEQUENCES_CAMPAGNE_2026-12-16.md)
+- [Registre directeur de production](REGISTRE_DIRECTEUR_PRODUCTION_2026-12-16.md)
 
 
 
