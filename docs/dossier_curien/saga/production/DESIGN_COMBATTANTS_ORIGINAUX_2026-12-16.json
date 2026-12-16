@@ -1,0 +1,618 @@
+{
+  "schema_version": 1,
+  "canon": false,
+  "status": "proposed",
+  "source_blob": "c35817902b609148b9e88e5a87537415c9feaee8",
+  "characters": [
+    {
+      "id": "oc_hero_1",
+      "name": "Mara Voss",
+      "role": "AMS",
+      "style": "Pistolet et esquive",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ],
+      "story": {
+        "intro": "Recherche un agent disparu",
+        "rival": "Elias Ward",
+        "ending": "Extraction du témoin"
+      },
+      "combat": {
+        "specials": [
+          "Tir de couverture",
+          "Esquive latérale",
+          "Contre AMS"
+        ],
+        "normals": [
+          "light",
+          "medium",
+          "heavy",
+          "crouch",
+          "air"
+        ],
+        "defense": [
+          "block",
+          "crouch_guard",
+          "evade"
+        ],
+        "meter": "shared combat meter",
+        "super": "unique cinematic to design",
+        "finisher": "unique noninteractive cinematic to design",
+        "balance": "prototype only"
+      },
+      "art": {
+        "costumes": [
+          "role_default",
+          "survivor_variant"
+        ],
+        "required_views": [
+          "front",
+          "side",
+          "back"
+        ],
+        "parts": [
+          "body",
+          "head",
+          "arms",
+          "equipment"
+        ],
+        "reference_policy": "original design, no official identity"
+      }
+    },
+    {
+      "id": "oc_hero_2",
+      "name": "Elias Ward",
+      "role": "AMS",
+      "style": "Fusil et couverture",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ],
+      "story": {
+        "intro": "Protège le convoi",
+        "rival": "Mara Voss",
+        "ending": "Évacuation du convoi"
+      },
+      "combat": {
+        "specials": [
+          "Salve contrôlée",
+          "Garde mobile",
+          "Percée"
+        ],
+        "normals": [
+          "light",
+          "medium",
+          "heavy",
+          "crouch",
+          "air"
+        ],
+        "defense": [
+          "block",
+          "crouch_guard",
+          "evade"
+        ],
+        "meter": "shared combat meter",
+        "super": "unique cinematic to design",
+        "finisher": "unique noninteractive cinematic to design",
+        "balance": "prototype only"
+      },
+      "art": {
+        "costumes": [
+          "role_default",
+          "survivor_variant"
+        ],
+        "required_views": [
+          "front",
+          "side",
+          "back"
+        ],
+        "parts": [
+          "body",
+          "head",
+          "arms",
+          "equipment"
+        ],
+        "reference_policy": "original design, no official identity"
+      }
+    },
+    {
+      "id": "oc_hero_3",
+      "name": "Nadia Sorel",
+      "role": "Médecin",
+      "style": "Secours et contrôle",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ],
+      "story": {
+        "intro": "Cherche un traitement",
+        "rival": "Anton Weiss",
+        "ending": "Sauvetage des patients"
+      },
+      "combat": {
+        "specials": [
+          "Brume de secours",
+          "Repli médical",
+          "Neutralisation"
+        ],
+        "normals": [
+          "light",
+          "medium",
+          "heavy",
+          "crouch",
+          "air"
+        ],
+        "defense": [
+          "block",
+          "crouch_guard",
+          "evade"
+        ],
+        "meter": "shared combat meter",
+        "super": "unique cinematic to design",
+        "finisher": "unique noninteractive cinematic to design",
+        "balance": "prototype only"
+      },
+      "art": {
+        "costumes": [
+          "role_default",
+          "survivor_variant"
+        ],
+        "required_views": [
+          "front",
+          "side",
+          "back"
+        ],
+        "parts": [
+          "body",
+          "head",
+          "arms",
+          "equipment"
+        ],
+        "reference_policy": "original design, no official identity"
+      }
+    },
+    {
+      "id": "oc_hero_4",
+      "name": "Victor Hale",
+      "role": "Sécurité EFI",
+      "style": "Bouclier et riposte",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ],
+      "story": {
+        "intro": "Refuse un ordre de confinement",
+        "rival": "Leon Mercer",
+        "ending": "Ouverture du refuge"
+      },
+      "combat": {
+        "specials": [
+          "Charge au bouclier",
+          "Parade",
+          "Riposte blindée"
+        ],
+        "normals": [
+          "light",
+          "medium",
+          "heavy",
+          "crouch",
+          "air"
+        ],
+        "defense": [
+          "block",
+          "crouch_guard",
+          "evade"
+        ],
+        "meter": "shared combat meter",
+        "super": "unique cinematic to design",
+        "finisher": "unique noninteractive cinematic to design",
+        "balance": "prototype only"
+      },
+      "art": {
+        "costumes": [
+          "role_default",
+          "survivor_variant"
+        ],
+        "required_views": [
+          "front",
+          "side",
+          "back"
+        ],
+        "parts": [
+          "body",
+          "head",
+          "arms",
+          "equipment"
+        ],
+        "reference_policy": "original design, no official identity"
+      }
+    },
+    {
+      "id": "oc_hero_5",
+      "name": "Iris Chen",
+      "role": "Ingénieure",
+      "style": "Drones et pièges",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ],
+      "story": {
+        "intro": "Récupère les données EFI",
+        "rival": "Anton Weiss",
+        "ending": "Archivage des preuves"
+      },
+      "combat": {
+        "specials": [
+          "Drone de repérage",
+          "Leurre",
+          "Impulsion technique"
+        ],
+        "normals": [
+          "light",
+          "medium",
+          "heavy",
+          "crouch",
+          "air"
+        ],
+        "defense": [
+          "block",
+          "crouch_guard",
+          "evade"
+        ],
+        "meter": "shared combat meter",
+        "super": "unique cinematic to design",
+        "finisher": "unique noninteractive cinematic to design",
+        "balance": "prototype only"
+      },
+      "art": {
+        "costumes": [
+          "role_default",
+          "survivor_variant"
+        ],
+        "required_views": [
+          "front",
+          "side",
+          "back"
+        ],
+        "parts": [
+          "body",
+          "head",
+          "arms",
+          "equipment"
+        ],
+        "reference_policy": "original design, no official identity"
+      }
+    },
+    {
+      "id": "oc_hero_6",
+      "name": "Leon Mercer",
+      "role": "Ex-agent",
+      "style": "Combat rapproché",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ],
+      "story": {
+        "intro": "Enquête sur son ancienne unité",
+        "rival": "Victor Hale",
+        "ending": "Réhabilitation"
+      },
+      "combat": {
+        "specials": [
+          "Enchaînement rapproché",
+          "Contre",
+          "Projection"
+        ],
+        "normals": [
+          "light",
+          "medium",
+          "heavy",
+          "crouch",
+          "air"
+        ],
+        "defense": [
+          "block",
+          "crouch_guard",
+          "evade"
+        ],
+        "meter": "shared combat meter",
+        "super": "unique cinematic to design",
+        "finisher": "unique noninteractive cinematic to design",
+        "balance": "prototype only"
+      },
+      "art": {
+        "costumes": [
+          "role_default",
+          "survivor_variant"
+        ],
+        "required_views": [
+          "front",
+          "side",
+          "back"
+        ],
+        "parts": [
+          "body",
+          "head",
+          "arms",
+          "equipment"
+        ],
+        "reference_policy": "original design, no official identity"
+      }
+    },
+    {
+      "id": "oc_hero_7",
+      "name": "Rosa Vale",
+      "role": "Survivante",
+      "style": "Armes improvisées",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ],
+      "story": {
+        "intro": "Recherche les survivants du quartier",
+        "rival": "Silas Reed",
+        "ending": "Retour au refuge"
+      },
+      "combat": {
+        "specials": [
+          "Lancer improvisé",
+          "Glissade",
+          "Contre opportuniste"
+        ],
+        "normals": [
+          "light",
+          "medium",
+          "heavy",
+          "crouch",
+          "air"
+        ],
+        "defense": [
+          "block",
+          "crouch_guard",
+          "evade"
+        ],
+        "meter": "shared combat meter",
+        "super": "unique cinematic to design",
+        "finisher": "unique noninteractive cinematic to design",
+        "balance": "prototype only"
+      },
+      "art": {
+        "costumes": [
+          "role_default",
+          "survivor_variant"
+        ],
+        "required_views": [
+          "front",
+          "side",
+          "back"
+        ],
+        "parts": [
+          "body",
+          "head",
+          "arms",
+          "equipment"
+        ],
+        "reference_policy": "original design, no official identity"
+      }
+    },
+    {
+      "id": "oc_hero_8",
+      "name": "Anton Weiss",
+      "role": "Chercheur dissident",
+      "style": "Neutralisation biologique",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ],
+      "story": {
+        "intro": "Veut révéler les expériences",
+        "rival": "Iris Chen",
+        "ending": "Publication des preuves"
+      },
+      "combat": {
+        "specials": [
+          "Dispositif inhibiteur fictif",
+          "Écran protecteur",
+          "Impulsion biologique fictive"
+        ],
+        "normals": [
+          "light",
+          "medium",
+          "heavy",
+          "crouch",
+          "air"
+        ],
+        "defense": [
+          "block",
+          "crouch_guard",
+          "evade"
+        ],
+        "meter": "shared combat meter",
+        "super": "unique cinematic to design",
+        "finisher": "unique noninteractive cinematic to design",
+        "balance": "prototype only"
+      },
+      "art": {
+        "costumes": [
+          "role_default",
+          "survivor_variant"
+        ],
+        "required_views": [
+          "front",
+          "side",
+          "back"
+        ],
+        "parts": [
+          "body",
+          "head",
+          "arms",
+          "equipment"
+        ],
+        "reference_policy": "original design, no official identity"
+      }
+    },
+    {
+      "id": "oc_hero_9",
+      "name": "Keiko Mori",
+      "role": "Enquêtrice",
+      "style": "Mobilité et précision",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ],
+      "story": {
+        "intro": "Suit la piste des disparitions",
+        "rival": "Mara Voss",
+        "ending": "Identification du réseau"
+      },
+      "combat": {
+        "specials": [
+          "Tir précis",
+          "Pas rapide",
+          "Désarmement"
+        ],
+        "normals": [
+          "light",
+          "medium",
+          "heavy",
+          "crouch",
+          "air"
+        ],
+        "defense": [
+          "block",
+          "crouch_guard",
+          "evade"
+        ],
+        "meter": "shared combat meter",
+        "super": "unique cinematic to design",
+        "finisher": "unique noninteractive cinematic to design",
+        "balance": "prototype only"
+      },
+      "art": {
+        "costumes": [
+          "role_default",
+          "survivor_variant"
+        ],
+        "required_views": [
+          "front",
+          "side",
+          "back"
+        ],
+        "parts": [
+          "body",
+          "head",
+          "arms",
+          "equipment"
+        ],
+        "reference_policy": "original design, no official identity"
+      }
+    },
+    {
+      "id": "oc_hero_10",
+      "name": "Silas Reed",
+      "role": "Mutant conscient",
+      "style": "Force et récupération",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ],
+      "story": {
+        "intro": "Cherche à conserver son identité",
+        "rival": "Rosa Vale",
+        "ending": "Choix de protéger les survivants"
+      },
+      "combat": {
+        "specials": [
+          "Frappe mutante",
+          "Garde organique",
+          "Récupération limitée"
+        ],
+        "normals": [
+          "light",
+          "medium",
+          "heavy",
+          "crouch",
+          "air"
+        ],
+        "defense": [
+          "block",
+          "crouch_guard",
+          "evade"
+        ],
+        "meter": "shared combat meter",
+        "super": "unique cinematic to design",
+        "finisher": "unique noninteractive cinematic to design",
+        "balance": "prototype only"
+      },
+      "art": {
+        "costumes": [
+          "role_default",
+          "survivor_variant"
+        ],
+        "required_views": [
+          "front",
+          "side",
+          "back"
+        ],
+        "parts": [
+          "body",
+          "head",
+          "arms",
+          "equipment"
+        ],
+        "reference_policy": "original design, no official identity"
+      }
+    }
+  ]
+}
