@@ -17,6 +17,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Movesets](AUDIT_MOVESETS_2026-12-16.md)
 - [HUD, VFX et arènes classiques](AUDIT_HUD_VFX_CLASSIQUES_2026-12-16.md)
 - [Backlog individuel des poses](AUDIT_BACKLOG_POSES_2026-12-16.md)
+- [Bases et costumes](AUDIT_BASES_COSTUMES_2026-12-16.md)
 
 
 
