@@ -13,6 +13,9 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [REAWAKENED](AUDIT_REAWAKENED_2026-12-15.md)
 - [MODES ARCHIVES](AUDIT_MODES_ARCHIVES_2026-12-15.md)
 - [Éditions, films et extensions originales](AUDIT_EDITIONS_EXTENSIONS_2026-12-16.md)
+- [Revalidation des arènes](AUDIT_REVALIDATION_ARENES_2026-12-16.md)
+- [Movesets](AUDIT_MOVESETS_2026-12-16.md)
+- [HUD, VFX et arènes classiques](AUDIT_HUD_VFX_CLASSIQUES_2026-12-16.md)
 
 
 
