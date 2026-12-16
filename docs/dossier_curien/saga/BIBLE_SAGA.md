@@ -32,6 +32,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Réconciliation V3](AUDIT_RECONCILIATION_V3_2026-12-16.md)
 - [Réconciliation de la galerie](AUDIT_RECONCILIATION_GALERIE_2026-12-16.md)
 - [Réconciliation des ressources runtime](AUDIT_RECONCILIATION_RUNTIME_2026-12-16.md)
+- [Réconciliation des supports lot 7](AUDIT_RECONCILIATION_SUPPORTS_LOT7_2026-12-16.md)
 
 
 
