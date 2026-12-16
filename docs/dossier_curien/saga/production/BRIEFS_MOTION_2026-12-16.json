@@ -1,0 +1,4829 @@
+{
+  "schema_version": 1,
+  "source_blob": "ac325efda6f67ab8bd4448f8db86561104f96375",
+  "tasks": [
+    {
+      "id": "rogan:base:jump_fall",
+      "subject": "Thomas Rogan",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/rogan_jump_fall.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+        "jump_rise": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "rogan:base:crouch_guard",
+      "subject": "Thomas Rogan",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/rogan_crouch_guard.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+        "jump_rise": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "rogan:base:block",
+      "subject": "Thomas Rogan",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/rogan_block.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+        "jump_rise": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "rogan:base:throw",
+      "subject": "Thomas Rogan",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/rogan_throw.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+        "jump_rise": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "rogan:base:victory",
+      "subject": "Thomas Rogan",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/rogan_victory.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+        "jump_rise": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "rogan:base:taunt",
+      "subject": "Thomas Rogan",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/rogan_taunt.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+        "jump_rise": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "rogan:base:finish",
+      "subject": "Thomas Rogan",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/rogan_finish.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+        "jump_rise": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "g:base:jump_rise",
+      "subject": "Agent G",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/g_jump_rise.png",
+      "existing_pose_references": {
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "g:base:jump_fall",
+      "subject": "Agent G",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/g_jump_fall.png",
+      "existing_pose_references": {
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "g:base:throw",
+      "subject": "Agent G",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/g_throw.png",
+      "existing_pose_references": {
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "g:base:victory",
+      "subject": "Agent G",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/g_victory.png",
+      "existing_pose_references": {
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "g:base:taunt",
+      "subject": "Agent G",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/g_taunt.png",
+      "existing_pose_references": {
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "g:base:finish",
+      "subject": "Agent G",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/g_finish.png",
+      "existing_pose_references": {
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "chariot:base:jump_rise",
+      "subject": "Chariot",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/chariot_jump_rise.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "chariot:base:jump_fall",
+      "subject": "Chariot",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/chariot_jump_fall.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "chariot:base:throw",
+      "subject": "Chariot",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/chariot_throw.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "chariot:base:victory",
+      "subject": "Chariot",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/chariot_victory.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "chariot:base:taunt",
+      "subject": "Chariot",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/chariot_taunt.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "chariot:base:finish",
+      "subject": "Chariot",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/chariot_finish.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "magician:base:jump_rise",
+      "subject": "Magician",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/magician_jump_rise.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "magician:base:jump_fall",
+      "subject": "Magician",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/magician_jump_fall.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "magician:base:crouch",
+      "subject": "Magician",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/magician_crouch.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "magician:base:crouch_guard",
+      "subject": "Magician",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/magician_crouch_guard.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "magician:base:block",
+      "subject": "Magician",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/magician_block.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "magician:base:throw",
+      "subject": "Magician",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/magician_throw.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "magician:base:victory",
+      "subject": "Magician",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/magician_victory.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "magician:base:taunt",
+      "subject": "Magician",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/magician_taunt.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "magician:base:finish",
+      "subject": "Magician",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/magician_finish.png",
+      "existing_pose_references": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "james:base:jump_rise",
+      "subject": "James Taylor",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/james_jump_rise.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "james:base:jump_fall",
+      "subject": "James Taylor",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/james_jump_fall.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "james:base:throw",
+      "subject": "James Taylor",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/james_throw.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "james:base:victory",
+      "subject": "James Taylor",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/james_victory.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "james:base:taunt",
+      "subject": "James Taylor",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/james_taunt.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "james:base:finish",
+      "subject": "James Taylor",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/james_finish.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "lisa:base:jump_rise",
+      "subject": "Lisa Rogan",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/lisa_jump_rise.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "lisa:base:jump_fall",
+      "subject": "Lisa Rogan",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/lisa_jump_fall.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "lisa:base:throw",
+      "subject": "Lisa Rogan",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/lisa_throw.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "lisa:base:victory",
+      "subject": "Lisa Rogan",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/lisa_victory.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "lisa:base:taunt",
+      "subject": "Lisa Rogan",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/lisa_taunt.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "lisa:base:finish",
+      "subject": "Lisa Rogan",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/lisa_finish.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:recovery",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/kate_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:jump_rise",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/kate_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:jump_fall",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/kate_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:crouch",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/kate_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:crouch_guard",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/kate_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:block",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/kate_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:throw",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/kate_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:victory",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/kate_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:taunt",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/kate_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:finish",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/kate_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate:base:reload",
+      "subject": "Kate Green",
+      "variant": "base",
+      "pose": "reload",
+      "destination": "assets/dossier_curien/saga/kate_reload.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:recovery",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/ryan_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:jump_rise",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/ryan_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:jump_fall",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/ryan_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:crouch",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/ryan_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:crouch_guard",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/ryan_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:block",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/ryan_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:throw",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/ryan_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:victory",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/ryan_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:taunt",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/ryan_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:finish",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/ryan_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan:base:reload",
+      "subject": "Ryan Taylor",
+      "variant": "base",
+      "pose": "reload",
+      "destination": "assets/dossier_curien/saga/ryan_reload.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "isaac:base:jump_rise",
+      "subject": "Isaac Washington",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/isaac_jump_rise.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "isaac:base:jump_fall",
+      "subject": "Isaac Washington",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/isaac_jump_fall.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "isaac:base:crouch",
+      "subject": "Isaac Washington",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/isaac_crouch.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "isaac:base:crouch_guard",
+      "subject": "Isaac Washington",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/isaac_crouch_guard.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "isaac:base:block",
+      "subject": "Isaac Washington",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/isaac_block.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "isaac:base:throw",
+      "subject": "Isaac Washington",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/isaac_throw.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "isaac:base:victory",
+      "subject": "Isaac Washington",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/isaac_victory.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "isaac:base:taunt",
+      "subject": "Isaac Washington",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/isaac_taunt.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "isaac:base:finish",
+      "subject": "Isaac Washington",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/isaac_finish.png",
+      "existing_pose_references": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobio:base:jump_rise",
+      "subject": "Zobio",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/zobio_jump_rise.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobio_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobio:base:jump_fall",
+      "subject": "Zobio",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/zobio_jump_fall.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobio_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobio:base:crouch",
+      "subject": "Zobio",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/zobio_crouch.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobio_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobio:base:crouch_guard",
+      "subject": "Zobio",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/zobio_crouch_guard.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobio_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobio:base:block",
+      "subject": "Zobio",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/zobio_block.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobio_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobio:base:throw",
+      "subject": "Zobio",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/zobio_throw.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobio_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobio:base:victory",
+      "subject": "Zobio",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/zobio_victory.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobio_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobio:base:taunt",
+      "subject": "Zobio",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/zobio_taunt.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobio_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobio:base:finish",
+      "subject": "Zobio",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/zobio_finish.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobio_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "stick:base:jump_rise",
+      "subject": "Stick Breitling",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/stick_jump_rise.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "stick:base:jump_fall",
+      "subject": "Stick Breitling",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/stick_jump_fall.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "stick:base:crouch",
+      "subject": "Stick Breitling",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/stick_crouch.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "stick:base:crouch_guard",
+      "subject": "Stick Breitling",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/stick_crouch_guard.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "stick:base:block",
+      "subject": "Stick Breitling",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/stick_block.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "stick:base:throw",
+      "subject": "Stick Breitling",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/stick_throw.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "stick:base:victory",
+      "subject": "Stick Breitling",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/stick_victory.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "stick:base:taunt",
+      "subject": "Stick Breitling",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/stick_taunt.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "stick:base:finish",
+      "subject": "Stick Breitling",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/stick_finish.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:recovery",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/hierophant_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:walk1",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "walk1",
+      "destination": "assets/dossier_curien/saga/hierophant_walk1.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:walk2",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "walk2",
+      "destination": "assets/dossier_curien/saga/hierophant_walk2.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:jump_rise",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/hierophant_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:jump_fall",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/hierophant_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:crouch",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/hierophant_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:crouch_guard",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/hierophant_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:block",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/hierophant_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:throw",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/hierophant_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:victory",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/hierophant_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:taunt",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/hierophant_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "hierophant:base:finish",
+      "subject": "Hierophant",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/hierophant_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:recovery",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/death_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:walk1",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "walk1",
+      "destination": "assets/dossier_curien/saga/death_walk1.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:walk2",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "walk2",
+      "destination": "assets/dossier_curien/saga/death_walk2.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:jump_rise",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/death_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:jump_fall",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/death_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:crouch",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/death_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:crouch_guard",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/death_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:block",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/death_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:throw",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/death_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:victory",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/death_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:taunt",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/death_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "death:base:finish",
+      "subject": "Death",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/death_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:recovery",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/justice_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:walk1",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "walk1",
+      "destination": "assets/dossier_curien/saga/justice_walk1.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:walk2",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "walk2",
+      "destination": "assets/dossier_curien/saga/justice_walk2.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:jump_rise",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/justice_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:jump_fall",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/justice_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:crouch",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/justice_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:crouch_guard",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/justice_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:block",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/justice_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:throw",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/justice_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:victory",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/justice_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:taunt",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/justice_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "justice:base:finish",
+      "subject": "Justice",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/justice_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:recovery",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/jasper_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:walk1",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "walk1",
+      "destination": "assets/dossier_curien/saga/jasper_walk1.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:walk2",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "walk2",
+      "destination": "assets/dossier_curien/saga/jasper_walk2.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:jump_rise",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/jasper_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:jump_fall",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/jasper_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:crouch",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/jasper_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:crouch_guard",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/jasper_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:block",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/jasper_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:throw",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/jasper_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:victory",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/jasper_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:taunt",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/jasper_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "jasper:base:finish",
+      "subject": "Jasper Guns",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/jasper_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobiko:base:jump_rise",
+      "subject": "Zobiko",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/zobiko_jump_rise.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobiko:base:jump_fall",
+      "subject": "Zobiko",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/zobiko_jump_fall.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobiko:base:crouch",
+      "subject": "Zobiko",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/zobiko_crouch.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobiko:base:crouch_guard",
+      "subject": "Zobiko",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/zobiko_crouch_guard.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobiko:base:block",
+      "subject": "Zobiko",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/zobiko_block.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobiko:base:throw",
+      "subject": "Zobiko",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/zobiko_throw.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobiko:base:victory",
+      "subject": "Zobiko",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/zobiko_victory.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobiko:base:taunt",
+      "subject": "Zobiko",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/zobiko_taunt.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "zobiko:base:finish",
+      "subject": "Zobiko",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/zobiko_finish.png",
+      "existing_pose_references": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:recovery",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/emperor_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:walk1",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "walk1",
+      "destination": "assets/dossier_curien/saga/emperor_walk1.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:walk2",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "walk2",
+      "destination": "assets/dossier_curien/saga/emperor_walk2.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:jump_rise",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/emperor_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:jump_fall",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/emperor_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:crouch",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/emperor_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:crouch_guard",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/emperor_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:block",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/emperor_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:throw",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/emperor_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:victory",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/emperor_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:taunt",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/emperor_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "emperor:base:finish",
+      "subject": "Emperor",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/emperor_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:recovery",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/wheel_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:walk1",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "walk1",
+      "destination": "assets/dossier_curien/saga/wheel_walk1.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:walk2",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "walk2",
+      "destination": "assets/dossier_curien/saga/wheel_walk2.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:jump_rise",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/wheel_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:jump_fall",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/wheel_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:crouch",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/wheel_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:crouch_guard",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/wheel_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:block",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/wheel_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:throw",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/wheel_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:victory",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/wheel_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:taunt",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/wheel_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "wheel:base:finish",
+      "subject": "Wheel of Fate",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/wheel_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "gary:base:jump_rise",
+      "subject": "Gary Stewart",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/gary_jump_rise.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "gary:base:jump_fall",
+      "subject": "Gary Stewart",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/gary_jump_fall.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "gary:base:throw",
+      "subject": "Gary Stewart",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/gary_throw.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "gary:base:victory",
+      "subject": "Gary Stewart",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/gary_victory.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "gary:base:taunt",
+      "subject": "Gary Stewart",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/gary_taunt.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "gary:base:finish",
+      "subject": "Gary Stewart",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/gary_finish.png",
+      "existing_pose_references": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:recovery",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/daniel_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:jump_rise",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/daniel_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:jump_fall",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/daniel_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:crouch",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/daniel_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:crouch_guard",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/daniel_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:block",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/daniel_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:throw",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/daniel_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:victory",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/daniel_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:taunt",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/daniel_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:finish",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/daniel_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "daniel:base:reload",
+      "subject": "Daniel Curien",
+      "variant": "base",
+      "pose": "reload",
+      "destination": "assets/dossier_curien/saga/daniel_reload.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:recovery",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/world_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:walk1",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "walk1",
+      "destination": "assets/dossier_curien/saga/world_walk1.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:walk2",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "walk2",
+      "destination": "assets/dossier_curien/saga/world_walk2.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:jump_rise",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/world_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:jump_fall",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/world_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:crouch",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/world_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:crouch_guard",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/world_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:block",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/world_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:throw",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/world_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:victory",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/world_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:taunt",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/world_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "world:base:finish",
+      "subject": "The World",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/world_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:recovery",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/moon_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:walk1",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "walk1",
+      "destination": "assets/dossier_curien/saga/moon_walk1.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:walk2",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "walk2",
+      "destination": "assets/dossier_curien/saga/moon_walk2.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:jump_rise",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/moon_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:jump_fall",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/moon_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:crouch",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/moon_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:crouch_guard",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/moon_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:block",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/moon_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:throw",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/moon_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:victory",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/moon_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:taunt",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/moon_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "moon:base:finish",
+      "subject": "Moon",
+      "variant": "base",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/moon_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate_soiree:Scarlet Dawn — réception:jump_rise",
+      "subject": "Kate Green",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/kate_soiree_jump_rise.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate_soiree:Scarlet Dawn — réception:jump_fall",
+      "subject": "Kate Green",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/kate_soiree_jump_fall.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate_soiree:Scarlet Dawn — réception:block",
+      "subject": "Kate Green",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/kate_soiree_block.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate_soiree:Scarlet Dawn — réception:throw",
+      "subject": "Kate Green",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/kate_soiree_throw.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate_soiree:Scarlet Dawn — réception:victory",
+      "subject": "Kate Green",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/kate_soiree_victory.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate_soiree:Scarlet Dawn — réception:taunt",
+      "subject": "Kate Green",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/kate_soiree_taunt.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "kate_soiree:Scarlet Dawn — réception:finish",
+      "subject": "Kate Green",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/kate_soiree_finish.png",
+      "existing_pose_references": {
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png"
+      },
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:recovery",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "recovery",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_recovery.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:jump_rise",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "jump_rise",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_jump_rise.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:jump_fall",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "jump_fall",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_jump_fall.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:crouch",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "crouch",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_crouch.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:crouch_guard",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "crouch_guard",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_crouch_guard.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:block",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "block",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_block.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:throw",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "throw",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_throw.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:victory",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "victory",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_victory.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:taunt",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "taunt",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_taunt.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:finish",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "finish",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_finish.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    },
+    {
+      "id": "ryan_soiree:Scarlet Dawn — réception:reload",
+      "subject": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "pose": "reload",
+      "destination": "assets/dossier_curien/saga/ryan_soiree_reload.png",
+      "existing_pose_references": {},
+      "reference_policy": "Inspect canonical edition and existing pose images before generation; do not assume same-name variants interchangeable.",
+      "qa": [
+        "silhouette",
+        "costume",
+        "scale",
+        "alpha",
+        "pivot",
+        "runtime"
+      ],
+      "status": "awaiting_reference_review"
+    }
+  ]
+}
