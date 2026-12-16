@@ -28,6 +28,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Backlog des arènes ouvertes](AUDIT_BACKLOG_ARENES_2026-12-16.md)
 - [Séquences de campagne](AUDIT_SEQUENCES_CAMPAGNE_2026-12-16.md)
 - [Registre directeur de production](REGISTRE_DIRECTEUR_PRODUCTION_2026-12-16.md)
+- [Réconciliation des poses](AUDIT_RECONCILIATION_POSES_2026-12-16.md)
 
 
 
