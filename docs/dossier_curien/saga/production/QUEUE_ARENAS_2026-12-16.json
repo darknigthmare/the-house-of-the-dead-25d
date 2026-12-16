@@ -1,0 +1,639 @@
+{
+  "schema_version": 1,
+  "source_blob": "d1c16bb0f06a85a7bba9d728f5c0bcc3c23900e9",
+  "scope": "Historical arena production tasks; proposed planes are not generated assets or runtime paths.",
+  "tasks": [
+    {
+      "id": "hotd_interieurs",
+      "episode": "hotd",
+      "location": "Intérieurs du manoir et annexe",
+      "status": "adaptation_partielle",
+      "priority": "P2",
+      "reference_ids": [
+        "H1"
+      ],
+      "remaining_work": "Décor propre à l’annexe et aux grandes salles au-delà de l’antichambre.",
+      "existing_stage_indices": [
+        1
+      ],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd_egouts",
+      "episode": "hotd",
+      "location": "Égouts du domaine",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "H1B"
+      ],
+      "remaining_work": "Choisir une capture de la branche, puis produire les plans latéraux.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd2_pont",
+      "episode": "hotd2",
+      "location": "Pont routier vers Goldman",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "H2A"
+      ],
+      "remaining_work": "Produire la route/pont et son état HOTD2.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd2_cour_goldman",
+      "episode": "hotd2",
+      "location": "Cour du siège Goldman, époque HOTD2",
+      "status": "adaptation_partielle",
+      "priority": "P2",
+      "reference_ids": [
+        "H2A",
+        "HQ"
+      ],
+      "remaining_work": "Décliner une cour HOTD2 correspondant à Magician.",
+      "existing_stage_indices": [
+        15
+      ],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd2_interieur_goldman",
+      "episode": "hotd2",
+      "location": "Intérieurs, laboratoire et bureau de Goldman",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "HQ",
+        "H2D"
+      ],
+      "remaining_work": "Sélectionner un grand intérieur représentatif.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd3_entree",
+      "episode": "hotd3",
+      "location": "Entrée et sécurité du centre EFI",
+      "status": "adaptation_partielle",
+      "priority": "P2",
+      "reference_ids": [
+        "H3"
+      ],
+      "remaining_work": "Extérieurs et cadrages du prologue à traiter séparément.",
+      "existing_stage_indices": [
+        4
+      ],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd3_efi_dbr",
+      "episode": "hotd3",
+      "location": "EFI Genome Ward / DBR Institute",
+      "status": "adaptation_partielle",
+      "priority": "P2",
+      "reference_ids": [
+        "H3V",
+        "H3FOOL_OFFICIAL",
+        "H3DBR_CAPTURE",
+        "H3EFI_ROUTE"
+      ],
+      "remaining_work": "Produire les autres secteurs du D.B.R., la branche EFI Genome Ward et leurs variantes de parcours.",
+      "existing_stage_indices": [
+        22
+      ],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd3_bio",
+      "episode": "hotd3",
+      "location": "L2 BIO Plant / L3 BIO Lab",
+      "status": "adaptation_partielle",
+      "priority": "P1",
+      "reference_ids": [
+        "H3V",
+        "H3SUN_OFFICIAL",
+        "H3L2_CAPTURE",
+        "H3L3_ROUTE"
+      ],
+      "remaining_work": "Différencier les chemins et autres secteurs L2 BIO Plant / L3 BIO Lab ; comparer les variantes de salle si nécessaire.",
+      "existing_stage_indices": [
+        23
+      ],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd3_information",
+      "episode": "hotd3",
+      "location": "Information Systems Department — ailes est/ouest",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "H3V"
+      ],
+      "remaining_work": "Relever les bureaux et passages de poursuite ; différencier les ailes.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd4_egouts",
+      "episode": "hotd4",
+      "location": "Égouts / parcours de Lovers",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "H4L"
+      ],
+      "remaining_work": "Produire une galerie d’égout identifiable et la zone d’ascenseur.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd4_train",
+      "episode": "hotd4",
+      "location": "Train de l’Empress",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "H4M"
+      ],
+      "remaining_work": "Créer l’intérieur/la toiture spécifique retenue après examen des captures.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd4_commerces",
+      "episode": "hotd4",
+      "location": "Quartier commercial souterrain",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "H4D"
+      ],
+      "remaining_work": "Relever les commerces et la progression vers la surface.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd4_pont",
+      "episode": "hotd4",
+      "location": "Route et pont vers Goldman",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "H4R"
+      ],
+      "remaining_work": "Produire l’état HOTD4 du trajet routier.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "hotd4_interieur_goldman",
+      "episode": "hotd4",
+      "location": "Intérieurs et bureau de Goldman",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "H4H"
+      ],
+      "remaining_work": "Choisir le grand intérieur représentatif ; le parvis ne suffit pas.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "special_approche",
+      "episode": "special",
+      "location": "Approche extérieure / parcours routier et Justice",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "SP1"
+      ],
+      "remaining_work": "Choisir les captures du trajet puis produire une arène propre au stage 1.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "special_laboratoire",
+      "episode": "special",
+      "location": "Installation de recherche / chambre de Magician",
+      "status": "adaptation_partielle",
+      "priority": "P2",
+      "reference_ids": [
+        "SP2"
+      ],
+      "remaining_work": "Confronter le complexe peint aux salles du stage 2 et compléter leur identité.",
+      "existing_stage_indices": [
+        6
+      ],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "scarlet_laboratory",
+      "episode": "scarlet",
+      "location": "Laboratory",
+      "status": "absent",
+      "priority": "P1",
+      "reference_ids": [
+        "SDL"
+      ],
+      "remaining_work": "Sélectionner une salle caractéristique du laboratoire.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "scarlet_elevator",
+      "episode": "scarlet",
+      "location": "Elevator Lobby / toits",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "SDE"
+      ],
+      "remaining_work": "Produire les toits ou le lobby, puis le complément restant.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "scarlet_church",
+      "episode": "scarlet",
+      "location": "Église avant destruction",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "SD"
+      ],
+      "remaining_work": "Relever l’intérieur et la structure avant le combat final.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "overkill_naked",
+      "episode": "overkill",
+      "location": "Club, rues et bar de Bayou City",
+      "status": "absent",
+      "priority": "P1",
+      "reference_ids": [
+        "OV2"
+      ],
+      "remaining_work": "Commencer par le club documenté par la capture officielle.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "overkill_train",
+      "episode": "overkill",
+      "location": "Train d’Overkill",
+      "status": "absent",
+      "priority": "P1",
+      "reference_ids": [
+        "OV6"
+      ],
+      "remaining_work": "Choisir quai/intérieur/toit, puis produire sa propre composition.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "overkill_jail",
+      "episode": "overkill",
+      "location": "Prison",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "OV8"
+      ],
+      "remaining_work": "Créer un grand secteur de cellules ou la cour.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "overkill_lab",
+      "episode": "overkill",
+      "location": "Laboratoire souterrain final",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "OV9"
+      ],
+      "remaining_work": "Relever l’installation de recherche et le cadre de Mother.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "zr_woodside",
+      "episode": "revenge",
+      "location": "Woodside City",
+      "status": "adaptation_partielle",
+      "priority": "P2",
+      "reference_ids": [
+        "ZR_CHAPTERS"
+      ],
+      "remaining_work": "Aligner la rue générique sur des captures précises de Woodside.",
+      "existing_stage_indices": [
+        10
+      ],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "zr_edward_street",
+      "episode": "revenge",
+      "location": "Ruelles et accès de service d’Edward Street",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "ZR_LONGPLAY",
+        "ZR_CHAPTERS"
+      ],
+      "remaining_work": "Documenter une vue lisible puis composer les trois plans ; aucune arène dédiée encore livrée.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "zr_cassandra",
+      "episode": "revenge",
+      "location": "Cassandra — intérieur industriel après le train",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "ZR_CHAPTERS",
+        "ZR_LONGPLAY"
+      ],
+      "remaining_work": "Confirmer un carton Cassandra lisible et relever la pièce avec des captures détaillées avant génération.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "zr_gate",
+      "episode": "revenge",
+      "location": "Mt. Sacrifice — famille historique The Gate",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "ZR_CHAPTERS"
+      ],
+      "remaining_work": "Récupérer un carton de jeu et des captures pour fixer le cadrage de Mt. Sacrifice ; aucune architecture déduite du nom seul.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "zr_house",
+      "episode": "revenge",
+      "location": "Manoir tel que parcouru dans Zombie Revenge",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "ZR_CHAPTERS"
+      ],
+      "remaining_work": "Comparer le parcours ZR aux décors HOTD existants avant mutualisation.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "zr_dawn",
+      "episode": "revenge",
+      "location": "The Dawn / zone finale",
+      "status": "absent",
+      "priority": "P2",
+      "reference_ids": [
+        "ZR_CHAPTERS"
+      ],
+      "remaining_work": "Choisir une vue documentée de la dernière zone.",
+      "existing_stage_indices": [],
+      "proposed_planes": [
+        "back",
+        "mid",
+        "front"
+      ],
+      "requires_visual_review": true
+    },
+    {
+      "id": "ex_plateau",
+      "episode": "ex",
+      "location": "Plateau générique des épreuves",
+      "status": "adaptation_partielle",
+      "priority": "P2",
+      "reference_ids": [
+        "EXF"
+      ],
+      "remaining_work": "Rattacher chaque décor futur à une épreuve réellement montrée.",
+      "existing_stage_indices": [
+        9
+      ],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "ex_laboratoire",
+      "episode": "ex",
+      "location": "Laboratoire de départ",
+      "status": "reference_requise",
+      "priority": "P2",
+      "reference_ids": [
+        "EXP"
+      ],
+      "remaining_work": "Obtenir des captures de l’introduction et du lieu avant de cadrer l’arène.",
+      "existing_stage_indices": [],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "ex_zombz",
+      "episode": "ex",
+      "location": "Scène musicale / projecteurs",
+      "status": "reference_requise",
+      "priority": "P2",
+      "reference_ids": [
+        "EXF"
+      ],
+      "remaining_work": "Obtenir une capture plus grande de l’épreuve.",
+      "existing_stage_indices": [],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "ex_bowling",
+      "episode": "ex",
+      "location": "Piste de bowling",
+      "status": "reference_requise",
+      "priority": "P2",
+      "reference_ids": [
+        "EXF"
+      ],
+      "remaining_work": "Obtenir une vue lisible de la piste et du fond.",
+      "existing_stage_indices": [],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "ex_sumo",
+      "episode": "ex",
+      "location": "Dohyō / ring de sumo",
+      "status": "reference_requise",
+      "priority": "P2",
+      "reference_ids": [
+        "EXF"
+      ],
+      "remaining_work": "Relever le ring et son environnement.",
+      "existing_stage_indices": [],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "ex_apples",
+      "episode": "ex",
+      "location": "Verger",
+      "status": "reference_requise",
+      "priority": "P2",
+      "reference_ids": [
+        "EXF"
+      ],
+      "remaining_work": "Relever arbres, terrain et barrières.",
+      "existing_stage_indices": [],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "ex_flying",
+      "episode": "ex",
+      "location": "Entrepôt / parcours de vol",
+      "status": "reference_requise",
+      "priority": "P2",
+      "reference_ids": [
+        "EXF"
+      ],
+      "remaining_work": "Récupérer une capture de l’entrepôt à résolution exploitable.",
+      "existing_stage_indices": [],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    },
+    {
+      "id": "ex_lifting",
+      "episode": "ex",
+      "location": "Zone de jonglage",
+      "status": "reference_requise",
+      "priority": "P2",
+      "reference_ids": [
+        "EXF"
+      ],
+      "remaining_work": "Identifier le lieu derrière les personnages et les éléments de jeu.",
+      "existing_stage_indices": [],
+      "proposed_planes": [],
+      "requires_visual_review": true
+    }
+  ]
+}
