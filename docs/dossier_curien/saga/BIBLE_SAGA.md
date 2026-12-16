@@ -29,6 +29,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [Séquences de campagne](AUDIT_SEQUENCES_CAMPAGNE_2026-12-16.md)
 - [Registre directeur de production](REGISTRE_DIRECTEUR_PRODUCTION_2026-12-16.md)
 - [Réconciliation des poses](AUDIT_RECONCILIATION_POSES_2026-12-16.md)
+- [Réconciliation V3](AUDIT_RECONCILIATION_V3_2026-12-16.md)
 
 
 
