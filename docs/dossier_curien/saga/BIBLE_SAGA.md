@@ -1,5 +1,21 @@
 # Dossier Curien — Anthologie de combat
 
+## Index de production — audit consolidé du 16 décembre 2026
+
+Les annexes suivantes distinguent présence déclarée, base statique, intégration, manque confirmé et référence requise. Les instantanés historiques ne sont pas des certifications 1:1.
+
+- [COUVERTURE](AUDIT_COUVERTURE_2026-12-15.md)
+- [CORPUS SUPPORTS V3](AUDIT_CORPUS_SUPPORTS_V3_2026-12-15.md)
+- [BESTIAIRES ARBRE](AUDIT_BESTIAIRES_ARBRE_2026-12-15.md)
+- [OVERKILL CREATURES](AUDIT_OVERKILL_CREATURES_2026-12-15.md)
+- [NIVEAUX ENVIRONNEMENTS](AUDIT_NIVEAUX_ENVIRONNEMENTS_2026-12-15.md)
+- [ARENES AUDIO](AUDIT_ARENES_AUDIO_2026-12-15.md)
+- [REAWAKENED](AUDIT_REAWAKENED_2026-12-15.md)
+- [MODES ARCHIVES](AUDIT_MODES_ARCHIVES_2026-12-15.md)
+- [Éditions, films et extensions originales](AUDIT_EDITIONS_EXTENSIONS_2026-12-16.md)
+
+
+
 Bible de la saga · volume II · novembre 2026
 
 ## Actualisation du 20 novembre 2026 — six lots et poses de Rikiya
