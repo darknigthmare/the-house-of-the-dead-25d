@@ -1,0 +1,840 @@
+{
+  "schema_version": 1,
+  "canon": false,
+  "status": "concept_proposed",
+  "scope": "Original expansion, distinct from official franchise and existing Requiem/Absolution until reconciled.",
+  "characters": [
+    {
+      "id": "oc_hero_1",
+      "name": "Mara Voss",
+      "role": "AMS",
+      "style": "Pistolet et esquive",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ]
+    },
+    {
+      "id": "oc_hero_2",
+      "name": "Elias Ward",
+      "role": "AMS",
+      "style": "Fusil et couverture",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ]
+    },
+    {
+      "id": "oc_hero_3",
+      "name": "Nadia Sorel",
+      "role": "Médecin",
+      "style": "Secours et contrôle",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ]
+    },
+    {
+      "id": "oc_hero_4",
+      "name": "Victor Hale",
+      "role": "Sécurité EFI",
+      "style": "Bouclier et riposte",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ]
+    },
+    {
+      "id": "oc_hero_5",
+      "name": "Iris Chen",
+      "role": "Ingénieure",
+      "style": "Drones et pièges",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ]
+    },
+    {
+      "id": "oc_hero_6",
+      "name": "Leon Mercer",
+      "role": "Ex-agent",
+      "style": "Combat rapproché",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ]
+    },
+    {
+      "id": "oc_hero_7",
+      "name": "Rosa Vale",
+      "role": "Survivante",
+      "style": "Armes improvisées",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ]
+    },
+    {
+      "id": "oc_hero_8",
+      "name": "Anton Weiss",
+      "role": "Chercheur dissident",
+      "style": "Neutralisation biologique",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ]
+    },
+    {
+      "id": "oc_hero_9",
+      "name": "Keiko Mori",
+      "role": "Enquêtrice",
+      "style": "Mobilité et précision",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ]
+    },
+    {
+      "id": "oc_hero_10",
+      "name": "Silas Reed",
+      "role": "Mutant conscient",
+      "style": "Force et récupération",
+      "required": [
+        "base",
+        "alternate_costume",
+        "portrait",
+        "moveset",
+        "intro",
+        "rival",
+        "ending"
+      ]
+    }
+  ],
+  "encounters": [
+    {
+      "id": "oc_encounter_1",
+      "stage": {
+        "name": "Poste AMS condamné",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Agent contaminé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Sentinel",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_2",
+      "stage": {
+        "name": "Quai de quarantaine",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Docker mutant",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Ferryman",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_3",
+      "stage": {
+        "name": "Clinique isolée",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Patient perfusé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Suture",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_4",
+      "stage": {
+        "name": "Centre de tri",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Ouvrier contaminé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Compactor",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_5",
+      "stage": {
+        "name": "Archives souterraines",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Gardien aveugle",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Archivist",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_6",
+      "stage": {
+        "name": "Station de pompage",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Mutant amphibie",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Siphon",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_7",
+      "stage": {
+        "name": "Serre expérimentale",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Hôte végétal",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Briar",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_8",
+      "stage": {
+        "name": "Dépôt ferroviaire",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Aiguilleur mutant",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Switchback",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_9",
+      "stage": {
+        "name": "Parking effondré",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Vigile blindé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Warden",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_10",
+      "stage": {
+        "name": "Laboratoire cryogénique",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Sujet cryogénique",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Rime",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_11",
+      "stage": {
+        "name": "Usine de filtration",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Porteur de filtre",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Filter",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_12",
+      "stage": {
+        "name": "Salle des générateurs",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Technicien électrifié",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Dynamo",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_13",
+      "stage": {
+        "name": "Morgue industrielle",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Brancardier mutant",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Pallbearer",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_14",
+      "stage": {
+        "name": "Tour de surveillance",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Guetteur mutant",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Watchtower",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_15",
+      "stage": {
+        "name": "Centre de télécommunications",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Hôte câblé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Relay",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_16",
+      "stage": {
+        "name": "Atelier de prothèses",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Mutant prothétique",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Artificer",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_17",
+      "stage": {
+        "name": "Tunnel de maintenance",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Rampant fouisseur",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Burrow",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_18",
+      "stage": {
+        "name": "Réservoir biologique",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Porteur de spores",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Bloom",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_19",
+      "stage": {
+        "name": "Chambre de confinement",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Sujet cuirassé",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Lock",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    },
+    {
+      "id": "oc_encounter_20",
+      "stage": {
+        "name": "Observatoire de recherche",
+        "planes": [
+          "back",
+          "mid",
+          "front"
+        ],
+        "props": "to_design"
+      },
+      "enemy": {
+        "name": "Hôte photosensible",
+        "required": [
+          "base",
+          "movement",
+          "attack",
+          "hit",
+          "defeat",
+          "parts_review"
+        ]
+      },
+      "boss": {
+        "name": "Eclipse",
+        "required": [
+          "base",
+          "phase_1",
+          "phase_2",
+          "phase_3",
+          "weakpoints",
+          "parts_review"
+        ]
+      }
+    }
+  ]
+}
