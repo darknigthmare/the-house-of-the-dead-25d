@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "queues": [
+    {
+      "id": "assets",
+      "path": "QUEUE_ASSETS_2026-12-16.json",
+      "blob": "0d46110af6d9f26d8697550fb9667c9553725410",
+      "count": 349
+    },
+    {
+      "id": "arenas",
+      "path": "QUEUE_ARENAS_2026-12-16.json",
+      "blob": "a134fec4205a5e1d8d1f7ddb03fe8659f569a6aa",
+      "count": 37
+    },
+    {
+      "id": "characters",
+      "path": "QUEUE_CHARACTERS_2026-12-16.json",
+      "blob": "bf7e07e371af5908ecde407eda6c2d64ae631ff3",
+      "count": 25
+    },
+    {
+      "id": "bosses",
+      "path": "QUEUE_BOSSES_2026-12-16.json",
+      "blob": "2cd09f2b3531e2f1a68b0cc04717c8e21a46cb03",
+      "count": 36
+    },
+    {
+      "id": "supports",
+      "path": "QUEUE_SUPPORTS_2026-12-16.json",
+      "blob": "ed190bfb69502d06b75687dc6ca9a04c2da9bfbd",
+      "count": 70
+    },
+    {
+      "id": "vehicles",
+      "path": "QUEUE_VEHICLES_2026-12-16.json",
+      "blob": "ea3edd0771f48c3ff6163e635ea68bdb9b9a6efe",
+      "count": 29
+    },
+    {
+      "id": "audio_vfx",
+      "path": "QUEUE_AUDIO_VFX_2026-12-16.json",
+      "blob": "0f330eddd055e6177fd2e0e06ad76d22f4f164a0",
+      "count": 39
+    }
+  ],
+  "total_entries": 585,
+  "unique_qualified_ids": 585,
+  "explicit_path_entries": 363,
+  "distinct_explicit_paths": 363,
+  "confirmed_missing_expected_paths": 349,
+  "proposed_new_arena_planes": 66,
+  "workflow": [
+    "reference_review",
+    "asset_creation_or_reuse",
+    "visual_review",
+    "runtime_binding",
+    "runtime_test",
+    "close"
+  ],
+  "dependencies": {
+    "assets": [
+      "reference_review"
+    ],
+    "arenas": [
+      "reference_review"
+    ],
+    "characters": [
+      "reference_review"
+    ],
+    "bosses": [
+      "character_and_part_review"
+    ],
+    "supports": [
+      "consumer_review"
+    ],
+    "vehicles": [
+      "reference_and_part_review"
+    ],
+    "audio_vfx": [
+      "rights_and_consumer_review"
+    ]
+  },
+  "limitations": "Counts include overlapping reviews and surveys. No runtime test or generated asset. Queue blob IDs pin the audited versions."
+}
