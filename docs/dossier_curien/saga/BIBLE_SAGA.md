@@ -38,6 +38,7 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 - [File de production des arènes — 37 tâches](production/QUEUE_ARENAS_2026-12-16.json)
 - [File de production des personnages — 25 familles](production/QUEUE_CHARACTERS_2026-12-16.json)
 - [File de production des boss — 36 bases](production/QUEUE_BOSSES_2026-12-16.json)
+- [File de production des supports — 70 tâches](production/QUEUE_SUPPORTS_2026-12-16.json)
 
 
 
