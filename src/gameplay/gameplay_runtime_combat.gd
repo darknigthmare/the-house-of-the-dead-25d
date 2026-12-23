@@ -538,7 +538,8 @@ func _update_actors(delta: float) -> void:
 				if camera_3d != null and is_instance_valid(camera_3d):
 					reached_attack_position = EnemyPursuitControllerScript.camera_depth(actor.global_position, camera_3d.global_position, pursuit_camera_forward) <= minimum_depth + 0.02
 			else:
-				reached_attack_position = _actor_has_melee_contact(actor)
+				# Halting in reach but out of frame would deadlock: it could neither strike nor be shot.
+				reached_attack_position = _actor_is_attack_visible(actor) and _actor_has_melee_contact(actor)
 			if bool(actor.get_meta("attack_telegraph_started", false)) or recovering or reached_attack_position:
 				forward_speed = 0.0
 			else:

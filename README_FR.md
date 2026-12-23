@@ -10,6 +10,8 @@ Le projet propose une campagne jouable en quatre chapitres avec embranchements, 
 
 Campagne en trois actes accessible depuis le menu (1 ou 2 joueurs) : histoire, personnages, créatures, boss, niveaux et dessins propres à ce projet. Données : `data/runtime/black_tide_timeline.json`. Dessins : `node scripts/build_black_tide_art.cjs`. Test : `scripts/smoke_black_tide.gd`.
 
+Les 23 lieux sont de vrais décors 3D construits au chargement : `src/scenery/black_tide_sets.gd` (un lieu par fonction), `scenery_props.gd` (maisons, bateaux, phare, machines…) et `scenery_kit.gd` (formes, matières, lumières, regroupement des maillages).
+
 ## Dossier Curien — sources du 20 novembre 2026, lots 1 à 6
 
 Le mode de combat 2D propose **24 combattants, 26 parcours Histoire, 33 arènes et 29 épreuves d’archives**. Le sixième lot ajoute **Sous-sols AMS — Escape**, **Annexe — Scarlet Dawn**, **Manoir — Papa’s Palace of Pain** et **Égouts industriels — Zombie Revenge**, chacun avec trois plans peints. Le [rapport des quatre lieux](docs/dossier_curien/saga/production/stages_2026-11-20_lot6/RAPPORT.md) précise les captures examinées et les décisions d’adaptation. Les quatre arènes représentent un secteur de leur lieu ; les autres salles et parcours restent au listing.

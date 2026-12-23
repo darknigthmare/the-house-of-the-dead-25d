@@ -159,72 +159,32 @@
    "zones": [
     {
      "zone": "core",
-     "position": [
-      0,
-      1.47,
-      0
-     ],
-     "size": [
-      0.85,
-      0.8,
-      0.7
-     ],
+     "position": [0, 1.47, 0],
+     "size": [0.85, 0.8, 0.7],
      "multiplier": 1.2
     },
     {
      "zone": "head",
-     "position": [
-      0,
-      2.55,
-      0
-     ],
-     "size": [
-      0.62,
-      0.6,
-      0.7
-     ],
+     "position": [0, 2.55, 0],
+     "size": [0.62, 0.6, 0.7],
      "multiplier": 1.5
     },
     {
      "zone": "arms",
-     "position": [
-      -1.0,
-      1.5,
-      0
-     ],
-     "size": [
-      0.6,
-      1.5,
-      0.4
-     ],
+     "position": [-1.0, 1.5, 0],
+     "size": [0.6, 1.5, 0.4],
      "multiplier": 1
     },
     {
      "zone": "arms",
-     "position": [
-      1.0,
-      1.5,
-      0
-     ],
-     "size": [
-      0.6,
-      1.5,
-      0.4
-     ],
+     "position": [1.0, 1.5, 0],
+     "size": [0.6, 1.5, 0.4],
      "multiplier": 1
     },
     {
      "zone": "torso",
-     "position": [
-      0,
-      1.2,
-      0
-     ],
-     "size": [
-      1.4,
-      2.2,
-      0.3
-     ],
+     "position": [0, 1.2, 0],
+     "size": [1.4, 2.2, 0.3],
      "multiplier": 1
     }
    ],
@@ -243,21 +203,13 @@
      {
       "delay": 0,
       "actor": "night_ray",
-      "position": [
-       -2.4,
-       2.1,
-       -11
-      ],
+      "position": [-2.4, 2.1, -11],
       "attack_delay": 3.4
      },
      {
       "delay": 0,
       "actor": "night_ray",
-      "position": [
-       2.4,
-       2.3,
-       -11.5
-      ],
+      "position": [2.4, 2.3, -11.5],
       "attack_delay": 4
      }
     ],
@@ -265,21 +217,13 @@
      {
       "delay": 0,
       "actor": "net_runner",
-      "position": [
-       -2.2,
-       0,
-       -12
-      ],
+      "position": [-2.2, 0, -12],
       "attack_delay": 3.6
      },
      {
       "delay": 0,
       "actor": "net_runner",
-      "position": [
-       2.2,
-       0,
-       -12.6
-      ],
+      "position": [2.2, 0, -12.6],
       "attack_delay": 4.2
      }
     ]
@@ -323,58 +267,26 @@
    "zones": [
     {
      "zone": "head",
-     "position": [
-      0,
-      2.93,
-      0
-     ],
-     "size": [
-      1.05,
-      1.05,
-      0.7
-     ],
+     "position": [0, 2.93, 0],
+     "size": [1.05, 1.05, 0.7],
      "multiplier": 1.2
     },
     {
      "zone": "arms",
-     "position": [
-      -1.15,
-      1.75,
-      0
-     ],
-     "size": [
-      0.9,
-      1.3,
-      0.4
-     ],
+     "position": [-1.15, 1.75, 0],
+     "size": [0.9, 1.3, 0.4],
      "multiplier": 1
     },
     {
      "zone": "arms",
-     "position": [
-      1.15,
-      1.75,
-      0
-     ],
-     "size": [
-      0.9,
-      1.3,
-      0.4
-     ],
+     "position": [1.15, 1.75, 0],
+     "size": [0.9, 1.3, 0.4],
      "multiplier": 1
     },
     {
      "zone": "torso",
-     "position": [
-      0,
-      1.2,
-      0
-     ],
-     "size": [
-      1.1,
-      2.2,
-      0.3
-     ],
+     "position": [0, 1.2, 0],
+     "size": [1.1, 2.2, 0.3],
      "multiplier": 1
     }
    ],
@@ -393,31 +305,19 @@
      {
       "delay": 0,
       "actor": "night_ray",
-      "position": [
-       -2,
-       2.4,
-       -11
-      ],
+      "position": [-2, 2.4, -11],
       "attack_delay": 3.4
      },
      {
       "delay": 0,
       "actor": "night_ray",
-      "position": [
-       0,
-       2.8,
-       -12
-      ],
+      "position": [0, 2.8, -12],
       "attack_delay": 3.9
      },
      {
       "delay": 0,
       "actor": "night_ray",
-      "position": [
-       2,
-       2.2,
-       -11
-      ],
+      "position": [2, 2.2, -11],
       "attack_delay": 4.4
      }
     ],
@@ -425,21 +325,13 @@
      {
       "delay": 0,
       "actor": "drowned_walker",
-      "position": [
-       -2.4,
-       0,
-       -12
-      ],
+      "position": [-2.4, 0, -12],
       "attack_delay": 4
      },
      {
       "delay": 0,
       "actor": "harpooner",
-      "position": [
-       2.4,
-       0,
-       -13
-      ],
+      "position": [2.4, 0, -13],
       "attack_delay": 3.8
      }
     ]
@@ -485,44 +377,20 @@
    "zones": [
     {
      "zone": "head",
-     "position": [
-      0,
-      3.18,
-      0
-     ],
-     "size": [
-      0.95,
-      0.6,
-      0.7
-     ],
+     "position": [0, 3.18, 0],
+     "size": [0.95, 0.6, 0.7],
      "multiplier": 1.3
     },
     {
      "zone": "core",
-     "position": [
-      0,
-      2.0,
-      0
-     ],
-     "size": [
-      1.15,
-      1.15,
-      0.7
-     ],
+     "position": [0, 2.0, 0],
+     "size": [1.15, 1.15, 0.7],
      "multiplier": 1.1
     },
     {
      "zone": "torso",
-     "position": [
-      0,
-      1.95,
-      0
-     ],
-     "size": [
-      2.4,
-      2.4,
-      0.3
-     ],
+     "position": [0, 1.95, 0],
+     "size": [2.4, 2.4, 0.3],
      "multiplier": 0.7
     }
    ],
@@ -541,31 +409,19 @@
      {
       "delay": 0,
       "actor": "reef_crab",
-      "position": [
-       -2.6,
-       0,
-       -11
-      ],
+      "position": [-2.6, 0, -11],
       "attack_delay": 3.4
      },
      {
       "delay": 0,
       "actor": "reef_crab",
-      "position": [
-       2.6,
-       0,
-       -11.6
-      ],
+      "position": [2.6, 0, -11.6],
       "attack_delay": 3.9
      },
      {
       "delay": 0,
       "actor": "net_runner",
-      "position": [
-       0,
-       0,
-       -13
-      ],
+      "position": [0, 0, -13],
       "attack_delay": 4.4
      }
     ],
@@ -573,21 +429,13 @@
      {
       "delay": 0,
       "actor": "anchor_brute",
-      "position": [
-       -2.4,
-       0,
-       -12.5
-      ],
+      "position": [-2.4, 0, -12.5],
       "attack_delay": 4.6
      },
      {
       "delay": 0,
       "actor": "harpooner",
-      "position": [
-       2.4,
-       0,
-       -13
-      ],
+      "position": [2.4, 0, -13],
       "attack_delay": 3.8
      }
     ]
@@ -655,53 +503,49 @@
      "duration": 8.5,
      "style": "garden",
      "environment": {
-      "style": "garden",
-      "layout": "estate_arrival",
-      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
-      "fog": "#2b4a52",
-      "light": "#ffb868",
-      "ambient": "#4d6a70",
-      "props": [],
-      "floor": "sewer_slick_stone",
-      "accent": "library_dark_oak_shelf",
-      "wall": "estate_weathered_stone"
+      "style": "garden"
      },
      "rail": {
       "x": 0.4,
       "y": 1.65,
       "z": 4.6,
-      "sweep": 0.8
+      "origin": [2.4, 3.1, 14],
+      "points": [
+       {
+        "at": 0,
+        "position": [2.4, 3.1, 14],
+        "look": [7, 6.5, -40]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.4, 2.2, 9],
+        "look": [1.5, 2.4, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.4, 1.65, 4.6],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.5,
        "actor": "drowned_walker",
-       "position": [
-        -1.5,
-        0,
-        -10
-       ],
+       "position": [-1.5, 0, -10],
        "attack_delay": 4.4,
        "targets_civilian": true
       },
       {
        "delay": 1.8,
        "actor": "drowned_walker",
-       "position": [
-        -0.3,
-        0,
-        -12
-       ],
+       "position": [-0.3, 0, -12],
        "attack_delay": 5
       },
       {
        "delay": 3,
        "actor": "net_runner",
-       "position": [
-        -2.3,
-        0,
-        -14
-       ],
+       "position": [-4.2, 0, -13.6],
        "attack_delay": 4.6
       }
      ],
@@ -711,11 +555,7 @@
      "dialogue_fr": "Idris : Des lumières sur le quai... et quelque chose qui sort de l'eau.",
      "civilian": {
       "actor_id": "islander_radio",
-      "position": [
-       1.4,
-       0,
-       -10.4
-      ],
+      "position": [1.4, 0, -10.4],
       "deadline": 6.6,
       "dialogue": "They came up with the tide! Get me out of here!",
       "dialogue_fr": "Ils sont montés avec la marée ! Sortez-moi de là !"
@@ -742,61 +582,48 @@
      "duration": 8,
      "style": "mansion",
      "environment": {
-      "style": "mansion",
-      "layout": "narrow_corridor",
-      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
-      "fog": "#2c2620",
-      "light": "#e79a4e",
-      "ambient": "#4d6a70",
-      "props": [
-       {
-        "id": "mansion_sconce",
-        "position": [
-         -4.2,
-         2.2,
-         -9
-        ]
-       }
-      ],
-      "floor": "library_dark_oak_shelf",
-      "wall": "mansion_dark_wood_panel",
-      "column": "mansion_dark_wood_panel"
+      "style": "mansion"
      },
      "rail": {
       "x": -0.4,
       "y": 1.7,
       "z": 4.5,
-      "sweep": -0.7
+      "origin": [1.6, 3.0, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [1.6, 3.0, 13.5],
+        "look": [-1.5, 5.2, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.4, 2.0, 8.4],
+        "look": [-1.0, 2.4, -12]
+       },
+       {
+        "at": 1,
+        "position": [-0.4, 1.7, 4.5],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.4,
        "actor": "net_runner",
-       "position": [
-        -1.6,
-        0,
-        -10.5
-       ],
+       "position": [-1.6, 0, -10.5],
        "attack_delay": 3.8
       },
       {
        "delay": 1.7,
        "actor": "net_runner",
-       "position": [
-        1.7,
-        0,
-        -12
-       ],
+       "position": [1.7, 0, -12],
        "attack_delay": 4.2
       },
       {
        "delay": 3.1,
        "actor": "anchor_brute",
-       "position": [
-        0,
-        0,
-        -14
-       ],
+       "position": [0, 0, -14],
        "attack_delay": 5.4
       }
      ],
@@ -807,11 +634,7 @@
      "breakables": [
       {
        "asset": "c02_corridor_crates",
-       "position": [
-        2.7,
-        0.7,
-        -9.5
-       ],
+       "position": [2.7, 0.45, -9.5],
        "health": 2,
        "pickup": "life",
        "id": "bt_loft_crates",
@@ -825,59 +648,54 @@
      "duration": 8.5,
      "style": "sewer",
      "environment": {
-      "style": "sewer",
-      "layout": "low_tunnel",
-      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
-      "fog": "#1f3f42",
-      "light": "#7fd0c0",
-      "ambient": "#4d6a70",
-      "props": []
+      "style": "sewer"
      },
      "rail": {
       "x": 0.6,
       "y": 1.35,
       "z": 4.5,
-      "sweep": 0.8
+      "origin": [-2.4, 3.4, 14],
+      "points": [
+       {
+        "at": 0,
+        "position": [-2.4, 3.4, 14],
+        "look": [1, 5.6, -24]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.6, 1.9, 9],
+        "look": [1.4, 1.6, -12]
+       },
+       {
+        "at": 1,
+        "position": [0.6, 1.35, 4.5],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.3,
        "actor": "reef_crab",
-       "position": [
-        -1.8,
-        0,
-        -9.8
-       ],
+       "position": [-1.8, 0, -9.8],
        "attack_delay": 3.6
       },
       {
        "delay": 1.3,
        "actor": "reef_crab",
-       "position": [
-        1.8,
-        0,
-        -11
-       ],
+       "position": [1.8, 0, -11],
        "attack_delay": 3.9
       },
       {
        "delay": 2.4,
        "actor": "reef_crab",
-       "position": [
-        0,
-        0,
-        -12.5
-       ],
+       "position": [0, 0, -12.5],
        "attack_delay": 4.2
       },
       {
        "delay": 3.6,
        "actor": "drowned_walker",
-       "position": [
-        1.2,
-        0,
-        -14
-       ],
+       "position": [5.4, 0, -15.4],
        "attack_delay": 5
       }
      ],
@@ -889,11 +707,7 @@
       {
        "id": "bt_market_medal",
        "pickup": "medal",
-       "position": [
-        -2.6,
-        1.1,
-        -9
-       ]
+       "position": [-2.6, 1.1, -9]
       }
      ],
      "next": "bt_breakwater"
@@ -903,59 +717,54 @@
      "duration": 8.5,
      "style": "roof",
      "environment": {
-      "style": "roof",
-      "layout": "roof_ledge",
-      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
-      "fog": "#28434f",
-      "light": "#a9d2de",
-      "ambient": "#4d6a70",
-      "props": []
+      "style": "roof"
      },
      "rail": {
       "x": -0.3,
       "y": 1.9,
       "z": 4.3,
-      "sweep": 0.6
+      "origin": [-1.8, 3.4, 15],
+      "points": [
+       {
+        "at": 0,
+        "position": [-1.8, 3.4, 15],
+        "look": [9, 4.2, -26]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.4, 9.4],
+        "look": [-2, 2.6, -16]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.9, 4.3],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.4,
        "actor": "night_ray",
-       "position": [
-        -2,
-        2.2,
-        -10.5
-       ],
+       "position": [-2, 2.2, -10.5],
        "attack_delay": 3.4
       },
       {
        "delay": 1.4,
        "actor": "night_ray",
-       "position": [
-        2.1,
-        2.5,
-        -11.5
-       ],
+       "position": [2.1, 2.5, -11.5],
        "attack_delay": 3.8
       },
       {
        "delay": 2.6,
        "actor": "harpooner",
-       "position": [
-        -1.7,
-        0,
-        -13
-       ],
+       "position": [-1.7, 0, -13],
        "attack_delay": 3.6
       },
       {
        "delay": 3.8,
        "actor": "drowned_walker",
-       "position": [
-        1,
-        0,
-        -12.5
-       ],
+       "position": [1, 0, -12.5],
        "attack_delay": 4.6
       }
      ],
@@ -993,60 +802,54 @@
      "duration": 8,
      "style": "roof",
      "environment": {
-      "style": "roof",
-      "layout": "roof_approach",
-      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
-      "fog": "#2a4654",
-      "light": "#cfe6ee",
-      "ambient": "#4d6a70",
-      "props": [],
-      "column": "sewer_rusted_iron"
+      "style": "roof"
      },
      "rail": {
       "x": 0.5,
       "y": 2.1,
       "z": 4.4,
-      "sweep": -0.8
+      "origin": [1.8, 3.3, 14],
+      "points": [
+       {
+        "at": 0,
+        "position": [1.8, 3.3, 14],
+        "look": [-5, 0.4, -22]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.4, 9],
+        "look": [1.2, 3.0, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.5, 2.1, 4.4],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.4,
        "actor": "harpooner",
-       "position": [
-        -2,
-        0,
-        -12
-       ],
+       "position": [-2, 0, -12],
        "attack_delay": 3.4
       },
       {
        "delay": 1.5,
        "actor": "harpooner",
-       "position": [
-        2,
-        0,
-        -13
-       ],
+       "position": [2, 0, -13],
        "attack_delay": 3.9
       },
       {
        "delay": 2.8,
        "actor": "night_ray",
-       "position": [
-        0,
-        2.7,
-        -12
-       ],
+       "position": [0, 2.7, -12],
        "attack_delay": 3.8
       },
       {
        "delay": 3.8,
        "actor": "night_ray",
-       "position": [
-        1.4,
-        2.3,
-        -13
-       ],
+       "position": [1.4, 2.3, -13],
        "attack_delay": 4.2
       }
      ],
@@ -1058,11 +861,7 @@
       {
        "id": "bt_crane_frog",
        "pickup": "frog",
-       "position": [
-        -2.8,
-        2.4,
-        -11
-       ]
+       "position": [-2.8, 2.4, -11]
       }
      ],
      "next": "bt_ferry_deck"
@@ -1072,59 +871,54 @@
      "duration": 8.5,
      "style": "sewer",
      "environment": {
-      "style": "sewer",
-      "layout": "bridge_channel",
-      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
-      "fog": "#15363c",
-      "light": "#58b8ac",
-      "ambient": "#4d6a70",
-      "props": []
+      "style": "sewer"
      },
      "rail": {
       "x": -0.6,
       "y": 1.25,
       "z": 4.6,
-      "sweep": 0.9
+      "origin": [-1.6, 2.5, 14],
+      "points": [
+       {
+        "at": 0,
+        "position": [-1.6, 2.5, 14],
+        "look": [5, 0.4, -10]
+       },
+       {
+        "at": 0.5,
+        "position": [1.0, 1.7, 9],
+        "look": [-1.4, 1.6, -12]
+       },
+       {
+        "at": 1,
+        "position": [-0.6, 1.25, 4.6],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.3,
        "actor": "reef_crab",
-       "position": [
-        1.9,
-        0,
-        -9.6
-       ],
+       "position": [1.9, 0, -9.6],
        "attack_delay": 3.4
       },
       {
        "delay": 1.2,
        "actor": "drowned_walker",
-       "position": [
-        -1.8,
-        0,
-        -11
-       ],
+       "position": [-1.8, 0, -11],
        "attack_delay": 4
       },
       {
        "delay": 2.3,
        "actor": "reef_crab",
-       "position": [
-        -0.4,
-        0,
-        -12
-       ],
+       "position": [-0.4, 0, -12],
        "attack_delay": 4
       },
       {
        "delay": 3.5,
        "actor": "anchor_brute",
-       "position": [
-        1,
-        0,
-        -14
-       ],
+       "position": [1, 0, -14],
        "attack_delay": 5.2
       }
      ],
@@ -1139,62 +933,55 @@
      "duration": 9,
      "style": "roof",
      "environment": {
-      "style": "roof",
-      "layout": "rematch_roof",
-      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
-      "fog": "#2b3f49",
-      "light": "#ffb868",
-      "ambient": "#4d6a70",
-      "props": [],
-      "floor": "library_dark_oak_shelf",
-      "wall": "sewer_rusted_iron"
+      "style": "roof"
      },
      "rail": {
       "x": 0.2,
       "y": 1.75,
       "z": 4.6,
-      "sweep": -0.6
+      "origin": [-2.0, 3.2, 14],
+      "points": [
+       {
+        "at": 0,
+        "position": [-2.0, 3.2, 14],
+        "look": [2, 6.4, -24]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.3, 9],
+        "look": [-0.8, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.2, 1.75, 4.6],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.5,
        "actor": "net_runner",
-       "position": [
-        1.7,
-        0,
-        -10.4
-       ],
+       "position": [1.7, 0, -10.4],
        "attack_delay": 3.9,
        "targets_civilian": true
       },
       {
        "delay": 1.7,
        "actor": "drowned_walker",
-       "position": [
-        -2,
-        0,
-        -12
-       ],
+       "position": [-2, 0, -12],
        "attack_delay": 4.6
       },
       {
        "delay": 2.9,
        "actor": "harpooner",
-       "position": [
-        2.3,
-        0,
-        -13.4
-       ],
+       "position": [2.3, 0, -13.4],
        "attack_delay": 4
       },
       {
        "delay": 4.1,
        "actor": "anchor_brute",
-       "position": [
-        -0.6,
-        0,
-        -14.2
-       ],
+       "position": [-0.6, 0, -14.2],
        "attack_delay": 5.4
       }
      ],
@@ -1204,11 +991,7 @@
      "dialogue_fr": "Idris : Ce ferry a coulé il y a neuf ans.",
      "civilian": {
       "actor_id": "islander_keeper",
-      "position": [
-       -1.5,
-       0,
-       -10.6
-      ],
+      "position": [-1.5, 0, -10.6],
       "deadline": 6.6,
       "dialogue": "I kept that lamp forty years. I never told it to call them!",
       "dialogue_fr": "Quarante ans que je garde cette lampe. Je ne lui ai jamais dit de les appeler !"
@@ -1220,16 +1003,7 @@
      "duration": 60,
      "style": "roof",
      "environment": {
-      "style": "roof",
-      "layout": "hangedman_arena",
-      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
-      "fog": "#2a3b45",
-      "light": "#ffae55",
-      "ambient": "#4d6a70",
-      "props": [],
-      "floor": "library_dark_oak_shelf",
-      "wall": "sewer_rusted_iron",
-      "column": "sewer_rusted_iron"
+      "style": "roof"
      },
      "rail": {
       "x": 0,
@@ -1266,60 +1040,54 @@
      "duration": 9,
      "style": "garden",
      "environment": {
-      "style": "garden",
-      "layout": "front_steps",
-      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
-      "fog": "#2a4550",
-      "light": "#ffcf7e",
-      "ambient": "#4d6a70",
-      "props": [],
-      "accent": "estate_weathered_stone"
+      "style": "garden"
      },
      "rail": {
       "x": -0.3,
       "y": 1.7,
       "z": 4.7,
-      "sweep": 0.8
+      "origin": [1.6, 2.4, 15],
+      "points": [
+       {
+        "at": 0,
+        "position": [1.6, 2.4, 15],
+        "look": [-0.5, 17, -48]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.4, 2.0, 9.6],
+        "look": [0.4, 5.0, -26]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 4.7],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.5,
        "actor": "drowned_walker",
-       "position": [
-        -1.7,
-        0,
-        -11
-       ],
+       "position": [-1.7, 0, -11],
        "attack_delay": 4.2
       },
       {
        "delay": 1.7,
        "actor": "net_runner",
-       "position": [
-        1.7,
-        0,
-        -12.4
-       ],
+       "position": [1.7, 0, -12.4],
        "attack_delay": 4.2
       },
       {
        "delay": 3,
        "actor": "night_ray",
-       "position": [
-        0,
-        2.6,
-        -13
-       ],
+       "position": [0, 2.6, -13],
        "attack_delay": 4.2
       },
       {
        "delay": 4,
        "actor": "drowned_walker",
-       "position": [
-        2.2,
-        0,
-        -13.5
-       ],
+       "position": [2.2, 0, -13.5],
        "attack_delay": 5
       }
      ],
@@ -1329,11 +1097,7 @@
      "dialogue_fr": "Maëlle : Ce commutateur est encore alimenté. Il peut réveiller le monte-charge.",
      "breakable": {
       "asset": "c03_elevator_route_switch",
-      "position": [
-       2.5,
-       1.5,
-       -9.6
-      ],
+      "position": [2.5, 1.5, -9.6],
       "health": 3,
       "pickup": "medal"
      },
@@ -1359,60 +1123,55 @@
      "duration": 8.5,
      "style": "sewer",
      "environment": {
-      "style": "sewer",
-      "layout": "service_lift",
-      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
-      "fog": "#243a3c",
-      "light": "#e79a4e",
-      "ambient": "#4d6a70",
-      "props": []
+      "style": "sewer"
      },
      "rail": {
       "x": 0.3,
       "y": 1.6,
       "z": 4.5,
-      "sweep": -0.7
+      "origin": [-1.8, 3.4, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [-1.8, 3.4, 13.5],
+        "look": [1, 7.4, -20]
+       },
+       {
+        "at": 0.5,
+        "position": [1.4, 2.2, 9],
+        "look": [0.4, 2.8, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.6, 4.5],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.4,
        "actor": "net_runner",
-       "position": [
-        -1.6,
-        0,
-        -10.2
-       ],
+       "position": [-1.6, 0, -10.2],
        "attack_delay": 3.6,
        "targets_civilian": true
       },
       {
        "delay": 1.4,
        "actor": "night_ray",
-       "position": [
-        1.8,
-        2.4,
-        -11
-       ],
+       "position": [1.8, 2.4, -11],
        "attack_delay": 3.8
       },
       {
        "delay": 2.6,
        "actor": "net_runner",
-       "position": [
-        1.6,
-        0,
-        -12.6
-       ],
+       "position": [4.4, 0, -12.8],
        "attack_delay": 4
       },
       {
        "delay": 3.8,
        "actor": "harpooner",
-       "position": [
-        -1.4,
-        0,
-        -13.6
-       ],
+       "position": [-1.4, 0, -13.6],
        "attack_delay": 4
       }
      ],
@@ -1422,11 +1181,7 @@
      "dialogue_fr": "Idris : Ils grimpent aux câbles !",
      "civilian": {
       "actor_id": "islander_radio",
-      "position": [
-       1.5,
-       0,
-       -10.2
-      ],
+      "position": [1.5, 0, -10.2],
       "deadline": 6.4,
       "dialogue": "I answered the signal. I shouldn't have answered.",
       "dialogue_fr": "J'ai répondu au signal. Je n'aurais pas dû répondre."
@@ -1438,72 +1193,55 @@
      "duration": 9,
      "style": "mansion",
      "environment": {
-      "style": "mansion",
-      "layout": "upper_staircase",
-      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
-      "fog": "#26343a",
-      "light": "#ffc772",
-      "ambient": "#4d6a70",
-      "props": [
-       {
-        "id": "mansion_sconce",
-        "position": [
-         4.2,
-         2.4,
-         -10
-        ]
-       }
-      ],
-      "floor": "sewer_slick_stone",
-      "wall": "estate_weathered_stone",
-      "column": "roof_gothic_stone"
+      "style": "mansion"
      },
      "rail": {
       "x": -0.5,
       "y": 2.0,
       "z": 4.4,
-      "sweep": 0.9
+      "origin": [0.6, 2.6, 14],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.6, 2.6, 14],
+        "look": [-1.5, 7.5, -20]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.4, 8.6],
+        "look": [1.8, 4.4, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.5, 2.0, 4.4],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.4,
        "actor": "drowned_walker",
-       "position": [
-        1.7,
-        0,
-        -10.4
-       ],
+       "position": [1.7, 0, -10.4],
        "attack_delay": 4,
        "targets_civilian": true
       },
       {
        "delay": 1.5,
        "actor": "drowned_walker",
-       "position": [
-        -1.6,
-        0,
-        -11.5
-       ],
+       "position": [-1.6, 0, -11.5],
        "attack_delay": 4.4
       },
       {
        "delay": 2.7,
        "actor": "anchor_brute",
-       "position": [
-        0.4,
-        0,
-        -13
-       ],
+       "position": [0.4, 0, -13],
        "attack_delay": 5
       },
       {
        "delay": 4,
        "actor": "harpooner",
-       "position": [
-        -1.8,
-        0,
-        -14
-       ],
+       "position": [-1.8, 0, -14],
        "attack_delay": 4
       }
      ],
@@ -1513,11 +1251,7 @@
      "dialogue_fr": "Maëlle : Compte les marches, pas les corps.",
      "civilian": {
       "actor_id": "islander_radio",
-      "position": [
-       -1.5,
-       0,
-       -10.3
-      ],
+      "position": [-1.5, 0, -10.3],
       "deadline": 6.4,
       "dialogue": "Don't look at the light! Whatever you do, don't look!",
       "dialogue_fr": "Ne regardez pas la lumière ! Surtout, ne regardez pas !"
@@ -1529,70 +1263,55 @@
      "duration": 9,
      "style": "laboratory",
      "environment": {
-      "style": "laboratory",
-      "layout": "upper_research",
-      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
-      "fog": "#2b3d3a",
-      "light": "#ffd58a",
-      "ambient": "#4d6a70",
-      "props": [
-       {
-        "id": "lab_control_console",
-        "position": [
-         -3.9,
-         1.0,
-         -12
-        ]
-       }
-      ],
-      "wall": "estate_weathered_stone"
+      "style": "laboratory"
      },
      "rail": {
       "x": 0.4,
       "y": 1.7,
       "z": 4.6,
-      "sweep": -0.8
+      "origin": [-1.4, 3.2, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [-1.4, 3.2, 13.5],
+        "look": [2, 4.2, -20]
+       },
+       {
+        "at": 0.5,
+        "position": [1.8, 2.1, 9],
+        "look": [-1.6, 2.0, -12]
+       },
+       {
+        "at": 1,
+        "position": [0.4, 1.7, 4.6],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.4,
        "actor": "harpooner",
-       "position": [
-        2,
-        0,
-        -12
-       ],
+       "position": [2, 0, -12],
        "attack_delay": 3.6
       },
       {
        "delay": 1.5,
        "actor": "net_runner",
-       "position": [
-        -1.8,
-        0,
-        -10.6
-       ],
+       "position": [-1.8, 0, -10.6],
        "attack_delay": 4,
        "targets_civilian": true
       },
       {
        "delay": 2.8,
        "actor": "reef_crab",
-       "position": [
-        1.2,
-        0,
-        -12
-       ],
+       "position": [1.2, 0, -12],
        "attack_delay": 4
       },
       {
        "delay": 4,
        "actor": "drowned_walker",
-       "position": [
-        -0.6,
-        0,
-        -13.8
-       ],
+       "position": [-0.6, 0, -13.8],
        "attack_delay": 4.8
       }
      ],
@@ -1602,11 +1321,7 @@
      "dialogue_fr": "Idris : Quelqu'un a remonté la lentille. À l'envers.",
      "civilian": {
       "actor_id": "islander_keeper",
-      "position": [
-       -1.5,
-       0,
-       -10.5
-      ],
+      "position": [-1.5, 0, -10.5],
       "deadline": 6.5,
       "dialogue": "She made me turn the glass. She said it was lonely.",
       "dialogue_fr": "Elle m'a fait retourner le verre. Elle disait qu'il se sentait seul."
@@ -1633,59 +1348,42 @@
      "duration": 8,
      "style": "mansion",
      "environment": {
-      "style": "mansion",
-      "layout": "library",
-      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
-      "fog": "#2f2a22",
-      "light": "#ffb868",
-      "ambient": "#4d6a70",
-      "props": [
-       {
-        "id": "library_bookcase",
-        "position": [
-         -4.2,
-         1.5,
-         -12
-        ]
-       },
-       {
-        "id": "library_bookcase",
-        "position": [
-         4.2,
-         1.5,
-         -14
-        ]
-       }
-      ],
-      "floor": "library_dark_oak_shelf",
-      "wall": "mansion_dark_wood_panel",
-      "column": "mansion_dark_wood_panel"
+      "style": "mansion"
      },
      "rail": {
       "x": -0.3,
       "y": 1.7,
       "z": 4.5,
-      "sweep": 0.6
+      "origin": [1.4, 2.9, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [1.4, 2.9, 13.5],
+        "look": [-3.4, 2.6, -6]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.0, 2.1, 9],
+        "look": [1.6, 2.0, -12]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 4.5],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.8,
        "actor": "net_runner",
-       "position": [
-        1.8,
-        0,
-        -11.5
-       ],
+       "position": [1.8, 0, -11.5],
        "attack_delay": 4
       },
       {
        "delay": 2.6,
        "actor": "harpooner",
-       "position": [
-        -1.8,
-        0,
-        -13
-       ],
+       "position": [-1.8, 0, -13],
        "attack_delay": 4
       }
      ],
@@ -1697,29 +1395,17 @@
       {
        "id": "bt_chart_life",
        "pickup": "life",
-       "position": [
-        -2.2,
-        1.7,
-        -9.6
-       ]
+       "position": [-2.2, 1.7, -9.6]
       },
       {
        "id": "bt_chart_frog",
        "pickup": "frog",
-       "position": [
-        2.6,
-        2.3,
-        -11.5
-       ]
+       "position": [2.6, 2.3, -11.5]
       },
       {
        "id": "bt_chart_medal",
        "pickup": "medal",
-       "position": [
-        0.2,
-        1.1,
-        -9
-       ]
+       "position": [0.2, 1.1, -9]
       }
      ],
      "next": "bt_gallery_watch"
@@ -1729,59 +1415,54 @@
      "duration": 8.5,
      "style": "sewer",
      "environment": {
-      "style": "sewer",
-      "layout": "lower_stairs",
-      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
-      "fog": "#17373a",
-      "light": "#5fb7a6",
-      "ambient": "#4d6a70",
-      "props": []
+      "style": "sewer"
      },
      "rail": {
       "x": 0.5,
       "y": 1.35,
       "z": 4.6,
-      "sweep": -0.9
+      "origin": [1.6, 2.9, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [1.6, 2.9, 13.5],
+        "look": [-3, 1.0, -10]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.0, 1.8, 9],
+        "look": [1.4, 1.9, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.5, 1.35, 4.6],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.3,
        "actor": "reef_crab",
-       "position": [
-        -1.9,
-        0,
-        -9.8
-       ],
+       "position": [-1.9, 0, -9.8],
        "attack_delay": 3.4
       },
       {
        "delay": 1.2,
        "actor": "reef_crab",
-       "position": [
-        1.9,
-        0,
-        -10.8
-       ],
+       "position": [1.9, 0, -10.8],
        "attack_delay": 3.7
       },
       {
        "delay": 2.3,
        "actor": "drowned_walker",
-       "position": [
-        0,
-        0,
-        -12.4
-       ],
+       "position": [0, 0, -12.4],
        "attack_delay": 4.4
       },
       {
        "delay": 3.4,
        "actor": "anchor_brute",
-       "position": [
-        -1,
-        0,
-        -14
-       ],
+       "position": [-1, 0, -14],
        "attack_delay": 5
       }
      ],
@@ -1796,90 +1477,72 @@
      "duration": 11,
      "style": "roof",
      "environment": {
-      "style": "roof",
-      "layout": "roof_ledge",
-      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
-      "fog": "#2a4454",
-      "light": "#ffe0a0",
-      "ambient": "#4d6a70",
-      "props": [],
-      "wall": "estate_weathered_stone"
+      "style": "roof"
      },
      "rail": {
-      "x": 0,
+      "x": -1.7,
       "y": 1.95,
       "z": 4.6,
-      "sweep": 1
+      "origin": [-4.6, 2.7, 7.6],
+      "points": [
+       {
+        "at": 0,
+        "position": [-4.6, 2.7, 7.6],
+        "look": [7, -3, -24]
+       },
+       {
+        "at": 0.5,
+        "position": [-2.6, 2.2, 6.0],
+        "look": [-1.0, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-1.7, 1.95, 4.6],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.3,
        "actor": "night_ray",
-       "position": [
-        -2.2,
-        2.4,
-        -10.5
-       ],
+       "position": [-2.2, 2.4, -10.5],
        "attack_delay": 3.4
       },
       {
        "delay": 1.2,
        "actor": "night_ray",
-       "position": [
-        2.2,
-        2.7,
-        -11
-       ],
+       "position": [2.2, 2.7, -11],
        "attack_delay": 3.7
       },
       {
        "delay": 2.4,
        "actor": "net_runner",
-       "position": [
-        -1.6,
-        0,
-        -11.6
-       ],
+       "position": [-1.6, 0, -11.6],
        "attack_delay": 3.9
       },
       {
        "delay": 3.6,
        "actor": "harpooner",
-       "position": [
-        1.9,
-        0,
-        -13
-       ],
+       "position": [1.9, 0, -13],
        "attack_delay": 3.7
       },
       {
        "delay": 4.8,
        "actor": "drowned_walker",
-       "position": [
-        -2,
-        0,
-        -12.8
-       ],
+       "position": [-2, 0, -12.8],
        "attack_delay": 4.4
       },
       {
        "delay": 6,
        "actor": "anchor_brute",
-       "position": [
-        0.6,
-        0,
-        -14
-       ],
+       "position": [0.6, 0, -14],
        "attack_delay": 5
       },
       {
        "delay": 7,
        "actor": "night_ray",
-       "position": [
-        0,
-        2.9,
-        -12.4
-       ],
+       "position": [0, 2.9, -12.4],
        "attack_delay": 3.8
       }
      ],
@@ -1890,11 +1553,7 @@
      "breakables": [
       {
        "asset": "c01_water_barrel",
-       "position": [
-        -2.9,
-        0.7,
-        -9.6
-       ],
+       "position": [-2.9, 0.7, -9.6],
        "health": 2,
        "pickup": "life",
        "id": "bt_gallery_barrel",
@@ -1909,14 +1568,7 @@
      "duration": 60,
      "style": "roof",
      "environment": {
-      "style": "roof",
-      "layout": "rematch_roof",
-      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
-      "fog": "#33474d",
-      "light": "#ffe0a0",
-      "ambient": "#4d6a70",
-      "props": [],
-      "wall": "estate_weathered_stone"
+      "style": "roof"
      },
      "rail": {
       "x": 0,
@@ -1953,60 +1605,55 @@
      "duration": 9,
      "style": "sewer",
      "environment": {
-      "style": "sewer",
-      "layout": "vent_conduit",
-      "backdrop": "res://assets/black_tide/backdrop_reef.png",
-      "fog": "#143034",
-      "light": "#6fd6c4",
-      "ambient": "#4d6a70",
-      "props": []
+      "style": "sewer"
      },
      "rail": {
       "x": 0.4,
       "y": 1.5,
       "z": 4.6,
-      "sweep": 0.8
+      "origin": [-1.6, 3.4, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [-1.6, 3.4, 13.5],
+        "look": [1.2, 3.4, -20]
+       },
+       {
+        "at": 0.5,
+        "position": [1.4, 2.0, 9],
+        "look": [-1.0, 1.8, -12]
+       },
+       {
+        "at": 1,
+        "position": [0.4, 1.5, 4.6],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.4,
        "actor": "reef_crab",
-       "position": [
-        1.8,
-        0,
-        -10
-       ],
+       "position": [1.8, 0, -10],
        "attack_delay": 3.6
       },
       {
        "delay": 1.4,
        "actor": "net_runner",
-       "position": [
-        -1.7,
-        0,
-        -10.8
-       ],
+       "position": [-1.7, 0, -10.8],
        "attack_delay": 3.8,
        "targets_civilian": true
       },
       {
        "delay": 2.6,
        "actor": "drowned_walker",
-       "position": [
-        1.4,
-        0,
-        -12.6
-       ],
+       "position": [1.4, 0, -12.6],
        "attack_delay": 4.4
       },
       {
        "delay": 3.8,
        "actor": "harpooner",
-       "position": [
-        -1.6,
-        0,
-        -13.8
-       ],
+       "position": [-1.6, 0, -13.8],
        "attack_delay": 3.9
       }
      ],
@@ -2016,11 +1663,7 @@
      "dialogue_fr": "Maëlle : Il bourdonne. Les trois mêmes notes que l'appel de détresse.",
      "civilian": {
       "actor_id": "islander_radio",
-      "position": [
-       -1.3,
-       0,
-       -10.4
-      ],
+      "position": [-1.3, 0, -10.4],
       "deadline": 6.4,
       "dialogue": "It speaks through the wire. It knows all our names.",
       "dialogue_fr": "Ça parle dans le câble. Ça connaît tous nos noms."
@@ -2032,29 +1675,36 @@
      "duration": 8,
      "style": "laboratory",
      "environment": {
-      "style": "laboratory",
-      "layout": "elevator_lobby",
-      "backdrop": "res://assets/black_tide/backdrop_reef.png",
-      "fog": "#1d3b3b",
-      "light": "#ffb868",
-      "ambient": "#4d6a70",
-      "props": []
+      "style": "laboratory"
      },
      "rail": {
       "x": 0,
       "y": 1.65,
       "z": 4.6,
-      "sweep": 0
+      "origin": [0, 3.6, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [0, 3.6, 13.5],
+        "look": [0, 4.8, -20]
+       },
+       {
+        "at": 0.5,
+        "position": [0, 2.3, 9],
+        "look": [0, 2.8, -16]
+       },
+       {
+        "at": 1,
+        "position": [0, 1.65, 4.6],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.6,
        "actor": "night_ray",
-       "position": [
-        0,
-        2.8,
-        -13
-       ],
+       "position": [0, 2.8, -13],
        "attack_delay": 4.6
       }
      ],
@@ -2071,11 +1721,7 @@
      "breakables": [
       {
        "asset": "c03_elevator_route_switch",
-       "position": [
-        -2.4,
-        1.5,
-        -10.5
-       ],
+       "position": [-2.4, 1.5, -10.5],
        "health": 1,
        "pickup": "",
        "id": "bt_lever_bone_target",
@@ -2084,11 +1730,7 @@
       },
       {
        "asset": "c03_elevator_route_switch",
-       "position": [
-        2.4,
-        1.5,
-        -10.5
-       ],
+       "position": [2.4, 1.5, -10.5],
        "health": 1,
        "pickup": "",
        "id": "bt_lever_pump_target",
@@ -2118,72 +1760,60 @@
      "duration": 9,
      "style": "sewer",
      "environment": {
-      "style": "sewer",
-      "layout": "hermit_tunnel",
-      "backdrop": "res://assets/black_tide/backdrop_reef.png",
-      "fog": "#2a3a38",
-      "light": "#ff9a55",
-      "ambient": "#4d6a70",
-      "props": [],
-      "floor": "sewer_slick_stone",
-      "wall": "hermit_web_membrane",
-      "column": "roof_gothic_stone"
+      "style": "sewer"
      },
      "rail": {
       "x": -0.4,
       "y": 1.7,
       "z": 4.5,
-      "sweep": -0.9
+      "origin": [1.6, 3.6, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [1.6, 3.6, 13.5],
+        "look": [-1, 6.4, -20]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.6, 2.2, 9],
+        "look": [0.8, 3.4, -18]
+       },
+       {
+        "at": 1,
+        "position": [-0.4, 1.7, 4.5],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.4,
        "actor": "night_ray",
-       "position": [
-        -2,
-        2.4,
-        -10.6
-       ],
+       "position": [-2, 2.4, -10.6],
        "attack_delay": 3.4
       },
       {
        "delay": 1.4,
        "actor": "night_ray",
-       "position": [
-        2,
-        2.7,
-        -11.4
-       ],
+       "position": [2, 2.7, -11.4],
        "attack_delay": 3.7
       },
       {
        "delay": 2.6,
        "actor": "harpooner",
-       "position": [
-        0,
-        0,
-        -13
-       ],
+       "position": [0, 0, -13],
        "attack_delay": 3.7
       },
       {
        "delay": 3.8,
        "actor": "net_runner",
-       "position": [
-        -1.7,
-        0,
-        -12.4
-       ],
+       "position": [-1.7, 0, -12.4],
        "attack_delay": 3.9
       },
       {
        "delay": 4.8,
        "actor": "night_ray",
-       "position": [
-        0.8,
-        2.9,
-        -12.6
-       ],
+       "position": [0.8, 2.9, -12.6],
        "attack_delay": 4
       }
      ],
@@ -2195,11 +1825,7 @@
       {
        "id": "bt_bone_frog",
        "pickup": "frog",
-       "position": [
-        2.7,
-        2.6,
-        -11
-       ]
+       "position": [2.7, 2.6, -11]
       }
      ],
      "next": "bt_coral_ward"
@@ -2209,76 +1835,54 @@
      "duration": 9,
      "style": "laboratory",
      "environment": {
-      "style": "laboratory",
-      "layout": "high_bridge",
-      "backdrop": "res://assets/black_tide/backdrop_reef.png",
-      "fog": "#1f3d3f",
-      "light": "#ffb868",
-      "ambient": "#4d6a70",
-      "props": [
-       {
-        "id": "lab_pipe_cluster",
-        "position": [
-         -4.3,
-         1.4,
-         -12
-        ]
-       },
-       {
-        "id": "lab_vent_fan",
-        "position": [
-         4.2,
-         2.2,
-         -14
-        ]
-       }
-      ]
+      "style": "laboratory"
      },
      "rail": {
       "x": 0.5,
       "y": 1.7,
       "z": 4.5,
-      "sweep": 0.8
+      "origin": [-2.0, 3.8, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [-2.0, 3.8, 13.5],
+        "look": [3, 5.4, -20]
+       },
+       {
+        "at": 0.5,
+        "position": [1.4, 2.3, 9],
+        "look": [-1.2, 2.8, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.5, 1.7, 4.5],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.4,
        "actor": "anchor_brute",
-       "position": [
-        -1.8,
-        0,
-        -11.5
-       ],
+       "position": [-1.8, 0, -11.5],
        "attack_delay": 4.6
       },
       {
        "delay": 1.8,
        "actor": "reef_crab",
-       "position": [
-        1.8,
-        0,
-        -10.6
-       ],
+       "position": [1.8, 0, -10.6],
        "attack_delay": 3.6
       },
       {
        "delay": 3.1,
        "actor": "anchor_brute",
-       "position": [
-        1.6,
-        0,
-        -13.4
-       ],
+       "position": [1.6, 0, -13.4],
        "attack_delay": 5
       },
       {
        "delay": 4.4,
        "actor": "net_runner",
-       "position": [
-        -0.4,
-        0,
-        -13
-       ],
+       "position": [-5.4, 0, -9.8],
        "attack_delay": 4
       }
      ],
@@ -2289,11 +1893,7 @@
      "breakables": [
       {
        "asset": "c03_unlocked_room_crates",
-       "position": [
-        2.8,
-        0.7,
-        -9.4
-       ],
+       "position": [2.8, 0.7, -9.4],
        "health": 2,
        "pickup": "life",
        "id": "bt_pump_crates",
@@ -2307,87 +1907,61 @@
      "duration": 9,
      "style": "laboratory",
      "environment": {
-      "style": "laboratory",
-      "layout": "specimen_bay",
-      "backdrop": "res://assets/black_tide/backdrop_reef.png",
-      "fog": "#2b3340",
-      "light": "#e08a90",
-      "ambient": "#4d6a70",
-      "props": [
-       {
-        "id": "lab_specimen_tank",
-        "position": [
-         -4,
-         1.4,
-         -13
-        ]
-       },
-       {
-        "id": "lab_specimen_tank",
-        "position": [
-         4,
-         1.4,
-         -13
-        ]
-       }
-      ]
+      "style": "laboratory"
      },
      "rail": {
       "x": -0.3,
       "y": 1.65,
       "z": 4.6,
-      "sweep": 0.7
+      "origin": [1.4, 3.2, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [1.4, 3.2, 13.5],
+        "look": [-3, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.4, 2.0, 9],
+        "look": [1.2, 1.9, -12]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.65, 4.6],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.4,
        "actor": "drowned_walker",
-       "position": [
-        1.6,
-        0,
-        -10.4
-       ],
+       "position": [1.6, 0, -10.4],
        "attack_delay": 3.9,
        "targets_civilian": true
       },
       {
        "delay": 1.5,
        "actor": "harpooner",
-       "position": [
-        -2,
-        0,
-        -12.4
-       ],
+       "position": [-2, 0, -12.4],
        "attack_delay": 3.7
       },
       {
        "delay": 2.6,
        "actor": "reef_crab",
-       "position": [
-        -1.4,
-        0,
-        -11
-       ],
+       "position": [-1.4, 0, -11],
        "attack_delay": 3.8
       },
       {
        "delay": 3.8,
        "actor": "net_runner",
-       "position": [
-        2,
-        0,
-        -13
-       ],
+       "position": [4.6, 0, -14.3],
        "attack_delay": 3.9
       },
       {
        "delay": 4.8,
        "actor": "drowned_walker",
-       "position": [
-        0,
-        0,
-        -14
-       ],
+       "position": [0, 0, -14],
        "attack_delay": 4.6
       }
      ],
@@ -2397,11 +1971,7 @@
      "dialogue_fr": "Maëlle : Il les cultive. Il cultive des copies de l'équipage.",
      "civilian": {
       "actor_id": "islander_keeper",
-      "position": [
-       1.4,
-       0,
-       -10.6
-      ],
+      "position": [1.4, 0, -10.6],
       "deadline": 6.4,
       "dialogue": "Leave me the flare. No? Then help me walk.",
       "dialogue_fr": "Laissez-moi la fusée. Non ? Alors aidez-moi à marcher."
@@ -2413,110 +1983,84 @@
      "duration": 13,
      "style": "laboratory",
      "environment": {
-      "style": "laboratory",
-      "layout": "final_horde",
-      "backdrop": "res://assets/black_tide/backdrop_reef.png",
-      "fog": "#2f3330",
-      "light": "#ff9a45",
-      "ambient": "#4d6a70",
-      "props": [],
-      "wall": "hermit_web_membrane"
+      "style": "laboratory"
      },
      "rail": {
       "x": 0,
       "y": 1.7,
       "z": 4.6,
-      "sweep": 1
+      "origin": [-1.8, 3.0, 13.5],
+      "points": [
+       {
+        "at": 0,
+        "position": [-1.8, 3.0, 13.5],
+        "look": [3, 5.6, -24]
+       },
+       {
+        "at": 0.5,
+        "position": [1.6, 2.2, 9],
+        "look": [-0.8, 3.0, -16]
+       },
+       {
+        "at": 1,
+        "position": [0, 1.7, 4.6],
+        "look": [0, 1.35, -9]
+       }
+      ]
      },
      "spawns": [
       {
        "delay": 0.3,
        "actor": "drowned_walker",
-       "position": [
-        -2,
-        0,
-        -10.6
-       ],
+       "position": [-2, 0, -10.6],
        "attack_delay": 3.9
       },
       {
        "delay": 1.1,
        "actor": "drowned_walker",
-       "position": [
-        2,
-        0,
-        -11
-       ],
+       "position": [2, 0, -11],
        "attack_delay": 4.1
       },
       {
        "delay": 2.2,
        "actor": "net_runner",
-       "position": [
-        0,
-        0,
-        -12
-       ],
+       "position": [0, 0, -12],
        "attack_delay": 3.7
       },
       {
        "delay": 3.3,
        "actor": "night_ray",
-       "position": [
-        -2.2,
-        2.4,
-        -11
-       ],
+       "position": [-2.2, 2.4, -11],
        "attack_delay": 3.5
       },
       {
        "delay": 4.2,
        "actor": "night_ray",
-       "position": [
-        2.2,
-        2.7,
-        -11.6
-       ],
+       "position": [2.2, 2.7, -11.6],
        "attack_delay": 3.8
       },
       {
        "delay": 5.3,
        "actor": "harpooner",
-       "position": [
-        -1.8,
-        0,
-        -13
-       ],
+       "position": [-1.8, 0, -13],
        "attack_delay": 3.6
       },
       {
        "delay": 6.4,
        "actor": "reef_crab",
-       "position": [
-        1.6,
-        0,
-        -11
-       ],
+       "position": [1.6, 0, -11],
        "attack_delay": 3.6
       },
       {
        "delay": 7.6,
        "actor": "anchor_brute",
-       "position": [
-        0,
-        0,
-        -13.6
-       ],
+       "position": [0, 0, -13.6],
        "attack_delay": 4.8
       },
       {
        "delay": 8.8,
        "actor": "net_runner",
-       "position": [
-        -1.8,
-        0,
-        -12.4
-       ],
+       "position": [-1.8, 0, -12.4],
        "attack_delay": 3.7
       }
      ],
@@ -2528,11 +2072,7 @@
       {
        "id": "bt_tide_life",
        "pickup": "life",
-       "position": [
-        0,
-        2.7,
-        -12
-       ]
+       "position": [0, 2.7, -12]
       }
      ],
      "next": "bt_tideheart_battle"
@@ -2542,16 +2082,7 @@
      "duration": 60,
      "style": "sewer",
      "environment": {
-      "style": "sewer",
-      "layout": "hermit_tunnel",
-      "backdrop": "res://assets/black_tide/backdrop_reef.png",
-      "fog": "#3a2f2b",
-      "light": "#ff8a3c",
-      "ambient": "#4d6a70",
-      "props": [],
-      "floor": "sewer_slick_stone",
-      "wall": "hermit_web_membrane",
-      "column": "roof_gothic_stone"
+      "style": "sewer"
      },
      "rail": {
       "x": 0,

@@ -5,7 +5,6 @@ extends SceneTree
 ## route=failure lets every branch fail, so both sides of the graph are driven.
 
 const TIMELINE := "res://data/runtime/black_tide_timeline.json"
-const LayoutClassifier := preload("res://src/gameplay/environment_layout_classifier.gd")
 const MAX_GAME_SECONDS := 420.0
 
 var game: Node
@@ -134,14 +133,14 @@ func _validate(campaign: Dictionary) -> Array[String]:
 			for zone: String in phase:
 				check.call(zones.has(zone), "%s has no zone %s" % [id, zone])
 	var seen := {}
+	var sets := (load("res://src/scenery/black_tide_sets.gd") as GDScript).new() as Node3D
 	for chapter: Dictionary in campaign.chapters:
 		var nodes := {}
 		for node: Dictionary in chapter.nodes:
 			check.call(not seen.has(node.id), "duplicate node: " + str(node.id))
 			seen[node.id] = true
 			nodes[node.id] = node
-			check.call(LayoutClassifier.is_known(node.environment.layout), "unknown layout in " + str(node.id))
-			check.call(ResourceLoader.exists(node.environment.backdrop), "missing backdrop in " + str(node.id))
+			check.call(sets.has_method(str(node.id)), "no 3D set for " + str(node.id))
 			for spawn: Dictionary in node.spawns:
 				check.call(actors.has(spawn.actor), "unknown actor in " + str(node.id))
 			if node.has("civilian"):
@@ -158,6 +157,7 @@ func _validate(campaign: Dictionary) -> Array[String]:
 			reached[id] = true
 			queue.append_array([nodes[id].get("next"), nodes[id].get("next_success"), nodes[id].get("next_failure")])
 		check.call(reached.size() == nodes.size(), "unreachable nodes in " + str(chapter.id))
+	sets.free()
 	check.call(original.combo_multiplier(4) == 1 and original.combo_multiplier(5) == 2 and original.combo_multiplier(25) == 4, "combo steps")
 	check.call(original.run_grade(1.0, 90, 0) == "S" and original.run_grade(0.0, 20, 3) == "D", "grades")
 	return errors

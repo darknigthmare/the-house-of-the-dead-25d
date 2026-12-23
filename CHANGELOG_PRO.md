@@ -7,7 +7,11 @@
 - Bosses change weak points, attacks and reinforcements by phase. Enough damage on the weak point during a wind-up breaks the attack.
 - Added combo scoring (x2/x3/x4), adaptive rank and a final S–D grade, for this campaign only. Arcade scoring and ending thresholds are unchanged.
 - Fixed a possible soft-lock in the shared runtime: a high flyer could hover above the frame, unable to attack or be shot. Flyers now glide to eye level near the camera.
-- All artwork is drawn from code by `scripts/build_black_tide_art.cjs`. `scripts/smoke_black_tide.gd` plays the whole campaign on both sides of every branch, also in CI.
+- Replaced the shared corridor and flat backdrops of this campaign with **23 authored 3D sets**, one per sequence, each with its own landmark: harbour street, market hall, breakwater and wreck, crane walk, ferry, lighthouse, lens workshop, sluices, whale-rib nave, pump hall, coral ward, heart chamber.
+- Added wet surfaces with puddles and rain ripples, moving sea, storm sky, moon shadows, light shafts, mist, rain, lightning, glow and filmic tone mapping, all on the existing Compatibility renderer. Boats, lamps, flywheels and lighthouse beams move.
+- Added authored camera moves to the 20 rail sequences, and side entrances for five enemies.
+- Fixed a second soft-lock in the shared runtime: an enemy in reach but outside the frame stopped there forever, unable to strike or be shot. It now keeps closing in until visible.
+- All sprites are drawn from code by `scripts/build_black_tide_art.cjs`. `scripts/smoke_black_tide.gd` plays the whole campaign on both sides of every branch, also in CI.
 - `build/web` has not been re-exported for this change.
 
 ## Unreleased — connected spatial continuity, finale sequencing and Sprite V3 pilot

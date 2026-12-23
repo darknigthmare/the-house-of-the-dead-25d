@@ -4,6 +4,7 @@ extends "res://src/gameplay/gameplay_runtime_presentation.gd"
 ## bosses, endings, combo scoring and adaptive rank. Every override falls back
 ## to the arcade runtime when the loaded campaign declares nothing.
 
+const BlackTideSetsScript := preload("res://src/scenery/black_tide_sets.gd")
 const ORIGINAL_CAMPAIGNS := {"black_tide": "res://data/runtime/black_tide_timeline.json"}
 # Semantic states 0-7 of the arcade runtime mapped to the six authored poses.
 const POSE_FRAMES: Array[int] = [0, 1, 0, 2, 3, 4, 5, 5]
@@ -59,6 +60,56 @@ func _enter_node(node_id: String) -> void:
 	super._enter_node(node_id)
 	if _is_original():
 		route_label.text = _safe_ui_text(node_id.trim_prefix("bt_").to_upper().replace("_", " "))
+
+
+## Authored 3D sets replace the shared arcade corridor.
+func _build_environment(style: String) -> void:
+	if not _is_original():
+		super._build_environment(style)
+		return
+	EnvironmentSceneLifecycleScript.clear_immediately(world_root)
+	environment_scene_profile = environment_asset_library.get_scene_profile(current_node_id, style)
+	_set_ambience_for_style(str(environment_scene_profile.style))
+	get_viewport().msaa_3d = Viewport.MSAA_2X
+	# The horizon and the lighthouse beams reach past the arcade corridor.
+	camera_3d.far = 170.0
+	var scenery := BlackTideSetsScript.new()
+	world_root.add_child(scenery)
+	scenery.build(current_node_id)
+
+
+## Decals do not render on this backend: ground every body with a soft blob.
+func _create_actor(actor_id: String, at: Vector3, stats: Dictionary, role: String) -> Node3D:
+	var actor := super._create_actor(actor_id, at, stats, role)
+	if _is_original() and at.y < 0.1:
+		var fade := GradientTexture2D.new()
+		fade.gradient = Gradient.new()
+		fade.gradient.colors = PackedColorArray([Color(0, 0, 0, 0.75), Color(0, 0, 0, 0)])
+		fade.fill = GradientTexture2D.FILL_RADIAL
+		fade.fill_from = Vector2(0.5, 0.5)
+		fade.fill_to = Vector2(1.0, 0.5)
+		fade.width = 64
+		fade.height = 64
+		var ink := StandardMaterial3D.new()
+		ink.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+		ink.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		ink.albedo_texture = fade
+		ink.render_priority = -1
+		var plane := PlaneMesh.new()
+		plane.size = Vector2(1.7, 1.1) * float(stats.get("scale", 1.0))
+		plane.material = ink
+		var blob := MeshInstance3D.new()
+		blob.name = "GroundShadow"
+		blob.mesh = plane
+		blob.position.y = 0.035
+		actor.add_child(blob)
+	return actor
+
+
+## The sets have ground all along the 9 m between two places: no arcade corridor.
+func _build_sequence_connector(from_pose: Dictionary, to_pose: Dictionary, next_profile: Dictionary) -> void:
+	if not _is_original():
+		super._build_sequence_connector(from_pose, to_pose, next_profile)
 
 
 static func _apply_french(value: Variant) -> void:

@@ -1,4 +1,4 @@
-// Draws every Black Tide sprite sheet and backdrop from code (original art, no
+// Draws every Black Tide sprite sheet from code (original art, no
 // external source) and renders it with Chromium: node scripts/build_black_tide_art.cjs
 // Sheets hold six poses: idle, stride A, stride B, wind-up, strike, recoil.
 const { chromium } = require("playwright");
@@ -121,38 +121,21 @@ const FILTERS = `<filter id="blur" x="-1" y="-1" width="3" height="3"><feGaussia
 <feMerge><feMergeNode in="line"/><feMergeNode in="body"/><feMergeNode in="rim"/></feMerge></filter>`;
 const sheet = (draw) => `<svg xmlns="http://www.w3.org/2000/svg" width="${W * 6}" height="${H}"><defs>${FILTERS}</defs>${POSES.map((q, i) => { seed = 7; return `<svg x="${i * W}" width="${W}" height="${H}" viewBox="-64 0 ${W} ${H}"><g filter="url(#ink)" transform="translate(23 22) scale(.88 .94)">${draw(q)}</g></svg>`; }).join("")}</svg>`;
 
-const BW = 1536, BH = 864;
-const ridge = (y, amp, c) => { let d = `M0 ${BH}V${y}`; for (let x = 0; x <= BW; x += 48) d += `L${x} ${y - rnd() * amp}`; return p(`${d}V${BH}z`, c); };
-const sea = (y) => p(`M0 ${y}h${BW}V${BH}H0z`, "#0b2a31") + Array.from({ length: 90 }, () => { const yy = y + rnd() * (BH - y), w = 20 + rnd() * 120; return line(`M${rnd() * BW} ${yy}q${w / 2} -7 ${w} 0`, "#3f8586", 1 + (yy - y) / 90, 'opacity=".5"'); }).join("");
-const tower = (x, y, s) => p(`M${x - 30 * s} ${y}l${12 * s} ${-230 * s}h${36 * s}l${12 * s} ${230 * s}z`, "#22363d") + p(`M${x - 24 * s} ${y - 100 * s}l${3 * s} ${-50 * s}h${42 * s}l${3 * s} ${50 * s}z`, "#6d2f2b") + p(`M${x - 26 * s} ${y - 230 * s}h${52 * s}v${-10 * s}h${-52 * s}zM${x - 20 * s} ${y - 276 * s}h${40 * s}l${-20 * s} ${-24 * s}z`, "#14232a") + p(`M${x} ${y - 258 * s}L${x - 620 * s} ${y - 370 * s}v${130 * s}z`, "#ffd58a", 'opacity=".2"') + glow(x, y - 258 * s, 14 * s);
-const scenes = {
-  backdrop_harbor: () => ridge(500, 120, "#10262d") + tower(1120, 430, 1) + p("M940 560l70-140 180-30 200 60 146 110v80H940z", "#0b1b20") + sea(560)
-    + p("M170 600l40 84h380l70-128-90 26-20-88h-190l-14 82z", "#0a171b") + [0, 1, 2, 3].map((i) => glow(300 + i * 62, 540, 6)).join("")
-    + p("M620 864l110-270h76l110 270z", "#33291f") + Array.from({ length: 9 }, (_, i) => line(`M${730 - i * i * 1.5} ${600 + i * 30}H${806 + i * i * 1.5}`, "#120e0a", 5)).join("") + [-1, 1].map((s) => [0, 1, 2].map((i) => line(`M${768 + s * (60 + i * 50)} ${660 + i * 70}v-${80 + i * 24}`, "#1b1510", 14 + i * 4) + glow(768 + s * (60 + i * 50), 570 + i * 44, 8 + i * 2)).join("")).join(""),
-  backdrop_lighthouse: () => sea(520) + ridge(530, 26, "#0c1f25") + line("M1210 0l-34 130 44 40-60 150 30 20-44 150", "#cfeef0", 5) + p("M520 864V250h496v614z", "#182b32") + p("M480 250h576v-34H480zM560 60h416L768-60z", "#0d1a1f") + p("M572 216V60h392v156z", "#ffcf7e", 'opacity=".5"') + glow(768, 140, 58)
-    + [0, 1, 2, 3, 4].map((i) => line(`M${572 + i * 98} 60v156`, "#0d1a1f", 9)).join("") + p("M768 140L0-60v360z", "#ffd58a", 'opacity=".15"') + p("M700 864V560q68-70 136 0v304z", "#090f12") + line(`M0 700H${BW}M0 640H${BW}`, "#24383f", 14) + Array.from({ length: 20 }, (_, i) => line(`M${i * 80} 640v224`, "#24383f", 10)).join(""),
-  backdrop_reef: () => { let s = sea(600); for (let i = 0; i < 26; i++) { const x = i * 62, l = 90 + rnd() * 230; s += p(`M${x - 44} 0h100L${x + 6} ${l}z`, "#0a191d"); }
-    s += glow(768, 560, 120, "#ff9a45"); for (let i = 0; i < 7; i++) { const w = 660 - i * 84, y = 780 - i * 34; s += line(`M${768 - w} ${y}Q${768 - w} ${130 + i * 42} 768 ${110 + i * 44}T${768 + w} ${y}`, i % 2 ? "#8f8a74" : "#b7b095", 26 - i * 3); }
-    for (let i = 0; i < 34; i++) { const x = rnd() * BW, h = 40 + rnd() * 110; if (Math.abs(x - 768) > 170) s += line(`M${x} ${BH}v-${h}m0 ${h * 0.4}l-22-34m22 14l26-38`, ["#2fa39b", "#c65b77", "#d58a4c"][i % 3], 9); } return s; },
-};
 const projectiles = {
   harpoon: () => line("M128 236V70", "#8a7a5c", 14) + p("M128 14l30 66-30-14-30 14z", "#c3ccca") + line("M128 200q-46 14-26 48", "#c2b48b", 6),
   brine_orb: () => kelp(128, 150, 90, 6, 70) + dot(128, 118, 74, "#1f6b70") + dot(128, 118, 52, "#2f9a96") + glow(128, 118, 24) + barnacles(128, 118, 66, 66, 9),
 };
 const icon = (draw) => { seed = 7; return `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"><defs>${FILTERS}</defs><g filter="url(#ink)">${draw()}</g></svg>`; };
-const scene = (draw) => { seed = 11; return `<svg xmlns="http://www.w3.org/2000/svg" width="${BW}" height="${BH}"><defs>${FILTERS}<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#061018"/><stop offset=".7" stop-color="#1d4a52"/><stop offset="1" stop-color="#0b2228"/></linearGradient>
-<filter id="paint"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="4" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="16"/></filter></defs><rect width="100%" height="100%" fill="url(#sky)"/><g filter="url(#paint)">${draw()}</g></svg>`; };
 
 (async () => {
   const browser = await chromium.launch();
   const page = await browser.newPage();
-  const shoot = async (name, svg, width, height, omitBackground) => {
+  const shoot = async (name, svg, width, height) => {
     await page.setViewportSize({ width, height });
     await page.setContent(`<style>*{margin:0}svg{display:block}</style>${svg}`);
-    await page.screenshot({ path: path.join(OUT, `${name}.png`), omitBackground });
+    await page.screenshot({ path: path.join(OUT, `${name}.png`), omitBackground: true });
   };
-  for (const [name, draw] of Object.entries(actors)) await shoot(name, sheet(draw), W * 6, H, true);
-  for (const [name, draw] of Object.entries(projectiles)) await shoot(name, icon(draw), 256, 256, true);
-  for (const [name, draw] of Object.entries(scenes)) await shoot(name, scene(draw), BW, BH, false);
+  for (const [name, draw] of Object.entries(actors)) await shoot(name, sheet(draw), W * 6, H);
+  for (const [name, draw] of Object.entries(projectiles)) await shoot(name, icon(draw), 256, 256);
   await browser.close();
 })();
