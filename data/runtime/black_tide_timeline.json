@@ -1,0 +1,2576 @@
+{
+ "schema_version": 1,
+ "id": "black_tide",
+ "title": "BLACK TIDE",
+ "title_fr": "MARÉE NOIRE",
+ "provenance": "Original story, characters, creatures, levels and art made for this project.",
+ "sequence_policy": {
+  "scene_duration_scale": 1.5,
+  "minimum_duration_ratio": 1,
+  "minimum_floor_seconds": 5,
+  "spawn_safety_seconds": 1.2,
+  "post_clear_hold_seconds": 0.85,
+  "transition_seconds": 1.35,
+  "branch_transition_seconds": 2,
+  "require_rail_complete": true,
+  "connector_distance": 9,
+  "spawn_distribution": {
+   "enabled": true,
+   "mode": "stretch_preserve_first",
+   "target_last_ratio": 0.82,
+   "minimum_last_ratio": 0.7,
+   "minimum_engagement_seconds": 7
+  },
+  "engagement_governor": {
+   "enabled": true,
+   "speed_gain": 1.08,
+   "speed_cap": 3,
+   "attack_commit_hold": 0.2
+  },
+  "rail_motion_keys": [
+   {
+    "at": 0,
+    "progress": 0
+   },
+   {
+    "at": 0.24,
+    "progress": 0.32
+   },
+   {
+    "at": 0.7,
+    "progress": 0.58
+   },
+   {
+    "at": 1,
+    "progress": 1
+   }
+  ]
+ },
+ "projectiles": {
+  "harpoon": {
+   "path": "res://assets/black_tide/harpoon.png"
+  },
+  "brine_orb": {
+   "path": "res://assets/black_tide/brine_orb.png"
+  }
+ },
+ "actors": {
+  "drowned_walker": {
+   "texture": "res://assets/black_tide/drowned_walker.png",
+   "pixel_size": 0.0047,
+   "ground_row": 490,
+   "health": 3,
+   "speed": 1.0,
+   "score": 80,
+   "behavior": "walk",
+   "attack_period": 1.8
+  },
+  "net_runner": {
+   "texture": "res://assets/black_tide/net_runner.png",
+   "pixel_size": 0.0045,
+   "ground_row": 486,
+   "health": 2,
+   "speed": 1.55,
+   "score": 100,
+   "behavior": "charge",
+   "attack_period": 1.4
+  },
+  "harpooner": {
+   "texture": "res://assets/black_tide/harpooner.png",
+   "pixel_size": 0.0047,
+   "ground_row": 490,
+   "health": 3,
+   "speed": 0.9,
+   "score": 120,
+   "behavior": "throw_projectile",
+   "projectile_asset": "harpoon",
+   "projectile_speed": 4.4,
+   "attack_period": 1.9
+  },
+  "anchor_brute": {
+   "texture": "res://assets/black_tide/anchor_brute.png",
+   "pixel_size": 0.0056,
+   "ground_row": 495,
+   "health": 7,
+   "speed": 0.6,
+   "score": 200,
+   "behavior": "heavy_weapon",
+   "hitbox_profile": "heavy_humanoid",
+   "armor_zones": [
+    "torso"
+   ],
+   "armor_durability": 3,
+   "attack_period": 2.4
+  },
+  "reef_crab": {
+   "texture": "res://assets/black_tide/reef_crab.png",
+   "pixel_size": 0.0055,
+   "ground_row": 480,
+   "health": 2,
+   "speed": 1.45,
+   "score": 90,
+   "behavior": "aquatic_weave",
+   "hitbox_profile": "low_creature",
+   "weave_width": 1.3,
+   "attack_period": 1.6
+  },
+  "night_ray": {
+   "texture": "res://assets/black_tide/night_ray.png",
+   "pixel_size": 0.004,
+   "ground_row": 473,
+   "health": 1,
+   "speed": 1.9,
+   "score": 90,
+   "behavior": "flight_swarm",
+   "hitbox_profile": "flying_small",
+   "weave_width": 1.2,
+   "attack_period": 1.3
+  },
+  "islander_keeper": {
+   "texture": "res://assets/black_tide/islander_keeper.png",
+   "pixel_size": 0.0045,
+   "ground_row": 494
+  },
+  "islander_radio": {
+   "texture": "res://assets/black_tide/islander_radio.png",
+   "pixel_size": 0.0045,
+   "ground_row": 494
+  }
+ },
+ "bosses": {
+  "ferryman": {
+   "texture": "res://assets/black_tide/boss_ferryman.png",
+   "pixel_size": 0.0078,
+   "ground_row": 475,
+   "health": 34,
+   "scale": 1.0,
+   "score": 1500,
+   "weak_zones": [
+    [
+     "core"
+    ],
+    [
+     "arms"
+    ],
+    [
+     "head"
+    ]
+   ],
+   "zones": [
+    {
+     "zone": "core",
+     "position": [
+      0,
+      1.47,
+      0
+     ],
+     "size": [
+      0.85,
+      0.8,
+      0.7
+     ],
+     "multiplier": 1.2
+    },
+    {
+     "zone": "head",
+     "position": [
+      0,
+      2.55,
+      0
+     ],
+     "size": [
+      0.62,
+      0.6,
+      0.7
+     ],
+     "multiplier": 1.5
+    },
+    {
+     "zone": "arms",
+     "position": [
+      -1.0,
+      1.5,
+      0
+     ],
+     "size": [
+      0.6,
+      1.5,
+      0.4
+     ],
+     "multiplier": 1
+    },
+    {
+     "zone": "arms",
+     "position": [
+      1.0,
+      1.5,
+      0
+     ],
+     "size": [
+      0.6,
+      1.5,
+      0.4
+     ],
+     "multiplier": 1
+    },
+    {
+     "zone": "torso",
+     "position": [
+      0,
+      1.2,
+      0
+     ],
+     "size": [
+      1.4,
+      2.2,
+      0.3
+     ],
+     "multiplier": 1
+    }
+   ],
+   "attacks": [
+    "melee",
+    "projectile",
+    "melee"
+   ],
+   "sway": [
+    0.8,
+    0.9
+   ],
+   "stagger": 3.0,
+   "reinforcements": [
+    [
+     {
+      "delay": 0,
+      "actor": "night_ray",
+      "position": [
+       -2.4,
+       2.1,
+       -11
+      ],
+      "attack_delay": 3.4
+     },
+     {
+      "delay": 0,
+      "actor": "night_ray",
+      "position": [
+       2.4,
+       2.3,
+       -11.5
+      ],
+      "attack_delay": 4
+     }
+    ],
+    [
+     {
+      "delay": 0,
+      "actor": "net_runner",
+      "position": [
+       -2.2,
+       0,
+       -12
+      ],
+      "attack_delay": 3.6
+     },
+     {
+      "delay": 0,
+      "actor": "net_runner",
+      "position": [
+       2.2,
+       0,
+       -12.6
+      ],
+      "attack_delay": 4.2
+     }
+    ]
+   ],
+   "projectile": "brine_orb",
+   "name": "THE FERRYMAN",
+   "name_fr": "LE PASSEUR",
+   "epithet": "Captain of the last crossing",
+   "epithet_fr": "Capitaine de la dernière traversée",
+   "intro": "Tickets, please. Everyone goes down with me.",
+   "intro_fr": "Vos billets. Tout le monde descend avec moi.",
+   "weak_hints": [
+    "WEAK POINT: CHEST LANTERN",
+    "WEAK POINT: ROPE ARMS",
+    "WEAK POINT: HEAD"
+   ],
+   "weak_hints_fr": [
+    "POINT FAIBLE : LANTERNE",
+    "POINT FAIBLE : BRAS DE CORDE",
+    "POINT FAIBLE : TÊTE"
+   ]
+  },
+  "lamp_widow": {
+   "texture": "res://assets/black_tide/boss_lampwidow.png",
+   "pixel_size": 0.0082,
+   "ground_row": 484,
+   "health": 40,
+   "scale": 1.0,
+   "score": 1500,
+   "weak_zones": [
+    [
+     "arms"
+    ],
+    [
+     "head"
+    ],
+    [
+     "head"
+    ]
+   ],
+   "zones": [
+    {
+     "zone": "head",
+     "position": [
+      0,
+      2.93,
+      0
+     ],
+     "size": [
+      1.05,
+      1.05,
+      0.7
+     ],
+     "multiplier": 1.2
+    },
+    {
+     "zone": "arms",
+     "position": [
+      -1.15,
+      1.75,
+      0
+     ],
+     "size": [
+      0.9,
+      1.3,
+      0.4
+     ],
+     "multiplier": 1
+    },
+    {
+     "zone": "arms",
+     "position": [
+      1.15,
+      1.75,
+      0
+     ],
+     "size": [
+      0.9,
+      1.3,
+      0.4
+     ],
+     "multiplier": 1
+    },
+    {
+     "zone": "torso",
+     "position": [
+      0,
+      1.2,
+      0
+     ],
+     "size": [
+      1.1,
+      2.2,
+      0.3
+     ],
+     "multiplier": 1
+    }
+   ],
+   "attacks": [
+    "projectile",
+    "melee",
+    "projectile"
+   ],
+   "sway": [
+    2.2,
+    1.3
+   ],
+   "stagger": 3.0,
+   "reinforcements": [
+    [
+     {
+      "delay": 0,
+      "actor": "night_ray",
+      "position": [
+       -2,
+       2.4,
+       -11
+      ],
+      "attack_delay": 3.4
+     },
+     {
+      "delay": 0,
+      "actor": "night_ray",
+      "position": [
+       0,
+       2.8,
+       -12
+      ],
+      "attack_delay": 3.9
+     },
+     {
+      "delay": 0,
+      "actor": "night_ray",
+      "position": [
+       2,
+       2.2,
+       -11
+      ],
+      "attack_delay": 4.4
+     }
+    ],
+    [
+     {
+      "delay": 0,
+      "actor": "drowned_walker",
+      "position": [
+       -2.4,
+       0,
+       -12
+      ],
+      "attack_delay": 4
+     },
+     {
+      "delay": 0,
+      "actor": "harpooner",
+      "position": [
+       2.4,
+       0,
+       -13
+      ],
+      "attack_delay": 3.8
+     }
+    ]
+   ],
+   "projectile": "brine_orb",
+   "name": "THE LAMP WIDOW",
+   "name_fr": "LA VEUVE DU PHARE",
+   "epithet": "What kept the light burning",
+   "epithet_fr": "Celle qui entretenait la flamme",
+   "intro": "Stay where I can see you. Stay in the light.",
+   "intro_fr": "Restez où je peux vous voir. Restez dans la lumière.",
+   "weak_hints": [
+    "WEAK POINT: IRON ARMS",
+    "WEAK POINT: LENS",
+    "WEAK POINT: LENS"
+   ],
+   "weak_hints_fr": [
+    "POINT FAIBLE : BRAS DE FER",
+    "POINT FAIBLE : LENTILLE",
+    "POINT FAIBLE : LENTILLE"
+   ]
+  },
+  "tideheart": {
+   "texture": "res://assets/black_tide/boss_tideheart.png",
+   "pixel_size": 0.0098,
+   "ground_row": 474,
+   "health": 58,
+   "scale": 1.0,
+   "score": 1500,
+   "weak_zones": [
+    [
+     "head"
+    ],
+    [
+     "core"
+    ],
+    [
+     "head",
+     "core",
+     "torso"
+    ]
+   ],
+   "zones": [
+    {
+     "zone": "head",
+     "position": [
+      0,
+      3.18,
+      0
+     ],
+     "size": [
+      0.95,
+      0.6,
+      0.7
+     ],
+     "multiplier": 1.3
+    },
+    {
+     "zone": "core",
+     "position": [
+      0,
+      2.0,
+      0
+     ],
+     "size": [
+      1.15,
+      1.15,
+      0.7
+     ],
+     "multiplier": 1.1
+    },
+    {
+     "zone": "torso",
+     "position": [
+      0,
+      1.95,
+      0
+     ],
+     "size": [
+      2.4,
+      2.4,
+      0.3
+     ],
+     "multiplier": 0.7
+    }
+   ],
+   "attacks": [
+    "projectile",
+    "projectile",
+    "projectile"
+   ],
+   "sway": [
+    0.5,
+    0.6
+   ],
+   "stagger": 3.0,
+   "reinforcements": [
+    [
+     {
+      "delay": 0,
+      "actor": "reef_crab",
+      "position": [
+       -2.6,
+       0,
+       -11
+      ],
+      "attack_delay": 3.4
+     },
+     {
+      "delay": 0,
+      "actor": "reef_crab",
+      "position": [
+       2.6,
+       0,
+       -11.6
+      ],
+      "attack_delay": 3.9
+     },
+     {
+      "delay": 0,
+      "actor": "net_runner",
+      "position": [
+       0,
+       0,
+       -13
+      ],
+      "attack_delay": 4.4
+     }
+    ],
+    [
+     {
+      "delay": 0,
+      "actor": "anchor_brute",
+      "position": [
+       -2.4,
+       0,
+       -12.5
+      ],
+      "attack_delay": 4.6
+     },
+     {
+      "delay": 0,
+      "actor": "harpooner",
+      "position": [
+       2.4,
+       0,
+       -13
+      ],
+      "attack_delay": 3.8
+     }
+    ]
+   ],
+   "projectile": "brine_orb",
+   "attack_cooldown": 2.3,
+   "name": "THE TIDEHEART",
+   "name_fr": "LE CŒUR DES MARÉES",
+   "epithet": "The voice under Kerval",
+   "epithet_fr": "La voix sous Kerval",
+   "intro": "We were calling long before you lit your lamps.",
+   "intro_fr": "Nous appelions bien avant que vous n'allumiez vos lampes.",
+   "weak_hints": [
+    "WEAK POINT: PALE EYE",
+    "WEAK POINT: BURNING HEART",
+    "EVERYTHING BLEEDS: FIRE!"
+   ],
+   "weak_hints_fr": [
+    "POINT FAIBLE : ŒIL PÂLE",
+    "POINT FAIBLE : CŒUR ARDENT",
+    "TOUT EST VULNÉRABLE : FEU !"
+   ]
+  }
+ },
+ "endings": [
+  {
+   "id": "bt_dawn",
+   "minimum_rescue_ratio": 1,
+   "title": "FIRST LIGHT",
+   "title_fr": "PREMIÈRE LUEUR",
+   "body": "The sea goes quiet. All six islanders stand on the quay as the sun finds Kerval. Nobody relights the lamp.",
+   "body_fr": "La mer se tait. Les six insulaires sont sur le quai quand le soleil atteint Kerval. Personne ne rallume la lampe."
+  },
+  {
+   "id": "bt_ebb",
+   "minimum_rescue_ratio": 0.5,
+   "title": "EBB TIDE",
+   "title_fr": "MARÉE DESCENDANTE",
+   "body": "The boat leaves with empty seats. Behind it, for one second, the lighthouse blinks.",
+   "body_fr": "Le bateau repart avec des places vides. Derrière lui, une seconde à peine, le phare clignote."
+  },
+  {
+   "id": "bt_undertow",
+   "minimum_rescue_ratio": 0,
+   "title": "UNDERTOW",
+   "title_fr": "RESSAC",
+   "body": "Maëlle and Idris sail home in silence. The radio hums three notes. Idris hums them back.",
+   "body_fr": "Maëlle et Idris rentrent en silence. La radio fredonne trois notes. Idris les fredonne à son tour."
+  }
+ ],
+ "chapters": [
+  {
+   "id": "black_tide_01",
+   "style": "roof",
+   "start": "bt_quay",
+   "boss": "ferryman",
+   "rescues_expected": 2,
+   "title": "THE LAST CROSSING",
+   "title_fr": "LA DERNIÈRE TRAVERSÉE",
+   "intro": "Kerval Island, the longest night of the year. The lighthouse went dark at 21:40. Coast rescuers Maëlle Rivoal and Idris Hale are the only boat that made it in.",
+   "intro_fr": "Île de Kerval, la nuit la plus longue de l'année. Le phare s'est éteint à 21 h 40. Maëlle Rivoal et Idris Hale, sauveteurs en mer, ont le seul bateau arrivé à quai.",
+   "nodes": [
+    {
+     "id": "bt_quay",
+     "duration": 8.5,
+     "style": "garden",
+     "environment": {
+      "style": "garden",
+      "layout": "estate_arrival",
+      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
+      "fog": "#2b4a52",
+      "light": "#ffb868",
+      "ambient": "#4d6a70",
+      "props": [],
+      "floor": "sewer_slick_stone",
+      "accent": "library_dark_oak_shelf",
+      "wall": "estate_weathered_stone"
+     },
+     "rail": {
+      "x": 0.4,
+      "y": 1.65,
+      "z": 4.6,
+      "sweep": 0.8
+     },
+     "spawns": [
+      {
+       "delay": 0.5,
+       "actor": "drowned_walker",
+       "position": [
+        -1.5,
+        0,
+        -10
+       ],
+       "attack_delay": 4.4,
+       "targets_civilian": true
+      },
+      {
+       "delay": 1.8,
+       "actor": "drowned_walker",
+       "position": [
+        -0.3,
+        0,
+        -12
+       ],
+       "attack_delay": 5
+      },
+      {
+       "delay": 3,
+       "actor": "net_runner",
+       "position": [
+        -2.3,
+        0,
+        -14
+       ],
+       "attack_delay": 4.6
+      }
+     ],
+     "objective": "PROTECT THE RADIO OPERATOR",
+     "objective_fr": "PROTÉGEZ L'OPÉRATEUR RADIO",
+     "dialogue": "Idris: Lights on the quay... and something walking out of the water.",
+     "dialogue_fr": "Idris : Des lumières sur le quai... et quelque chose qui sort de l'eau.",
+     "civilian": {
+      "actor_id": "islander_radio",
+      "position": [
+       1.4,
+       0,
+       -10.4
+      ],
+      "deadline": 6.6,
+      "dialogue": "They came up with the tide! Get me out of here!",
+      "dialogue_fr": "Ils sont montés avec la marée ! Sortez-moi de là !"
+     },
+     "next_success": "bt_net_loft",
+     "next_failure": "bt_fish_market",
+     "transition": {
+      "success": {
+       "title": "HIS KEYS",
+       "title_fr": "SES CLÉS",
+       "text": "The operator opens the net loft: a dry way round.",
+       "text_fr": "L'opérateur ouvre l'atelier des filets : un passage au sec."
+      },
+      "failure": {
+       "title": "NO KEYS",
+       "title_fr": "PAS DE CLÉS",
+       "text": "The loft stays locked. Through the flooded market.",
+       "text_fr": "L'atelier reste fermé. Il faut passer par la criée inondée."
+      }
+     }
+    },
+    {
+     "id": "bt_net_loft",
+     "duration": 8,
+     "style": "mansion",
+     "environment": {
+      "style": "mansion",
+      "layout": "narrow_corridor",
+      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
+      "fog": "#2c2620",
+      "light": "#e79a4e",
+      "ambient": "#4d6a70",
+      "props": [
+       {
+        "id": "mansion_sconce",
+        "position": [
+         -4.2,
+         2.2,
+         -9
+        ]
+       }
+      ],
+      "floor": "library_dark_oak_shelf",
+      "wall": "mansion_dark_wood_panel",
+      "column": "mansion_dark_wood_panel"
+     },
+     "rail": {
+      "x": -0.4,
+      "y": 1.7,
+      "z": 4.5,
+      "sweep": -0.7
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "net_runner",
+       "position": [
+        -1.6,
+        0,
+        -10.5
+       ],
+       "attack_delay": 3.8
+      },
+      {
+       "delay": 1.7,
+       "actor": "net_runner",
+       "position": [
+        1.7,
+        0,
+        -12
+       ],
+       "attack_delay": 4.2
+      },
+      {
+       "delay": 3.1,
+       "actor": "anchor_brute",
+       "position": [
+        0,
+        0,
+        -14
+       ],
+       "attack_delay": 5.4
+      }
+     ],
+     "objective": "CLEAR THE NET LOFT",
+     "objective_fr": "NETTOYEZ L'ATELIER DES FILETS",
+     "dialogue": "Maëlle: The nets are moving. There is no wind in here.",
+     "dialogue_fr": "Maëlle : Les filets bougent. Il n'y a pas de vent ici.",
+     "breakables": [
+      {
+       "asset": "c02_corridor_crates",
+       "position": [
+        2.7,
+        0.7,
+        -9.5
+       ],
+       "health": 2,
+       "pickup": "life",
+       "id": "bt_loft_crates",
+       "spawn_pickup_on_break": true
+      }
+     ],
+     "next": "bt_breakwater"
+    },
+    {
+     "id": "bt_fish_market",
+     "duration": 8.5,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer",
+      "layout": "low_tunnel",
+      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
+      "fog": "#1f3f42",
+      "light": "#7fd0c0",
+      "ambient": "#4d6a70",
+      "props": []
+     },
+     "rail": {
+      "x": 0.6,
+      "y": 1.35,
+      "z": 4.5,
+      "sweep": 0.8
+     },
+     "spawns": [
+      {
+       "delay": 0.3,
+       "actor": "reef_crab",
+       "position": [
+        -1.8,
+        0,
+        -9.8
+       ],
+       "attack_delay": 3.6
+      },
+      {
+       "delay": 1.3,
+       "actor": "reef_crab",
+       "position": [
+        1.8,
+        0,
+        -11
+       ],
+       "attack_delay": 3.9
+      },
+      {
+       "delay": 2.4,
+       "actor": "reef_crab",
+       "position": [
+        0,
+        0,
+        -12.5
+       ],
+       "attack_delay": 4.2
+      },
+      {
+       "delay": 3.6,
+       "actor": "drowned_walker",
+       "position": [
+        1.2,
+        0,
+        -14
+       ],
+       "attack_delay": 5
+      }
+     ],
+     "objective": "SURVIVE THE FLOODED MARKET",
+     "objective_fr": "SURVIVEZ À LA CRIÉE INONDÉE",
+     "dialogue": "Idris: Under the stalls. Low and fast!",
+     "dialogue_fr": "Idris : Sous les étals. Bas et rapides !",
+     "pickups": [
+      {
+       "id": "bt_market_medal",
+       "pickup": "medal",
+       "position": [
+        -2.6,
+        1.1,
+        -9
+       ]
+      }
+     ],
+     "next": "bt_breakwater"
+    },
+    {
+     "id": "bt_breakwater",
+     "duration": 8.5,
+     "style": "roof",
+     "environment": {
+      "style": "roof",
+      "layout": "roof_ledge",
+      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
+      "fog": "#28434f",
+      "light": "#a9d2de",
+      "ambient": "#4d6a70",
+      "props": []
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.9,
+      "z": 4.3,
+      "sweep": 0.6
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "night_ray",
+       "position": [
+        -2,
+        2.2,
+        -10.5
+       ],
+       "attack_delay": 3.4
+      },
+      {
+       "delay": 1.4,
+       "actor": "night_ray",
+       "position": [
+        2.1,
+        2.5,
+        -11.5
+       ],
+       "attack_delay": 3.8
+      },
+      {
+       "delay": 2.6,
+       "actor": "harpooner",
+       "position": [
+        -1.7,
+        0,
+        -13
+       ],
+       "attack_delay": 3.6
+      },
+      {
+       "delay": 3.8,
+       "actor": "drowned_walker",
+       "position": [
+        1,
+        0,
+        -12.5
+       ],
+       "attack_delay": 4.6
+      }
+     ],
+     "objective": "DON'T LET THEM TOUCH YOU",
+     "objective_fr": "NE VOUS LAISSEZ PAS TOUCHER",
+     "dialogue": "Maëlle: The breakwater is cracked. One hard hit and we go in!",
+     "dialogue_fr": "Maëlle : La digue est fissurée. Un seul choc et on tombe à l'eau !",
+     "route_condition": {
+      "kind": "enemy_impact",
+      "success_when": "avoided",
+      "accepted_sources": [
+       "enemy_melee",
+       "enemy_projectile"
+      ]
+     },
+     "next_success": "bt_crane_walk",
+     "next_failure": "bt_undertow",
+     "transition": {
+      "success": {
+       "title": "DRY FEET",
+       "title_fr": "AU SEC",
+       "text": "The breakwater holds. Up to the crane walk.",
+       "text_fr": "La digue tient. On monte par la passerelle de la grue."
+      },
+      "failure": {
+       "title": "THE EDGE GIVES WAY",
+       "title_fr": "LA DIGUE CÈDE",
+       "text": "Swept under the pier by the undertow.",
+       "text_fr": "Le ressac vous emporte sous la jetée."
+      }
+     }
+    },
+    {
+     "id": "bt_crane_walk",
+     "duration": 8,
+     "style": "roof",
+     "environment": {
+      "style": "roof",
+      "layout": "roof_approach",
+      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
+      "fog": "#2a4654",
+      "light": "#cfe6ee",
+      "ambient": "#4d6a70",
+      "props": [],
+      "column": "sewer_rusted_iron"
+     },
+     "rail": {
+      "x": 0.5,
+      "y": 2.1,
+      "z": 4.4,
+      "sweep": -0.8
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "harpooner",
+       "position": [
+        -2,
+        0,
+        -12
+       ],
+       "attack_delay": 3.4
+      },
+      {
+       "delay": 1.5,
+       "actor": "harpooner",
+       "position": [
+        2,
+        0,
+        -13
+       ],
+       "attack_delay": 3.9
+      },
+      {
+       "delay": 2.8,
+       "actor": "night_ray",
+       "position": [
+        0,
+        2.7,
+        -12
+       ],
+       "attack_delay": 3.8
+      },
+      {
+       "delay": 3.8,
+       "actor": "night_ray",
+       "position": [
+        1.4,
+        2.3,
+        -13
+       ],
+       "attack_delay": 4.2
+      }
+     ],
+     "objective": "SWEEP THE CRANE WALK",
+     "objective_fr": "BALAYEZ LA PASSERELLE",
+     "dialogue": "Idris: Good height. They have to come to us.",
+     "dialogue_fr": "Idris : On a la hauteur. C'est à eux de venir.",
+     "pickups": [
+      {
+       "id": "bt_crane_frog",
+       "pickup": "frog",
+       "position": [
+        -2.8,
+        2.4,
+        -11
+       ]
+      }
+     ],
+     "next": "bt_ferry_deck"
+    },
+    {
+     "id": "bt_undertow",
+     "duration": 8.5,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer",
+      "layout": "bridge_channel",
+      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
+      "fog": "#15363c",
+      "light": "#58b8ac",
+      "ambient": "#4d6a70",
+      "props": []
+     },
+     "rail": {
+      "x": -0.6,
+      "y": 1.25,
+      "z": 4.6,
+      "sweep": 0.9
+     },
+     "spawns": [
+      {
+       "delay": 0.3,
+       "actor": "reef_crab",
+       "position": [
+        1.9,
+        0,
+        -9.6
+       ],
+       "attack_delay": 3.4
+      },
+      {
+       "delay": 1.2,
+       "actor": "drowned_walker",
+       "position": [
+        -1.8,
+        0,
+        -11
+       ],
+       "attack_delay": 4
+      },
+      {
+       "delay": 2.3,
+       "actor": "reef_crab",
+       "position": [
+        -0.4,
+        0,
+        -12
+       ],
+       "attack_delay": 4
+      },
+      {
+       "delay": 3.5,
+       "actor": "anchor_brute",
+       "position": [
+        1,
+        0,
+        -14
+       ],
+       "attack_delay": 5.2
+      }
+     ],
+     "objective": "FIGHT BACK UP TO THE PIER",
+     "objective_fr": "REMONTEZ SUR LA JETÉE",
+     "dialogue": "Maëlle: Keep your head up! They're under the pier with us!",
+     "dialogue_fr": "Maëlle : Garde la tête hors de l'eau ! Ils sont sous la jetée avec nous !",
+     "next": "bt_ferry_deck"
+    },
+    {
+     "id": "bt_ferry_deck",
+     "duration": 9,
+     "style": "roof",
+     "environment": {
+      "style": "roof",
+      "layout": "rematch_roof",
+      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
+      "fog": "#2b3f49",
+      "light": "#ffb868",
+      "ambient": "#4d6a70",
+      "props": [],
+      "floor": "library_dark_oak_shelf",
+      "wall": "sewer_rusted_iron"
+     },
+     "rail": {
+      "x": 0.2,
+      "y": 1.75,
+      "z": 4.6,
+      "sweep": -0.6
+     },
+     "spawns": [
+      {
+       "delay": 0.5,
+       "actor": "net_runner",
+       "position": [
+        1.7,
+        0,
+        -10.4
+       ],
+       "attack_delay": 3.9,
+       "targets_civilian": true
+      },
+      {
+       "delay": 1.7,
+       "actor": "drowned_walker",
+       "position": [
+        -2,
+        0,
+        -12
+       ],
+       "attack_delay": 4.6
+      },
+      {
+       "delay": 2.9,
+       "actor": "harpooner",
+       "position": [
+        2.3,
+        0,
+        -13.4
+       ],
+       "attack_delay": 4
+      },
+      {
+       "delay": 4.1,
+       "actor": "anchor_brute",
+       "position": [
+        -0.6,
+        0,
+        -14.2
+       ],
+       "attack_delay": 5.4
+      }
+     ],
+     "objective": "SAVE THE KEEPER",
+     "objective_fr": "SAUVEZ LA GARDIENNE",
+     "dialogue": "Idris: That ferry sank nine years ago.",
+     "dialogue_fr": "Idris : Ce ferry a coulé il y a neuf ans.",
+     "civilian": {
+      "actor_id": "islander_keeper",
+      "position": [
+       -1.5,
+       0,
+       -10.6
+      ],
+      "deadline": 6.6,
+      "dialogue": "I kept that lamp forty years. I never told it to call them!",
+      "dialogue_fr": "Quarante ans que je garde cette lampe. Je ne lui ai jamais dit de les appeler !"
+     },
+     "next": "bt_ferryman_battle"
+    },
+    {
+     "id": "bt_ferryman_battle",
+     "duration": 60,
+     "style": "roof",
+     "environment": {
+      "style": "roof",
+      "layout": "hangedman_arena",
+      "backdrop": "res://assets/black_tide/backdrop_harbor.png",
+      "fog": "#2a3b45",
+      "light": "#ffae55",
+      "ambient": "#4d6a70",
+      "props": [],
+      "floor": "library_dark_oak_shelf",
+      "wall": "sewer_rusted_iron",
+      "column": "sewer_rusted_iron"
+     },
+     "rail": {
+      "x": 0,
+      "y": 1.8,
+      "z": 7.4,
+      "sweep": 0
+     },
+     "spawns": [],
+     "objective": "SINK THE FERRYMAN",
+     "objective_fr": "COULEZ LE PASSEUR",
+     "dialogue": "Maëlle: Hit the lit spot while he winds up. It breaks his swing!",
+     "dialogue_fr": "Maëlle : Visez le point lumineux quand il arme. Ça casse son coup !",
+     "type": "boss",
+     "boss": "ferryman",
+     "timing_mode": "dynamic_until_defeated",
+     "post_defeat_hold_seconds": 1.2,
+     "next": "chapter_complete"
+    }
+   ]
+  },
+  {
+   "id": "black_tide_02",
+   "style": "mansion",
+   "start": "bt_causeway",
+   "boss": "lamp_widow",
+   "rescues_expected": 2,
+   "title": "DEAD LIGHT",
+   "title_fr": "LUMIÈRE MORTE",
+   "intro": "The lamp is burning again, but the wrong way round: it shines inward, down the stairwell. Every drowned thing on the island is climbing toward it.",
+   "intro_fr": "La lampe brûle de nouveau, mais à l'envers : elle éclaire vers l'intérieur, dans la cage d'escalier. Tous les noyés de l'île montent vers elle.",
+   "nodes": [
+    {
+     "id": "bt_causeway",
+     "duration": 9,
+     "style": "garden",
+     "environment": {
+      "style": "garden",
+      "layout": "front_steps",
+      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
+      "fog": "#2a4550",
+      "light": "#ffcf7e",
+      "ambient": "#4d6a70",
+      "props": [],
+      "accent": "estate_weathered_stone"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 4.7,
+      "sweep": 0.8
+     },
+     "spawns": [
+      {
+       "delay": 0.5,
+       "actor": "drowned_walker",
+       "position": [
+        -1.7,
+        0,
+        -11
+       ],
+       "attack_delay": 4.2
+      },
+      {
+       "delay": 1.7,
+       "actor": "net_runner",
+       "position": [
+        1.7,
+        0,
+        -12.4
+       ],
+       "attack_delay": 4.2
+      },
+      {
+       "delay": 3,
+       "actor": "night_ray",
+       "position": [
+        0,
+        2.6,
+        -13
+       ],
+       "attack_delay": 4.2
+      },
+      {
+       "delay": 4,
+       "actor": "drowned_walker",
+       "position": [
+        2.2,
+        0,
+        -13.5
+       ],
+       "attack_delay": 5
+      }
+     ],
+     "objective": "SHOOT THE GENERATOR SWITCH",
+     "objective_fr": "TIREZ SUR LE COMMUTATEUR",
+     "dialogue": "Maëlle: That switch still has power. It could wake the service lift.",
+     "dialogue_fr": "Maëlle : Ce commutateur est encore alimenté. Il peut réveiller le monte-charge.",
+     "breakable": {
+      "asset": "c03_elevator_route_switch",
+      "position": [
+       2.5,
+       1.5,
+       -9.6
+      ],
+      "health": 3,
+      "pickup": "medal"
+     },
+     "next_success": "bt_service_lift",
+     "next_failure": "bt_spiral_stairs",
+     "transition": {
+      "success": {
+       "title": "POWER RESTORED",
+       "title_fr": "COURANT RÉTABLI",
+       "text": "The service lift grinds awake.",
+       "text_fr": "Le monte-charge se remet à gronder."
+      },
+      "failure": {
+       "title": "NO POWER",
+       "title_fr": "PAS DE COURANT",
+       "text": "Two hundred and twelve steps, then.",
+       "text_fr": "Alors ce sera deux cent douze marches."
+      }
+     }
+    },
+    {
+     "id": "bt_service_lift",
+     "duration": 8.5,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer",
+      "layout": "service_lift",
+      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
+      "fog": "#243a3c",
+      "light": "#e79a4e",
+      "ambient": "#4d6a70",
+      "props": []
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.6,
+      "z": 4.5,
+      "sweep": -0.7
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "net_runner",
+       "position": [
+        -1.6,
+        0,
+        -10.2
+       ],
+       "attack_delay": 3.6,
+       "targets_civilian": true
+      },
+      {
+       "delay": 1.4,
+       "actor": "night_ray",
+       "position": [
+        1.8,
+        2.4,
+        -11
+       ],
+       "attack_delay": 3.8
+      },
+      {
+       "delay": 2.6,
+       "actor": "net_runner",
+       "position": [
+        1.6,
+        0,
+        -12.6
+       ],
+       "attack_delay": 4
+      },
+      {
+       "delay": 3.8,
+       "actor": "harpooner",
+       "position": [
+        -1.4,
+        0,
+        -13.6
+       ],
+       "attack_delay": 4
+      }
+     ],
+     "objective": "DEFEND THE LIFT CAGE",
+     "objective_fr": "DÉFENDEZ LA CAGE",
+     "dialogue": "Idris: They're climbing the cables!",
+     "dialogue_fr": "Idris : Ils grimpent aux câbles !",
+     "civilian": {
+      "actor_id": "islander_radio",
+      "position": [
+       1.5,
+       0,
+       -10.2
+      ],
+      "deadline": 6.4,
+      "dialogue": "I answered the signal. I shouldn't have answered.",
+      "dialogue_fr": "J'ai répondu au signal. Je n'aurais pas dû répondre."
+     },
+     "next": "bt_lens_workshop"
+    },
+    {
+     "id": "bt_spiral_stairs",
+     "duration": 9,
+     "style": "mansion",
+     "environment": {
+      "style": "mansion",
+      "layout": "upper_staircase",
+      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
+      "fog": "#26343a",
+      "light": "#ffc772",
+      "ambient": "#4d6a70",
+      "props": [
+       {
+        "id": "mansion_sconce",
+        "position": [
+         4.2,
+         2.4,
+         -10
+        ]
+       }
+      ],
+      "floor": "sewer_slick_stone",
+      "wall": "estate_weathered_stone",
+      "column": "roof_gothic_stone"
+     },
+     "rail": {
+      "x": -0.5,
+      "y": 2.0,
+      "z": 4.4,
+      "sweep": 0.9
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [
+        1.7,
+        0,
+        -10.4
+       ],
+       "attack_delay": 4,
+       "targets_civilian": true
+      },
+      {
+       "delay": 1.5,
+       "actor": "drowned_walker",
+       "position": [
+        -1.6,
+        0,
+        -11.5
+       ],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 2.7,
+       "actor": "anchor_brute",
+       "position": [
+        0.4,
+        0,
+        -13
+       ],
+       "attack_delay": 5
+      },
+      {
+       "delay": 4,
+       "actor": "harpooner",
+       "position": [
+        -1.8,
+        0,
+        -14
+       ],
+       "attack_delay": 4
+      }
+     ],
+     "objective": "CLIMB. DON'T STOP.",
+     "objective_fr": "MONTEZ. NE VOUS ARRÊTEZ PAS.",
+     "dialogue": "Maëlle: Count the steps, not the bodies.",
+     "dialogue_fr": "Maëlle : Compte les marches, pas les corps.",
+     "civilian": {
+      "actor_id": "islander_radio",
+      "position": [
+       -1.5,
+       0,
+       -10.3
+      ],
+      "deadline": 6.4,
+      "dialogue": "Don't look at the light! Whatever you do, don't look!",
+      "dialogue_fr": "Ne regardez pas la lumière ! Surtout, ne regardez pas !"
+     },
+     "next": "bt_lens_workshop"
+    },
+    {
+     "id": "bt_lens_workshop",
+     "duration": 9,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory",
+      "layout": "upper_research",
+      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
+      "fog": "#2b3d3a",
+      "light": "#ffd58a",
+      "ambient": "#4d6a70",
+      "props": [
+       {
+        "id": "lab_control_console",
+        "position": [
+         -3.9,
+         1.0,
+         -12
+        ]
+       }
+      ],
+      "wall": "estate_weathered_stone"
+     },
+     "rail": {
+      "x": 0.4,
+      "y": 1.7,
+      "z": 4.6,
+      "sweep": -0.8
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "harpooner",
+       "position": [
+        2,
+        0,
+        -12
+       ],
+       "attack_delay": 3.6
+      },
+      {
+       "delay": 1.5,
+       "actor": "net_runner",
+       "position": [
+        -1.8,
+        0,
+        -10.6
+       ],
+       "attack_delay": 4,
+       "targets_civilian": true
+      },
+      {
+       "delay": 2.8,
+       "actor": "reef_crab",
+       "position": [
+        1.2,
+        0,
+        -12
+       ],
+       "attack_delay": 4
+      },
+      {
+       "delay": 4,
+       "actor": "drowned_walker",
+       "position": [
+        -0.6,
+        0,
+        -13.8
+       ],
+       "attack_delay": 4.8
+      }
+     ],
+     "objective": "SAVE THE OLD LENS-GRINDER",
+     "objective_fr": "SAUVEZ LA VIEILLE OPTICIENNE",
+     "dialogue": "Idris: Someone rebuilt the lens. Backwards.",
+     "dialogue_fr": "Idris : Quelqu'un a remonté la lentille. À l'envers.",
+     "civilian": {
+      "actor_id": "islander_keeper",
+      "position": [
+       -1.5,
+       0,
+       -10.5
+      ],
+      "deadline": 6.5,
+      "dialogue": "She made me turn the glass. She said it was lonely.",
+      "dialogue_fr": "Elle m'a fait retourner le verre. Elle disait qu'il se sentait seul."
+     },
+     "next_success": "bt_chart_room",
+     "next_failure": "bt_flooded_cellar",
+     "transition": {
+      "success": {
+       "title": "THE HIDDEN DOOR",
+       "title_fr": "LA PORTE CACHÉE",
+       "text": "A shortcut through the chart room.",
+       "text_fr": "Un raccourci par la salle des cartes."
+      },
+      "failure": {
+       "title": "THE LONG WAY",
+       "title_fr": "LE LONG DÉTOUR",
+       "text": "Back down, through the flooded cellar.",
+       "text_fr": "Il faut redescendre par la cave inondée."
+      }
+     }
+    },
+    {
+     "id": "bt_chart_room",
+     "duration": 8,
+     "style": "mansion",
+     "environment": {
+      "style": "mansion",
+      "layout": "library",
+      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
+      "fog": "#2f2a22",
+      "light": "#ffb868",
+      "ambient": "#4d6a70",
+      "props": [
+       {
+        "id": "library_bookcase",
+        "position": [
+         -4.2,
+         1.5,
+         -12
+        ]
+       },
+       {
+        "id": "library_bookcase",
+        "position": [
+         4.2,
+         1.5,
+         -14
+        ]
+       }
+      ],
+      "floor": "library_dark_oak_shelf",
+      "wall": "mansion_dark_wood_panel",
+      "column": "mansion_dark_wood_panel"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 4.5,
+      "sweep": 0.6
+     },
+     "spawns": [
+      {
+       "delay": 0.8,
+       "actor": "net_runner",
+       "position": [
+        1.8,
+        0,
+        -11.5
+       ],
+       "attack_delay": 4
+      },
+      {
+       "delay": 2.6,
+       "actor": "harpooner",
+       "position": [
+        -1.8,
+        0,
+        -13
+       ],
+       "attack_delay": 4
+      }
+     ],
+     "objective": "SEARCH THE CHART ROOM",
+     "objective_fr": "FOUILLEZ LA SALLE DES CARTES",
+     "dialogue": "Maëlle: Every wreck in a hundred years, all pinned in a spiral.",
+     "dialogue_fr": "Maëlle : Cent ans de naufrages, épinglés en spirale.",
+     "pickups": [
+      {
+       "id": "bt_chart_life",
+       "pickup": "life",
+       "position": [
+        -2.2,
+        1.7,
+        -9.6
+       ]
+      },
+      {
+       "id": "bt_chart_frog",
+       "pickup": "frog",
+       "position": [
+        2.6,
+        2.3,
+        -11.5
+       ]
+      },
+      {
+       "id": "bt_chart_medal",
+       "pickup": "medal",
+       "position": [
+        0.2,
+        1.1,
+        -9
+       ]
+      }
+     ],
+     "next": "bt_gallery_watch"
+    },
+    {
+     "id": "bt_flooded_cellar",
+     "duration": 8.5,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer",
+      "layout": "lower_stairs",
+      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
+      "fog": "#17373a",
+      "light": "#5fb7a6",
+      "ambient": "#4d6a70",
+      "props": []
+     },
+     "rail": {
+      "x": 0.5,
+      "y": 1.35,
+      "z": 4.6,
+      "sweep": -0.9
+     },
+     "spawns": [
+      {
+       "delay": 0.3,
+       "actor": "reef_crab",
+       "position": [
+        -1.9,
+        0,
+        -9.8
+       ],
+       "attack_delay": 3.4
+      },
+      {
+       "delay": 1.2,
+       "actor": "reef_crab",
+       "position": [
+        1.9,
+        0,
+        -10.8
+       ],
+       "attack_delay": 3.7
+      },
+      {
+       "delay": 2.3,
+       "actor": "drowned_walker",
+       "position": [
+        0,
+        0,
+        -12.4
+       ],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 3.4,
+       "actor": "anchor_brute",
+       "position": [
+        -1,
+        0,
+        -14
+       ],
+       "attack_delay": 5
+      }
+     ],
+     "objective": "CROSS THE CELLAR",
+     "objective_fr": "TRAVERSEZ LA CAVE",
+     "dialogue": "Idris: Water's rising. So are they.",
+     "dialogue_fr": "Idris : L'eau monte. Eux aussi.",
+     "next": "bt_gallery_watch"
+    },
+    {
+     "id": "bt_gallery_watch",
+     "duration": 11,
+     "style": "roof",
+     "environment": {
+      "style": "roof",
+      "layout": "roof_ledge",
+      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
+      "fog": "#2a4454",
+      "light": "#ffe0a0",
+      "ambient": "#4d6a70",
+      "props": [],
+      "wall": "estate_weathered_stone"
+     },
+     "rail": {
+      "x": 0,
+      "y": 1.95,
+      "z": 4.6,
+      "sweep": 1
+     },
+     "spawns": [
+      {
+       "delay": 0.3,
+       "actor": "night_ray",
+       "position": [
+        -2.2,
+        2.4,
+        -10.5
+       ],
+       "attack_delay": 3.4
+      },
+      {
+       "delay": 1.2,
+       "actor": "night_ray",
+       "position": [
+        2.2,
+        2.7,
+        -11
+       ],
+       "attack_delay": 3.7
+      },
+      {
+       "delay": 2.4,
+       "actor": "net_runner",
+       "position": [
+        -1.6,
+        0,
+        -11.6
+       ],
+       "attack_delay": 3.9
+      },
+      {
+       "delay": 3.6,
+       "actor": "harpooner",
+       "position": [
+        1.9,
+        0,
+        -13
+       ],
+       "attack_delay": 3.7
+      },
+      {
+       "delay": 4.8,
+       "actor": "drowned_walker",
+       "position": [
+        -2,
+        0,
+        -12.8
+       ],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 6,
+       "actor": "anchor_brute",
+       "position": [
+        0.6,
+        0,
+        -14
+       ],
+       "attack_delay": 5
+      },
+      {
+       "delay": 7,
+       "actor": "night_ray",
+       "position": [
+        0,
+        2.9,
+        -12.4
+       ],
+       "attack_delay": 3.8
+      }
+     ],
+     "objective": "HOLD THE GALLERY",
+     "objective_fr": "TENEZ LA GALERIE",
+     "dialogue": "Maëlle: They're all coming to the lamp. Hold this railing!",
+     "dialogue_fr": "Maëlle : Ils viennent tous vers la lampe. On tient cette rambarde !",
+     "breakables": [
+      {
+       "asset": "c01_water_barrel",
+       "position": [
+        -2.9,
+        0.7,
+        -9.6
+       ],
+       "health": 2,
+       "pickup": "life",
+       "id": "bt_gallery_barrel",
+       "spawn_pickup_on_break": true,
+       "pixel_size": 0.0021
+      }
+     ],
+     "next": "bt_lamp_widow_battle"
+    },
+    {
+     "id": "bt_lamp_widow_battle",
+     "duration": 60,
+     "style": "roof",
+     "environment": {
+      "style": "roof",
+      "layout": "rematch_roof",
+      "backdrop": "res://assets/black_tide/backdrop_lighthouse.png",
+      "fog": "#33474d",
+      "light": "#ffe0a0",
+      "ambient": "#4d6a70",
+      "props": [],
+      "wall": "estate_weathered_stone"
+     },
+     "rail": {
+      "x": 0,
+      "y": 1.8,
+      "z": 7.4,
+      "sweep": 0
+     },
+     "spawns": [],
+     "objective": "PUT OUT THE LIGHT",
+     "objective_fr": "ÉTEIGNEZ LA LUMIÈRE",
+     "dialogue": "Idris: Arms first. Then break that lens!",
+     "dialogue_fr": "Idris : D'abord les bras. Ensuite, brisez cette lentille !",
+     "type": "boss",
+     "boss": "lamp_widow",
+     "timing_mode": "dynamic_until_defeated",
+     "post_defeat_hold_seconds": 1.2,
+     "next": "chapter_complete"
+    }
+   ]
+  },
+  {
+   "id": "black_tide_03",
+   "style": "sewer",
+   "start": "bt_cable_tunnel",
+   "boss": "tideheart",
+   "rescues_expected": 2,
+   "title": "THE TIDEHEART",
+   "title_fr": "LE CŒUR DES MARÉES",
+   "intro": "Under the lighthouse, an old submarine cable runs down into the rock. Something at the other end has been listening for a century. Tonight it learned to answer.",
+   "intro_fr": "Sous le phare, un vieux câble sous-marin s'enfonce dans la roche. À l'autre bout, quelque chose écoute depuis un siècle. Cette nuit, cela a appris à répondre.",
+   "nodes": [
+    {
+     "id": "bt_cable_tunnel",
+     "duration": 9,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer",
+      "layout": "vent_conduit",
+      "backdrop": "res://assets/black_tide/backdrop_reef.png",
+      "fog": "#143034",
+      "light": "#6fd6c4",
+      "ambient": "#4d6a70",
+      "props": []
+     },
+     "rail": {
+      "x": 0.4,
+      "y": 1.5,
+      "z": 4.6,
+      "sweep": 0.8
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "reef_crab",
+       "position": [
+        1.8,
+        0,
+        -10
+       ],
+       "attack_delay": 3.6
+      },
+      {
+       "delay": 1.4,
+       "actor": "net_runner",
+       "position": [
+        -1.7,
+        0,
+        -10.8
+       ],
+       "attack_delay": 3.8,
+       "targets_civilian": true
+      },
+      {
+       "delay": 2.6,
+       "actor": "drowned_walker",
+       "position": [
+        1.4,
+        0,
+        -12.6
+       ],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 3.8,
+       "actor": "harpooner",
+       "position": [
+        -1.6,
+        0,
+        -13.8
+       ],
+       "attack_delay": 3.9
+      }
+     ],
+     "objective": "FOLLOW THE CABLE",
+     "objective_fr": "SUIVEZ LE CÂBLE",
+     "dialogue": "Maëlle: It's humming. Same three notes as the distress call.",
+     "dialogue_fr": "Maëlle : Il bourdonne. Les trois mêmes notes que l'appel de détresse.",
+     "civilian": {
+      "actor_id": "islander_radio",
+      "position": [
+       -1.3,
+       0,
+       -10.4
+      ],
+      "deadline": 6.4,
+      "dialogue": "It speaks through the wire. It knows all our names.",
+      "dialogue_fr": "Ça parle dans le câble. Ça connaît tous nos noms."
+     },
+     "next": "bt_sluice_choice"
+    },
+    {
+     "id": "bt_sluice_choice",
+     "duration": 8,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory",
+      "layout": "elevator_lobby",
+      "backdrop": "res://assets/black_tide/backdrop_reef.png",
+      "fog": "#1d3b3b",
+      "light": "#ffb868",
+      "ambient": "#4d6a70",
+      "props": []
+     },
+     "rail": {
+      "x": 0,
+      "y": 1.65,
+      "z": 4.6,
+      "sweep": 0
+     },
+     "spawns": [
+      {
+       "delay": 0.6,
+       "actor": "night_ray",
+       "position": [
+        0,
+        2.8,
+        -13
+       ],
+       "attack_delay": 4.6
+      }
+     ],
+     "objective": "SHOOT A LEVER: LEFT OR RIGHT",
+     "objective_fr": "TIREZ SUR UN LEVIER : GAUCHE OU DROITE",
+     "dialogue": "Idris: Left drains the bone hall. Right floods the pumps. Your call.",
+     "dialogue_fr": "Idris : À gauche, on vide la nef d'os. À droite, on noie les pompes. À toi de choisir.",
+     "route_condition": {
+      "kind": "target_choice",
+      "success_target": "bt_lever_bone",
+      "failure_target": "bt_lever_pump",
+      "requires_resolution": true
+     },
+     "breakables": [
+      {
+       "asset": "c03_elevator_route_switch",
+       "position": [
+        -2.4,
+        1.5,
+        -10.5
+       ],
+       "health": 1,
+       "pickup": "",
+       "id": "bt_lever_bone_target",
+       "route_target": "bt_lever_bone",
+       "score": 0
+      },
+      {
+       "asset": "c03_elevator_route_switch",
+       "position": [
+        2.4,
+        1.5,
+        -10.5
+       ],
+       "health": 1,
+       "pickup": "",
+       "id": "bt_lever_pump_target",
+       "route_target": "bt_lever_pump",
+       "score": 0
+      }
+     ],
+     "next_success": "bt_bone_nave",
+     "next_failure": "bt_pump_hall",
+     "transition": {
+      "success": {
+       "title": "THE BONE NAVE",
+       "title_fr": "LA NEF D'OS",
+       "text": "The water drains away from an older hall.",
+       "text_fr": "L'eau se retire d'une salle bien plus ancienne."
+      },
+      "failure": {
+       "title": "THE PUMP HALL",
+       "title_fr": "LA SALLE DES POMPES",
+       "text": "The machines roar. So does something else.",
+       "text_fr": "Les machines rugissent. Autre chose aussi."
+      }
+     }
+    },
+    {
+     "id": "bt_bone_nave",
+     "duration": 9,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer",
+      "layout": "hermit_tunnel",
+      "backdrop": "res://assets/black_tide/backdrop_reef.png",
+      "fog": "#2a3a38",
+      "light": "#ff9a55",
+      "ambient": "#4d6a70",
+      "props": [],
+      "floor": "sewer_slick_stone",
+      "wall": "hermit_web_membrane",
+      "column": "roof_gothic_stone"
+     },
+     "rail": {
+      "x": -0.4,
+      "y": 1.7,
+      "z": 4.5,
+      "sweep": -0.9
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "night_ray",
+       "position": [
+        -2,
+        2.4,
+        -10.6
+       ],
+       "attack_delay": 3.4
+      },
+      {
+       "delay": 1.4,
+       "actor": "night_ray",
+       "position": [
+        2,
+        2.7,
+        -11.4
+       ],
+       "attack_delay": 3.7
+      },
+      {
+       "delay": 2.6,
+       "actor": "harpooner",
+       "position": [
+        0,
+        0,
+        -13
+       ],
+       "attack_delay": 3.7
+      },
+      {
+       "delay": 3.8,
+       "actor": "net_runner",
+       "position": [
+        -1.7,
+        0,
+        -12.4
+       ],
+       "attack_delay": 3.9
+      },
+      {
+       "delay": 4.8,
+       "actor": "night_ray",
+       "position": [
+        0.8,
+        2.9,
+        -12.6
+       ],
+       "attack_delay": 4
+      }
+     ],
+     "objective": "CROSS THE BONE NAVE",
+     "objective_fr": "TRAVERSEZ LA NEF D'OS",
+     "dialogue": "Maëlle: It isn't a cave. It's a ribcage.",
+     "dialogue_fr": "Maëlle : Ce n'est pas une grotte. C'est une cage thoracique.",
+     "pickups": [
+      {
+       "id": "bt_bone_frog",
+       "pickup": "frog",
+       "position": [
+        2.7,
+        2.6,
+        -11
+       ]
+      }
+     ],
+     "next": "bt_coral_ward"
+    },
+    {
+     "id": "bt_pump_hall",
+     "duration": 9,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory",
+      "layout": "high_bridge",
+      "backdrop": "res://assets/black_tide/backdrop_reef.png",
+      "fog": "#1f3d3f",
+      "light": "#ffb868",
+      "ambient": "#4d6a70",
+      "props": [
+       {
+        "id": "lab_pipe_cluster",
+        "position": [
+         -4.3,
+         1.4,
+         -12
+        ]
+       },
+       {
+        "id": "lab_vent_fan",
+        "position": [
+         4.2,
+         2.2,
+         -14
+        ]
+       }
+      ]
+     },
+     "rail": {
+      "x": 0.5,
+      "y": 1.7,
+      "z": 4.5,
+      "sweep": 0.8
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "anchor_brute",
+       "position": [
+        -1.8,
+        0,
+        -11.5
+       ],
+       "attack_delay": 4.6
+      },
+      {
+       "delay": 1.8,
+       "actor": "reef_crab",
+       "position": [
+        1.8,
+        0,
+        -10.6
+       ],
+       "attack_delay": 3.6
+      },
+      {
+       "delay": 3.1,
+       "actor": "anchor_brute",
+       "position": [
+        1.6,
+        0,
+        -13.4
+       ],
+       "attack_delay": 5
+      },
+      {
+       "delay": 4.4,
+       "actor": "net_runner",
+       "position": [
+        -0.4,
+        0,
+        -13
+       ],
+       "attack_delay": 4
+      }
+     ],
+     "objective": "BREAK THROUGH THE PUMP HALL",
+     "objective_fr": "FORCEZ LA SALLE DES POMPES",
+     "dialogue": "Idris: Big ones, both sides. Break the chains, then the chest!",
+     "dialogue_fr": "Idris : Des gros, des deux côtés. Cassez les chaînes, puis visez le torse !",
+     "breakables": [
+      {
+       "asset": "c03_unlocked_room_crates",
+       "position": [
+        2.8,
+        0.7,
+        -9.4
+       ],
+       "health": 2,
+       "pickup": "life",
+       "id": "bt_pump_crates",
+       "spawn_pickup_on_break": true
+      }
+     ],
+     "next": "bt_coral_ward"
+    },
+    {
+     "id": "bt_coral_ward",
+     "duration": 9,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory",
+      "layout": "specimen_bay",
+      "backdrop": "res://assets/black_tide/backdrop_reef.png",
+      "fog": "#2b3340",
+      "light": "#e08a90",
+      "ambient": "#4d6a70",
+      "props": [
+       {
+        "id": "lab_specimen_tank",
+        "position": [
+         -4,
+         1.4,
+         -13
+        ]
+       },
+       {
+        "id": "lab_specimen_tank",
+        "position": [
+         4,
+         1.4,
+         -13
+        ]
+       }
+      ]
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.65,
+      "z": 4.6,
+      "sweep": 0.7
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [
+        1.6,
+        0,
+        -10.4
+       ],
+       "attack_delay": 3.9,
+       "targets_civilian": true
+      },
+      {
+       "delay": 1.5,
+       "actor": "harpooner",
+       "position": [
+        -2,
+        0,
+        -12.4
+       ],
+       "attack_delay": 3.7
+      },
+      {
+       "delay": 2.6,
+       "actor": "reef_crab",
+       "position": [
+        -1.4,
+        0,
+        -11
+       ],
+       "attack_delay": 3.8
+      },
+      {
+       "delay": 3.8,
+       "actor": "net_runner",
+       "position": [
+        2,
+        0,
+        -13
+       ],
+       "attack_delay": 3.9
+      },
+      {
+       "delay": 4.8,
+       "actor": "drowned_walker",
+       "position": [
+        0,
+        0,
+        -14
+       ],
+       "attack_delay": 4.6
+      }
+     ],
+     "objective": "SAVE THE LAST ISLANDER",
+     "objective_fr": "SAUVEZ LA DERNIÈRE INSULAIRE",
+     "dialogue": "Maëlle: It's growing them. It's growing copies of the crew.",
+     "dialogue_fr": "Maëlle : Il les cultive. Il cultive des copies de l'équipage.",
+     "civilian": {
+      "actor_id": "islander_keeper",
+      "position": [
+       1.4,
+       0,
+       -10.6
+      ],
+      "deadline": 6.4,
+      "dialogue": "Leave me the flare. No? Then help me walk.",
+      "dialogue_fr": "Laissez-moi la fusée. Non ? Alors aidez-moi à marcher."
+     },
+     "next": "bt_last_tide"
+    },
+    {
+     "id": "bt_last_tide",
+     "duration": 13,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory",
+      "layout": "final_horde",
+      "backdrop": "res://assets/black_tide/backdrop_reef.png",
+      "fog": "#2f3330",
+      "light": "#ff9a45",
+      "ambient": "#4d6a70",
+      "props": [],
+      "wall": "hermit_web_membrane"
+     },
+     "rail": {
+      "x": 0,
+      "y": 1.7,
+      "z": 4.6,
+      "sweep": 1
+     },
+     "spawns": [
+      {
+       "delay": 0.3,
+       "actor": "drowned_walker",
+       "position": [
+        -2,
+        0,
+        -10.6
+       ],
+       "attack_delay": 3.9
+      },
+      {
+       "delay": 1.1,
+       "actor": "drowned_walker",
+       "position": [
+        2,
+        0,
+        -11
+       ],
+       "attack_delay": 4.1
+      },
+      {
+       "delay": 2.2,
+       "actor": "net_runner",
+       "position": [
+        0,
+        0,
+        -12
+       ],
+       "attack_delay": 3.7
+      },
+      {
+       "delay": 3.3,
+       "actor": "night_ray",
+       "position": [
+        -2.2,
+        2.4,
+        -11
+       ],
+       "attack_delay": 3.5
+      },
+      {
+       "delay": 4.2,
+       "actor": "night_ray",
+       "position": [
+        2.2,
+        2.7,
+        -11.6
+       ],
+       "attack_delay": 3.8
+      },
+      {
+       "delay": 5.3,
+       "actor": "harpooner",
+       "position": [
+        -1.8,
+        0,
+        -13
+       ],
+       "attack_delay": 3.6
+      },
+      {
+       "delay": 6.4,
+       "actor": "reef_crab",
+       "position": [
+        1.6,
+        0,
+        -11
+       ],
+       "attack_delay": 3.6
+      },
+      {
+       "delay": 7.6,
+       "actor": "anchor_brute",
+       "position": [
+        0,
+        0,
+        -13.6
+       ],
+       "attack_delay": 4.8
+      },
+      {
+       "delay": 8.8,
+       "actor": "net_runner",
+       "position": [
+        -1.8,
+        0,
+        -12.4
+       ],
+       "attack_delay": 3.7
+      }
+     ],
+     "objective": "SURVIVE THE LAST TIDE",
+     "objective_fr": "SURVIVEZ À LA DERNIÈRE MARÉE",
+     "dialogue": "Idris: Everyone it ever took. All at once.",
+     "dialogue_fr": "Idris : Tous ceux qu'il a pris. En même temps.",
+     "pickups": [
+      {
+       "id": "bt_tide_life",
+       "pickup": "life",
+       "position": [
+        0,
+        2.7,
+        -12
+       ]
+      }
+     ],
+     "next": "bt_tideheart_battle"
+    },
+    {
+     "id": "bt_tideheart_battle",
+     "duration": 60,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer",
+      "layout": "hermit_tunnel",
+      "backdrop": "res://assets/black_tide/backdrop_reef.png",
+      "fog": "#3a2f2b",
+      "light": "#ff8a3c",
+      "ambient": "#4d6a70",
+      "props": [],
+      "floor": "sewer_slick_stone",
+      "wall": "hermit_web_membrane",
+      "column": "roof_gothic_stone"
+     },
+     "rail": {
+      "x": 0,
+      "y": 1.8,
+      "z": 7.4,
+      "sweep": 0
+     },
+     "spawns": [],
+     "objective": "STOP THE HEART",
+     "objective_fr": "ARRÊTEZ LE CŒUR",
+     "dialogue": "Maëlle: Shoot its shots down, then put out that eye!",
+     "dialogue_fr": "Maëlle : Abattez ses projectiles, puis crevez-lui l'œil !",
+     "type": "boss",
+     "boss": "tideheart",
+     "timing_mode": "dynamic_until_defeated",
+     "post_defeat_hold_seconds": 1.2,
+     "next": "chapter_complete"
+    }
+   ]
+  }
+ ]
+}

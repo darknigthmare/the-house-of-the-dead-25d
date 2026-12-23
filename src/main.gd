@@ -265,6 +265,8 @@ func _show_home() -> void:
 	_heading(box, "INSERT COIN", _ui_text("Campagne complète en quatre chapitres • 1–2 joueurs locaux", "Complete four-chapter campaign • 1–2 local players"))
 	_menu_button(box, _ui_text("JOUER — ARCADE AUTHENTIQUE", "PLAY — AUTHENTIC ARCADE"), _launch_game.bind("arcade", 1, false), false, "ui_credit")
 	_menu_button(box, _ui_text("COOP LOCALE — 2 JOUEURS", "LOCAL CO-OP — 2 PLAYERS"), _launch_game.bind("arcade", 2, false), false, "ui_join")
+	_menu_button(box, _ui_text("MARÉE NOIRE — CAMPAGNE ORIGINALE", "BLACK TIDE — ORIGINAL CAMPAIGN"), _launch_game.bind("black_tide", 1, false), false, "ui_credit")
+	_menu_button(box, _ui_text("MARÉE NOIRE — COOP 2 JOUEURS", "BLACK TIDE — 2-PLAYER CO-OP"), _launch_game.bind("black_tide", 2, false), false, "ui_join")
 	_menu_button(box, _ui_text("ENTRAÎNEMENT", "TRAINING"), _launch_game.bind("training", 1, false))
 	_menu_button(box, _ui_text("DOSSIER CURIEN — COMBAT 2D", "CURIEN DOSSIER — 2D COMBAT"), _launch_dossier_curien)
 	_menu_button(box, "BOSS RUSH", _launch_game.bind("boss_rush", 1, false))

@@ -26,6 +26,7 @@ const SCORE_MODES := {
 	"TRAINING": true,
 	"BOSS_RUSH": true,
 	"CHAPTER_SELECT": true,
+	"BLACK_TIDE": true,
 }
 
 

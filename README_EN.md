@@ -6,6 +6,10 @@ The V2 baseline provides 38 unique 2048×2048 RGBA directional atlases, with eig
 
 The project includes a playable four-chapter campaign with branches, scientists, breakables, Chariot, Hangedman, Hermit, Magician, final-chapter rematches, three endings, credits, score, lives, ammunition, continues and two-player local co-op. Training, Boss Rush, Chapter Select and a local leaderboard are also available.
 
+## Black Tide — original campaign
+
+Three-act campaign available from the menu (1 or 2 players), with its own story, characters, creatures, bosses, levels and art. Data: `data/runtime/black_tide_timeline.json`. Art: `node scripts/build_black_tide_art.cjs`. Test: `scripts/smoke_black_tide.gd`.
+
 ## Dossier Curien — November 20, 2026 source update, batches 1 to 6
 
 The 2D combat mode provides **24 playable fighters, 26 story routes, 33 arenas and 29 archive challenges**. The sixth batch adds **Sous-sols AMS — Escape**, **Annexe — Scarlet Dawn**, **Manoir — Papa’s Palace of Pain** and **Égouts industriels — Zombie Revenge**, with three painted layers each. The [four-location report](docs/dossier_curien/saga/production/stages_2026-11-20_lot6/RAPPORT.md) records the inspected references and adaptation decisions. Each arena represents one part of its location; other rooms and routes remain in the inventory.

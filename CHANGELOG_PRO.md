@@ -1,5 +1,15 @@
 # Professional Changelog
 
+## Unreleased — Black Tide, original campaign
+
+- Added **Marée noire / Black Tide** (menu, 1–2 players, French and English): an original three-act campaign with its own story, characters, six creatures, three bosses, 23 sequences, branching routes and three endings. It is not a reproduction of any existing game's campaign.
+- Added a data-driven layer (`gameplay_runtime_original.gd`): actors, bosses, projectiles, scenes and endings are declared in `data/runtime/black_tide_timeline.json`.
+- Bosses change weak points, attacks and reinforcements by phase. Enough damage on the weak point during a wind-up breaks the attack.
+- Added combo scoring (x2/x3/x4), adaptive rank and a final S–D grade, for this campaign only. Arcade scoring and ending thresholds are unchanged.
+- Fixed a possible soft-lock in the shared runtime: a high flyer could hover above the frame, unable to attack or be shot. Flyers now glide to eye level near the camera.
+- All artwork is drawn from code by `scripts/build_black_tide_art.cjs`. `scripts/smoke_black_tide.gd` plays the whole campaign on both sides of every branch, also in CI.
+- `build/web` has not been re-exported for this change.
+
 ## Unreleased — connected spatial continuity, finale sequencing and Sprite V3 pilot
 
 - Connected consecutive rail segments through world-space origins whose planar exit-to-entry displacement is exactly **9 metres**. Environment and actor roots now share the same translated origin, including non-zero-origin boss contact calculations; vertical origin drift is sanitized instead of accumulating between nodes.

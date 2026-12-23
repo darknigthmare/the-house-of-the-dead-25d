@@ -59,6 +59,13 @@ jobs:
           do
             "$GODOT" --headless --path . --script "$script"
           done
+      - name: Play the Black Tide original campaign on both sides of every branch
+        shell: bash
+        timeout-minutes: 8
+        run: |
+          GODOT=".ci/godot/Godot_v${GODOT_VERSION}-stable_linux.x86_64"
+          "$GODOT" --headless --path . --script res://scripts/smoke_black_tide.gd
+          "$GODOT" --headless --path . --script res://scripts/smoke_black_tide.gd -- --route=failure
       - name: Verify combat anthology, stories, archive challenges and Boss Rush records
         shell: bash
         run: |

@@ -495,7 +495,13 @@ func _update_actors(delta: float) -> void:
 					authored_lane_offset = sin(age * 2.4) * 0.4
 				"flight_swarm":
 					var swarm_width := float(actor.get_meta("weave_width", 1.0))
-					actor.position.y = ground_y + sin(age * 5.1) * 0.52
+					var flight_y := ground_y
+					if camera_3d != null and is_instance_valid(camera_3d):
+						# Close to the camera a high lane leaves the frame, where the flyer
+						# can neither attack nor be shot: glide down to eye level instead.
+						var eye_y := camera_3d.global_position.y - 0.62
+						flight_y = minf(ground_y, eye_y + actor.global_position.distance_to(camera_3d.global_position) * 0.2)
+					actor.position.y = flight_y + sin(age * 5.1) * 0.52
 					authored_lane_offset = sin(age * 3.6) * swarm_width
 					forward_speed *= 1.1
 				"aquatic_weave":
@@ -1606,7 +1612,7 @@ func _update_boss(delta: float) -> void:
 		return
 	boss_weak_window = maxf(0.0, boss_weak_window - delta)
 	var boss_id := str(current_boss.get_meta("boss_id", "chariot"))
-	var is_melee_boss := boss_id in ["chariot", "hangedman"]
+	var is_melee_boss := _boss_is_melee(boss_id)
 	# node_elapsed advances only while boss gameplay is active, so pausing cannot
 	# phase-jump the boss along a wall-clock-driven orbit on the first resumed frame.
 	var t := node_elapsed
@@ -1659,6 +1665,10 @@ func _update_boss(delta: float) -> void:
 		boss_attack_timer = maxf(BOSS_ATTACK_TELEGRAPH_SECONDS + 0.35, 2.8 - float(boss_phase) * 0.55)
 		boss_weak_window = 1.2
 	boss_health_bar.value = float(current_boss.get_meta("health", 0.0))
+
+
+func _boss_is_melee(boss_id: String) -> bool:
+	return boss_id in ["chariot", "hangedman"]
 
 
 func _boss_home_position(boss_id: String, elapsed: float) -> Vector3:
