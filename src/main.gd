@@ -7,6 +7,7 @@ const BACKDROP_PATH := "res://assets/environments/mansion-exterior.png"
 const AUDIO_CUE_MANIFEST_PATH := "res://data/audio/audio_cues.json"
 const UI_CUE_IDS: Array[String] = ["ui_navigate", "ui_confirm", "ui_back", "ui_credit", "ui_join"]
 
+const OriginalCampaigns := preload("res://src/gameplay/original_campaigns.gd")
 const DossierCurien := preload("res://src/dossier_curien/arena.gd")
 
 var menu_layer: CanvasLayer
@@ -265,8 +266,7 @@ func _show_home() -> void:
 	_heading(box, "INSERT COIN", _ui_text("Campagne complète en quatre chapitres • 1–2 joueurs locaux", "Complete four-chapter campaign • 1–2 local players"))
 	_menu_button(box, _ui_text("JOUER — ARCADE AUTHENTIQUE", "PLAY — AUTHENTIC ARCADE"), _launch_game.bind("arcade", 1, false), false, "ui_credit")
 	_menu_button(box, _ui_text("COOP LOCALE — 2 JOUEURS", "LOCAL CO-OP — 2 PLAYERS"), _launch_game.bind("arcade", 2, false), false, "ui_join")
-	_menu_button(box, _ui_text("MARÉE NOIRE — CAMPAGNE ORIGINALE", "BLACK TIDE — ORIGINAL CAMPAIGN"), _launch_game.bind("black_tide", 1, false), false, "ui_credit")
-	_menu_button(box, _ui_text("MARÉE NOIRE — COOP 2 JOUEURS", "BLACK TIDE — 2-PLAYER CO-OP"), _launch_game.bind("black_tide", 2, false), false, "ui_join")
+	_menu_button(box, _ui_text("CAMPAGNES DE LA SAGA — 7 HISTOIRES", "SAGA CAMPAIGNS — 7 STORIES"), _show_campaigns, false, "ui_credit")
 	_menu_button(box, _ui_text("ENTRAÎNEMENT", "TRAINING"), _launch_game.bind("training", 1, false))
 	_menu_button(box, _ui_text("DOSSIER CURIEN — COMBAT 2D", "CURIEN DOSSIER — 2D COMBAT"), _launch_dossier_curien)
 	_menu_button(box, "BOSS RUSH", _launch_game.bind("boss_rush", 1, false))
@@ -278,6 +278,31 @@ func _show_home() -> void:
 	note.add_theme_font_size_override("font_size", 13)
 	note.add_theme_color_override("font_color", Color(0.55, 0.58, 0.58))
 	box.add_child(note)
+
+
+func _show_campaigns() -> void:
+	current_menu = "campaigns"
+	var box := _clear_scrollable_content()
+	_heading(box, _ui_text("CAMPAGNES DE LA SAGA", "SAGA CAMPAIGNS"), _ui_text("Cinq actes chacune, d'une seule traite. Hommages de fans : histoires et niveaux inédits.", "Five acts each, in one unbroken run. Fan homages with their own stories and levels."))
+	for mode: String in OriginalCampaigns.LIST:
+		var entry := OriginalCampaigns.LIST[mode] as Array
+		var label := _ui_text(str(entry[1]), str(entry[2]))
+		_menu_button(box, label if str(entry[0]).is_empty() else "%s  •  %s" % [entry[0], label], _show_acts.bind(mode))
+	_menu_button(box, _ui_text("← RETOUR", "← BACK"), _show_home, false, "ui_back")
+
+
+func _show_acts(mode: String) -> void:
+	current_menu = "acts"
+	var box := _clear_scrollable_content()
+	var entry := OriginalCampaigns.LIST[mode] as Array
+	_heading(box, _ui_text(str(entry[1]), str(entry[2])), str(entry[0]))
+	_menu_button(box, _ui_text("CAMPAGNE COMPLÈTE — 1 JOUEUR", "FULL CAMPAIGN — 1 PLAYER"), _launch_game.bind(mode, 1, false), false, "ui_credit")
+	_menu_button(box, _ui_text("CAMPAGNE COMPLÈTE — 2 JOUEURS", "FULL CAMPAIGN — 2 PLAYERS"), _launch_game.bind(mode, 2, false), false, "ui_join")
+	var campaign := JSON.parse_string(FileAccess.get_file_as_string(OriginalCampaigns.path(mode))) as Dictionary
+	for index in (campaign.chapters as Array).size():
+		var chapter := campaign.chapters[index] as Dictionary
+		_menu_button(box, _ui_text("ACTE %d — %s", "ACT %d — %s") % [index + 1, _ui_text(str(chapter.title_fr), str(chapter.title))], _launch_game.bind(mode, 1, false, index + 1))
+	_menu_button(box, _ui_text("← RETOUR", "← BACK"), _show_campaigns, false, "ui_back")
 
 
 func _show_leaderboard() -> void:

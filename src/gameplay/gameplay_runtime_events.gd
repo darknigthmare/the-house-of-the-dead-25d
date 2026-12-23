@@ -153,7 +153,7 @@ func _attempt_shot(player_index: int, screen_position: Vector2) -> void:
 func _start_menace(data: Dictionary) -> void:
 	menace_data = data
 	menace_age = 0.0
-	menace = BlackTideSetsScript.new()
+	menace = SetsScript.new()
 	menace.menace(str(data.kind))
 	world_root.add_child(menace)
 	menace.position = _menace_place(0.0)

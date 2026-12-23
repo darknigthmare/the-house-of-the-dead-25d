@@ -1,13 +1,13 @@
 extends SceneTree
 
-## Validates the Black Tide data, then lets a bot really play one act (or all
-## five) at accelerated speed: `-- --act=2 --route=failure`.
+## Validates one original campaign, then lets a bot really play one act (or all
+## of them) at accelerated speed: `-- --campaign=saga_2 --act=2 --route=failure`.
 ## route=failure lets every branch fail, so both sides of the graph are driven.
 
-const TIMELINE := "res://data/runtime/black_tide_timeline.json"
-const ACTS := 5
 const MAX_GAME_SECONDS := 700.0
 
+var mode := "black_tide"
+var acts := 0
 var game: Node
 var fail_branches := false
 var visited: Array[String] = []
@@ -22,13 +22,18 @@ func _run() -> void:
 	for argument: String in OS.get_cmdline_user_args():
 		if argument.begins_with("--act="):
 			act = int(argument.trim_prefix("--act="))
+		if argument.begins_with("--campaign="):
+			mode = argument.trim_prefix("--campaign=")
 		fail_branches = fail_branches or argument == "--route=failure"
-	var errors := _validate(JSON.parse_string(FileAccess.get_file_as_string(TIMELINE)) as Dictionary)
+	var path := (load("res://src/gameplay/original_campaigns.gd") as GDScript).path(mode) as String
+	var campaign := JSON.parse_string(FileAccess.get_file_as_string(path)) as Dictionary
+	acts = campaign.chapters.size()
+	var errors := _validate(campaign)
 	if not errors.is_empty():
 		_fail("\n".join(errors))
 		return
 	game = (load("res://scenes/gameplay/gameplay.tscn") as PackedScene).instantiate()
-	game.configure({"mode": "black_tide", "players": 1, "language": "fr", "start_chapter": maxi(1, act)})
+	game.configure({"mode": mode, "players": 1, "language": "fr", "start_chapter": maxi(1, act)})
 	root.add_child(game)
 	await process_frame
 	await process_frame
@@ -38,7 +43,7 @@ func _run() -> void:
 	var elapsed := 0.0
 	var node_time := 0.0
 	var previous := ""
-	while elapsed < MAX_GAME_SECONDS * (float(ACTS) if act == 0 else 1.0):
+	while elapsed < MAX_GAME_SECONDS * (float(acts) if act == 0 else 1.0):
 		await process_frame
 		var delta := root.get_process_delta_time()
 		elapsed += delta
@@ -66,18 +71,18 @@ func _run() -> void:
 		if state in ["node", "boss"]:
 			_play(delta)
 	Engine.time_scale = 1.0
-	print("BLACK TIDE route: ", " > ".join(visited))
-	print("BLACK TIDE score %d, combo %d, islanders %d/%d, %.0f s" % [game._combined_score(), game.best_combo, game.scientists_saved, game.scientists_total, elapsed])
+	print(mode, " route: ", " > ".join(visited))
+	print("%s score %d, combo %d, saved %d/%d, %.0f s" % [mode, game._combined_score(), game.best_combo, game.scientists_saved, game.scientists_total, elapsed])
 	if str(game.state) not in ["ending", "chapter_result"]:
 		_fail("campaign did not finish: %s in %s" % [game.state, game.current_node_id])
 		return
-	if game.session_bosses_defeated.size() != (ACTS if act == 0 else 1):
+	if game.session_bosses_defeated.size() != (acts if act == 0 else 1):
 		_fail("unexpected bosses: %s" % str(game.session_bosses_defeated.keys()))
 		return
-	if act == 0 and not str(game.pending_ending_id).begins_with("bt_"):
-		_fail("no Black Tide ending was reached")
+	if act == 0 and not campaign.endings.any(func(ending: Dictionary) -> bool: return ending.id == game.pending_ending_id):
+		_fail("no ending of this campaign was reached")
 		return
-	print("BLACK TIDE: OK")
+	print(mode, ": OK")
 	game.free()
 	quit(0)
 
@@ -146,14 +151,14 @@ func _validate(campaign: Dictionary) -> Array[String]:
 			for zone: String in phase:
 				check.call(zones.has(zone), "%s has no zone %s" % [id, zone])
 	var seen := {}
-	var sets := (load("res://src/scenery/black_tide_station.gd") as GDScript).new() as Node3D
+	var sets := (load("res://src/scenery/saga_sets.gd") as GDScript).new() as Node3D
 	for chapter: Dictionary in campaign.chapters:
 		var nodes := {}
 		for node: Dictionary in chapter.nodes:
 			check.call(not seen.has(node.id), "duplicate node: " + str(node.id))
 			seen[node.id] = true
 			nodes[node.id] = node
-			check.call(sets.has_method(str(node.id)), "no 3D set for " + str(node.id))
+			check.call(node.has("place") or sets.has_method(str(node.id)), "no 3D set for " + str(node.id))
 			# A branch without switch or lever is decided by one islander or one menace.
 			var deciders := 0
 			for part: Dictionary in [node] + node.get("waves", []):
@@ -190,11 +195,11 @@ func _validate(campaign: Dictionary) -> Array[String]:
 ## passage, and each walk hands over exactly where the next one begins.
 func _check_walks(campaign: Dictionary, original: GDScript) -> Array[String]:
 	var errors: Array[String] = []
-	var sets := load("res://src/scenery/black_tide_station.gd") as GDScript
+	var sets := load("res://src/scenery/saga_sets.gd") as GDScript
 	for chapter: Dictionary in campaign.chapters:
 		for node: Dictionary in chapter.nodes:
 			var place := sets.new() as Node3D
-			place.build(node.id)
+			place.build(node.id, node.get("place", {}))
 			var solids: Array = []
 			for item: MeshInstance3D in place.find_children("*", "MeshInstance3D", true, false):
 				if not item.has_meta("air") and not _is_leaf(item, place):
@@ -269,7 +274,7 @@ func _blocked(solids: Array, from: Vector3, to: Vector3) -> bool:
 
 
 func _fail(message: String) -> void:
-	push_error("BLACK TIDE: " + message)
+	push_error(mode + ": " + message)
 	if game != null:
 		game.free()
 	quit(1)

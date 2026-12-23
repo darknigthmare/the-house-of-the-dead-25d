@@ -1,5 +1,14 @@
 # Professional Changelog
 
+## Unreleased — one campaign per game of the series
+
+- Added six five-act campaigns, homages to *The House of the Dead 2*, *III*, *4*, *Overkill*, *Scarlet Dawn* and *Zombie Revenge*: 240 places, 30 boss fights, 30 mini-bosses, two branches per act, three endings each, French and English. Their levels, dialogue and plots are written for this project; heroes, creatures and bosses come from the series.
+- Places are composed by `src/scenery/saga_sets.gd` from one line of data each: ten kinds of space, about fifty kinds of furniture and twenty landmarks. New hazards: burning car, fuel drums, runaway boat, saw blade.
+- Creature sheets are derived from the drawings already in the repository; each campaign creature uses the poses that drawing had, so single-pose drawings move by code only.
+- The menu lists the seven campaigns; any act can be started directly.
+- `scripts/smoke_black_tide.gd` became `scripts/smoke_original_campaigns.gd` and plays every campaign on both sides of every branch, also in CI.
+- `build/web` has not been re-exported for this change.
+
 ## Unreleased — Black Tide, original campaign
 
 - Added **Marée noire / Black Tide** (menu, 1–2 players, French and English): an original five-act campaign with its own story, characters, ten creatures, five bosses, five mini-bosses, 54 sequences, branching routes and three endings. It is not a reproduction of any existing game's campaign.
@@ -17,8 +26,8 @@
 - New events: rear ambushes, blackouts lit by muzzle flashes, hazards to shoot apart before they hit, survivors in mid-fight, health crates and one mini-boss per act. Routes are decided by levers, switches, rescues or hazards.
 - Players can now shoot while moving between sequences, in every rail-shooter campaign. The arcade campaign also no longer shows a panel before branches and bosses; its short fade between two places remains.
 - An act's places, ambiences and sprites are prepared behind its title card, so doorways do not stall.
-- `scripts/smoke_black_tide.gd` also walks all doors and fails if scenery blocks the camera or enters a passage, or if a walk is interrupted.
-- All sprites are drawn from code by `scripts/build_black_tide_art.cjs`. `scripts/smoke_black_tide.gd` plays the whole campaign on both sides of every branch, also in CI.
+- `scripts/smoke_original_campaigns.gd` also walks all doors and fails if scenery blocks the camera or enters a passage, or if a walk is interrupted.
+- All sprites are drawn from code by `scripts/build_black_tide_art.cjs`. `scripts/smoke_original_campaigns.gd` plays the whole campaign on both sides of every branch, also in CI.
 - `build/web` has not been re-exported for this change.
 
 ## Unreleased — connected spatial continuity, finale sequencing and Sprite V3 pilot

@@ -1,17 +1,17 @@
 extends "res://src/gameplay/gameplay_runtime_presentation.gd"
 
-## Data-driven layer for original campaigns (mode "black_tide"): own actors,
+## Data-driven layer for original campaigns (see original_campaigns.gd): own actors,
 ## bosses, endings, combo scoring and adaptive rank. Every override falls back
 ## to the arcade runtime when the loaded campaign declares nothing.
 
-const BlackTideSetsScript := preload("res://src/scenery/black_tide_station.gd")
+const OriginalCampaigns := preload("res://src/gameplay/original_campaigns.gd")
+const SetsScript := preload("res://src/scenery/saga_sets.gd")
 const CameraWalkScript := preload("res://src/rail/camera_walk.gd")
 const WALK_SPEED := 6.4
 const AIRLOCK_SPEED := 3.2
 # The place is swapped this far inside the passage, with every wall around the camera.
 const SWAP_DEPTH := 1.7
 const EYE := 1.7
-const ORIGINAL_CAMPAIGNS := {"black_tide": "res://data/runtime/black_tide_timeline.json"}
 # Semantic states 0-7 of the arcade runtime mapped to the six authored poses.
 const POSE_FRAMES: Array[int] = [0, 1, 0, 2, 3, 4, 5, 5]
 const COMBO_STEPS: Array[int] = [5, 12, 25]
@@ -25,6 +25,11 @@ const TEXT_OVERRIDES := {
 	"Thank you! Take the safe route.": ["Merci ! Je file au bateau.", "Thank you! I'm heading for the boat."],
 	"Route selected. Moving through the chosen steel door.": ["Le levier cède. La voie est choisie.", "The lever gives. The way is chosen."],
 	"The enemy impact gives way beneath the agents!": ["Le sol se dérobe sous le choc !", "The ground gives way under the blow!"],
+}
+# The saga campaigns have no island.
+const SURVIVOR_WORDS := {
+	"INSULAIRE": "SURVIVANT", "ISLANDER": "SURVIVOR", "L'insulaire": "Le survivant", "Insulaires": "Survivants", "Insulaire": "Survivant",
+	"insulaires": "survivants", "Islanders": "Survivors", "Islander": "Survivor", "islanders": "survivors", "islander": "survivor", "au bateau": "à l'abri", "for the boat": "for cover",
 }
 
 var combo: Array[int] = [0, 0]
@@ -43,18 +48,22 @@ var sprite_sheets: Array[Resource] = []
 
 
 func _is_original() -> bool:
-	return ORIGINAL_CAMPAIGNS.has(str(configuration.get("mode", "")))
+	return OriginalCampaigns.LIST.has(str(configuration.get("mode", "")))
 
 
 func _tr(french: String, english: String) -> String:
-	return french if str(configuration.get("language", "fr")) == "fr" else english
+	var wording := french if str(configuration.get("language", "fr")) == "fr" else english
+	if configuration.get("mode") != "black_tide":
+		for word: String in SURVIVOR_WORDS:
+			wording = wording.replace(word, SURVIVOR_WORDS[word])
+	return wording
 
 
 func _load_campaign() -> void:
 	if not _is_original():
 		super._load_campaign()
 		return
-	var path := str(ORIGINAL_CAMPAIGNS[configuration.mode])
+	var path := OriginalCampaigns.path(str(configuration.mode))
 	var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
 	if typeof(parsed) != TYPE_DICTIONARY:
 		push_error("Original campaign is missing or invalid: %s" % path)
@@ -78,7 +87,7 @@ func _load_campaign() -> void:
 func _enter_node(node_id: String) -> void:
 	super._enter_node(node_id)
 	if _is_original():
-		route_label.text = _safe_ui_text(node_id.trim_prefix("bt_").to_upper().replace("_", " "))
+		route_label.text = _safe_ui_text(str(current_node.get("name", node_id.trim_prefix("bt_").replace("_", " "))).to_upper())
 
 
 ## Authored 3D sets replace the shared arcade corridor.
@@ -107,8 +116,10 @@ func _take_set(node_id: String) -> Node3D:
 		var built := ready_sets[node_id] as Node3D
 		ready_sets.erase(node_id)
 		return built
-	var fresh := BlackTideSetsScript.new()
-	fresh.build(node_id)
+	var fresh := SetsScript.new()
+	for node: Dictionary in current_chapter.nodes:
+		if node.id == node_id:
+			fresh.build(node_id, node.get("place", {}) as Dictionary)
 	return fresh
 
 
@@ -168,7 +179,7 @@ func _finish_node() -> void:
 	pending_environment_origin = Vector3.ZERO
 	pending_gate = scenery.gates[current_node_id]
 	_free_airlock()
-	airlock = BlackTideSetsScript.new()
+	airlock = SetsScript.new()
 	add_child(airlock)
 	airlock.airlock(str(pending_gate.inside))
 	airlock.transform = pending_gate.frame
@@ -182,7 +193,7 @@ func _finish_node() -> void:
 
 
 func _open_door(leaves: Array[Node3D]) -> void:
-	BlackTideSetsScript.open_gate(leaves, 0.5)
+	SetsScript.open_gate(leaves, 0.5)
 	_play_sfx("door")
 
 
@@ -256,7 +267,7 @@ func _apply_node_entry_camera_pose(node_data: Dictionary) -> void:
 			_start_walk(rail_walk(node_data, rail_duration, camera_3d.position, Vector3.ZERO, -camera_3d.basis.z, false))
 		return
 	rail_duration = SequenceTimingPolicyScript.rail_duration(node_data, SequenceTimingPolicyScript.campaign_policy(campaign))
-	var target := entrance_frame(node_data) * Transform3D(Basis.IDENTITY, Vector3(0, 0, BlackTideSetsScript.AIRLOCK_LENGTH))
+	var target := entrance_frame(node_data) * Transform3D(Basis.IDENTITY, Vector3(0, 0, SetsScript.AIRLOCK_LENGTH))
 	var shift := target * airlock.transform.affine_inverse()
 	var speed := shift.basis * walk.speed_at(walk_time)
 	airlock.transform = target
@@ -297,6 +308,11 @@ func _mask_environment_swap() -> void:
 ## Decals do not render on this backend: ground every body with a soft blob.
 func _create_actor(actor_id: String, at: Vector3, stats: Dictionary, role: String) -> Node3D:
 	var actor := super._create_actor(actor_id, at, stats, role)
+	# Side-view art always faces the middle of the lane.
+	if _is_mirrored(actor):
+		var sprite := actor.get_node("Sprite3D") as Sprite3D
+		sprite.flip_h = true
+		sprite.offset.x = -sprite.offset.x
 	if _is_original() and at.y < 0.1:
 		var fade := GradientTexture2D.new()
 		fade.gradient = Gradient.new()
@@ -345,6 +361,10 @@ func _campaign_actor(actor_id: String) -> Dictionary:
 	return actors.get(actor_id, _campaign_boss(actor_id)) as Dictionary
 
 
+func _is_mirrored(actor: Node3D) -> bool:
+	return actor.position.x > 0.3 and bool(_campaign_actor(str(actor.get_meta("actor_id"))).get("side", false))
+
+
 func _campaign_boss(boss_id: String) -> Dictionary:
 	return (campaign.get("bosses", {}) as Dictionary).get(boss_id, {}) as Dictionary
 
@@ -368,6 +388,7 @@ func _configure_actor_sprite(sprite: Sprite3D, actor_id: String, actor_scale: fl
 	sprite.billboard = BaseMaterial3D.BILLBOARD_FIXED_Y
 	sprite.alpha_cut = SpriteBase3D.ALPHA_CUT_DISCARD
 	sprite.texture_filter = BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
+	sprite.offset.x = float(profile.get("shift", 0.0))
 	sprite.set_meta("pose_sheet", true)
 	return true
 
@@ -385,10 +406,11 @@ func _add_actor_hit_zones(actor: Node3D, role: String, actor_scale: float) -> vo
 	if zones.is_empty():
 		super._add_actor_hit_zones(actor, role, actor_scale)
 		return
+	var side := -1.0 if _is_mirrored(actor) else 1.0
 	for zone: Dictionary in zones:
 		var at := zone.position as Array
 		var extent := zone.size as Array
-		_add_hit_zone(actor, str(zone.zone), Vector3(at[0], at[1], at[2]) * actor_scale, Vector3(extent[0], extent[1], extent[2]) * actor_scale, float(zone.multiplier))
+		_add_hit_zone(actor, str(zone.zone), Vector3(at[0] * side, at[1], at[2]) * actor_scale, Vector3(extent[0], extent[1], extent[2]) * actor_scale, float(zone.multiplier))
 
 
 # --- Adaptive rank and combo -------------------------------------------------
@@ -647,4 +669,4 @@ func _resolve_ending(short_result: bool) -> void:
 func _show_credits() -> void:
 	super._show_credits()
 	if _is_original():
-		_show_overlay(str(campaign.get("title", "")), _tr("Campagne originale : histoire, personnages, créatures, niveaux et dessins créés pour ce projet.\n\nÉchap : retour au menu", "Original campaign: story, characters, creatures, levels and art made for this project.\n\nPress Escape to return"), state_timer)
+		_show_overlay(str(campaign.get("title", "")), _tr("%s\n\nÉchap : retour au menu", "%s\n\nPress Escape to return") % str(campaign.get("credits", "")), state_timer)

@@ -27,6 +27,12 @@ const SCORE_MODES := {
 	"BOSS_RUSH": true,
 	"CHAPTER_SELECT": true,
 	"BLACK_TIDE": true,
+	"SAGA_2": true,
+	"SAGA_3": true,
+	"SAGA_4": true,
+	"SAGA_OVERKILL": true,
+	"SAGA_DAWN": true,
+	"SAGA_REVENGE": true,
 }
 
 

@@ -17,7 +17,7 @@ var rainfall: CPUParticles3D
 var _rain: float = -1.0
 
 
-func build(node_id: String) -> void:
+func build(node_id: String, _place_plan: Dictionary = {}) -> void:
 	name = "Scenery_%s" % node_id
 	rng.seed = hash(node_id)
 	call(node_id)
@@ -38,9 +38,13 @@ func follow(camera: Camera3D, clear: float) -> void:
 		rainfall.global_position = Vector3(at.x, 9.0, at.z)
 
 
+func _sky_tone(id: String) -> Dictionary:
+	return SKIES[id] as Dictionary
+
+
 ## Sky, fog, exposure and key light. key 0 keeps the set lamp-lit.
 func _mood(sky_id: String, outdoors: bool, fog: Color, density: float, ambient: Color, ambient_energy: float, key: float, key_turn: Vector3 = Vector3(-38, 28, 0), rain: float = 0.0) -> void:
-	var tone := SKIES[sky_id] as Dictionary
+	var tone := _sky_tone(sky_id)
 	var sky := Sky.new()
 	sky.radiance_size = Sky.RADIANCE_SIZE_64
 	sky.process_mode = Sky.PROCESS_MODE_QUALITY
