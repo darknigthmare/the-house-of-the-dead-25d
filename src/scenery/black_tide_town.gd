@@ -183,8 +183,8 @@ func bt_customs_house() -> void:
 		_lever_stand(Vector3(side * 2.4, 0, -10.75))
 		light(Vector3(side * 3.4, 3.4, -17.5), COLD if side < 0.0 else WARM, 3.4, 7.0)
 	mist(Vector3(0, 0.3, -8), Vector2(12, 26), "#c9b48a", 0.08)
-	gate("bt_container_yard", Vector3(-3.4, 0, -19.8), 0, "iron", [Vector3(-0.4, 1.7, -9.0)], "", "#cfeaf2")
-	gate("bt_ice_house", Vector3(3.4, 0, -19.8), 0, "timber", [Vector3(0.4, 1.7, -9.0)], "", WARM)
+	gate("bt_container_yard", Vector3(-3.4, 0, -19.8), 0, "iron", [Vector3(0, 1.7, -11.8)], "", "#cfeaf2")
+	gate("bt_ice_house", Vector3(3.4, 0, -19.8), 0, "timber", [Vector3(0, 1.7, -11.8)], "", WARM)
 
 
 ## Canyon of stacked containers under a gantry crane.
@@ -640,8 +640,8 @@ func bt_schoolhouse() -> void:
 		_lever_stand(Vector3(side * 2.4, 0, -10.75))
 		light(Vector3(side * 3.4, 3.4, -17.6), "#ff8a5a" if side < 0.0 else GREEN, 3.4, 7.0)
 	mist(Vector3(0, 0.3, -6), Vector2(12, 30), "#b8c4b4", 0.12)
-	gate("bt_playhouse", Vector3(-3.4, 0, -19.8), 0, "timber", [Vector3(-0.4, 1.7, -9.0)], "", "#ff8a5a")
-	gate("bt_tram_depot", Vector3(3.4, 0, -19.8), 0, "iron", [Vector3(0.4, 1.7, -9.0)], "", GREEN)
+	gate("bt_playhouse", Vector3(-3.4, 0, -19.8), 0, "timber", [Vector3(0, 1.7, -11.8)], "", "#ff8a5a")
+	gate("bt_tram_depot", Vector3(3.4, 0, -19.8), 0, "iron", [Vector3(0, 1.7, -11.8)], "", GREEN)
 
 
 ## Playhouse seen from the stalls: red seats, boxes, a set that is still lit.

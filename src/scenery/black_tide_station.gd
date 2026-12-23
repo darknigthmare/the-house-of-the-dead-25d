@@ -42,8 +42,8 @@ func bt_signal_room() -> void:
 	for index in 3:
 		hanging_lamp(Vector3([2.0, -2.0, 2.0][index], 5.3, 7.0 - index * 8.0), 1.4, "#d8f0e0", 3.6, 10.0)
 	mist(Vector3(0, 0.3, -6), Vector2(12, 28), "#a8c4b8", 0.1)
-	gate("bt_clockwork", Vector3(-3.4, 0, -19.8), 0, "timber", [Vector3(-0.4, 1.7, -9.0)], "", WARM)
-	gate("bt_rookery", Vector3(3.4, 0, -19.8), 0, "iron", [Vector3(0.4, 1.7, -9.0)], "", "#cfeaf2")
+	gate("bt_clockwork", Vector3(-3.4, 0, -19.8), 0, "timber", [Vector3(0, 1.7, -11.8)], "", WARM)
+	gate("bt_rookery", Vector3(3.4, 0, -19.8), 0, "iron", [Vector3(0, 1.7, -11.8)], "", "#cfeaf2")
 
 
 func _radio_rack(kind: int) -> void:
@@ -466,8 +466,8 @@ func bt_archive() -> void:
 	for index in 3:
 		_strip_light(Vector3([-1.6, 1.6, -1.6][index], 5.3, 8.0 - index * 8.0), 2.0, "#ffe8c0", 3.6)
 	mist(Vector3(0, 0.3, -6), Vector2(12, 28), "#d0bc90", 0.1)
-	gate("bt_reactor", Vector3(-3.4, 0, -20.4), 0, "iron", [Vector3(-0.4, 1.7, -9.0)], "", "#ff9a48")
-	gate("bt_deep_gallery", Vector3(3.4, 0, -20.4), 0, "iron", [Vector3(0.4, 1.7, -9.0)], "", "#6fd0e8")
+	gate("bt_reactor", Vector3(-3.4, 0, -20.4), 0, "iron", [Vector3(0, 1.7, -11.8)], "", "#ff9a48")
+	gate("bt_deep_gallery", Vector3(3.4, 0, -20.4), 0, "iron", [Vector3(0, 1.7, -11.8)], "", "#6fd0e8")
 
 
 ## Boiler core: a burning column behind bars, catwalk over the glow.

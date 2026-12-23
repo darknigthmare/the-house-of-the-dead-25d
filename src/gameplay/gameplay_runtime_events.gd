@@ -85,8 +85,7 @@ func _start_wave(wave: Dictionary) -> void:
 	wave_spawns = (wave.get("spawns", []) as Array).duplicate()
 	if wave.has("dialogue"):
 		_set_subtitle(str(wave.dialogue), 3.4)
-	if wave.has("objective"):
-		objective_label.text = _safe_ui_text(str(wave.objective))
+	objective_label.text = _safe_ui_text(str(wave.get("objective", current_node.get("objective", ""))))
 	if wave.has("civilian"):
 		_spawn_civilian(wave.civilian)
 	for item: Dictionary in wave.get("breakables", []):
