@@ -459,3 +459,127 @@ func candles(at: Vector3, count: int, lit: float = 0.0) -> void:
 	halo(at + Vector3(0, 0.4, 0.1), "#ff9a40", 2.2, 0.55)
 	if lit > 0.0:
 		light(at + Vector3(0, 0.9, 0.3), "#ff9a48", lit, 7.5)
+
+
+# --- Ways out ------------------------------------------------------------------
+
+const DOOR := Vector2(2.0, 2.65)
+const AIRLOCK_LENGTH := 5.4
+
+## next node id -> {"frame": Transform3D of the sill, -Z leads out, "leaves": , "via": , "inside": }
+var gates: Dictionary = {}
+
+
+## Wall along X, pierced from the floor at the given offsets.
+func pierced_wall(material: String, at: Vector3, size: Vector3, doors: Array, sill: float = 0.0) -> void:
+	var top := at.y + size.y * 0.5
+	var bottom := at.y - size.y * 0.5
+	var from := at.x - size.x * 0.5
+	var half := DOOR.x * 0.5 + 0.2
+	var head := sill + DOOR.y + 0.15
+	for door: float in doors + [INF]:
+		var to := minf(door - half, at.x + size.x * 0.5)
+		if to - from > 0.02:
+			box(material, Vector3((from + to) * 0.5, at.y, at.z), Vector3(to - from, size.y, size.z))
+		if door != INF:
+			if top > head:
+				box(material, Vector3(door, (head + top) * 0.5, at.z), Vector3(half * 2.0, top - head, size.z))
+			if sill - bottom > 0.05:
+				box(material, Vector3(door, (sill + bottom) * 0.5, at.z), Vector3(half * 2.0, sill - bottom, size.z))
+		from = door + half
+
+
+## A real door the camera walks through towards `next_id`. With a shell it is a
+## small building of its own; without one it sits in a pierced wall.
+func gate(next_id: String, at: Vector3, yaw: float, inside: String, via: Array = [], shell: String = "", glow: String = WARM) -> void:
+	var frame := Transform3D(Basis(Vector3.UP, deg_to_rad(yaw)), at)
+	var leaves: Array[Node3D] = []
+	var trim: String = {"timber": "timber", "stone": "ashlar", "iron": "rust"}[inside]
+	place(at, yaw, func() -> void:
+		_door_frame(inside)
+		ball("light:%s:3.0" % glow, Vector3(0, 3.28, 0.42), Vector3(0.22, 0.3, 0.22))
+		box("iron", Vector3(0, 3.48, 0.24), Vector3(0.1, 0.08, 0.5))
+		halo(Vector3(0, 3.28, 0.5), glow, 3.0, 0.5)
+		leaves.append_array(_door_leaves(inside))
+		if shell != "":
+			var length := AIRLOCK_LENGTH + 0.5
+			for side: float in [-1.0, 1.0]:
+				box(shell, Vector3(side * 1.6, 2.15, -length * 0.5 - 0.02), Vector3(0.4, 4.3, length))
+				box("slate" if shell != "plate" else "paint", Vector3(side * 1.05, 4.98, -length * 0.5 + 0.1), Vector3(2.5, 0.14, length + 0.7), Vector3(0, 0, -side * 33.0))
+				# Corner piers and lit slits: a building, not a box.
+				box(trim, Vector3(side * 1.72, 2.1, 0.08), Vector3(0.42, 4.2, 0.5))
+				box(trim, Vector3(side * 1.72, 0.25, 0.1), Vector3(0.6, 0.5, 0.7))
+				box(trim, Vector3(side * 1.72, 4.25, 0.1), Vector3(0.62, 0.2, 0.74))
+			box(shell, Vector3(0, 2.15, -length), Vector3(3.6, 4.3, 0.3))
+			for level in 7:
+				box(shell, Vector3(0, 3.22 + level * 0.36, -0.16), Vector3(3.5 - maxf(0.0, level - 2.6) * 0.85, 0.37, 0.3))
+			post("light:%s:1.3" % glow, Vector3(0, 4.3, 0.0), 0.36, 0.05, -1.0, Vector3(90, 0, 0), 18)
+			ring(trim, Vector3(0, 4.3, 0.04), 0.4, 0.09, Vector3(90, 0, 0), 18)
+			box("iron", Vector3(0, 4.3, 0.06), Vector3(0.05, 0.72, 0.05))
+			box("iron", Vector3(0, 4.3, 0.06), Vector3(0.72, 0.05, 0.05))
+	)
+	gates[next_id] = {"frame": frame, "leaves": leaves, "via": via, "inside": inside}
+
+
+func _door_frame(inside: String) -> void:
+	var trim: String = {"timber": "timber", "stone": "ashlar", "iron": "rust"}[inside]
+	for side: float in [-1.0, 1.0]:
+		box(trim, Vector3(side * (DOOR.x * 0.5 + 0.2), DOOR.y * 0.5, 0), Vector3(0.4, DOOR.y, 0.5))
+	box(trim, Vector3(0, DOOR.y + 0.2, 0), Vector3(DOOR.x + 0.9, 0.42, 0.56))
+	box(trim, Vector3(0, 0.0, 0), Vector3(DOOR.x, 0.07, 0.7))
+
+
+func _door_leaves(inside: String) -> Array[Node3D]:
+	var leaves: Array[Node3D] = []
+	for side: float in [-1.0, 1.0]:
+		leaves.append(moving(Vector3(side * DOOR.x * 0.5, 0.04, -0.05), 0, "still", 0.0, Vector3.UP, func() -> void:
+			var middle := -side * DOOR.x * 0.25
+			if inside == "iron":
+				box("paint", Vector3(middle, DOOR.y * 0.5, 0), Vector3(DOOR.x * 0.5 - 0.02, DOOR.y - 0.06, 0.1))
+				for level: float in [0.35, 1.25, 2.3]:
+					box("rust", Vector3(middle, level, 0), Vector3(DOOR.x * 0.5 - 0.1, 0.12, 0.16))
+				ring("brass", Vector3(middle, 1.8, 0), 0.2, 0.05, Vector3(90, 0, 0), 16)
+				post("glass", Vector3(middle, 1.8, -0.06), 0.2, 0.12, -1.0, Vector3(90, 0, 0), 16)
+			else:
+				for plank in 4:
+					box("wood", Vector3(-side * (0.125 + plank * 0.245), DOOR.y * 0.5, 0), Vector3(0.235, DOOR.y - 0.06, 0.09))
+				for level: float in [0.4, 2.2]:
+					box("iron", Vector3(middle, level, 0), Vector3(DOOR.x * 0.5 - 0.06, 0.11, 0.14))
+				ball("brass", Vector3(-side * (DOOR.x * 0.5 - 0.12), 1.2, 0), Vector3(0.12, 0.12, 0.26))
+		))
+	return leaves
+
+
+## Closed passage from its sill (z 0) to a second door at -AIRLOCK_LENGTH. While
+## the camera is inside nothing else is visible: the place behind it is swapped.
+func airlock(inside: String) -> void:
+	var skin: Array = {"timber": ["panel", "wood", "timber"], "stone": ["ashlar", "cobble", "stone"], "iron": ["plate", "grate", "rust"]}[inside]
+	var length := AIRLOCK_LENGTH - 0.5
+	var middle := -AIRLOCK_LENGTH * 0.5
+	box(skin[1], Vector3(0, -0.12, middle), Vector3(2.6, 0.3, AIRLOCK_LENGTH + 0.1))
+	box(skin[0], Vector3(0, 3.0, middle), Vector3(2.8, 0.3, length + 0.3))
+	for side: float in [-1.0, 1.0]:
+		box(skin[0], Vector3(side * 1.32, 1.45, middle), Vector3(0.3, 3.0, length + 0.3))
+		box(skin[2], Vector3(side * 1.14, 0.95, middle), Vector3(0.08, 0.14, length))
+		box(skin[2], Vector3(side * 1.12, 0.14, middle), Vector3(0.1, 0.22, length))
+	for index in 4:
+		box(skin[2], Vector3(0, 2.8, -0.9 - index * 1.2), Vector3(2.3, 0.16, 0.16))
+	if inside == "iron":
+		pipe([Vector3(-1.0, 2.5, -0.5), Vector3(-1.0, 2.5, -length)], 0.09)
+		pipe([Vector3(-1.02, 2.2, -0.5), Vector3(-1.02, 2.2, -length)], 0.05, "brass")
+	var tone: String = "#ff8a5a" if inside == "iron" else WARM
+	lamp(Vector3(0.9, 2.35, middle - 0.4), tone, 2.2, 5.0, 0.13)
+	place(Vector3(0, 0, -AIRLOCK_LENGTH), 0, func() -> void:
+		_door_frame(inside)
+		gates["exit"] = {"leaves": _door_leaves(inside)}
+	)
+	commit()
+
+
+## The doors are thrown open, away from whoever walks in.
+static func open_gate(leaves: Array[Node3D], seconds: float) -> void:
+	for index in leaves.size():
+		var leaf := leaves[index]
+		var turn := deg_to_rad(96.0) * (1.0 if index == 0 else -1.0)
+		var swing := leaf.create_tween().set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+		swing.tween_property(leaf, "rotation:y", leaf.rotation.y + turn, seconds)

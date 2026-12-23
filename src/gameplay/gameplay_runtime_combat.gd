@@ -1051,7 +1051,7 @@ func _attempt_shot(player_index: int, screen_position: Vector2) -> void:
 		state == "boss_cinematic"
 		and not _boss_cinematic_disables_fire()
 	)
-	if state not in ["node", "boss", "continue"] and not cinematic_fire_enabled:
+	if state not in ["node", "node_transition", "boss", "continue"] and not cinematic_fire_enabled:
 		return
 	if state == "continue":
 		_accept_continue()

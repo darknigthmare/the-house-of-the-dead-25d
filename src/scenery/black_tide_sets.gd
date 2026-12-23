@@ -12,11 +12,30 @@ const SKIES := {
 }
 
 
+var environment: Environment
+var rainfall: CPUParticles3D
+var _rain: float = -1.0
+
+
 func build(node_id: String) -> void:
 	name = "Scenery_%s" % node_id
 	rng.seed = hash(node_id)
 	call(node_id)
 	commit()
+
+
+# Sets are built ahead of time: shared rain only changes when one is entered.
+func _enter_tree() -> void:
+	if _rain >= 0.0:
+		set_rain(_rain)
+
+
+## Keeps the rain ahead of the walker; `clear` metres stay dry (a roof overhead).
+func follow(camera: Camera3D, clear: float) -> void:
+	if rainfall != null:
+		var ahead := -camera.global_basis.z
+		var at := camera.global_position + Vector3(ahead.x, 0, ahead.z).normalized() * (clear + 9.0)
+		rainfall.global_position = Vector3(at.x, 9.0, at.z)
 
 
 ## Sky, fog, exposure and key light. key 0 keeps the set lamp-lit.
@@ -26,7 +45,7 @@ func _mood(sky_id: String, outdoors: bool, fog: Color, density: float, ambient: 
 	sky.radiance_size = Sky.RADIANCE_SIZE_64
 	sky.process_mode = Sky.PROCESS_MODE_QUALITY
 	sky.sky_material = shader_material("sky", {"zenith": tone.zenith, "horizon": tone.horizon, "moon_color": tone.moon, "moon_direction": tone.at})
-	var environment := Environment.new()
+	environment = Environment.new()
 	environment.sky = sky
 	environment.background_mode = Environment.BG_SKY if outdoors else Environment.BG_COLOR
 	environment.background_color = fog.darkened(0.55)
@@ -74,7 +93,7 @@ func _mood(sky_id: String, outdoors: bool, fog: Color, density: float, ambient: 
 		animate(flash, "lightning", 1.0)
 	if rain > 0.0:
 		_rainfall()
-	set_rain(rain)
+	_rain = rain
 
 
 func _rainfall() -> void:
@@ -84,7 +103,7 @@ func _rainfall() -> void:
 	drops.preprocess = 1.0
 	drops.position = Vector3(0, 9.0, -2)
 	drops.emission_shape = CPUParticles3D.EMISSION_SHAPE_BOX
-	drops.emission_box_extents = Vector3(9, 1.5, 11)
+	drops.emission_box_extents = Vector3(9, 1.5, 9)
 	drops.direction = Vector3(0.12, -1, 0.05)
 	drops.spread = 2.0
 	drops.gravity = Vector3.ZERO
@@ -100,6 +119,7 @@ func _rainfall() -> void:
 	drops.mesh = streak
 	drops.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	add_child(drops)
+	rainfall = drops
 
 
 ## Support for a route lever, drawn by the runtime as a sprite at eye level.
@@ -150,6 +170,8 @@ func bt_quay() -> void:
 	place(Vector3(9, 1.0, -60), 0, lighthouse.bind(27.0))
 	place(Vector3(-14, 0, -52), 12, village.bind(5, 26.0))
 	mist(Vector3(3, 0.25, -14), Vector2(34, 34), "#8fb6bf", 0.16)
+	gate("bt_net_loft", Vector3(-3.7, 0, -20.2), 24, "timber", [Vector3(-0.9, 1.7, -11)], "stone")
+	gate("bt_fish_market", Vector3(1.0, 0, -21.5), 0, "iron", [Vector3(0.6, 1.7, -11)], "brick", "#bdf0e2")
 
 
 ## Timber loft under a high roof, moonlight through the gable.
@@ -186,6 +208,7 @@ func bt_net_loft() -> void:
 		shaft(Vector3(6.6, 5.4, 6.0 - index * 6.5), Vector3(-1.5, 0.0, 3.0 - index * 6.5), 0.4, 1.5, "#a9d2e6", 0.16)
 	light(Vector3(0, 4.6, -19), "#a9d2e6", 4.5, 13.0, false)
 	mist(Vector3(0, 0.3, -8), Vector2(12, 26), "#c9a878", 0.06)
+	gate("bt_breakwater", Vector3(0, 0, -23.7), 0, "timber")
 
 
 func _barn_shell(half: float, eaves: float, ridge: float, wall: String, from_z: float, to_z: float) -> void:
@@ -201,7 +224,7 @@ func _barn_shell(half: float, eaves: float, ridge: float, wall: String, from_z: 
 		for index in boards:
 			var t := (index + 0.5) / boards
 			box("wood", Vector3(side * half * (1.0 - t), lerpf(eaves, ridge, t), middle), Vector3(half / boards / cos(deg_to_rad(pitch)) * 0.95, 0.07, length), Vector3(0, 0, -side * pitch))
-	box(wall, Vector3(0, eaves * 0.5, to_z), Vector3(half * 2.0, eaves, 0.25))
+	pierced_wall(wall, Vector3(0, eaves * 0.5, to_z), Vector3(half * 2.0, eaves, 0.25), [0.0])
 	for index in 10:
 		var t := (index + 0.5) / 10.0
 		box(wall, Vector3(0, lerpf(eaves, ridge, t), to_z), Vector3(half * 2.0 * (1.0 - t) + 0.3, (ridge - eaves) / 10.0 + 0.02, 0.25))
@@ -258,13 +281,14 @@ func bt_fish_market() -> void:
 	for index in 4:
 		shaft(Vector3(1.6, 6.8, 6.0 - index * 6.5), Vector3(-1.2, 0.1, 3.5 - index * 6.5), 1.6, 3.0, "#8fd0d8", 0.13)
 	# Clock gate closing the hall.
-	box("brick", Vector3(0, 3.6, -26), Vector3(20, 7.4, 0.6))
+	pierced_wall("brick", Vector3(0, 3.6, -26), Vector3(20, 7.4, 0.6), [0.0])
 	arch("ashlar", Vector3(0, 0, -25.6), 4.2, 4.4, 0.5, 0.5)
-	box("glass", Vector3(0, 1.8, -25.68), Vector3(4.0, 3.6, 0.06))
+	pierced_wall("paint", Vector3(0, 2.0, -25.66), Vector3(4.2, 4.0, 0.08), [0.0])
 	_round_window(Vector3(0, 6.0, -25.5), 0.95, "#e8f4d8", 1.5, "brass")
 	box("iron", Vector3(0.12, 6.2, -25.2), Vector3(0.07, 0.8, 0.04), Vector3(0, 0, -20))
 	box("iron", Vector3(-0.2, 5.95, -25.2), Vector3(0.07, 0.55, 0.04), Vector3(0, 0, 70))
 	mist(Vector3(0, 0.35, -8), Vector2(18, 34), "#8fd0c4", 0.13)
+	gate("bt_breakwater", Vector3(0, 0, -25.6), 0, "iron", [], "", "#bdf0e2")
 
 
 func _iron_column(height: float) -> void:
@@ -325,8 +349,10 @@ func bt_breakwater() -> void:
 		rail(2.6)
 	)
 	place(Vector3(-17, 1, -62), 0, lighthouse.bind(25.0))
-	for index in 5:
-		mist(Vector3(rng.randf_range(-7, 7), 0.5 + index * 0.35, 4.0 - index * 8.0), Vector2(20, 14), "#a9c9d4", 0.15)
+	for index in 3:
+		mist(Vector3(rng.randf_range(-7, 7), 0.5 + index * 0.35, 6.0 - index * 8.0), Vector2(20, 14), "#a9c9d4", 0.15)
+	gate("bt_crane_walk", Vector3(-1.75, 0, -20.0), 8, "iron", [Vector3(-0.4, 1.7, -10)], "plate", "#cfeaf2")
+	gate("bt_undertow", Vector3(1.95, 0, -20.4), -8, "stone", [Vector3(0.4, 1.7, -10)], "stone", "#8fe0dc")
 
 
 ## High steel walkway in the crane's arms, water twelve metres below.
@@ -366,20 +392,22 @@ func bt_crane_walk() -> void:
 	place(Vector3(-13, -12, -8), 85, boat.bind(17.0, "paint_red"))
 	place(Vector3(-4, -10, -74), 0, lighthouse.bind(32.0))
 	# Cabin at the end of the walk.
-	box("paint", Vector3(0, 1.7, -27), Vector3(6.4, 3.6, 4.0))
-	box("light:#ffb45e:1.5", Vector3(-1.7, 2.0, -24.95), Vector3(1.6, 1.0, 0.05))
-	box("light:#ffb45e:1.2", Vector3(1.7, 2.0, -24.95), Vector3(1.6, 1.0, 0.05))
-	box("rust", Vector3(0, 1.1, -24.93), Vector3(1.0, 2.2, 0.08))
+	pierced_wall("paint", Vector3(0, 1.8, -25.1), Vector3(6.4, 3.8, 0.2), [0.0])
+	for side: float in [-1.0, 1.0]:
+		box("paint", Vector3(side * 3.1, 1.8, -28.2), Vector3(0.2, 3.8, 6.4))
+		box("light:#ffb45e:1.5", Vector3(side * 2.3, 2.0, -24.96), Vector3(1.4, 1.0, 0.05))
+	box("rust", Vector3(0, 3.75, -28.0), Vector3(6.8, 0.16, 6.6))
 	halo(Vector3(0, 2.0, -24.4), WARM, 7.0, 0.35)
 	light(Vector3(0, 2.6, -22.5), WARM, 3.6, 9.0)
 	mist(Vector3(0, -3.5, -12), Vector2(50, 50), "#8fb0bc", 0.2)
+	gate("bt_ferry_deck", Vector3(0, 0, -25.0), 0, "iron")
 
 
 ## Under the pier: forest of piles, planks overhead, water on both sides.
 func bt_undertow() -> void:
 	_mood("cold_room", true, Color("#15363c"), 0.021, Color("#5a8f90"), 0.52, 2.4, Vector3(-52, 158, 0))
 	_sea(-0.75, 0.16, 0.7)
-	for index in 14:
+	for index in 16:
 		box("deck", Vector3(rng.randf_range(-0.06, 0.06), -0.1, 17.5 - index * 2.9), Vector3(6.4, 0.18, 2.8), Vector3(rng.randf_range(-0.6, 0.6), rng.randf_range(-1, 1), rng.randf_range(-0.7, 0.7)))
 	for index in 11:
 		var z := 14.0 - index * 3.8
@@ -409,6 +437,8 @@ func bt_undertow() -> void:
 	box("quay", Vector3(-7.0, 2.0, -27), Vector3(8.8, 6.0, 1.2))
 	box("quay", Vector3(7.0, 2.0, -27), Vector3(8.8, 6.0, 1.2))
 	arch("ashlar", Vector3(0, -0.4, -26.6), 5.2, 4.2, 0.6, 1.4)
+	pierced_wall("timber", Vector3(0, 1.8, -26.9), Vector3(5.6, 4.4, 0.16), [0.0])
+	gate("bt_ferry_deck", Vector3(0, 0, -26.7), 0, "timber", [], "", GREEN)
 	halo(Vector3(0, 1.8, -29), "#8fe0dc", 12.0, 0.55)
 	mist(Vector3(0, 0.05, -10), Vector2(24, 30), "#7fd0c8", 0.2)
 
@@ -430,7 +460,9 @@ func bt_ferry_deck() -> void:
 			lathe("paint_white", Vector3(side * 3.0, 0, z), [Vector2(0.22, 0), Vector2(0.2, 0.75), Vector2(0.28, 0.95), Vector2(0.42, 1.25)], Vector3(0, 0, 0), 14)
 			ball("paint_red", Vector3(side * 3.0, 1.2, z), Vector3(0.7, 0.36, 0.7))
 	# Superstructure: two storeys of lit saloon, bridge, twin funnels.
-	box("paint_white", Vector3(0, 1.7, -23), Vector3(9.2, 3.4, 5.0))
+	pierced_wall("paint_white", Vector3(0, 1.7, -20.6), Vector3(9.2, 3.4, 0.2), [0.0])
+	for side: float in [-1.0, 1.0]:
+		box("paint_white", Vector3(side * 4.5, 1.7, -23.6), Vector3(0.2, 3.4, 6.0))
 	box("deck", Vector3(0, 3.5, -22.6), Vector3(10.4, 0.18, 6.4))
 	place(Vector3(0, 3.6, -19.6), 0, rail.bind(10.2, "paint_white"))
 	box("paint_white", Vector3(0, 5.0, -24), Vector3(6.6, 2.8, 3.6))
@@ -439,7 +471,7 @@ func bt_ferry_deck() -> void:
 		box("light:#ffb45e:1.7", Vector3(-2.5 + index * 1.25, 5.4, -22.17), Vector3(1.05, 1.0, 0.05))
 		if index != 2:
 			_porthole(Vector3(-3.6 + index * 1.8, 2.0, -20.48), 0.36)
-	box("timber", Vector3(0, 1.15, -20.45), Vector3(1.2, 2.3, 0.1))
+	gate("bt_ferryman_battle", Vector3(0, 0, -20.5), 0, "timber")
 	for x: float in [-1.7, 1.7]:
 		lathe("paint_red", Vector3(x, 6.4, -28), [Vector2(1.0, 0), Vector2(0.85, 4.2), Vector2(0.95, 4.3), Vector2(0.95, 4.8), Vector2(0.001, 4.8)], Vector3(6, 0, 0), 18)
 		lathe("iron", Vector3(x, 9.7, -27.6), [Vector2(0.9, 0), Vector2(0.88, 0.8)], Vector3(6, 0, 0), 18)
@@ -538,7 +570,7 @@ func bt_causeway() -> void:
 	_mood("dead_light", true, Color("#2f4a52"), 0.009, Color("#809490"), 0.62, 1.9, Vector3(-32, 200, 0), 0.8)
 	_sea(-0.9, 0.35, 0.8)
 	for index in 18:
-		box("cobble", Vector3(rng.randf_range(-0.08, 0.08), -0.7 + maxf(0.0, index - 13) * 0.22, 18.0 - index * 2.8), Vector3(8.2 + rng.randf_range(-0.3, 0.5), 1.4, 2.78))
+		box("cobble", Vector3(rng.randf_range(-0.08, 0.08), -0.7 + maxf(0.0, index - 15) * 0.3, 18.0 - index * 2.8), Vector3(8.2 + rng.randf_range(-0.3, 0.5), 1.4, 2.78))
 	for side: float in [-1.0, 1.0]:
 		for index in 9:
 			var z := 15.0 - index * 4.4
@@ -561,6 +593,8 @@ func bt_causeway() -> void:
 	light(Vector3(0, 5.5, -30), "#ffd58a", 5.0, 14.0)
 	for index in 4:
 		mist(Vector3(rng.randf_range(-6, 6), 0.35 + index * 0.4, 2.0 - index * 9.0), Vector2(34, 16), "#a9bcb8", 0.17)
+	gate("bt_service_lift", Vector3(-2.1, 0, -17.0), 10, "iron", [Vector3(-0.7, 1.7, -8)], "plate", "#7fe0b8")
+	gate("bt_spiral_stairs", Vector3(2.1, 0, -17.0), -10, "stone", [Vector3(-0.2, 1.7, -8)], "stone")
 
 
 ## Goods lift: open cage ahead, moving counterweights, gear train overhead.
@@ -587,13 +621,13 @@ func bt_service_lift() -> void:
 	for x: float in [-2.8, 2.8]:
 		for z: float in [-22.0, -26.5]:
 			girder(Vector3(x, -4, z), Vector3(x, 14, z), 0.34)
-	box("grate", Vector3(0, 0.05, -24.2), Vector3(5.2, 0.16, 4.6))
+	box("grate", Vector3(0, -0.12, -24.2), Vector3(5.2, 0.16, 4.6))
 	for index in 11:
-		tube("brass", [Vector3(-2.5 + index * 0.5, 0.1, -26.4), Vector3(-2.5 + index * 0.5, 4.2, -26.4)], 0.03, -1.0, 1, 5)
+		tube("brass", [Vector3(-2.5 + index * 0.5, 0.1, -27.4), Vector3(-2.5 + index * 0.5, 4.2, -27.4)], 0.03, -1.0, 1, 5)
 	for level: float in [1.2, 2.6, 4.2]:
-		box("brass", Vector3(0, level, -26.4), Vector3(5.2, 0.1, 0.08))
+		box("brass", Vector3(0, level, -27.4), Vector3(5.2, 0.1, 0.08))
 	box("paint_red", Vector3(0, 4.5, -24.2), Vector3(5.4, 0.4, 4.7))
-	hanging_lamp(Vector3(0, 4.4, -23.6), 0.5, WARM, 5.0, 11.0)
+	hanging_lamp(Vector3(0, 4.4, -20.9), 0.5, WARM, 5.0, 11.0)
 	for x: float in [-0.5, 0.5]:
 		tube("iron", [Vector3(x, 4.6, -24.2), Vector3(x, 15, -24.2)], 0.05, -1.0, 1, 6)
 	gear(Vector3(-2.0, 7.9, -19.8), 0, 1.5, 0.5)
@@ -615,6 +649,8 @@ func bt_service_lift() -> void:
 	lamp(Vector3(-3.6, 4.9, -20.0), "#ff5a3c", 2.6, 7.0, 0.3)
 	lamp(Vector3(3.6, 4.9, -20.0), "#7fe0b8", 2.6, 7.0, 0.3)
 	mist(Vector3(0, 0.3, -10), Vector2(12, 28), "#c9b48a", 0.1)
+	pierced_wall("plate", Vector3(0, 2.1, -21.6), Vector3(6.4, 4.2, 0.2), [0.0])
+	gate("bt_lens_workshop", Vector3(0, 0, -21.5), 0, "iron", [], "", "#7fe0b8")
 
 
 ## Inside the tower: the stair winds up the wall around the drop.
@@ -622,7 +658,11 @@ func bt_spiral_stairs() -> void:
 	_mood("dead_light", false, Color("#2b3639"), 0.012, Color("#84908c"), 0.58, 0.0)
 	var centre := Vector3(0, 0, -11)
 	var radius := 9.2
-	lathe("stone", centre, [Vector2(radius, -1), Vector2(radius, 26)], Vector3.ZERO, 36, false, true)
+	lathe("stone", centre, [Vector2(radius, 5.0), Vector2(radius, 26)], Vector3.ZERO, 36, false, true)
+	# Open towards the entry passage and, lower, at the way out.
+	lathe("stone", centre, [Vector2(radius, 2.8), Vector2(radius, 5.0)], Vector3(0, 24, 0), 32, false, true, 312.0)
+	for turn: float in [24.0, 187.5]:
+		lathe("stone", centre, [Vector2(radius, -1), Vector2(radius, 2.8)], Vector3(0, turn, 0), 16, false, true, 148.5)
 	lathe("cobble", centre, [Vector2(0.001, 0.0), Vector2(radius, 0.0)], Vector3.ZERO, 36, false, true)
 	# Entry passage the camera arrives through.
 	for side: float in [-1.0, 1.0]:
@@ -662,14 +702,14 @@ func bt_spiral_stairs() -> void:
 			box("ashlar", Vector3(0, -1.15, 0.16), Vector3(1.2, 0.2, 0.5))
 		)
 		shaft(centre + out * (radius - 0.3) + Vector3(0, y, 0), centre - out * 4.0 + Vector3(0, y - 4.6, 0), 0.7, 2.6, "#e8e0b8", 0.22)
-	for data: Array in [[-4.2, 7.0], [4.2, 1.5], [-6.6, -9.0], [6.6, -13.0], [0.0, -19.4]]:
+	for data: Array in [[-4.2, 7.0], [4.2, 1.5], [-6.6, -9.0], [6.6, -13.0], [2.6, -18.6]]:
 		var at := Vector3(data[0], 2.9, data[1])
 		if data[1] > 0.0:
 			at.x *= 0.86
 		box("iron", at + Vector3(0, -0.35, 0), Vector3(0.3, 0.1, 0.3))
 		lamp(at, WARM, 3.6, 9.5, 0.24)
 	arch("ashlar", Vector3(0, 0, -19.6), 2.8, 3.4, 0.45, 0.7)
-	box("timber", Vector3(0, 1.6, -19.8), Vector3(2.7, 3.2, 0.1))
+	gate("bt_lens_workshop", Vector3(0, 0, -19.8), 0, "stone")
 	for spot: Vector3 in [Vector3(-6.2, 0, -5.0), Vector3(6.4, 0, -8.0)]:
 		place(spot, 30, cargo.bind(5))
 	halo(centre + Vector3(0, 21, 0), "#ffe2a4", 22.0, 0.55)
@@ -682,8 +722,12 @@ func bt_lens_workshop() -> void:
 	_mood("warm_room", false, Color("#2c302a"), 0.013, Color("#93866c"), 0.55, 1.6, Vector3(-32, 118, 0))
 	box("wood", Vector3(0, -0.2, -6), Vector3(15, 0.4, 46))
 	for side: float in [-1.0, 1.0]:
-		box("stone", Vector3(side * 7.4, 3.2, -6), Vector3(0.5, 6.6, 46))
-		box("panel", Vector3(side * 7.1, 0.7, -6), Vector3(0.12, 1.4, 46))
+		# Left, the hidden door; right, the way down to the cellar.
+		var door := 13.5 if side < 0.0 else 9.1
+		place(Vector3(side * 7.4, 0, -6), 90, func() -> void:
+			pierced_wall("stone", Vector3(0, 3.2, 0), Vector3(46, 6.6, 0.5), [door])
+			pierced_wall("panel", Vector3(0, 0.7, -side * 0.3), Vector3(46, 1.4, 0.12), [door])
+		)
 	for index in 9:
 		var z := 13.5 - index * 4.4
 		for side: float in [-1.0, 1.0]:
@@ -724,6 +768,8 @@ func bt_lens_workshop() -> void:
 		place(Vector3(5.8, 0, 2.6 - index * 1.1), 90, crate.bind(0.8))
 	_round_window(Vector3(0, 3.4, -28.7), 2.6, "#f0e2b0", 1.3)
 	box("stone", Vector3(0, 3.2, -29), Vector3(15, 6.6, 0.5))
+	gate("bt_chart_room", Vector3(-7.05, 0, -19.5), 90, "timber", [Vector3(-0.6, 1.7, -9), Vector3(-2.6, 1.7, -17.6)])
+	gate("bt_flooded_cellar", Vector3(7.05, 0, -15.1), -90, "stone", [Vector3(0.8, 1.7, -7), Vector3(3.0, 1.7, -13.6)], "", GREEN)
 
 
 ## Chart room: panelling, shelves, the island's map under a storm lamp.
@@ -732,13 +778,13 @@ func bt_chart_room() -> void:
 	box("wood", Vector3(0, -0.2, -6), Vector3(12.6, 0.4, 44))
 	box("carpet", Vector3(0, 0.02, -5), Vector3(4.6, 0.05, 32))
 	for side: float in [-1.0, 1.0]:
-		box("panel", Vector3(side * 6.2, 2.6, -6), Vector3(0.3, 5.2, 44))
+		place(Vector3(side * 6.2, 0, -6), 90, pierced_wall.bind("panel", Vector3(0, 2.6, 0), Vector3(44, 5.2, 0.3), [8.4] if side > 0.0 else []))
 		box("timber", Vector3(side * 5.95, 0.2, -6), Vector3(0.24, 0.4, 44))
 		box("panel", Vector3(side * 5.85, 4.95, -6), Vector3(0.6, 0.3, 44))
 		for index in 6:
 			var z := 9.0 - index * 5.2
 			lathe("panel", Vector3(side * 5.75, 0, z), [Vector2(0.34, 0), Vector2(0.34, 0.5), Vector2(0.24, 0.6), Vector2(0.2, 4.2), Vector2(0.32, 4.5), Vector2(0.32, 4.9)], Vector3.ZERO, 12)
-			if index != 2 or side > 0.0:
+			if index != (4 if side > 0.0 else 2):
 				place(Vector3(side * 5.75, 0, z - 2.6), -side * 90, bookcase.bind(3.8, 3.6))
 	for index in 9:
 		box("timber", Vector3(0, 5.15, 14.0 - index * 4.4), Vector3(12.4, 0.36, 0.4))
@@ -780,6 +826,7 @@ func bt_chart_room() -> void:
 	light(Vector3(0, 3.2, -18.5), "#a4ccd6", 3.6, 11.0, false)
 	hanging_lamp(Vector3(0, 5.1, 3.0), 1.5, WARM, 3.4, 10.0)
 	hanging_lamp(Vector3(0, 5.1, -12.5), 1.4, WARM, 3.4, 10.0)
+	gate("bt_gallery_watch", Vector3(5.98, 0, -14.4), -90, "timber", [Vector3(0.2, 1.7, -6), Vector3(1.8, 1.7, -12.6)])
 
 
 ## Vaulted cellar taken by the sea.
@@ -818,7 +865,8 @@ func bt_flooded_cellar() -> void:
 	place(Vector3(0, -0.1, -21), 0, stairs.bind(10, 5.0, 0.22, 0.4))
 	box("brick", Vector3(-6.0, 3.0, -26), Vector3(9.4, 7.0, 0.6))
 	box("brick", Vector3(6.0, 3.0, -26), Vector3(9.4, 7.0, 0.6))
-	box("light:#ffd38a:2.0", Vector3(0, 3.6, -26.4), Vector3(2.6, 3.4, 0.1))
+	pierced_wall("brick", Vector3(0, 4.3, -26), Vector3(2.8, 4.4, 0.5), [0.0], 2.1)
+	gate("bt_gallery_watch", Vector3(0, 2.1, -25.7), 0, "stone", [Vector3(0.2, 1.5, -10), Vector3(0, 1.9, -19)])
 	arch("ashlar", Vector3(0, 2.0, -25.7), 2.6, 3.4, 0.5, 0.7)
 	halo(Vector3(0, 3.8, -25.4), "#ffc983", 9.0, 0.6)
 	shaft(Vector3(0, 3.8, -25.8), Vector3(0, 0.2, -10), 2.2, 4.4, "#ffd38a", 0.2)
@@ -873,6 +921,7 @@ func bt_gallery_watch() -> void:
 	for index in 5:
 		mist(Vector3(14 + index * 5.0, -18 + index * 1.6, -14.0 - index * 8.0), Vector2(60, 36), "#8fa8b0", 0.16)
 	mist(Vector3(0, 0.3, -8), Vector2(9, 26), "#cfc9a8", 0.12)
+	gate("bt_lamp_widow_battle", Vector3(-3.6, 0, -21.9), 28, "iron", [Vector3(-0.3, 1.8, -7), Vector3(-0.5, 1.8, -14.5)], "plate", "#ffd58a")
 
 
 ## Lantern room: ring of glass, the great lens burning behind the Widow.
@@ -897,8 +946,13 @@ func bt_lamp_widow_battle() -> void:
 		for tilt: float in [-1.0, 1.0]:
 			box("iron", centre + out * radius + Vector3(0, 3.1, 0), Vector3(0.07, 4.6, 0.08), Vector3(0, yaw, tilt * 34.0))
 			box("iron", centre + out * radius + Vector3(0, 6.9, 0), Vector3(0.07, 4.6, 0.08), Vector3(0, yaw, tilt * 34.0))
-	for level: float in [1.3, 5.0, 8.8]:
+	for level: float in [5.0, 8.8]:
 		ring("brass", centre + Vector3(0, level, 0), radius - 0.05, 0.12, Vector3.ZERO, 40)
+	# The low rail stops at the doorway.
+	var low_rail: Array = []
+	for index in 33:
+		low_rail.append(centre + Vector3(0, 1.3, radius - 0.05).rotated(Vector3.UP, deg_to_rad(24.0 + index * 9.75)))
+	tube("brass", low_rail, 0.12, -1.0, 1, 7)
 	lathe("iron", centre + Vector3(0, 8.8, 0), [Vector2(radius + 0.4, 0), Vector2(radius * 0.8, 2.4), Vector2(radius * 0.4, 4.4), Vector2(0.001, 5.4)], Vector3.ZERO, 32, true, true)
 	for index in 16:
 		var angle := TAU * index / 16.0
@@ -966,9 +1020,10 @@ func bt_cable_tunnel() -> void:
 		mist(Vector3(data[0] * 3.1, 0.2, data[1]), Vector2(4, 4), "#a8dce0", 0.4)
 	# Coral has reached the bulkhead.
 	ring("paint_red", Vector3(0, 2.3, -24.6), 3.1, 0.35, Vector3(90, 0, 0), 28)
-	post("plate", Vector3(0, 2.3, -25.4), 4.9, 0.5, -1.0, Vector3(90, 0, 0), 28)
-	post("light:#3fae9c:0.6", Vector3(0, 2.3, -24.9), 2.9, 0.1, -1.0, Vector3(90, 0, 0), 28)
-	flywheel(Vector3(0, 2.3, -24.5), 0, 2.7, 0.12, "paint_red")
+	lathe("plate", Vector3(0, 2.3, -25.0), [Vector2(2.2, 0), Vector2(5.0, 0)], Vector3(90, 0, 0), 28, false, true)
+	pierced_wall("plate", Vector3(0, 2.3, -25.1), Vector3(4.8, 4.8, 0.2), [0.0])
+	flywheel(Vector3(0, 4.9, -24.5), 0, 1.3, 0.12, "paint_red")
+	gate("bt_sluice_choice", Vector3(0, 0, -24.9), 0, "iron", [], "", GREEN)
 	halo(Vector3(0, 2.3, -24.0), "#5fe0c8", 9.0, 0.3)
 	for index in 9:
 		var angle := TAU * index / 9.0
@@ -992,19 +1047,19 @@ func bt_sluice_choice() -> void:
 		pipe([Vector3(side * 7.1, 1.4, 16), Vector3(side * 7.1, 1.4, -18.6)], 0.24, "brass")
 	for index in 7:
 		girder(Vector3(-8.2, 8.8, 13.0 - index * 5.4), Vector3(8.2, 8.8, 13.0 - index * 5.4), 0.7)
-	box("ashlar", Vector3(0, 4.6, -19.8), Vector3(17.4, 9.6, 1.0))
+	pierced_wall("ashlar", Vector3(0, 4.6, -19.8), Vector3(17.4, 9.6, 1.0), [-4.0, 4.0])
 	for side: float in [-1.0, 1.0]:
 		var bone := side < 0.0
 		var glow := "#ff9450" if bone else "#6fe0c8"
-		var gate := Vector3(side * 4.0, 3.5, -19.2)
-		post("light:%s:%.1f" % [glow, 0.85], gate + Vector3(0, 0, -0.05), 2.7, 0.1, -1.0, Vector3(90, 0, 0), 28)
-		ring("rust" if bone else "paint", gate + Vector3(0, 0, 0.2), 2.95, 0.36, Vector3(90, 0, 0), 32)
-		flywheel(gate + Vector3(0, 0, 0.7), 0, 2.45, 0.22 * side, "bone" if bone else "iron")
+		var wheel := Vector3(side * 4.0, 6.0, -19.2)
+		post("light:%s:%.1f" % [glow, 0.85], wheel + Vector3(0, 0, -0.05), 2.7, 0.1, -1.0, Vector3(90, 0, 0), 28)
+		ring("rust" if bone else "paint", wheel + Vector3(0, 0, 0.2), 2.95, 0.36, Vector3(90, 0, 0), 32)
+		flywheel(wheel + Vector3(0, 0, 0.7), 0, 2.45, 0.22 * side, "bone" if bone else "iron")
 		for bolt in 16:
 			var angle := TAU * bolt / 16.0
-			ball("brass", gate + Vector3(cos(angle) * 2.95, sin(angle) * 2.95, 0.6), Vector3.ONE * 0.22)
-		halo(gate + Vector3(0, 0, 1.2), glow, 9.0, 0.45)
-		light(gate + Vector3(0, 0, 2.6), glow, 4.6, 10.0)
+			ball("brass", wheel + Vector3(cos(angle) * 2.95, sin(angle) * 2.95, 0.6), Vector3.ONE * 0.22)
+		halo(wheel + Vector3(0, 0, 1.2), glow, 9.0, 0.45)
+		light(wheel + Vector3(0, 0, 2.6), glow, 4.6, 10.0)
 		if bone:
 			for rib in 3:
 				place(Vector3(-4.0, 0, -18.0 + rib * 0.5), 0, rib_pair.bind(6.4 + rib * 0.5, 6.8, 0.17))
@@ -1013,6 +1068,7 @@ func bt_sluice_choice() -> void:
 			pipe([Vector3(7.0, 0.6, -12.0), Vector3(7.0, 0.6, -18.0), Vector3(7.0, 3.4, -18.0)], 0.4, "paint")
 			for index in 3:
 				gauge(Vector3(6.4 + index * 0.45, 2.5, -18.9), 0.36)
+		gate("bt_bone_nave" if bone else "bt_pump_hall", Vector3(side * 4.0, 0, -19.2), 0, "stone" if bone else "iron", [Vector3(side * 0.4, 1.7, -9.5), Vector3(side * 2.6, 1.7, -14.0)], "", glow)
 		_lever_stand(Vector3(side * 2.4, 0, -10.75))
 		# Path lit on the floor toward each gate.
 		for step in 5:
@@ -1049,9 +1105,10 @@ func bt_bone_nave() -> void:
 				candles(Vector3(side * 3.75, 0.02, 4.0 - index * 3.4), 6, 2.9 if (index / 2 + (1 if side > 0.0 else 0)) % 2 == 0 else 0.0)
 	shore(Vector3(-3, 11.6, 12), Vector3(3, 11.6, -30), 11, 5.6, "reef")
 	# Altar: skull of the beast, glowing throat.
-	shore(Vector3(-8, 3, -31), Vector3(8, 3, -31), 8, 6.0, "reef")
+	shore(Vector3(-8, 3, -34), Vector3(8, 3, -34), 8, 6.0, "reef")
 	place(Vector3(0, 0, -23), 0, func() -> void:
 		stairs(4, 7.0, 0.22, 0.6, "ashlar")
+		_xf.origin.y += 1.9
 		ball("bone", Vector3(0, 4.6, -4.2), Vector3(7.0, 4.4, 5.0))
 		ball("bone", Vector3(0, 2.6, -2.6), Vector3(4.6, 1.8, 4.6))
 		for side: float in [-1.0, 1.0]:
@@ -1069,6 +1126,7 @@ func bt_bone_nave() -> void:
 	for index in 4:
 		shaft(Vector3(rng.randf_range(-3, 3), 9.6, 2.0 - index * 6.0), Vector3(rng.randf_range(-2, 2), 0, 1.0 - index * 6.0), 0.5, 2.2, "#ffcf9a", 0.15)
 	mist(Vector3(0, 0.3, -10), Vector2(18, 34), "#d8b48a", 0.12)
+	gate("bt_coral_ward", Vector3(0, 0.88, -25.4), 0, "stone", [Vector3(0, 1.7, -12), Vector3(0, 2.0, -20)], "reef", "#ff7a34")
 
 
 ## Pump hall: a cathedral of machines still turning.
@@ -1077,7 +1135,7 @@ func bt_pump_hall() -> void:
 	box("plate", Vector3(0, -0.2, -6), Vector3(20, 0.4, 48))
 	box("grate", Vector3(0, 0.03, -6), Vector3(5.0, 0.06, 48))
 	for side: float in [-1.0, 1.0]:
-		box("brick", Vector3(side * 10.0, 5.5, -6), Vector3(0.6, 11.4, 48))
+		place(Vector3(side * 10.0, 0, -6), 90, pierced_wall.bind("brick", Vector3(0, 5.5, 0), Vector3(48, 11.4, 0.6), [10.9] if side > 0.0 else []))
 		for index in 5:
 			var z := 9.0 - index * 7.4
 			place(Vector3(side * 6.3, 0, z), -side * 90.0, pump)
@@ -1119,6 +1177,7 @@ func bt_pump_hall() -> void:
 	hanging_lamp(Vector3(2.4, 10.8, -4.0), 5.4, WARM, 3.8, 11.0)
 	hanging_lamp(Vector3(-2.4, 10.8, -12.0), 5.4, WARM, 3.8, 11.0)
 	mist(Vector3(0, 0.3, -9), Vector2(16, 32), "#a4c8bc", 0.12)
+	gate("bt_coral_ward", Vector3(9.6, 0, -16.9), -90, "iron", [Vector3(0.6, 1.7, -8), Vector3(3.4, 1.7, -15.6)], "", "#bdf0e2")
 
 
 ## Hospital ward the reef has claimed.
@@ -1160,11 +1219,13 @@ func bt_coral_ward() -> void:
 	# Operating theatre behind glass.
 	box("tile", Vector3(-5.6, 2.6, -25), Vector3(4.6, 5.4, 0.5))
 	box("tile", Vector3(5.6, 2.6, -25), Vector3(4.6, 5.4, 0.5))
-	box("light:#b85a60:0.9", Vector3(0, 2.5, -25.2), Vector3(6.6, 4.8, 0.1))
-	for bar in 5:
-		box("iron", Vector3(-3.2 + bar * 1.6, 2.5, -25), Vector3(0.12, 4.9, 0.16))
-	box("iron", Vector3(0, 2.4, -25), Vector3(6.6, 0.14, 0.16))
-	coral_tree(Vector3(0, 0, -23.6), 3.6)
+	pierced_wall("paint", Vector3(0, 2.6, -25.1), Vector3(6.6, 5.4, 0.2), [0.0])
+	for side: float in [-1.0, 1.0]:
+		box("light:#b85a60:0.9", Vector3(side * 2.35, 2.5, -24.98), Vector3(1.5, 3.6, 0.05))
+		for bar in 3:
+			box("iron", Vector3(side * (1.65 + bar * 0.7), 2.5, -24.92), Vector3(0.09, 3.7, 0.1))
+		coral_tree(Vector3(side * 2.6, 0, -23.4), 2.6)
+	gate("bt_last_tide", Vector3(0, 0, -25.0), 0, "iron", [], "", "#ff9aa8")
 	halo(Vector3(0, 2.6, -24.2), "#ff7a88", 9.0, 0.45)
 	mist(Vector3(0, 0.3, -9), Vector2(13, 30), "#e0a8b0", 0.13)
 
@@ -1197,7 +1258,9 @@ func bt_last_tide() -> void:
 	# Waterfall breaking in ahead, the heart's glow behind it.
 	for index in 12:
 		var x := -5.0 + index * 0.9
-		shaft(Vector3(x, 12.0, -24.6 - index % 3 * 0.4), Vector3(x + 0.2, -3.0, -23.0 - index % 3 * 0.4), 0.9, 2.0, "#cfe6e0", 0.42)
+		# The fall breaks on the roof of the way in.
+		var floor_y := 3.9 if absf(x + 0.1) < 2.4 else -3.0
+		shaft(Vector3(x, 12.0, -24.6 - index % 3 * 0.4), Vector3(x + 0.2, floor_y, -23.0 - index % 3 * 0.4), 0.9, 1.5 if floor_y > 0.0 else 2.0, "#cfe6e0", 0.42)
 	mist(Vector3(0, 0.3, -22), Vector2(20, 10), "#c4d4cc", 0.55)
 	arch("ashlar", Vector3(0, -0.4, -21.5), 8.4, 8.4, 1.0, 1.4, 15)
 	halo(Vector3(0, 4.0, -24.0), "#ff8a3c", 18.0, 0.65)
@@ -1205,6 +1268,7 @@ func bt_last_tide() -> void:
 	light(Vector3(-6.0, 3.5, -3.0), "#ff8a48", 3.4, 10.0)
 	light(Vector3(6.0, 3.5, 3.0), "#8fc8c0", 3.0, 10.0)
 	mist(Vector3(0, 0.4, -8), Vector2(22, 26), "#d0a88a", 0.14)
+	gate("bt_tideheart_battle", Vector3(0, 0, -20.6), 0, "stone", [], "reef", "#ff8a3c")
 
 
 ## Chamber of the Tideheart.

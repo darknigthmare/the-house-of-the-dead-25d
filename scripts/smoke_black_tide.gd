@@ -53,6 +53,13 @@ func _run() -> void:
 		if node_time > 150.0:
 			_fail("stuck in %s (%s): %s %s" % [id, state, game.active_actors.map(func(actor: Node3D) -> Array: return [actor.get_meta("actor_id"), actor.position, actor.get_meta("health")]), game.route_condition_context])
 			return
+		# Nothing may interrupt the walk from one place to the next.
+		if state == "node_transition" and (game.center_overlay.visible or not game.walk is RefCounted or game.camera_3d.position.distance_to(game.walk.position_at(game.walk_time)) > 0.05):
+			_fail("the walk to %s is interrupted" % game.current_node_id)
+			return
+		if state == "node_transition" and node_time > 0.5 and not game.ready_sets.has(id):
+			_fail("%s was not built ahead of time" % id)
+			return
 		# The bot checks progression, not difficulty.
 		game.players[0].lives = 5
 		if state in ["node", "boss"]:
@@ -158,9 +165,81 @@ func _validate(campaign: Dictionary) -> Array[String]:
 			queue.append_array([nodes[id].get("next"), nodes[id].get("next_success"), nodes[id].get("next_failure")])
 		check.call(reached.size() == nodes.size(), "unreachable nodes in " + str(chapter.id))
 	sets.free()
+	errors.append_array(_check_walks(campaign, original))
 	check.call(original.combo_multiplier(4) == 1 and original.combo_multiplier(5) == 2 and original.combo_multiplier(25) == 4, "combo steps")
 	check.call(original.run_grade(1.0, 90, 0) == "S" and original.run_grade(0.0, 20, 3) == "D", "grades")
 	return errors
+
+
+## Walks every door of every place: no wall in the way, nothing sticking into the
+## passage, and each walk hands over exactly where the next one begins.
+func _check_walks(campaign: Dictionary, original: GDScript) -> Array[String]:
+	var errors: Array[String] = []
+	var sets := load("res://src/scenery/black_tide_sets.gd") as GDScript
+	for chapter: Dictionary in campaign.chapters:
+		for node: Dictionary in chapter.nodes:
+			var place := sets.new() as Node3D
+			place.build(node.id)
+			var solids: Array = []
+			for item: MeshInstance3D in place.find_children("*", "MeshInstance3D", true, false):
+				if not item.has_meta("air") and not _is_leaf(item, place):
+					var frame := item.transform
+					var parent := item.get_parent() as Node3D
+					while parent != place:
+						frame = parent.transform * frame
+						parent = parent.get_parent() as Node3D
+					solids.append([item.mesh.generate_triangle_mesh(), frame.affine_inverse()])
+			var frames := {}
+			var rail := node.rail as Dictionary
+			var stand := Vector3(rail.x, rail.y, rail.z)
+			if node.id != chapter.start:
+				var entrance := original.entrance_frame(node) as Transform3D
+				var inside := entrance * Transform3D(Basis.IDENTITY, Vector3(0, 0, 5.4))
+				frames["entrance"] = inside
+				_trace(errors, solids, original.rail_walk(node, 12.0, inside * Vector3(0, 1.7, -1.7), inside.basis * Vector3(0, 0, -3.2), -inside.basis.z, true), "%s entrance" % node.id)
+			for next: Variant in [node.get("next"), node.get("next_success"), node.get("next_failure")]:
+				if next == null or next == "chapter_complete":
+					continue
+				if not place.gates.has(next):
+					errors.append("%s has no door to %s" % [node.id, next])
+					continue
+				frames[next] = place.gates[next].frame
+				_trace(errors, solids, original.exit_walk(stand, Vector3.ZERO, Vector3(0, 0, -1), place.gates[next]), "%s to %s" % [node.id, next])
+			for id: String in frames:
+				for x: float in [-1.0, 0.0, 1.0]:
+					for y: float in [0.3, 1.4, 2.6]:
+						if _blocked(solids, frames[id] * Vector3(x * 0.9, y, -0.4), frames[id] * Vector3(x * 0.9, y, -5.0)):
+							errors.append("%s: scenery inside the passage %s at %s" % [node.id, id, Vector2(x, y)])
+			place.free()
+	return errors
+
+
+func _is_leaf(item: Node, place: Node3D) -> bool:
+	for gate: Dictionary in place.gates.values():
+		if gate.leaves.has(item.get_parent()):
+			return true
+	return false
+
+
+func _trace(errors: Array[String], solids: Array, walk: RefCounted, label: String) -> void:
+	var time := 0.0
+	while time < walk.duration:
+		var from := walk.position_at(time) as Vector3
+		var to := walk.position_at(time + 0.15) as Vector3
+		if from.distance_to(to) > 1.4:
+			errors.append("%s: camera jumps at %.1f s" % [label, time])
+		for offset: Vector3 in [Vector3.ZERO, Vector3(0.4, 0, 0), Vector3(-0.4, 0, 0), Vector3(0, 0.35, 0), Vector3(0, -0.6, 0)]:
+			if from.distance_to(to) > 0.01 and _blocked(solids, from + offset, to + offset):
+				errors.append("%s: scenery in the way at %s" % [label, from + offset])
+				return
+		time += 0.15
+
+
+func _blocked(solids: Array, from: Vector3, to: Vector3) -> bool:
+	for solid: Array in solids:
+		if not (solid[0] as TriangleMesh).intersect_segment(solid[1] * from, solid[1] * to).is_empty():
+			return true
+	return false
 
 
 func _fail(message: String) -> void:

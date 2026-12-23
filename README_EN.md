@@ -12,6 +12,8 @@ Three-act campaign available from the menu (1 or 2 players), with its own story,
 
 The 23 places are real 3D sets built at load time: `src/scenery/black_tide_sets.gd` (one function per place), `scenery_props.gd` (houses, boats, lighthouse, machines...) and `scenery_kit.gd` (shapes, materials, lights, mesh batching).
 
+Play is continuous within an act: the camera walks through the place, passes a door and comes out in the next one, with no panel or fade. Declare a way out with `gate(...)` in the place's function.
+
 ## Dossier Curien — November 20, 2026 source update, batches 1 to 6
 
 The 2D combat mode provides **24 playable fighters, 26 story routes, 33 arenas and 29 archive challenges**. The sixth batch adds **Sous-sols AMS — Escape**, **Annexe — Scarlet Dawn**, **Manoir — Papa’s Palace of Pain** and **Égouts industriels — Zombie Revenge**, with three painted layers each. The [four-location report](docs/dossier_curien/saga/production/stages_2026-11-20_lot6/RAPPORT.md) records the inspected references and adaptation decisions. Each arena represents one part of its location; other rooms and routes remain in the inventory.

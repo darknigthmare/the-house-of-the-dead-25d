@@ -469,6 +469,7 @@ func _air(mesh: Mesh, at: Transform3D, color: Color, strength: float, shape: int
 	instance.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	instance.material_override = shader_material("glow", {"color": Vector3(color.r, color.g, color.b) * strength, "shape": shape})
 	instance.transform = at
+	instance.set_meta("air", true)
 	parent.add_child(instance)
 
 

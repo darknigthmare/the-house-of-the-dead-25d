@@ -556,12 +556,10 @@ func _finish_node() -> void:
 	state_timer = transition_duration
 	var transition_title := _safe_ui_text(str(transition.get("title", "ADVANCING")))
 	var transition_body := _safe_ui_text(str(transition.get("body", "")))
-	if current_node.has("next_success") or str(next_node.get("type", "")) == "boss":
-		_show_overlay(transition_title, transition_body, state_timer)
-	else:
-		center_overlay.visible = false
-		route_label.text = _safe_ui_text("%s - %s" % [transition_title, transition_body])
-		_set_subtitle(transition_body, state_timer)
+	# Never a panel here: the walk to the next place is part of play.
+	center_overlay.visible = false
+	route_label.text = _safe_ui_text("%s - %s" % [transition_title, transition_body])
+	_set_subtitle(transition_body, state_timer)
 
 
 func _update_sequence_transition_camera() -> void:

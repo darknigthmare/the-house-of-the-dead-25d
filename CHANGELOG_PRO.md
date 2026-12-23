@@ -11,6 +11,11 @@
 - Added wet surfaces with puddles and rain ripples, moving sea, storm sky, moon shadows, light shafts, mist, rain, lightning, glow and filmic tone mapping, all on the existing Compatibility renderer. Boats, lamps, flywheels and lighthouse beams move.
 - Added authored camera moves to the 20 rail sequences, and side entrances for five enemies.
 - Fixed a second soft-lock in the shared runtime: an enemy in reach but outside the frame stopped there forever, unable to strike or be shot. It now keeps closing in until visible.
+- **Continuous play**: every act of this campaign is one unbroken camera move (`src/rail/camera_walk.gd`). The camera walks through each place and out of a real door; the next place is swapped in while the camera is inside a closed passage. No panel, fade or cut between two sequences.
+- Each side of a branch has its own visible door. A cleared fight moves on at once instead of waiting for the end of the rail. Seven places open with an ambush near the door.
+- Players can now shoot while moving between sequences, in every rail-shooter campaign. The arcade campaign also no longer shows a panel before branches and bosses; its short fade between two places remains.
+- An act's places, ambiences and sprites are prepared behind its title card, so doorways do not stall.
+- `scripts/smoke_black_tide.gd` also walks all doors and fails if scenery blocks the camera or enters a passage, or if a walk is interrupted.
 - All sprites are drawn from code by `scripts/build_black_tide_art.cjs`. `scripts/smoke_black_tide.gd` plays the whole campaign on both sides of every branch, also in CI.
 - `build/web` has not been re-exported for this change.
 

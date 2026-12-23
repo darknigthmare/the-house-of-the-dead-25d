@@ -5,6 +5,12 @@ extends "res://src/gameplay/gameplay_runtime_presentation.gd"
 ## to the arcade runtime when the loaded campaign declares nothing.
 
 const BlackTideSetsScript := preload("res://src/scenery/black_tide_sets.gd")
+const CameraWalkScript := preload("res://src/rail/camera_walk.gd")
+const WALK_SPEED := 6.4
+const AIRLOCK_SPEED := 3.2
+# The place is swapped this far inside the passage, with every wall around the camera.
+const SWAP_DEPTH := 1.7
+const EYE := 1.7
 const ORIGINAL_CAMPAIGNS := {"black_tide": "res://data/runtime/black_tide_timeline.json"}
 # Semantic states 0-7 of the arcade runtime mapped to the six authored poses.
 const POSE_FRAMES: Array[int] = [0, 1, 0, 2, 3, 4, 5, 5]
@@ -26,6 +32,14 @@ var best_combo: int = 0
 var rank: float = 0.0
 var boss_stagger: float = 0.0
 var combo_label: Label
+var scenery: Node3D
+var ready_sets: Dictionary = {}
+var walk: CameraWalkScript
+var walk_time: float = 0.0
+var airlock: Node3D
+var airlock_leaves: Array[Node3D] = []
+var pending_gate: Dictionary = {}
+var sprite_sheets: Array[Resource] = []
 
 
 func _is_original() -> bool:
@@ -53,6 +67,11 @@ func _load_campaign() -> void:
 	for chapter: Dictionary in chapters:
 		for node: Dictionary in chapter.nodes:
 			environment_asset_library.nodes[node.id] = node.environment
+	for profile: Dictionary in (campaign.actors as Dictionary).values() + (campaign.bosses as Dictionary).values():
+		sprite_sheets.append(load(str(profile.texture)))
+	var latch := _create_audio_player("Sfx_door", &"Effects")
+	latch.stream = ProceduralSfxScript.tone(82.0, 0.42, 0.5, 9.0, 0.62)
+	audio_players["door"] = latch
 	combo_label = _hud_label(Vector2(178.0, 128.0), Vector2(300.0, 30.0), 20, Color("#ffcf7e"))
 
 
@@ -67,15 +86,202 @@ func _build_environment(style: String) -> void:
 	if not _is_original():
 		super._build_environment(style)
 		return
+	var previous: Environment = scenery.environment if is_instance_valid(scenery) else null
 	EnvironmentSceneLifecycleScript.clear_immediately(world_root)
 	environment_scene_profile = environment_asset_library.get_scene_profile(current_node_id, style)
 	_set_ambience_for_style(str(environment_scene_profile.style))
 	get_viewport().msaa_3d = Viewport.MSAA_2X
 	# The horizon and the lighthouse beams reach past the arcade corridor.
 	camera_3d.far = 170.0
-	var scenery := BlackTideSetsScript.new()
+	scenery = _take_set(current_node_id)
 	world_root.add_child(scenery)
-	scenery.build(current_node_id)
+	# The passage must not change colour at the moment the place changes around it.
+	if previous != null and airlock != null:
+		var blend := scenery.create_tween().set_parallel().set_trans(Tween.TRANS_SINE)
+		for property: String in ["ambient_light_color", "ambient_light_energy", "fog_light_color", "fog_density", "tonemap_exposure"]:
+			blend.tween_property(scenery.environment, property, scenery.environment.get(property), 1.3).from(previous.get(property))
+
+
+func _take_set(node_id: String) -> Node3D:
+	if ready_sets.has(node_id):
+		var built := ready_sets[node_id] as Node3D
+		ready_sets.erase(node_id)
+		return built
+	var fresh := BlackTideSetsScript.new()
+	fresh.build(node_id)
+	return fresh
+
+
+func _begin_chapter(index: int) -> void:
+	walk = null
+	_free_airlock()
+	super._begin_chapter(index)
+	if _is_original() and state == "chapter_intro":
+		_prepare_sets()
+
+
+## Builds the act's other places behind its title card, so no doorway ever waits.
+func _prepare_sets() -> void:
+	_free_ready_sets()
+	var chapter := current_chapter
+	for node: Dictionary in chapter.nodes:
+		await get_tree().process_frame
+		if current_chapter != chapter:
+			return
+		if node.id != current_node_id and not ready_sets.has(node.id):
+			ready_sets[node.id] = _take_set(str(node.id))
+		# Ambiences are synthesised on first use: do it now, not in a doorway.
+		audio_cue_library.build_stream("ambience_%s" % node.style)
+	for cue_id: String in ["voice_radio_rogan", "voice_radio_curien", "voice_radio_scientist", "voice_radio_g"]:
+		audio_cue_library.build_stream(cue_id)
+
+
+func _free_ready_sets() -> void:
+	for built: Node3D in ready_sets.values():
+		built.free()
+	ready_sets.clear()
+
+
+func _free_airlock() -> void:
+	if is_instance_valid(airlock):
+		airlock.free()
+	airlock = null
+
+
+func _exit_tree() -> void:
+	_free_ready_sets()
+	super._exit_tree()
+
+
+# --- One continuous camera move -----------------------------------------------
+
+func _finish_node() -> void:
+	super._finish_node()
+	if not _is_original() or state != "node_transition":
+		return
+	route_label.text = _safe_ui_text(_override_text(route_label.text))
+	pending_environment_origin = Vector3.ZERO
+	pending_gate = scenery.gates[current_node_id]
+	_free_airlock()
+	airlock = BlackTideSetsScript.new()
+	add_child(airlock)
+	airlock.airlock(str(pending_gate.inside))
+	airlock.transform = pending_gate.frame
+	airlock_leaves = airlock.gates.exit.leaves
+	var speed := walk.speed_at(walk_time) if walk != null else Vector3.ZERO
+	_start_walk(exit_walk(camera_3d.position, speed, -camera_3d.basis.z, pending_gate))
+	state_timer = walk.duration
+	var swing := create_tween()
+	swing.tween_interval(maxf(0.0, walk.duration - 1.5))
+	swing.tween_callback(_open_door.bind(pending_gate.leaves))
+
+
+func _open_door(leaves: Array[Node3D]) -> void:
+	BlackTideSetsScript.open_gate(leaves, 0.5)
+	_play_sfx("door")
+
+
+func _start_walk(next_walk: CameraWalkScript) -> void:
+	walk = next_walk
+	walk_time = 0.0
+
+
+## From wherever the fight ended, through the door, to the middle of the passage.
+static func exit_walk(from: Vector3, speed: Vector3, aim: Vector3, gate: Dictionary) -> CameraWalkScript:
+	var frame := gate.frame as Transform3D
+	var out := -frame.basis.z
+	var route: Array[Vector3] = []
+	for via: Vector3 in gate.via:
+		# A quick player may leave before the end of the rail, another one after it.
+		if (via - from).dot(aim) > 1.5:
+			route.append(via)
+	route.append(frame * Vector3(0, EYE, 3.0))
+	route.append(frame * Vector3(0, EYE, 0.2))
+	route.append(frame * Vector3(0, EYE, -SWAP_DEPTH))
+	var stops: Array = []
+	var time := 0.45
+	var at := from
+	for index in route.size():
+		var last := index >= route.size() - 2
+		time += at.distance_to(route[index]) / (AIRLOCK_SPEED if last else WALK_SPEED)
+		at = route[index]
+		var way := out if index >= route.size() - 3 else (route[index + 1] - at).normalized()
+		stops.append({"time": time, "position": at, "aim": way})
+	return CameraWalkScript.new(from, speed, aim, stops, out * AIRLOCK_SPEED)
+
+
+## Sill the player comes out of, -Z leading into the place.
+static func entrance_frame(node: Dictionary) -> Transform3D:
+	var entrance := node.get("entrance", {}) as Dictionary
+	var at := entrance.get("at", [0, 0, 15.2]) as Array
+	return Transform3D(Basis(Vector3.UP, deg_to_rad(float(entrance.get("yaw", 0.0)))), Vector3(at[0], at[1], at[2]))
+
+
+## Out of the passage (or from the opening view) along the authored rail.
+static func rail_walk(node: Dictionary, seconds: float, from: Vector3, speed: Vector3, aim: Vector3, through_door: bool) -> CameraWalkScript:
+	var stops: Array = []
+	if through_door:
+		var frame := entrance_frame(node)
+		stops.append({"time": 1.25, "position": frame * Vector3(0, EYE, -0.3), "aim": -frame.basis.z})
+	var rail := node.rail as Dictionary
+	var points := rail.get("points", []) as Array
+	if points.is_empty():
+		var stand := Vector3(rail.x, rail.y, rail.z)
+		stops.append({"time": 4.0, "position": stand, "aim": Vector3(0, 1.35, -9) - stand})
+	for index in points.size():
+		if index == 0 and not through_door:
+			continue
+		var place := points[index].position as Array
+		var look := points[index].look as Array
+		var position := Vector3(place[0], place[1], place[2])
+		stops.append({"time": seconds * [0.26, 0.55, 0.9][index], "position": position, "aim": Vector3(look[0], look[1], look[2]) - position})
+	return CameraWalkScript.new(from, speed, aim, stops)
+
+
+## Entering a place: the passage and the camera inside it move as one block from
+## the old door to the new one, which is invisible from within.
+func _apply_node_entry_camera_pose(node_data: Dictionary) -> void:
+	if not _is_original() or airlock == null:
+		super._apply_node_entry_camera_pose(node_data)
+		if _is_original() and state == "chapter_intro":
+			_start_walk(rail_walk(node_data, rail_duration, camera_3d.position, Vector3.ZERO, -camera_3d.basis.z, false))
+		return
+	rail_duration = SequenceTimingPolicyScript.rail_duration(node_data, SequenceTimingPolicyScript.campaign_policy(campaign))
+	var target := entrance_frame(node_data) * Transform3D(Basis.IDENTITY, Vector3(0, 0, BlackTideSetsScript.AIRLOCK_LENGTH))
+	var shift := target * airlock.transform.affine_inverse()
+	var speed := shift.basis * walk.speed_at(walk_time)
+	airlock.transform = target
+	camera_3d.transform = shift * camera_3d.transform
+	_start_walk(rail_walk(node_data, rail_duration, camera_3d.position, speed, -camera_3d.basis.z, true))
+	_open_door(airlock_leaves)
+
+
+func _update_camera_rail(delta: float) -> void:
+	if not _is_original():
+		super._update_camera_rail(delta)
+		return
+	if walk == null or state not in ["node", "node_transition", "boss"]:
+		return
+	walk_time += delta
+	camera_3d.position = walk.position_at(walk_time)
+	camera_3d.look_at(camera_3d.position + walk.aim_at(walk_time), Vector3.UP)
+	var under_roof := state == "node_transition" and walk.duration - walk_time < 2.2 or state != "node_transition" and airlock != null
+	# Past the sill only the passage is in view.
+	if state == "node_transition" and walk.duration - walk_time < 0.3:
+		scenery.visible = false
+	scenery.follow(camera_3d, 8.0 if under_roof else 0.0)
+	if state != "node_transition" and airlock != null and walk_time > 2.6:
+		_free_airlock()
+
+
+func _update_sequence_transition_camera() -> void:
+	if not _is_original():
+		super._update_sequence_transition_camera()
+
+
+func _mask_environment_swap() -> void:
+	if not _is_original():
+		super._mask_environment_swap()
 
 
 ## Decals do not render on this backend: ground every body with a soft blob.
@@ -236,7 +442,9 @@ func _set_subtitle(text_value: String, duration: float) -> void:
 
 func _override_text(text_value: String) -> String:
 	var wording := TEXT_OVERRIDES.get(text_value, []) as Array
-	return text_value if wording.is_empty() else _tr(str(wording[0]), str(wording[1]))
+	if wording.is_empty():
+		return text_value.replace("BOSS APPROACH", _tr("LE GARDIEN APPROCHE", "BOSS APPROACH")).replace("ADVANCING", _tr("EN AVANT", "ADVANCING")).replace("NEXT: ", _tr("", "NEXT: "))
+	return _tr(str(wording[0]), str(wording[1]))
 
 
 func _update_hud() -> void:
@@ -267,6 +475,8 @@ func _start_boss(boss_id: String) -> void:
 	var boss := _campaign_boss(boss_id)
 	if boss.is_empty() or current_boss == null:
 		return
+	# The fight opens once the player has walked in.
+	boss_attack_timer += 2.4
 	boss_stagger = 0.0
 	boss_name_label.text = _safe_ui_text("%s — %s" % [boss.name, boss.epithet])
 	objective_label.text = _safe_ui_text(str(current_node.get("objective", "")))
