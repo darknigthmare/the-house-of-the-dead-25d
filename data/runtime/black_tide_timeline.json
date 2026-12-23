@@ -112,7 +112,8 @@
    "behavior": "aquatic_weave",
    "hitbox_profile": "low_creature",
    "weave_width": 1.3,
-   "attack_period": 1.6
+   "attack_period": 1.6,
+   "melee_range": 3.6
   },
   "night_ray": {
    "texture": "res://assets/black_tide/night_ray.png",
@@ -133,6 +134,160 @@
   },
   "islander_radio": {
    "texture": "res://assets/black_tide/islander_radio.png",
+   "pixel_size": 0.0045,
+   "ground_row": 494
+  },
+  "bell_acolyte": {
+   "texture": "res://assets/black_tide/bell_acolyte.png",
+   "pixel_size": 0.0046,
+   "ground_row": 496,
+   "health": 3,
+   "speed": 0.85,
+   "score": 130,
+   "behavior": "throw_projectile",
+   "attack_period": 2.0,
+   "projectile_asset": "brine_orb",
+   "projectile_speed": 3.8
+  },
+  "eel_lurker": {
+   "texture": "res://assets/black_tide/eel_lurker.png",
+   "pixel_size": 0.0055,
+   "ground_row": 500,
+   "health": 3,
+   "speed": 1.4,
+   "score": 110,
+   "behavior": "aquatic_weave",
+   "attack_period": 1.6,
+   "weave_width": 0.9
+  },
+  "husk_diver": {
+   "texture": "res://assets/black_tide/husk_diver.png",
+   "pixel_size": 0.0053,
+   "ground_row": 491,
+   "health": 6,
+   "speed": 0.62,
+   "score": 220,
+   "behavior": "heavy_weapon",
+   "attack_period": 2.4,
+   "hitbox_profile": "heavy_humanoid",
+   "armor_zones": [
+    "head"
+   ],
+   "armor_durability": 3
+  },
+  "spore_drifter": {
+   "texture": "res://assets/black_tide/spore_drifter.png",
+   "pixel_size": 0.0045,
+   "ground_row": 473,
+   "health": 2,
+   "speed": 1.25,
+   "score": 110,
+   "behavior": "flight_swarm",
+   "attack_period": 1.7,
+   "hitbox_profile": "flying_small",
+   "weave_width": 1.0
+  },
+  "champion_matron": {
+   "texture": "res://assets/black_tide/reef_crab.png",
+   "pixel_size": 0.0055,
+   "ground_row": 480,
+   "health": 20,
+   "speed": 0.8,
+   "score": 900,
+   "behavior": "aquatic_weave",
+   "attack_period": 2.2,
+   "hitbox_profile": "low_creature",
+   "weave_width": 1.0,
+   "scale": 1.9,
+   "melee_range": 4.6,
+   "champion": "REEF MATRON",
+   "champion_fr": "LA MATRIARCHE DU RÉCIF",
+   "weak_hint": "EMPTY YOUR GUN INTO THE SHELL",
+   "weak_hint_fr": "VIDEZ VOS CHARGEURS SUR LA CARAPACE"
+  },
+  "champion_choir": {
+   "texture": "res://assets/black_tide/bell_acolyte.png",
+   "pixel_size": 0.0046,
+   "ground_row": 496,
+   "health": 20,
+   "speed": 0.55,
+   "score": 900,
+   "behavior": "throw_projectile",
+   "attack_period": 1.7,
+   "projectile_asset": "brine_orb",
+   "projectile_speed": 4.2,
+   "scale": 1.45,
+   "champion": "THE CHOIRMASTER",
+   "champion_fr": "LE MAÎTRE DE CHŒUR",
+   "weak_hint": "HEAD SHOTS HURT MOST",
+   "weak_hint_fr": "VISEZ LA TÊTE"
+  },
+  "champion_anchor": {
+   "texture": "res://assets/black_tide/anchor_brute.png",
+   "pixel_size": 0.0056,
+   "ground_row": 495,
+   "health": 24,
+   "speed": 0.6,
+   "score": 1000,
+   "behavior": "heavy_weapon",
+   "attack_period": 2.2,
+   "hitbox_profile": "heavy_humanoid",
+   "armor_zones": [
+    "torso"
+   ],
+   "armor_durability": 6,
+   "scale": 1.4,
+   "melee_range": 3.4,
+   "champion": "THE ANCHOR BEARER",
+   "champion_fr": "LE PORTEUR D'ANCRE",
+   "weak_hint": "ARMOURED CHEST: AIM FOR THE HEAD",
+   "weak_hint_fr": "TORSE BLINDÉ : VISEZ LA TÊTE"
+  },
+  "champion_eel": {
+   "texture": "res://assets/black_tide/eel_lurker.png",
+   "pixel_size": 0.0055,
+   "ground_row": 500,
+   "health": 26,
+   "speed": 0.85,
+   "score": 1000,
+   "behavior": "aquatic_weave",
+   "attack_period": 2.0,
+   "weave_width": 1.1,
+   "scale": 1.65,
+   "melee_range": 3.6,
+   "champion": "THE EEL MOTHER",
+   "champion_fr": "LA MÈRE DES ANGUILLES",
+   "weak_hint": "HEAD SHOTS HURT MOST",
+   "weak_hint_fr": "VISEZ LA TÊTE"
+  },
+  "champion_captain": {
+   "texture": "res://assets/black_tide/husk_diver.png",
+   "pixel_size": 0.0053,
+   "ground_row": 491,
+   "health": 28,
+   "speed": 0.6,
+   "score": 1200,
+   "behavior": "heavy_weapon",
+   "attack_period": 2.0,
+   "hitbox_profile": "heavy_humanoid",
+   "armor_zones": [
+    "head"
+   ],
+   "armor_durability": 6,
+   "scale": 1.4,
+   "melee_range": 3.4,
+   "champion": "THE FLEET CAPTAIN",
+   "champion_fr": "LE CAPITAINE DE LA FLOTTE",
+   "weak_hint": "ARMOURED HELMET: AIM FOR THE CHEST",
+   "weak_hint_fr": "CASQUE BLINDÉ : VISEZ LE TORSE"
+  },
+  "islander_nurse": {
+   "texture": "res://assets/black_tide/islander_nurse.png",
+   "pixel_size": 0.0045,
+   "ground_row": 494
+  },
+  "islander_miner": {
+   "texture": "res://assets/black_tide/islander_miner.png",
    "pixel_size": 0.0045,
    "ground_row": 494
   }
@@ -246,6 +401,121 @@
     "POINT FAIBLE : TÊTE"
    ]
   },
+  "bellringer": {
+   "texture": "res://assets/black_tide/boss_bellringer.png",
+   "pixel_size": 0.0084,
+   "ground_row": 478,
+   "health": 38,
+   "scale": 1.0,
+   "score": 1600,
+   "weak_zones": [
+    [
+     "core"
+    ],
+    [
+     "arms"
+    ],
+    [
+     "core",
+     "head"
+    ]
+   ],
+   "zones": [
+    {
+     "zone": "core",
+     "position": [0, 1.56, 0],
+     "size": [0.95, 0.95, 0.7],
+     "multiplier": 1.2
+    },
+    {
+     "zone": "head",
+     "position": [0, 2.95, 0],
+     "size": [1.15, 1.35, 0.7],
+     "multiplier": 1.3
+    },
+    {
+     "zone": "arms",
+     "position": [-1.05, 1.55, 0],
+     "size": [0.6, 1.5, 0.4],
+     "multiplier": 1
+    },
+    {
+     "zone": "arms",
+     "position": [1.05, 1.55, 0],
+     "size": [0.6, 1.5, 0.4],
+     "multiplier": 1
+    },
+    {
+     "zone": "torso",
+     "position": [0, 0.95, 0],
+     "size": [1.5, 1.7, 0.3],
+     "multiplier": 1
+    }
+   ],
+   "attacks": [
+    "projectile",
+    "melee",
+    "projectile"
+   ],
+   "sway": [
+    1.6,
+    1.0
+   ],
+   "stagger": 3.0,
+   "reinforcements": [
+    [
+     {
+      "delay": 0,
+      "actor": "night_ray",
+      "position": [-2.4, 2.2, -11],
+      "attack_delay": 3.4
+     },
+     {
+      "delay": 0,
+      "actor": "bell_acolyte",
+      "position": [2.3, 0, -12.4],
+      "attack_delay": 4.2
+     }
+    ],
+    [
+     {
+      "delay": 0,
+      "actor": "net_runner",
+      "position": [-2.2, 0, -12],
+      "attack_delay": 3.6
+     },
+     {
+      "delay": 0,
+      "actor": "net_runner",
+      "position": [2.2, 0, -12.6],
+      "attack_delay": 4.2
+     },
+     {
+      "delay": 0,
+      "actor": "night_ray",
+      "position": [0, 2.7, -11],
+      "attack_delay": 4.4
+     }
+    ]
+   ],
+   "projectile": "brine_orb",
+   "name": "THE BELLRINGER",
+   "name_fr": "LE SONNEUR",
+   "epithet": "Hour keeper of a town with no hours left",
+   "epithet_fr": "Il sonne les heures d'un bourg qui n'en a plus",
+   "intro": "Midnight. Again. Everybody up.",
+   "intro_fr": "Minuit. Encore. Debout, tout le monde.",
+   "weak_hints": [
+    "WEAK POINT: THE MOUTH IN THE CHEST",
+    "WEAK POINT: THE ROPE ARMS",
+    "WEAK POINT: MOUTH AND BELL"
+   ],
+   "weak_hints_fr": [
+    "POINT FAIBLE : LA BOUCHE DU TORSE",
+    "POINT FAIBLE : LES BRAS",
+    "POINT FAIBLE : LA BOUCHE ET LA CLOCHE"
+   ]
+  },
   "lamp_widow": {
    "texture": "res://assets/black_tide/boss_lampwidow.png",
    "pixel_size": 0.0082,
@@ -352,6 +622,115 @@
     "POINT FAIBLE : BRAS DE FER",
     "POINT FAIBLE : LENTILLE",
     "POINT FAIBLE : LENTILLE"
+   ]
+  },
+  "deep_diver": {
+   "texture": "res://assets/black_tide/boss_diver.png",
+   "pixel_size": 0.0088,
+   "ground_row": 474,
+   "health": 48,
+   "scale": 1.0,
+   "score": 1900,
+   "weak_zones": [
+    [
+     "core"
+    ],
+    [
+     "head"
+    ],
+    [
+     "core",
+     "head"
+    ]
+   ],
+   "zones": [
+    {
+     "zone": "core",
+     "position": [0, 1.42, 0],
+     "size": [1.0, 0.8, 0.7],
+     "multiplier": 1.2
+    },
+    {
+     "zone": "head",
+     "position": [0, 3.0, 0],
+     "size": [1.35, 1.35, 0.7],
+     "multiplier": 1.3
+    },
+    {
+     "zone": "arms",
+     "position": [-1.05, 1.5, 0],
+     "size": [0.6, 1.6, 0.4],
+     "multiplier": 1
+    },
+    {
+     "zone": "arms",
+     "position": [1.05, 1.5, 0],
+     "size": [0.6, 1.6, 0.4],
+     "multiplier": 1
+    },
+    {
+     "zone": "torso",
+     "position": [0, 1.35, 0],
+     "size": [1.8, 2.0, 0.3],
+     "multiplier": 1
+    }
+   ],
+   "attacks": [
+    "melee",
+    "projectile",
+    "melee"
+   ],
+   "sway": [
+    1.0,
+    0.8
+   ],
+   "stagger": 3.0,
+   "reinforcements": [
+    [
+     {
+      "delay": 0,
+      "actor": "spore_drifter",
+      "position": [-2.4, 1.8, -11],
+      "attack_delay": 3.6
+     },
+     {
+      "delay": 0,
+      "actor": "spore_drifter",
+      "position": [2.4, 1.6, -11.5],
+      "attack_delay": 4.2
+     }
+    ],
+    [
+     {
+      "delay": 0,
+      "actor": "husk_diver",
+      "position": [-2.2, 0, -12.5],
+      "attack_delay": 4.6
+     },
+     {
+      "delay": 0,
+      "actor": "eel_lurker",
+      "position": [2.2, 0, -12],
+      "attack_delay": 4.0
+     }
+    ]
+   ],
+   "projectile": "brine_orb",
+   "name": "DIVER ZERO",
+   "name_fr": "SCAPHANDRIER ZÉRO",
+   "epithet": "First man down, never relieved",
+   "epithet_fr": "Premier descendu, jamais relevé",
+   "intro": "Air is running low. Lend me yours.",
+   "intro_fr": "L'air se fait rare. Prêtez-moi le vôtre.",
+   "weak_hints": [
+    "WEAK POINT: CHEST FURNACE",
+    "WEAK POINT: HELMET WINDOW",
+    "WEAK POINT: FURNACE AND HELMET"
+   ],
+   "weak_hints_fr": [
+    "POINT FAIBLE : LA CHAUDIÈRE",
+    "POINT FAIBLE : LE HUBLOT",
+    "POINT FAIBLE : CHAUDIÈRE ET HUBLOT"
    ]
   },
   "tideheart": {
@@ -466,8 +845,8 @@
    "minimum_rescue_ratio": 1,
    "title": "FIRST LIGHT",
    "title_fr": "PREMIÈRE LUEUR",
-   "body": "The sea goes quiet. All six islanders stand on the quay as the sun finds Kerval. Nobody relights the lamp.",
-   "body_fr": "La mer se tait. Les six insulaires sont sur le quai quand le soleil atteint Kerval. Personne ne rallume la lampe."
+   "body": "The sea goes quiet. Every islander stands on the quay as the sun finds Kerval. Nobody relights the lamp.",
+   "body_fr": "La mer se tait. Tous les insulaires sont sur le quai quand le soleil atteint Kerval. Personne ne rallume la lampe."
   },
   {
    "id": "bt_ebb",
@@ -575,7 +954,65 @@
        "text": "The loft stays locked. Through the flooded market.",
        "text_fr": "L'atelier reste fermé. Il faut passer par la criée inondée."
       }
-     }
+     },
+     "waves": [
+      {
+       "stand": [0.6, 1.7, -2.5],
+       "look": [0.6, 1.35, -12.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-1.0, 0, -11.9],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [2.2, 0, -13.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [0.7, 0, -14.1],
+         "attack_delay": 5.1
+        }
+       ],
+       "dialogue": "Maëlle: More of them, under the boats!",
+       "dialogue_fr": "Maëlle : Il y en a d'autres, sous les bateaux !"
+      },
+      {
+       "stand": [0.4, 1.7, -4.5],
+       "look": [0.4, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "reef_crab",
+         "position": [-1.2, 0, -13.9],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "reef_crab",
+         "position": [2.0, 0, -15.1],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "harpooner",
+         "position": [0.5, 0, -16.1],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-1.9, 0, -13.9],
+         "attack_delay": 3.7
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "bt_net_loft",
@@ -647,7 +1084,65 @@
        "spawn_pickup_on_break": true
       }
      ],
-     "next": "bt_breakwater"
+     "next": "bt_breakwater",
+     "waves": [
+      {
+       "stand": [1.2, 1.7, -1.5],
+       "look": [-6.23, 1.35, -8.19],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-4.41, 0, -4.83],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-3.15, 0, -7.14],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-4.32, 0, -6.58],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Idris: Left side, behind the racks!",
+       "dialogue_fr": "Idris : À gauche, derrière les claies !"
+      },
+      {
+       "stand": [-0.3, 1.7, -3.5],
+       "look": [-0.3, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "harpooner",
+         "position": [-1.9, 0, -12.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.3, 0, -14.1],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-0.2, 0, -15.1],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "harpooner",
+         "position": [-2.6, 0, -12.9],
+         "attack_delay": 3.7
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "bt_fish_market",
@@ -716,7 +1211,77 @@
        "position": [-2.6, 1.1, -9]
       }
      ],
-     "next": "bt_breakwater"
+     "next": "bt_breakwater",
+     "waves": [
+      {
+       "stand": [-1.0, 1.7, -2],
+       "look": [6.19, 1.35, -8.95],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "reef_crab",
+         "position": [2.57, 0, -7.23],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "reef_crab",
+         "position": [4.78, 0, -5.8],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [4.31, 0, -7.01],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Maëlle: The tanks on the right!",
+       "dialogue_fr": "Maëlle : Les bacs, à droite !"
+      },
+      {
+       "stand": [0.4, 1.7, -4],
+       "look": [0.4, 1.35, -14.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "reef_crab",
+         "position": [-1.2, 0, -13.4],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [2.0, 0, -14.6],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "reef_crab",
+         "position": [0.5, 0, -15.6],
+         "attack_delay": 4.3
+        },
+        {
+         "delay": 3.05,
+         "actor": "anchor_brute",
+         "position": [-1.9, 0, -13.4],
+         "attack_delay": 5.2
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_01",
+         "asset": "bt_crate",
+         "position": [-2.6, 0.5, -11.5],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "bt_breakwater",
@@ -801,7 +1366,35 @@
        "text": "The edge gives way: only the stair under the pier is left.",
        "text_fr": "Le bord s'effondre : il ne reste que l'escalier sous la jetée."
       }
-     }
+     },
+     "waves": [
+      {
+       "stand": [0.3, 1.7, -2],
+       "look": [0.3, 1.35, -12.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "night_ray",
+         "position": [-1.3, 2.2, -11.4],
+         "attack_delay": 3.5
+        },
+        {
+         "delay": 1.15,
+         "actor": "harpooner",
+         "position": [1.9, 0, -12.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "night_ray",
+         "position": [0.4, 2.9, -13.6],
+         "attack_delay": 4.2
+        }
+       ],
+       "dialogue": "Idris: It's still holding. Don't let anything through!",
+       "dialogue_fr": "Idris : Elle tient encore. Ne laissez rien passer !"
+      }
+     ]
     },
     {
      "id": "bt_crane_walk",
@@ -870,7 +1463,65 @@
        "position": [-2.8, 2.4, -11]
       }
      ],
-     "next": "bt_ferry_deck"
+     "waves": [
+      {
+       "stand": [0.3, 1.9, -2.5],
+       "look": [0.3, 1.35, -12.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "night_ray",
+         "position": [-1.3, 2.2, -11.9],
+         "attack_delay": 3.5
+        },
+        {
+         "delay": 1.15,
+         "actor": "night_ray",
+         "position": [1.9, 2.6, -13.1],
+         "attack_delay": 3.85
+        },
+        {
+         "delay": 2.1,
+         "actor": "night_ray",
+         "position": [0.4, 2.9, -14.1],
+         "attack_delay": 4.2
+        }
+       ],
+       "dialogue": "Idris: They're circling back!",
+       "dialogue_fr": "Idris : Elles font demi-tour !"
+      },
+      {
+       "stand": [0.2, 1.9, -5],
+       "look": [0.2, 1.35, -15.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.4, 0, -14.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.8, 0, -15.6],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "harpooner",
+         "position": [0.3, 0, -16.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.1, 0, -14.4],
+         "attack_delay": 3.7
+        }
+       ]
+      }
+     ],
+     "next": "bt_customs_house"
     },
     {
      "id": "bt_undertow",
@@ -938,6 +1589,580 @@
      "objective_fr": "REMONTEZ SUR LA JETÉE",
      "dialogue": "Maëlle: Keep your head up! They're under the pier with us!",
      "dialogue_fr": "Maëlle : Garde la tête hors de l'eau ! Ils sont sous la jetée avec nous !",
+     "waves": [
+      {
+       "stand": [-0.4, 1.5, -1.5],
+       "look": [-0.4, 1.35, -11.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "eel_lurker",
+         "position": [-2.0, 0, -10.9],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "reef_crab",
+         "position": [1.2, 0, -12.1],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "eel_lurker",
+         "position": [-0.3, 0, -13.1],
+         "attack_delay": 4.3
+        }
+       ],
+       "dialogue": "Maëlle: That one has teeth. Lots of teeth.",
+       "dialogue_fr": "Maëlle : Celui-là a des dents. Beaucoup de dents."
+      },
+      {
+       "stand": [0.2, 1.6, -4],
+       "look": [0.2, 1.35, -14.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-1.4, 0, -13.4],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "reef_crab",
+         "position": [1.8, 0, -14.6],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [0.3, 0, -15.6],
+         "attack_delay": 5.1
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.1, 0, -13.4],
+         "attack_delay": 3.7
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_02",
+         "asset": "bt_crate",
+         "position": [2.5, 0.5, -12],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_customs_house"
+    },
+    {
+     "id": "bt_customs_house",
+     "duration": 8.5,
+     "style": "mansion",
+     "environment": {
+      "style": "mansion"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "harpooner",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.05
+      }
+     ],
+     "objective": "CHOOSE A DOOR, THEN HOLD",
+     "objective_fr": "CHOISISSEZ UNE PORTE, PUIS TENEZ",
+     "dialogue": "Idris: Left, the container yard. Right, the ice house. The locks are slow: pick one and hold on.",
+     "dialogue_fr": "Idris : À gauche, le parc à conteneurs. À droite, la glacière. Les serrures sont lentes : choisis, et on tient.",
+     "route_condition": {
+      "kind": "target_choice",
+      "success_target": "bt_lever_yard",
+      "failure_target": "bt_lever_ice",
+      "requires_resolution": true
+     },
+     "breakables": [
+      {
+       "asset": "c03_elevator_route_switch",
+       "position": [-2.4, 1.5, -10.5],
+       "health": 1,
+       "pickup": "",
+       "id": "bt_lever_yard_target",
+       "route_target": "bt_lever_yard",
+       "score": 0
+      },
+      {
+       "asset": "c03_elevator_route_switch",
+       "position": [2.4, 1.5, -10.5],
+       "health": 1,
+       "pickup": "",
+       "id": "bt_lever_ice_target",
+       "route_target": "bt_lever_ice",
+       "score": 0
+      }
+     ],
+     "waves": [
+      {
+       "stand": [1.4, 1.7, -1.5],
+       "look": [-7.43, 1.35, -6.19],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-5.03, 0, -3.47],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [-4.36, 0, -6.01],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-5.3, 0, -5.19],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Maëlle: Behind the left counter!",
+       "dialogue_fr": "Maëlle : Derrière le comptoir de gauche !"
+      },
+      {
+       "stand": [-1.4, 1.7, -1.5],
+       "look": [7.43, 1.35, -6.19],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [3.83, 0, -5.73],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "reef_crab",
+         "position": [5.3, 0, -3.75],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [5.3, 0, -5.04],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -2.5],
+       "look": [0.0, 1.35, 7.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [1.6, 0, 6.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, 7.5],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-0.1, 0, 8.0],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "drowned_walker",
+         "position": [2.3, 0, 6.9],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Idris: The front door! They followed us in!",
+       "dialogue_fr": "Idris : La porte d'entrée ! Ils nous ont suivis !"
+      },
+      {
+       "stand": [0.0, 1.7, -4],
+       "look": [0.0, 1.35, -14.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "harpooner",
+         "position": [-1.6, 0, -13.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "anchor_brute",
+         "position": [1.6, 0, -14.6],
+         "attack_delay": 5.55
+        }
+       ],
+       "dialogue": "Maëlle: The lock's turning. Finish it!",
+       "dialogue_fr": "Maëlle : La serrure tourne. On termine !"
+      }
+     ],
+     "next_success": "bt_container_yard",
+     "next_failure": "bt_ice_house",
+     "transition": {
+      "success": {
+       "title": "THE CONTAINER YARD",
+       "title_fr": "LE PARC À CONTENEURS",
+       "text": "The yard gate grinds open onto the rain.",
+       "text_fr": "La grille du parc s'ouvre en grinçant sur la pluie."
+      },
+      "failure": {
+       "title": "THE ICE HOUSE",
+       "title_fr": "LA GLACIÈRE",
+       "text": "Cold air rolls out over the tiles.",
+       "text_fr": "Un air glacé roule sur le carrelage."
+      }
+     }
+    },
+    {
+     "id": "bt_container_yard",
+     "duration": 8.5,
+     "style": "roof",
+     "environment": {
+      "style": "roof"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "night_ray",
+       "position": [-1.6, 2.2, -10.0],
+       "attack_delay": 3.5
+      },
+      {
+       "delay": 1.6,
+       "actor": "night_ray",
+       "position": [1.6, 2.6, -11.2],
+       "attack_delay": 3.85
+      },
+      {
+       "delay": 2.8,
+       "actor": "harpooner",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.4
+      }
+     ],
+     "objective": "CROSS THE CONTAINER YARD",
+     "objective_fr": "TRAVERSEZ LE PARC À CONTENEURS",
+     "dialogue": "Maëlle: Who's working the crane?",
+     "dialogue_fr": "Maëlle : Qui est aux commandes de la grue ?",
+     "waves": [
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 3.35, -11.0],
+       "spawns": [],
+       "dialogue": "Idris: Nobody. Look up. LOOK UP!",
+       "dialogue_fr": "Idris : Personne. Regarde en haut. EN HAUT !",
+       "objective": "BREAK THE CONTAINER APART",
+       "objective_fr": "DÉTRUISEZ LE CONTENEUR",
+       "menace": {
+        "kind": "container",
+        "from": [0, 5.4, -19],
+        "seconds": 7.0,
+        "marks": [
+         [-1.7, 0, 1.5],
+         [1.7, 0.4, 1.5],
+         [0, -0.6, 1.5],
+         [0.2, 0.8, 1.5]
+        ],
+        "win": "Idris: Straight into the sea. Beautiful.",
+        "win_fr": "Idris : Droit dans la mer. Magnifique.",
+        "lose": "Maëlle: Get up! It only clipped us!",
+        "lose_fr": "Maëlle : Debout ! Il nous a juste frôlés !"
+       }
+      },
+      {
+       "stand": [-0.6, 1.7, -3],
+       "look": [-0.6, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-2.2, 0, -12.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.0, 0, -13.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [-0.5, 0, -14.6],
+         "attack_delay": 5.1
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.9, 0, -12.4],
+         "attack_delay": 3.7
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -5],
+       "look": [0.0, 1.35, -15.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "harpooner",
+         "position": [-1.6, 0, -14.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -15.6],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "anchor_brute",
+         "position": [0.1, 0, -16.6],
+         "attack_delay": 5.9
+        },
+        {
+         "delay": 3.05,
+         "actor": "harpooner",
+         "position": [-2.3, 0, -14.4],
+         "attack_delay": 3.7
+        }
+       ],
+       "dialogue": "Maëlle: Last row. Then the ferry.",
+       "dialogue_fr": "Maëlle : Dernière rangée. Ensuite, le ferry.",
+       "breakables": [
+        {
+         "id": "bt_crate_03",
+         "asset": "bt_crate",
+         "position": [2.7, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_ferry_deck"
+    },
+    {
+     "id": "bt_ice_house",
+     "duration": 8.5,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "reef_crab",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 3.6
+      },
+      {
+       "delay": 1.6,
+       "actor": "drowned_walker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.75
+      },
+      {
+       "delay": 2.8,
+       "actor": "reef_crab",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.3
+      }
+     ],
+     "objective": "GET THROUGH THE ICE HOUSE",
+     "objective_fr": "TRAVERSEZ LA GLACIÈRE",
+     "dialogue": "Idris: That's not fish in the ice.",
+     "dialogue_fr": "Idris : Ce n'est pas du poisson, dans la glace.",
+     "waves": [
+      {
+       "stand": [1.2, 1.7, -1.5],
+       "look": [-7.28, 1.35, -6.8],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-5.08, 0, -3.91],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-4.23, 0, -6.4],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-5.29, 0, -5.65],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Maëlle: The blocks are cracking!",
+       "dialogue_fr": "Maëlle : Les blocs se fendent !"
+      },
+      {
+       "stand": [0.0, 1.7, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -13.6],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -14.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -12.4],
+         "attack_delay": 3.7
+        }
+       ],
+       "dialogue": "Idris: Generator's gone. Shoot by the flashes!",
+       "dialogue_fr": "Idris : Plus de générateur. Tire à la lueur des coups !",
+       "dark": true
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "anchor_brute",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 5.2
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -15.1],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [0.1, 0, -16.1],
+         "attack_delay": 5.1
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_04",
+         "asset": "bt_crate",
+         "position": [-2.7, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
      "next": "bt_ferry_deck"
     },
     {
@@ -1008,6 +2233,225 @@
       "dialogue": "I kept that lamp forty years. I never told it to call them!",
       "dialogue_fr": "Quarante ans que je garde cette lampe. Je ne lui ai jamais dit de les appeler !"
      },
+     "waves": [
+      {
+       "stand": [0.2, 1.7, -3],
+       "look": [0.2, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "harpooner",
+         "position": [-1.4, 0, -12.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.8, 0, -13.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "harpooner",
+         "position": [0.3, 0, -14.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "drowned_walker",
+         "position": [-2.1, 0, -12.4],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -5],
+       "look": [0.0, 1.35, -15.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -14.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "night_ray",
+         "position": [1.6, 2.6, -15.6],
+         "attack_delay": 3.85
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -16.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "night_ray",
+         "position": [-2.3, 2.2, -14.4],
+         "attack_delay": 3.5
+        }
+       ],
+       "dialogue": "Maëlle: Inside, before the whole crew wakes up!",
+       "dialogue_fr": "Maëlle : À l'intérieur, avant que tout l'équipage se réveille !"
+      }
+     ],
+     "next": "bt_ferry_saloon"
+    },
+    {
+     "id": "bt_ferry_saloon",
+     "duration": 8.5,
+     "style": "mansion",
+     "environment": {
+      "style": "mansion"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "drowned_walker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.75
+      },
+      {
+       "delay": 2.8,
+       "actor": "net_runner",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.4
+      }
+     ],
+     "objective": "THE CAPTAIN'S GUESTS",
+     "objective_fr": "LES INVITÉS DU CAPITAINE",
+     "dialogue": "Maëlle: The tables are set. For them.",
+     "dialogue_fr": "Maëlle : Les tables sont mises. Pour eux.",
+     "waves": [
+      {
+       "stand": [-1.3, 1.7, -1.5],
+       "look": [7.36, 1.35, -6.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [3.78, 0, -5.91],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [5.3, 0, -3.99],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "bell_acolyte",
+         "position": [5.3, 0, -5.28],
+         "attack_delay": 4.5
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [-0.1, 0, 8.5],
+         "attack_delay": 5.1
+        }
+       ],
+       "dialogue": "Idris: Behind us!",
+       "dialogue_fr": "Idris : Derrière nous !"
+      },
+      {
+       "stand": [0.0, 1.7, -4],
+       "look": [0.0, 1.35, -14.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -13.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -14.6],
+         "attack_delay": 4.05
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_05",
+         "asset": "bt_crate",
+         "position": [-2.7, 0.5, -12],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, 4.5],
+       "look": [0.0, 1.35, -5.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "champion_matron",
+         "position": [0.0, 0, -8.7],
+         "attack_delay": 5.0
+        }
+       ],
+       "seconds": 4.2,
+       "dialogue": "Maëlle: Back up! Back up! It fills the whole room!",
+       "dialogue_fr": "Maëlle : Recule ! Recule ! Elle prend toute la salle !",
+       "objective": "STOP THE REEF MATRON",
+       "objective_fr": "ARRÊTEZ LA MATRIARCHE"
+      }
+     ],
      "next": "bt_ferryman_battle"
     },
     {
@@ -1042,10 +2486,1683 @@
   },
   {
    "id": "black_tide_02",
+   "style": "roof",
+   "start": "bt_drowned_square",
+   "boss": "bellringer",
+   "rescues_expected": 1,
+   "title": "THE DROWNED TOWN",
+   "title_fr": "LE BOURG ENGLOUTI",
+   "intro": "The ferry went down on top of the old town. At low water its streets come back, lamps lit, and a bell that melted sixty years ago is ringing midnight.",
+   "intro_fr": "Le ferry a coulé sur l'ancien bourg. À marée basse, ses rues remontent, lampes allumées, et une cloche fondue depuis soixante ans sonne minuit.",
+   "nodes": [
+    {
+     "id": "bt_drowned_square",
+     "duration": 8.5,
+     "style": "garden",
+     "environment": {
+      "style": "garden"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "net_runner",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 3.7,
+       "targets_civilian": true
+      },
+      {
+       "delay": 1.6,
+       "actor": "drowned_walker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.75
+      },
+      {
+       "delay": 2.8,
+       "actor": "net_runner",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.4
+      }
+     ],
+     "objective": "SAVE THE NURSE",
+     "objective_fr": "SAUVEZ L'INFIRMIÈRE",
+     "dialogue": "Idris: The town went under in '58. It shouldn't have lights on.",
+     "dialogue_fr": "Idris : Le bourg a été englouti en 58. Il ne devrait pas y avoir de lumière.",
+     "civilian": {
+      "actor_id": "islander_nurse",
+      "position": [1.5, 0, -10.2],
+      "deadline": 6.8,
+      "dialogue": "The bell calls them out at midnight! Please!",
+      "dialogue_fr": "La cloche les appelle à minuit ! Aidez-moi !"
+     },
+     "waves": [
+      {
+       "stand": [1.0, 1.7, -2],
+       "look": [-6.66, 1.35, -8.43],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-4.88, 0, -5.26],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "reef_crab",
+         "position": [-3.69, 0, -7.61],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [-4.85, 0, -7.01],
+         "attack_delay": 5.1
+        }
+       ],
+       "dialogue": "Maëlle: From the shops on the left!",
+       "dialogue_fr": "Maëlle : Ils sortent des boutiques, à gauche !"
+      },
+      {
+       "stand": [0.0, 1.7, -4],
+       "look": [0.0, 1.35, -14.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "harpooner",
+         "position": [-1.6, 0, -13.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -14.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "reef_crab",
+         "position": [0.1, 0, -15.6],
+         "attack_delay": 4.3
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -13.4],
+         "attack_delay": 3.7
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_06",
+         "asset": "bt_crate",
+         "position": [2.8, 0.5, -12],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next_success": "bt_hotel",
+     "next_failure": "bt_cannery",
+     "transition": {
+      "success": {
+       "title": "ROOM KEYS",
+       "title_fr": "LES CLÉS DE L'HÔTEL",
+       "text": "The nurse unlocks the Grand Hotel.",
+       "text_fr": "L'infirmière ouvre le Grand Hôtel."
+      },
+      "failure": {
+       "title": "THE HARD WAY",
+       "title_fr": "LE CHEMIN DIFFICILE",
+       "text": "The hotel is locked. The cannery is not.",
+       "text_fr": "L'hôtel est fermé. La conserverie, non."
+      }
+     }
+    },
+    {
+     "id": "bt_hotel",
+     "duration": 8.5,
+     "style": "mansion",
+     "environment": {
+      "style": "mansion"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "bell_acolyte",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.15
+      },
+      {
+       "delay": 2.8,
+       "actor": "drowned_walker",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 5.1
+      }
+     ],
+     "objective": "CROSS THE LOBBY",
+     "objective_fr": "TRAVERSEZ LE HALL",
+     "dialogue": "Maëlle: Someone rang for the lift.",
+     "dialogue_fr": "Maëlle : Quelqu'un a appelé l'ascenseur.",
+     "waves": [
+      {
+       "stand": [-1.4, 1.7, -2],
+       "look": [7.08, 1.35, -7.3],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [3.52, 0, -6.58],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [5.3, 0, -4.73],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [5.17, 0, -6.01],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 4.09, -11.0],
+       "spawns": [],
+       "dialogue": "Idris: The chain's going! Shoot the arms off it!",
+       "dialogue_fr": "Idris : La chaîne lâche ! Fais sauter les branches !",
+       "objective": "THE CHANDELIER!",
+       "objective_fr": "LE LUSTRE !",
+       "menace": {
+        "kind": "chandelier",
+        "from": [0, 6.6, -14],
+        "seconds": 6.5,
+        "marks": [
+         [-1.5, 0.1, 0.9],
+         [1.5, 0.1, 0.9],
+         [0, 0.3, 1.9],
+         [0, 1.3, 0.9]
+        ],
+        "win": "Maëlle: I never liked that one.",
+        "win_fr": "Maëlle : Je ne l'ai jamais aimé, celui-là.",
+        "lose": "Idris: Glass everywhere. Can you walk?",
+        "lose_fr": "Idris : Du verre partout. Tu peux marcher ?"
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "bell_acolyte",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 4.5
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -12.9],
+         "attack_delay": 3.7
+        }
+       ],
+       "dialogue": "Maëlle: Lights! Stay close!",
+       "dialogue_fr": "Maëlle : Les lumières ! Reste près de moi !",
+       "dark": true,
+       "breakables": [
+        {
+         "id": "bt_crate_07",
+         "asset": "bt_crate",
+         "position": [2.8, 0.5, -12],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_cemetery"
+    },
+    {
+     "id": "bt_cannery",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "reef_crab",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 3.6
+      },
+      {
+       "delay": 1.6,
+       "actor": "drowned_walker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.75
+      },
+      {
+       "delay": 2.8,
+       "actor": "reef_crab",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.3
+      }
+     ],
+     "objective": "SHUT DOWN THE LINE",
+     "objective_fr": "ARRÊTEZ LA CHAÎNE",
+     "dialogue": "Idris: It's still canning something.",
+     "dialogue_fr": "Idris : Elle met encore quelque chose en boîte.",
+     "waves": [
+      {
+       "stand": [1.3, 1.7, -2],
+       "look": [-7.36, 1.35, -7.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-5.06, 0, -4.19],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "reef_crab",
+         "position": [-4.3, 0, -6.71],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-5.3, 0, -5.92],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Maëlle: Left line!",
+       "dialogue_fr": "Maëlle : La chaîne de gauche !"
+      },
+      {
+       "stand": [-1.3, 1.7, -2],
+       "look": [7.36, 1.35, -7.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "reef_crab",
+         "position": [3.78, 0, -6.41],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [5.3, 0, -4.49],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "eel_lurker",
+         "position": [5.3, 0, -5.78],
+         "attack_delay": 4.3
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -4],
+       "look": [0.0, 1.35, -14.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "anchor_brute",
+         "position": [-1.6, 0, -13.4],
+         "attack_delay": 5.2
+        },
+        {
+         "delay": 1.15,
+         "actor": "harpooner",
+         "position": [1.6, 0, -14.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "anchor_brute",
+         "position": [0.1, 0, -15.6],
+         "attack_delay": 5.9
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_08",
+         "asset": "bt_crate",
+         "position": [-2.8, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_cemetery"
+    },
+    {
+     "id": "bt_cemetery",
+     "duration": 8.5,
+     "style": "garden",
+     "environment": {
+      "style": "garden"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "drowned_walker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.75
+      },
+      {
+       "delay": 2.8,
+       "actor": "bell_acolyte",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.5
+      }
+     ],
+     "objective": "SHOOT THE LAMP SWITCH",
+     "objective_fr": "TIREZ SUR LE COMMUTATEUR",
+     "dialogue": "Maëlle: That switch feeds the glasshouse doors. Otherwise it's the crypt.",
+     "dialogue_fr": "Maëlle : Ce commutateur ouvre la serre. Sinon, ce sera la crypte.",
+     "breakable": {
+      "asset": "c03_elevator_route_switch",
+      "position": [2.4, 1.5, -10.5],
+      "health": 3,
+      "pickup": "medal"
+     },
+     "waves": [
+      {
+       "stand": [0.0, 1.7, -1.5],
+       "look": [0.0, 1.35, -11.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, -10.9],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -12.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [0.1, 0, -13.1],
+         "attack_delay": 5.1
+        },
+        {
+         "delay": 3.05,
+         "actor": "drowned_walker",
+         "position": [-2.3, 0, -10.9],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Idris: They're getting up. All of them.",
+       "dialogue_fr": "Idris : Ils se relèvent. Tous."
+      },
+      {
+       "stand": [0.4, 1.7, -3.5],
+       "look": [0.4, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.2, 0, -12.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "bell_acolyte",
+         "position": [2.0, 0, -14.1],
+         "attack_delay": 4.15
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [0.5, 0, -15.1],
+         "attack_delay": 5.1
+        },
+        {
+         "delay": 3.05,
+         "actor": "night_ray",
+         "position": [-1.9, 2.2, -12.9],
+         "attack_delay": 3.5
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_09",
+         "asset": "bt_crate",
+         "position": [-2.7, 0.5, -12],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next_success": "bt_glasshouse",
+     "next_failure": "bt_crypt",
+     "transition": {
+      "success": {
+       "title": "LIGHT IN THE GLASSHOUSE",
+       "title_fr": "DE LA LUMIÈRE DANS LA SERRE",
+       "text": "The glass doors slide open.",
+       "text_fr": "Les portes vitrées coulissent."
+      },
+      "failure": {
+       "title": "DOWN AMONG THE DEAD",
+       "title_fr": "PARMI LES MORTS",
+       "text": "Only the crypt is open.",
+       "text_fr": "Seule la crypte est ouverte."
+      }
+     }
+    },
+    {
+     "id": "bt_crypt",
+     "duration": 8.5,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "bell_acolyte",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.15
+      },
+      {
+       "delay": 2.8,
+       "actor": "drowned_walker",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 5.1
+      }
+     ],
+     "objective": "CROSS THE CRYPT",
+     "objective_fr": "TRAVERSEZ LA CRYPTE",
+     "dialogue": "Idris: Sorry. Excuse us. Sorry.",
+     "dialogue_fr": "Idris : Pardon. Excusez-nous. Pardon.",
+     "waves": [
+      {
+       "stand": [1.2, 1.7, -1.5],
+       "look": [-6.99, 1.35, -7.24],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-4.94, 0, -4.24],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-3.96, 0, -6.68],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-5.06, 0, -5.98],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, -12.4],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -13.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "bell_acolyte",
+         "position": [0.1, 0, -14.6],
+         "attack_delay": 4.5
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -12.4],
+         "attack_delay": 3.7
+        }
+       ],
+       "dialogue": "Maëlle: The candles! They're blowing out the candles!",
+       "dialogue_fr": "Maëlle : Les bougies ! Ils soufflent les bougies !",
+       "dark": true
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-0.1, 0, 8.5],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Idris: Behind!",
+       "dialogue_fr": "Idris : Derrière !"
+      },
+      {
+       "stand": [0.0, 1.7, -5],
+       "look": [0.0, 1.35, -15.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "anchor_brute",
+         "position": [-1.6, 0, -14.4],
+         "attack_delay": 5.2
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -15.6],
+         "attack_delay": 4.75
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_10",
+         "asset": "bt_crate",
+         "position": [2.7, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_schoolhouse"
+    },
+    {
+     "id": "bt_glasshouse",
+     "duration": 8.5,
+     "style": "garden",
+     "environment": {
+      "style": "garden"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "spore_drifter",
+       "position": [-1.6, 1.5, -10.0],
+       "attack_delay": 3.9
+      },
+      {
+       "delay": 1.6,
+       "actor": "spore_drifter",
+       "position": [1.6, 1.9, -11.2],
+       "attack_delay": 4.25
+      },
+      {
+       "delay": 2.8,
+       "actor": "reef_crab",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.3
+      }
+     ],
+     "objective": "CUT THROUGH THE GLASSHOUSE",
+     "objective_fr": "TRAVERSEZ LA SERRE",
+     "dialogue": "Maëlle: Don't breathe near the pink ones.",
+     "dialogue_fr": "Maëlle : Ne respire pas à côté des roses.",
+     "waves": [
+      {
+       "stand": [-1.2, 1.7, -2],
+       "look": [6.68, 1.35, -8.16],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "eel_lurker",
+         "position": [3.21, 0, -7.07],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "spore_drifter",
+         "position": [5.26, 1.9, -5.42],
+         "attack_delay": 4.25
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [4.92, 0, -6.68],
+         "attack_delay": 5.1
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "spore_drifter",
+         "position": [-1.6, 1.5, -12.4],
+         "attack_delay": 3.9
+        },
+        {
+         "delay": 1.15,
+         "actor": "spore_drifter",
+         "position": [1.6, 1.9, -13.6],
+         "attack_delay": 4.25
+        },
+        {
+         "delay": 2.1,
+         "actor": "night_ray",
+         "position": [0.1, 2.9, -14.6],
+         "attack_delay": 4.2
+        },
+        {
+         "delay": 3.05,
+         "actor": "spore_drifter",
+         "position": [-2.3, 1.5, -12.4],
+         "attack_delay": 3.9
+        }
+       ],
+       "dialogue": "Idris: The pods are opening!",
+       "dialogue_fr": "Idris : Les cosses s'ouvrent !"
+      },
+      {
+       "stand": [0.0, 1.7, -5],
+       "look": [0.0, 1.35, -15.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, -14.4],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "eel_lurker",
+         "position": [1.6, 0, -15.6],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "anchor_brute",
+         "position": [0.1, 0, -16.6],
+         "attack_delay": 5.9
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_11",
+         "asset": "bt_crate",
+         "position": [-2.7, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_schoolhouse"
+    },
+    {
+     "id": "bt_schoolhouse",
+     "duration": 8.5,
+     "style": "mansion",
+     "environment": {
+      "style": "mansion"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "bell_acolyte",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 3.8
+      },
+      {
+       "delay": 1.6,
+       "actor": "drowned_walker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.75
+      }
+     ],
+     "objective": "CHOOSE A CORRIDOR, THEN HOLD",
+     "objective_fr": "CHOISISSEZ UN COULOIR, PUIS TENEZ",
+     "dialogue": "Idris: Left, the playhouse. Right, the tram depot. Both get us to the chapel.",
+     "dialogue_fr": "Idris : À gauche, le théâtre. À droite, le dépôt des trams. Les deux mènent à la chapelle.",
+     "route_condition": {
+      "kind": "target_choice",
+      "success_target": "bt_lever_stage",
+      "failure_target": "bt_lever_tram",
+      "requires_resolution": true
+     },
+     "breakables": [
+      {
+       "asset": "c03_elevator_route_switch",
+       "position": [-2.4, 1.5, -10.5],
+       "health": 1,
+       "pickup": "",
+       "id": "bt_lever_stage_target",
+       "route_target": "bt_lever_stage",
+       "score": 0
+      },
+      {
+       "asset": "c03_elevator_route_switch",
+       "position": [2.4, 1.5, -10.5],
+       "health": 1,
+       "pickup": "",
+       "id": "bt_lever_tram_target",
+       "route_target": "bt_lever_tram",
+       "score": 0
+      }
+     ],
+     "waves": [
+      {
+       "stand": [-1.3, 1.7, -1.5],
+       "look": [7.36, 1.35, -6.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [3.78, 0, -5.91],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [5.3, 0, -3.99],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "bell_acolyte",
+         "position": [5.3, 0, -5.28],
+         "attack_delay": 4.5
+        }
+       ],
+       "dialogue": "Maëlle: Through the windows!",
+       "dialogue_fr": "Maëlle : Par les fenêtres !"
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 4.4,
+         "targets_civilian": true
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 5.1
+        }
+       ],
+       "civilian": {
+        "actor_id": "islander_radio",
+        "position": [1.5, 0, -12.1],
+        "deadline": 6.8,
+        "dialogue": "I hid under the desks. Three days.",
+        "dialogue_fr": "Je me suis caché sous les pupitres. Trois jours."
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-0.1, 0, 8.5],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [2.3, 0, 7.4],
+         "attack_delay": 3.7
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -4],
+       "look": [0.0, 1.35, -14.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "bell_acolyte",
+         "position": [-1.6, 0, -13.4],
+         "attack_delay": 3.8
+        },
+        {
+         "delay": 1.15,
+         "actor": "anchor_brute",
+         "position": [1.6, 0, -14.6],
+         "attack_delay": 5.55
+        },
+        {
+         "delay": 2.1,
+         "actor": "bell_acolyte",
+         "position": [0.1, 0, -15.6],
+         "attack_delay": 4.5
+        }
+       ]
+      }
+     ],
+     "next_success": "bt_playhouse",
+     "next_failure": "bt_tram_depot",
+     "transition": {
+      "success": {
+       "title": "CURTAIN UP",
+       "title_fr": "LEVER DE RIDEAU",
+       "text": "Applause, from somewhere.",
+       "text_fr": "Des applaudissements, quelque part."
+      },
+      "failure": {
+       "title": "END OF THE LINE",
+       "title_fr": "TERMINUS",
+       "text": "The depot rails are humming.",
+       "text_fr": "Les rails du dépôt vibrent."
+      }
+     }
+    },
+    {
+     "id": "bt_playhouse",
+     "duration": 8.5,
+     "style": "mansion",
+     "environment": {
+      "style": "mansion"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "net_runner",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 3.7
+      },
+      {
+       "delay": 1.6,
+       "actor": "bell_acolyte",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.15
+      },
+      {
+       "delay": 2.8,
+       "actor": "net_runner",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.4
+      }
+     ],
+     "objective": "TAKE A BOW",
+     "objective_fr": "SALUEZ LE PUBLIC",
+     "dialogue": "Maëlle: The stage is lit. We're the show.",
+     "dialogue_fr": "Maëlle : La scène est éclairée. Le spectacle, c'est nous.",
+     "waves": [
+      {
+       "stand": [1.2, 1.7, -2],
+       "look": [-7.09, 1.35, -7.59],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-4.99, 0, -4.63],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [-4.05, 0, -7.09],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [-5.14, 0, -6.37],
+         "attack_delay": 5.1
+        }
+       ],
+       "dialogue": "Idris: The stalls!",
+       "dialogue_fr": "Idris : L'orchestre !"
+      },
+      {
+       "stand": [-1.2, 1.7, -2],
+       "look": [7.09, 1.35, -7.59],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [3.56, 0, -6.75],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "bell_acolyte",
+         "position": [5.3, 0, -4.97],
+         "attack_delay": 4.15
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [5.23, 0, -6.24],
+         "attack_delay": 5.1
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 4.46, -11.0],
+       "spawns": [],
+       "dialogue": "Maëlle: Above the stage! Shoot it down!",
+       "dialogue_fr": "Maëlle : Au-dessus de la scène ! Abats-le !",
+       "objective": "THE CHANDELIER!",
+       "objective_fr": "LE LUSTRE !",
+       "menace": {
+        "kind": "chandelier",
+        "from": [0, 7.2, -13],
+        "seconds": 6.5,
+        "marks": [
+         [-1.5, 0.1, 0.9],
+         [1.5, 0.1, 0.9],
+         [0, 0.3, 1.9],
+         [-0.6, 1.2, 1.0],
+         [0.7, 1.2, 1.0]
+        ],
+        "win": "Idris: Brings the house down.",
+        "win_fr": "Idris : Ça casse la baraque.",
+        "lose": "Maëlle: Everybody's a critic.",
+        "lose_fr": "Maëlle : Le public est dur, ce soir."
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "anchor_brute",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 5.2
+        },
+        {
+         "delay": 1.15,
+         "actor": "bell_acolyte",
+         "position": [1.6, 0, -15.1],
+         "attack_delay": 4.15
+        },
+        {
+         "delay": 2.1,
+         "actor": "anchor_brute",
+         "position": [0.1, 0, -16.1],
+         "attack_delay": 5.9
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_12",
+         "asset": "bt_crate",
+         "position": [2.7, 0.5, -12],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_chapel_nave"
+    },
+    {
+     "id": "bt_tram_depot",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "harpooner",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.05
+      },
+      {
+       "delay": 2.8,
+       "actor": "net_runner",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.4
+      }
+     ],
+     "objective": "CLEAR THE DEPOT",
+     "objective_fr": "NETTOYEZ LE DÉPÔT",
+     "dialogue": "Idris: No power on this line for sixty years.",
+     "dialogue_fr": "Idris : Plus de courant sur cette ligne depuis soixante ans.",
+     "waves": [
+      {
+       "stand": [1.4, 1.7, -2],
+       "look": [-6.48, 1.35, -8.16],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-4.59, 0, -5.05],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-3.49, 0, -7.44],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-4.62, 0, -6.8],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 1.35, -11.0],
+       "spawns": [],
+       "dialogue": "Maëlle: Then why is it moving?!",
+       "dialogue_fr": "Maëlle : Alors pourquoi il avance ?!",
+       "objective": "STOP THE TRAM",
+       "objective_fr": "ARRÊTEZ LE TRAM",
+       "menace": {
+        "kind": "tram",
+        "from": [0, 0.9, -15],
+        "seconds": 7.0,
+        "marks": [
+         [-0.85, 1.7, 1.35],
+         [0.85, 1.7, 1.35],
+         [0, 0.7, 1.55],
+         [-0.9, 0.3, 1.3],
+         [0.9, 0.3, 1.3]
+        ],
+        "win": "Idris: Terminus. Everybody off.",
+        "win_fr": "Idris : Terminus. Tout le monde descend.",
+        "lose": "Maëlle: It threw us clear. Move!",
+        "lose_fr": "Maëlle : Il nous a jetés sur le côté. Bouge !"
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [-0.1, 0, 8.5],
+         "attack_delay": 5.1
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "harpooner",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "anchor_brute",
+         "position": [1.6, 0, -15.1],
+         "attack_delay": 5.55
+        },
+        {
+         "delay": 2.1,
+         "actor": "harpooner",
+         "position": [0.1, 0, -16.1],
+         "attack_delay": 4.4
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_13",
+         "asset": "bt_crate",
+         "position": [-2.7, 0.5, -12],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_chapel_nave"
+    },
+    {
+     "id": "bt_chapel_nave",
+     "duration": 8.5,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "bell_acolyte",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 3.8
+      },
+      {
+       "delay": 1.6,
+       "actor": "drowned_walker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.75
+      },
+      {
+       "delay": 2.8,
+       "actor": "bell_acolyte",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.5
+      }
+     ],
+     "objective": "SILENCE THE CHOIR",
+     "objective_fr": "FAITES TAIRE LE CHŒUR",
+     "dialogue": "Maëlle: They're singing the shipping forecast.",
+     "dialogue_fr": "Maëlle : Ils chantent la météo marine.",
+     "waves": [
+      {
+       "stand": [-1.2, 1.7, -2],
+       "look": [6.99, 1.35, -7.74],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [3.47, 0, -6.83],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "bell_acolyte",
+         "position": [5.3, 0, -5.08],
+         "attack_delay": 4.15
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [5.15, 0, -6.35],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 3.7,
+         "targets_civilian": true
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "drowned_walker",
+         "position": [-2.3, 0, -12.9],
+         "attack_delay": 4.4
+        }
+       ],
+       "civilian": {
+        "actor_id": "islander_keeper",
+        "position": [1.5, 0, -12.1],
+        "deadline": 6.8,
+        "dialogue": "The bell isn't ours. It never was!",
+        "dialogue_fr": "Cette cloche n'est pas à nous. Elle ne l'a jamais été !"
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "bell_acolyte",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 3.8
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-0.1, 0, 8.5],
+         "attack_delay": 4.4
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_14",
+         "asset": "bt_crate",
+         "position": [2.6, 0.5, 7],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, 4.5],
+       "look": [0.0, 1.35, -5.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "champion_choir",
+         "position": [0.0, 0, -9.2],
+         "attack_delay": 5.0
+        }
+       ],
+       "seconds": 4.2,
+       "dialogue": "Idris: That one's conducting. Take it down!",
+       "dialogue_fr": "Idris : C'est lui qui dirige. Abats-le !",
+       "objective": "STOP THE CHOIRMASTER",
+       "objective_fr": "ARRÊTEZ LE MAÎTRE DE CHŒUR"
+      }
+     ],
+     "next": "bt_belfry_battle"
+    },
+    {
+     "id": "bt_belfry_battle",
+     "duration": 60,
+     "style": "roof",
+     "environment": {
+      "style": "roof"
+     },
+     "rail": {
+      "x": 0,
+      "y": 1.8,
+      "z": 7.4,
+      "sweep": 0
+     },
+     "spawns": [],
+     "objective": "SILENCE THE BELLRINGER",
+     "objective_fr": "FAITES TAIRE LE SONNEUR",
+     "dialogue": "Maëlle: The mouth in its chest! When it rings, shoot the bronze out of the air!",
+     "dialogue_fr": "Maëlle : La bouche dans sa poitrine ! Quand il sonne, abats ce qu'il lance !",
+     "type": "boss",
+     "boss": "bellringer",
+     "timing_mode": "dynamic_until_defeated",
+     "post_defeat_hold_seconds": 1.2,
+     "next": "chapter_complete",
+     "entrance": {
+      "at": [0, 0, 15.2],
+      "yaw": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "black_tide_03",
    "style": "mansion",
    "start": "bt_causeway",
    "boss": "lamp_widow",
-   "rescues_expected": 2,
+   "rescues_expected": 3,
    "title": "DEAD LIGHT",
    "title_fr": "LUMIÈRE MORTE",
    "intro": "The lamp is burning again, but the wrong way round: it shines inward, down the stairwell. Every drowned thing on the island is climbing toward it.",
@@ -1132,7 +4249,77 @@
        "text": "Two hundred and twelve steps, then.",
        "text_fr": "Alors ce sera deux cent douze marches."
       }
-     }
+     },
+     "waves": [
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, -12.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "reef_crab",
+         "position": [-1.6, 0, -11.4],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "night_ray",
+         "position": [1.6, 2.6, -12.6],
+         "attack_delay": 3.85
+        },
+        {
+         "delay": 2.1,
+         "actor": "reef_crab",
+         "position": [0.1, 0, -13.6],
+         "attack_delay": 4.3
+        },
+        {
+         "delay": 3.05,
+         "actor": "drowned_walker",
+         "position": [-2.3, 0, -11.4],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Idris: The tide's coming over the stones!",
+       "dialogue_fr": "Idris : La marée passe par-dessus les pierres !"
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "harpooner",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 4.4
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_15",
+         "asset": "bt_crate",
+         "position": [-2.6, 0.5, -11],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "bt_service_lift",
@@ -1202,7 +4389,77 @@
       "dialogue": "I answered the signal. I shouldn't have answered.",
       "dialogue_fr": "J'ai répondu au signal. Je n'aurais pas dû répondre."
      },
-     "next": "bt_lens_workshop"
+     "next": "bt_lens_workshop",
+     "waves": [
+      {
+       "stand": [1.2, 1.7, -1.5],
+       "look": [-6.46, 1.35, -7.93],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-4.07, 0, -4.25],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [-2.88, 0, -6.59],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "harpooner",
+         "position": [-4.03, 0, -6.0],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Maëlle: Behind the machinery!",
+       "dialogue_fr": "Maëlle : Derrière les machines !"
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "anchor_brute",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 5.55
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "anchor_brute",
+         "position": [-2.3, 0, -12.9],
+         "attack_delay": 5.2
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_16",
+         "asset": "bt_crate",
+         "position": [2.6, 0.5, -11],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "bt_spiral_stairs",
@@ -1278,7 +4535,65 @@
       "dialogue": "Don't look at the light! Whatever you do, don't look!",
       "dialogue_fr": "Ne regardez pas la lumière ! Surtout, ne regardez pas !"
      },
-     "next": "bt_lens_workshop"
+     "next": "bt_lens_workshop",
+     "waves": [
+      {
+       "stand": [0.2, 1.7, -0.5],
+       "look": [0.2, 1.35, -10.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "night_ray",
+         "position": [-1.4, 2.2, -9.9],
+         "attack_delay": 3.5
+        },
+        {
+         "delay": 1.15,
+         "actor": "spore_drifter",
+         "position": [1.8, 1.9, -11.1],
+         "attack_delay": 4.25
+        },
+        {
+         "delay": 2.1,
+         "actor": "night_ray",
+         "position": [0.3, 2.9, -12.1],
+         "attack_delay": 4.2
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -1.5],
+       "look": [0.0, 1.35, -11.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -10.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -12.1],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -13.1],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "bell_acolyte",
+         "position": [-2.3, 0, -10.9],
+         "attack_delay": 3.8
+        }
+       ],
+       "dialogue": "Idris: Up. Always up.",
+       "dialogue_fr": "Idris : On monte. Toujours."
+      }
+     ]
     },
     {
      "id": "bt_lens_workshop",
@@ -1363,7 +4678,59 @@
        "text": "Back down, through the flooded cellar.",
        "text_fr": "Il faut redescendre par la cave inondée."
       }
-     }
+     },
+     "waves": [
+      {
+       "stand": [0.4, 1.7, -1.5],
+       "look": [0.4, 1.35, -11.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "harpooner",
+         "position": [-1.2, 0, -10.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [2.0, 0, -12.1],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.5, 0, -13.1],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.4, 1.7, -2.5],
+       "look": [0.4, 1.35, -12.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.2, 0, -11.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "husk_diver",
+         "position": [2.0, 0, -13.1],
+         "attack_delay": 5.35
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.5, 0, -14.1],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Maëlle: Divers. Shoot the lamp on the chest, not the helmet!",
+       "dialogue_fr": "Maëlle : Des scaphandriers. Vise la lampe du torse, pas le casque !"
+      }
+     ]
     },
     {
      "id": "bt_chart_room",
@@ -1430,7 +4797,77 @@
        "position": [0.2, 1.1, -9]
       }
      ],
-     "next": "bt_gallery_watch"
+     "waves": [
+      {
+       "stand": [0.6, 1.7, -0.5],
+       "look": [-6.47, 1.35, -7.57],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-4.55, 0, -3.84],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "bell_acolyte",
+         "position": [-3.16, 0, -6.07],
+         "attack_delay": 4.15
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-4.36, 0, -5.58],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Maëlle: Left wall!",
+       "dialogue_fr": "Maëlle : Mur de gauche !"
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, -12.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, -11.4],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -12.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [0.1, 0, -13.6],
+         "attack_delay": 5.1
+        },
+        {
+         "delay": 3.05,
+         "actor": "husk_diver",
+         "position": [-2.3, 0, -11.4],
+         "attack_delay": 5.0
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_17",
+         "asset": "bt_crate",
+         "position": [-2.6, 0.5, -9],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_signal_room"
     },
     {
      "id": "bt_flooded_cellar",
@@ -1498,6 +4935,584 @@
      "objective_fr": "TRAVERSEZ LA CAVE",
      "dialogue": "Idris: Water's rising. So are they.",
      "dialogue_fr": "Idris : L'eau monte. Eux aussi.",
+     "waves": [
+      {
+       "stand": [0.0, 1.6, -1],
+       "look": [0.0, 1.35, -11.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "eel_lurker",
+         "position": [-1.6, 0, -10.4],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "eel_lurker",
+         "position": [1.6, 0, -11.6],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "reef_crab",
+         "position": [0.1, 0, -12.6],
+         "attack_delay": 4.3
+        }
+       ],
+       "dialogue": "Idris: Something under the water. Someone. Something.",
+       "dialogue_fr": "Idris : Quelque chose sous l'eau. Quelqu'un. Quelque chose."
+      },
+      {
+       "stand": [0.0, 1.6, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "reef_crab",
+         "position": [-1.6, 0, -12.4],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -13.6],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "eel_lurker",
+         "position": [0.1, 0, -14.6],
+         "attack_delay": 4.3
+        },
+        {
+         "delay": 3.05,
+         "actor": "anchor_brute",
+         "position": [-2.3, 0, -12.4],
+         "attack_delay": 5.2
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_18",
+         "asset": "bt_crate",
+         "position": [2.6, 0.5, -10],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_signal_room"
+    },
+    {
+     "id": "bt_signal_room",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "bell_acolyte",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 3.8
+      },
+      {
+       "delay": 1.6,
+       "actor": "harpooner",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.05
+      }
+     ],
+     "objective": "CHOOSE THE WAY UP, THEN HOLD",
+     "objective_fr": "CHOISISSEZ LA MONTÉE, PUIS TENEZ",
+     "dialogue": "Idris: Left, through the clockwork. Right, outside, by the rookery. I'll try to raise the coast while you hold.",
+     "dialogue_fr": "Idris : À gauche, par l'horlogerie. À droite, dehors, par la falaise. J'essaie de joindre la côte, couvre-moi.",
+     "route_condition": {
+      "kind": "target_choice",
+      "success_target": "bt_lever_clock",
+      "failure_target": "bt_lever_cliff",
+      "requires_resolution": true
+     },
+     "breakables": [
+      {
+       "asset": "c03_elevator_route_switch",
+       "position": [-2.4, 1.5, -10.5],
+       "health": 1,
+       "pickup": "",
+       "id": "bt_lever_clock_target",
+       "route_target": "bt_lever_clock",
+       "score": 0
+      },
+      {
+       "asset": "c03_elevator_route_switch",
+       "position": [2.4, 1.5, -10.5],
+       "health": 1,
+       "pickup": "",
+       "id": "bt_lever_cliff_target",
+       "route_target": "bt_lever_cliff",
+       "score": 0
+      }
+     ],
+     "waves": [
+      {
+       "stand": [1.4, 1.7, -1.5],
+       "look": [-7.26, 1.35, -6.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-4.96, 0, -3.69],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-4.2, 0, -6.21],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-5.23, 0, -5.42],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -2.5],
+       "look": [0.0, 1.35, -12.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "bell_acolyte",
+         "position": [-1.6, 0, -11.9],
+         "attack_delay": 3.8
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -13.1],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -14.1],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -11.9],
+         "attack_delay": 3.7
+        }
+       ],
+       "dialogue": "Idris: It's answering. That isn't the coast.",
+       "dialogue_fr": "Idris : Ça répond. Ce n'est pas la côte.",
+       "dark": true
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "husk_diver",
+         "position": [-0.1, 0, 8.5],
+         "attack_delay": 5.7
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, 5],
+       "look": [0.0, 1.35, -5.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "champion_anchor",
+         "position": [0.0, 0, -8.7],
+         "attack_delay": 5.0
+        }
+       ],
+       "seconds": 4.4,
+       "dialogue": "Maëlle: The twin anchors! Give it room!",
+       "dialogue_fr": "Maëlle : Les deux ancres ! Laisse-lui de la place !",
+       "objective": "STOP THE ANCHOR BEARER",
+       "objective_fr": "ARRÊTEZ LE PORTEUR D'ANCRE"
+      }
+     ],
+     "next_success": "bt_clockwork",
+     "next_failure": "bt_rookery",
+     "transition": {
+      "success": {
+       "title": "THE CLOCKWORK",
+       "title_fr": "L'HORLOGERIE",
+       "text": "The gears start turning. Backwards.",
+       "text_fr": "Les engrenages repartent. À l'envers."
+      },
+      "failure": {
+       "title": "THE ROOKERY",
+       "title_fr": "LA CORNICHE",
+       "text": "Wind, wings and a very long drop.",
+       "text_fr": "Du vent, des ailes et beaucoup de vide."
+      }
+     }
+    },
+    {
+     "id": "bt_clockwork",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "net_runner",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 3.7
+      },
+      {
+       "delay": 1.6,
+       "actor": "harpooner",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.05
+      },
+      {
+       "delay": 2.8,
+       "actor": "drowned_walker",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 5.1
+      }
+     ],
+     "objective": "CLIMB PAST THE CLOCKWORK",
+     "objective_fr": "PASSEZ L'HORLOGERIE",
+     "dialogue": "Maëlle: Mind your sleeves.",
+     "dialogue_fr": "Maëlle : Attention à tes manches.",
+     "waves": [
+      {
+       "stand": [-1.2, 1.7, -2],
+       "look": [6.68, 1.35, -8.16],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [3.21, 0, -7.07],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [5.26, 0, -5.42],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "bell_acolyte",
+         "position": [4.92, 0, -6.68],
+         "attack_delay": 4.5
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 4.09, -11.0],
+       "spawns": [],
+       "dialogue": "Idris: The counterweight!",
+       "dialogue_fr": "Idris : Le contrepoids !",
+       "objective": "BREAK THE COUNTERWEIGHT",
+       "objective_fr": "DÉTRUISEZ LE CONTREPOIDS",
+       "menace": {
+        "kind": "bell",
+        "from": [0, 6.6, -15],
+        "seconds": 6.2,
+        "marks": [
+         [-0.9, -0.7, 1.35],
+         [0.9, -0.7, 1.35],
+         [0, 0.4, 1.2]
+        ],
+        "win": "Maëlle: That's one way to stop a clock.",
+        "win_fr": "Maëlle : Voilà comment on arrête une horloge.",
+        "lose": "Idris: My ears... keep going!",
+        "lose_fr": "Idris : Mes oreilles... continue !"
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "harpooner",
+         "position": [1.6, 0, -15.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "husk_diver",
+         "position": [0.1, 0, -16.1],
+         "attack_delay": 5.7
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -13.9],
+         "attack_delay": 3.7
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_19",
+         "asset": "bt_crate",
+         "position": [2.7, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_gallery_watch"
+    },
+    {
+     "id": "bt_rookery",
+     "duration": 8.5,
+     "style": "roof",
+     "environment": {
+      "style": "roof"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "night_ray",
+       "position": [-1.6, 2.2, -10.0],
+       "attack_delay": 3.5
+      },
+      {
+       "delay": 1.6,
+       "actor": "night_ray",
+       "position": [1.6, 2.6, -11.2],
+       "attack_delay": 3.85
+      },
+      {
+       "delay": 2.8,
+       "actor": "spore_drifter",
+       "position": [0.1, 1.3, -12.2],
+       "attack_delay": 4.6
+      }
+     ],
+     "objective": "CROSS THE LEDGE",
+     "objective_fr": "TRAVERSEZ LA CORNICHE",
+     "dialogue": "Idris: Don't look down. Don't look up either.",
+     "dialogue_fr": "Idris : Ne regarde pas en bas. Ni en haut, d'ailleurs.",
+     "waves": [
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, -12.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "night_ray",
+         "position": [-1.6, 2.2, -11.4],
+         "attack_delay": 3.5
+        },
+        {
+         "delay": 1.15,
+         "actor": "night_ray",
+         "position": [1.6, 2.6, -12.6],
+         "attack_delay": 3.85
+        },
+        {
+         "delay": 2.1,
+         "actor": "night_ray",
+         "position": [0.1, 2.9, -13.6],
+         "attack_delay": 4.2
+        },
+        {
+         "delay": 3.05,
+         "actor": "night_ray",
+         "position": [-2.3, 2.2, -11.4],
+         "attack_delay": 3.5
+        }
+       ],
+       "dialogue": "Maëlle: We've upset the parents.",
+       "dialogue_fr": "Maëlle : On a contrarié les parents."
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 3.7,
+         "targets_civilian": true
+        },
+        {
+         "delay": 1.15,
+         "actor": "harpooner",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 4.4
+        }
+       ],
+       "civilian": {
+        "actor_id": "islander_miner",
+        "position": [1.5, 0, -12.1],
+        "deadline": 6.8,
+        "dialogue": "I came up for air! There's a whole station down there!",
+        "dialogue_fr": "Je suis monté respirer ! Il y a une station entière, là-dessous !"
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -5],
+       "look": [0.0, 1.35, -15.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "night_ray",
+         "position": [-1.6, 2.2, -14.4],
+         "attack_delay": 3.5
+        },
+        {
+         "delay": 1.15,
+         "actor": "spore_drifter",
+         "position": [1.6, 1.9, -15.6],
+         "attack_delay": 4.25
+        },
+        {
+         "delay": 2.1,
+         "actor": "anchor_brute",
+         "position": [0.1, 0, -16.6],
+         "attack_delay": 5.9
+        },
+        {
+         "delay": 3.05,
+         "actor": "harpooner",
+         "position": [-2.3, 0, -14.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 4.0,
+         "actor": "night_ray",
+         "position": [2.2, 2.6, -15.6],
+         "attack_delay": 3.85
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_20",
+         "asset": "bt_crate",
+         "position": [-2.7, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
      "next": "bt_gallery_watch"
     },
     {
@@ -1593,7 +5608,41 @@
      "entrance": {
       "at": [-7.9, 0, 8.7],
       "yaw": -46
-     }
+     },
+     "waves": [
+      {
+       "stand": [0.0, 1.8, -2.5],
+       "look": [0.0, 1.35, -12.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "night_ray",
+         "position": [-1.6, 2.2, -11.9],
+         "attack_delay": 3.5
+        },
+        {
+         "delay": 1.15,
+         "actor": "bell_acolyte",
+         "position": [1.6, 0, -13.1],
+         "attack_delay": 4.15
+        },
+        {
+         "delay": 2.1,
+         "actor": "night_ray",
+         "position": [0.1, 2.9, -14.1],
+         "attack_delay": 4.2
+        },
+        {
+         "delay": 3.05,
+         "actor": "bell_acolyte",
+         "position": [-2.3, 0, -11.9],
+         "attack_delay": 3.8
+        }
+       ],
+       "dialogue": "Maëlle: She's right above us.",
+       "dialogue_fr": "Maëlle : Elle est juste au-dessus."
+      }
+     ]
     },
     {
      "id": "bt_lamp_widow_battle",
@@ -1626,7 +5675,1726 @@
    ]
   },
   {
-   "id": "black_tide_03",
+   "id": "black_tide_04",
+   "style": "sewer",
+   "start": "bt_dry_dock",
+   "boss": "deep_diver",
+   "rescues_expected": 0,
+   "title": "THE STATION BELOW",
+   "title_fr": "LA STATION D'EN BAS",
+   "intro": "Under the lamp room, a lift nobody drew on any plan. It goes down two hundred metres, to the people who first answered the sea.",
+   "intro_fr": "Sous la lanterne, un ascenseur qui n'est sur aucun plan. Il descend de deux cents mètres, chez ceux qui ont répondu les premiers à la mer.",
+   "nodes": [
+    {
+     "id": "bt_dry_dock",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "harpooner",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.05
+      },
+      {
+       "delay": 2.8,
+       "actor": "husk_diver",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 5.7
+      }
+     ],
+     "objective": "CROSS THE DRY DOCK",
+     "objective_fr": "TRAVERSEZ LA CALE SÈCHE",
+     "dialogue": "Maëlle: A submarine base. Under a lighthouse. Nobody thought to mention it.",
+     "dialogue_fr": "Maëlle : Une base sous-marine. Sous un phare. Et personne n'en a parlé.",
+     "waves": [
+      {
+       "stand": [0.8, 1.7, -2],
+       "look": [-5.89, 1.35, -9.43],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-4.17, 0, -5.6],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-2.67, 0, -7.76],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-3.89, 0, -7.33],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 3.72, -11.0],
+       "spawns": [],
+       "dialogue": "Idris: Load on the hook! It's coming down!",
+       "dialogue_fr": "Idris : La charge, au crochet ! Elle arrive !",
+       "objective": "BREAK THE LOAD TO CLEAR THE GANGWAY",
+       "objective_fr": "BRISEZ LA CHARGE POUR DÉGAGER LA PASSERELLE",
+       "menace": {
+        "kind": "container",
+        "from": [0, 6.0, -18],
+        "seconds": 6.6,
+        "marks": [
+         [-1.8, 0.5, 1.5],
+         [1.8, 0.5, 1.5],
+         [-0.9, -0.6, 1.5],
+         [0.9, -0.6, 1.5],
+         [0, 0.7, 1.5]
+        ],
+        "win": "Maëlle: Clear! Aboard the submarine!",
+        "win_fr": "Maëlle : Dégagé ! À bord du sous-marin !",
+        "lose": "Idris: It took the gangway. The crew door, then.",
+        "lose_fr": "Idris : La passerelle est fichue. Par la porte de l'équipage."
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -4],
+       "look": [0.0, 1.35, -14.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -13.4],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -14.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "harpooner",
+         "position": [0.1, 0, -15.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -13.4],
+         "attack_delay": 3.7
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_21",
+         "asset": "bt_crate",
+         "position": [2.7, 0.5, -12.5],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next_success": "bt_submarine",
+     "next_failure": "bt_mess_hall",
+     "transition": {
+      "success": {
+       "title": "ALL ABOARD",
+       "title_fr": "EMBARQUEMENT",
+       "text": "The hatch is open. So is something else.",
+       "text_fr": "L'écoutille est ouverte. Autre chose aussi."
+      },
+      "failure": {
+       "title": "CREW ONLY",
+       "title_fr": "RÉSERVÉ AU PERSONNEL",
+       "text": "The crew door leads to the mess.",
+       "text_fr": "La porte de l'équipage mène au réfectoire."
+      }
+     }
+    },
+    {
+     "id": "bt_submarine",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "net_runner",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 3.7
+      },
+      {
+       "delay": 1.6,
+       "actor": "drowned_walker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.75
+      },
+      {
+       "delay": 2.8,
+       "actor": "eel_lurker",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.3
+      }
+     ],
+     "objective": "GO THROUGH THE BOAT",
+     "objective_fr": "TRAVERSEZ LE SOUS-MARIN",
+     "dialogue": "Idris: Close quarters. Short bursts.",
+     "dialogue_fr": "Idris : C'est étroit. Tirs courts.",
+     "waves": [
+      {
+       "stand": [1.0, 1.7, -1.5],
+       "look": [-6.19, 1.35, -8.45],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-3.77, 0, -4.33],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-2.43, 0, -6.59],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-3.62, 0, -6.07],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Maëlle: The bunks!",
+       "dialogue_fr": "Maëlle : Les couchettes !"
+      },
+      {
+       "stand": [0.0, 1.7, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "eel_lurker",
+         "position": [1.6, 0, -13.6],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -14.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "drowned_walker",
+         "position": [-2.3, 0, -12.4],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Idris: Battle lights are out!",
+       "dialogue_fr": "Idris : L'éclairage de combat est mort !",
+       "dark": true
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [-0.1, 0, 8.5],
+         "attack_delay": 5.1
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -5],
+       "look": [0.0, 1.35, -15.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -14.4],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "anchor_brute",
+         "position": [1.6, 0, -15.6],
+         "attack_delay": 5.55
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_22",
+         "asset": "bt_crate",
+         "position": [-2.4, 0.5, -12],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_specimen_lab"
+    },
+    {
+     "id": "bt_mess_hall",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "net_runner",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.05
+      },
+      {
+       "delay": 2.8,
+       "actor": "drowned_walker",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 5.1
+      }
+     ],
+     "objective": "DINNER IS OVER",
+     "objective_fr": "LE REPAS EST TERMINÉ",
+     "dialogue": "Maëlle: Sixty years at the same table.",
+     "dialogue_fr": "Maëlle : Soixante ans à la même table.",
+     "waves": [
+      {
+       "stand": [1.4, 1.7, -1.5],
+       "look": [-7.08, 1.35, -6.8],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-4.88, 0, -3.91],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [-4.03, 0, -6.4],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [-5.09, 0, -5.65],
+         "attack_delay": 5.1
+        }
+       ]
+      },
+      {
+       "stand": [-1.4, 1.7, -1.5],
+       "look": [7.08, 1.35, -6.8],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "eel_lurker",
+         "position": [3.52, 0, -6.08],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [5.3, 0, -4.23],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [5.17, 0, -5.51],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 3.7,
+         "targets_civilian": true
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 4.4
+        }
+       ],
+       "civilian": {
+        "actor_id": "islander_miner",
+        "position": [1.5, 0, -12.1],
+        "deadline": 6.8,
+        "dialogue": "They let me cook. I didn't ask what!",
+        "dialogue_fr": "Ils m'ont laissé cuisiner. Je n'ai pas demandé quoi !"
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "harpooner",
+         "position": [1.6, 0, -15.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "husk_diver",
+         "position": [0.1, 0, -16.1],
+         "attack_delay": 5.7
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_23",
+         "asset": "bt_crate",
+         "position": [2.6, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_specimen_lab"
+    },
+    {
+     "id": "bt_specimen_lab",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "spore_drifter",
+       "position": [-1.6, 1.5, -10.0],
+       "attack_delay": 3.9
+      },
+      {
+       "delay": 1.6,
+       "actor": "eel_lurker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 3.95
+      },
+      {
+       "delay": 2.8,
+       "actor": "spore_drifter",
+       "position": [0.1, 1.3, -12.2],
+       "attack_delay": 4.6
+      }
+     ],
+     "objective": "SHOOT THE VENTILATION BREAKER",
+     "objective_fr": "TIREZ SUR LE DISJONCTEUR",
+     "dialogue": "Idris: That breaker opens the vents. The other way out is the freezer.",
+     "dialogue_fr": "Idris : Ce disjoncteur ouvre la ventilation. L'autre sortie, c'est la chambre froide.",
+     "breakable": {
+      "asset": "c03_elevator_route_switch",
+      "position": [2.4, 1.5, -10.5],
+      "health": 3,
+      "pickup": "medal"
+     },
+     "waves": [
+      {
+       "stand": [1.2, 1.7, -1.5],
+       "look": [-6.99, 1.35, -7.24],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "eel_lurker",
+         "position": [-4.94, 0, -4.24],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "spore_drifter",
+         "position": [-3.96, 1.9, -6.68],
+         "attack_delay": 4.25
+        },
+        {
+         "delay": 2.1,
+         "actor": "eel_lurker",
+         "position": [-5.06, 0, -5.98],
+         "attack_delay": 4.3
+        }
+       ],
+       "dialogue": "Maëlle: The tanks on the left are empty. They weren't a second ago.",
+       "dialogue_fr": "Maëlle : Les cuves de gauche sont vides. Elles ne l'étaient pas à l'instant."
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "spore_drifter",
+         "position": [1.6, 1.5, 7.4],
+         "attack_delay": 3.9
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "spore_drifter",
+         "position": [-0.1, 1.3, 8.5],
+         "attack_delay": 4.6
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [2.3, 0, 7.4],
+         "attack_delay": 3.7
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -2.5],
+       "look": [0.0, 1.35, -12.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -11.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "spore_drifter",
+         "position": [1.6, 1.9, -13.1],
+         "attack_delay": 4.25
+        },
+        {
+         "delay": 2.1,
+         "actor": "eel_lurker",
+         "position": [0.1, 0, -14.1],
+         "attack_delay": 4.3
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_24",
+         "asset": "bt_crate",
+         "position": [-2.7, 0.5, -11],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next_success": "bt_vent_shaft",
+     "next_failure": "bt_cold_store",
+     "transition": {
+      "success": {
+       "title": "INTO THE VENTS",
+       "title_fr": "DANS LA VENTILATION",
+       "text": "The ventilation door unlocks.",
+       "text_fr": "La porte de la ventilation se déverrouille."
+      },
+      "failure": {
+       "title": "COLD STORAGE",
+       "title_fr": "CHAMBRE FROIDE",
+       "text": "The vents stay shut. The freezer hums.",
+       "text_fr": "La ventilation reste fermée. La chambre froide ronronne."
+      }
+     }
+    },
+    {
+     "id": "bt_cold_store",
+     "duration": 8.5,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "drowned_walker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.75
+      },
+      {
+       "delay": 2.8,
+       "actor": "husk_diver",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 5.7
+      }
+     ],
+     "objective": "CROSS THE FREEZER",
+     "objective_fr": "TRAVERSEZ LA CHAMBRE FROIDE",
+     "dialogue": "Maëlle: Read the labels. These are names.",
+     "dialogue_fr": "Maëlle : Lis les étiquettes. Ce sont des noms.",
+     "waves": [
+      {
+       "stand": [-1.1, 1.7, -1.5],
+       "look": [6.99, 1.35, -7.38],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [2.68, 0, -5.83],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [4.67, 0, -4.11],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [4.37, 0, -5.37],
+         "attack_delay": 5.1
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -13.6],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -14.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "husk_diver",
+         "position": [-2.3, 0, -12.4],
+         "attack_delay": 5.0
+        }
+       ],
+       "dialogue": "Idris: Power's dropping!",
+       "dialogue_fr": "Idris : Le courant chute !",
+       "dark": true
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "husk_diver",
+         "position": [1.6, 0, -15.1],
+         "attack_delay": 5.35
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [0.1, 0, -16.1],
+         "attack_delay": 5.1
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -13.9],
+         "attack_delay": 3.7
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_25",
+         "asset": "bt_crate",
+         "position": [2.6, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_archive"
+    },
+    {
+     "id": "bt_vent_shaft",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "night_ray",
+       "position": [-1.6, 2.2, -10.0],
+       "attack_delay": 3.5
+      },
+      {
+       "delay": 1.6,
+       "actor": "night_ray",
+       "position": [1.6, 2.6, -11.2],
+       "attack_delay": 3.85
+      },
+      {
+       "delay": 2.8,
+       "actor": "spore_drifter",
+       "position": [0.1, 1.3, -12.2],
+       "attack_delay": 4.6
+      }
+     ],
+     "objective": "FOLLOW THE AIR",
+     "objective_fr": "SUIVEZ L'AIR",
+     "dialogue": "Idris: Warm air. It's breathing.",
+     "dialogue_fr": "Idris : De l'air chaud. Ça respire.",
+     "waves": [
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, -12.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -11.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "night_ray",
+         "position": [1.6, 2.6, -12.6],
+         "attack_delay": 3.85
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -13.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "night_ray",
+         "position": [-2.3, 2.2, -11.4],
+         "attack_delay": 3.5
+        }
+       ],
+       "dialogue": "Maëlle: Out of the fans!",
+       "dialogue_fr": "Maëlle : Ils sortent des ventilateurs !"
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "eel_lurker",
+         "position": [-0.1, 0, 8.5],
+         "attack_delay": 4.3
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [2.3, 0, 7.4],
+         "attack_delay": 3.7
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "spore_drifter",
+         "position": [1.6, 1.9, -15.1],
+         "attack_delay": 4.25
+        },
+        {
+         "delay": 2.1,
+         "actor": "harpooner",
+         "position": [0.1, 0, -16.1],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "spore_drifter",
+         "position": [-2.3, 1.5, -13.9],
+         "attack_delay": 3.9
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_26",
+         "asset": "bt_crate",
+         "position": [-2.6, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_archive"
+    },
+    {
+     "id": "bt_archive",
+     "duration": 8.5,
+     "style": "mansion",
+     "environment": {
+      "style": "mansion"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "bell_acolyte",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.15
+      }
+     ],
+     "objective": "CHOOSE A BULKHEAD, THEN HOLD",
+     "objective_fr": "CHOISISSEZ UNE CLOISON, PUIS TENEZ",
+     "dialogue": "Idris: Left, the furnace. Right, the glass gallery. Every file here has our names in it.",
+     "dialogue_fr": "Idris : À gauche, la chaufferie. À droite, la galerie de verre. Nos noms sont dans tous ces dossiers.",
+     "route_condition": {
+      "kind": "target_choice",
+      "success_target": "bt_lever_furnace",
+      "failure_target": "bt_lever_glass",
+      "requires_resolution": true
+     },
+     "breakables": [
+      {
+       "asset": "c03_elevator_route_switch",
+       "position": [-2.4, 1.5, -10.5],
+       "health": 1,
+       "pickup": "",
+       "id": "bt_lever_furnace_target",
+       "route_target": "bt_lever_furnace",
+       "score": 0
+      },
+      {
+       "asset": "c03_elevator_route_switch",
+       "position": [2.4, 1.5, -10.5],
+       "health": 1,
+       "pickup": "",
+       "id": "bt_lever_glass_target",
+       "route_target": "bt_lever_glass",
+       "score": 0
+      }
+     ],
+     "waves": [
+      {
+       "stand": [1.2, 1.7, -1.5],
+       "look": [-6.68, 1.35, -7.66],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-4.32, 0, -4.19],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-3.21, 0, -6.57],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-4.35, 0, -5.93],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "bell_acolyte",
+         "position": [1.6, 0, -13.6],
+         "attack_delay": 4.15
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -14.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "drowned_walker",
+         "position": [-2.3, 0, -12.4],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Maëlle: The projector's the only light left!",
+       "dialogue_fr": "Maëlle : Il ne reste que la lumière du projecteur !",
+       "dark": true
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 5.35
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-0.1, 0, 8.5],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 3.7,
+         "targets_civilian": true
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "bell_acolyte",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 4.5
+        }
+       ],
+       "civilian": {
+        "actor_id": "islander_nurse",
+        "position": [1.5, 0, -12.1],
+        "deadline": 6.8,
+        "dialogue": "Don't read the last page. Please don't.",
+        "dialogue_fr": "Ne lisez pas la dernière page. Je vous en prie."
+       }
+      }
+     ],
+     "next_success": "bt_reactor",
+     "next_failure": "bt_deep_gallery",
+     "transition": {
+      "success": {
+       "title": "THE FURNACE",
+       "title_fr": "LA CHAUFFERIE",
+       "text": "Heat rolls through the gap.",
+       "text_fr": "La chaleur passe par l'ouverture."
+      },
+      "failure": {
+       "title": "THE GLASS GALLERY",
+       "title_fr": "LA GALERIE DE VERRE",
+       "text": "Two hundred metres of water, one pane of glass.",
+       "text_fr": "Deux cents mètres d'eau, une seule vitre."
+      }
+     }
+    },
+    {
+     "id": "bt_reactor",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "husk_diver",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 5.0
+      },
+      {
+       "delay": 1.6,
+       "actor": "drowned_walker",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.75
+      },
+      {
+       "delay": 2.8,
+       "actor": "net_runner",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 4.4
+      }
+     ],
+     "objective": "CROSS THE FURNACE",
+     "objective_fr": "TRAVERSEZ LA CHAUFFERIE",
+     "dialogue": "Maëlle: They're feeding it. With what?",
+     "dialogue_fr": "Maëlle : Ils l'alimentent. Avec quoi ?",
+     "waves": [
+      {
+       "stand": [-1, 1.7, -2],
+       "look": [6.43, 1.35, -8.69],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [2.16, 0, -6.56],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "harpooner",
+         "position": [4.32, 0, -5.06],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [3.88, 0, -6.29],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "spore_drifter",
+         "position": [-1.6, 1.5, -12.4],
+         "attack_delay": 3.9
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -13.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "spore_drifter",
+         "position": [0.1, 1.3, -14.6],
+         "attack_delay": 4.6
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -12.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 4.0,
+         "actor": "spore_drifter",
+         "position": [2.2, 1.9, -13.6],
+         "attack_delay": 4.25
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "anchor_brute",
+         "position": [1.6, 0, -15.1],
+         "attack_delay": 5.55
+        },
+        {
+         "delay": 2.1,
+         "actor": "husk_diver",
+         "position": [0.1, 0, -16.1],
+         "attack_delay": 5.7
+        }
+       ],
+       "dialogue": "Idris: Heavy ones. Aim for the chest lamps!",
+       "dialogue_fr": "Idris : Des lourds. Vise les lampes de torse !",
+       "breakables": [
+        {
+         "id": "bt_crate_27",
+         "asset": "bt_crate",
+         "position": [2.7, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_pressure_lock"
+    },
+    {
+     "id": "bt_deep_gallery",
+     "duration": 8.5,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "spore_drifter",
+       "position": [-1.6, 1.5, -10.0],
+       "attack_delay": 3.9
+      },
+      {
+       "delay": 1.6,
+       "actor": "night_ray",
+       "position": [1.6, 2.6, -11.2],
+       "attack_delay": 3.85
+      },
+      {
+       "delay": 2.8,
+       "actor": "spore_drifter",
+       "position": [0.1, 1.3, -12.2],
+       "attack_delay": 4.6
+      }
+     ],
+     "objective": "CROSS THE GLASS GALLERY",
+     "objective_fr": "TRAVERSEZ LA GALERIE DE VERRE",
+     "dialogue": "Idris: Try not to miss.",
+     "dialogue_fr": "Idris : Essaie de ne pas rater.",
+     "waves": [
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, -12.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "eel_lurker",
+         "position": [-1.6, 0, -11.4],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "spore_drifter",
+         "position": [1.6, 1.9, -12.6],
+         "attack_delay": 4.25
+        },
+        {
+         "delay": 2.1,
+         "actor": "eel_lurker",
+         "position": [0.1, 0, -13.6],
+         "attack_delay": 4.3
+        }
+       ],
+       "dialogue": "Maëlle: The floor!",
+       "dialogue_fr": "Maëlle : Le plancher !"
+      },
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 1.35, -11.0],
+       "spawns": [],
+       "dialogue": "Idris: It's coming along the glass!",
+       "dialogue_fr": "Idris : Ça arrive le long de la vitre !",
+       "objective": "DRIVE IT OFF",
+       "objective_fr": "REPOUSSEZ-LE",
+       "menace": {
+        "kind": "tentacle",
+        "from": [0, 0.6, -17],
+        "seconds": 6.4,
+        "marks": [
+         [-1.1, 1.9, 0.9],
+         [1.1, 1.9, 0.9],
+         [0, 2.0, 0.9],
+         [0, 0.8, 1.5]
+        ],
+        "win": "Maëlle: It let go. It let go!",
+        "win_fr": "Maëlle : Il a lâché. Il a lâché !",
+        "lose": "Idris: The glass held. We didn't.",
+        "lose_fr": "Idris : Le verre a tenu. Nous, moins."
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "eel_lurker",
+         "position": [1.6, 0, -15.1],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "husk_diver",
+         "position": [0.1, 0, -16.1],
+         "attack_delay": 5.7
+        },
+        {
+         "delay": 3.05,
+         "actor": "spore_drifter",
+         "position": [-2.3, 1.5, -13.9],
+         "attack_delay": 3.9
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_28",
+         "asset": "bt_crate",
+         "position": [-2.6, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_pressure_lock"
+    },
+    {
+     "id": "bt_pressure_lock",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "husk_diver",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 5.35
+      },
+      {
+       "delay": 2.8,
+       "actor": "drowned_walker",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 5.1
+      }
+     ],
+     "objective": "HOLD UNTIL THE LOCK OPENS",
+     "objective_fr": "TENEZ JUSQU'À L'OUVERTURE DU SAS",
+     "dialogue": "Maëlle: Ninety seconds to equalise. Of course it is.",
+     "dialogue_fr": "Maëlle : Quatre-vingt-dix secondes pour équilibrer. Évidemment.",
+     "waves": [
+      {
+       "stand": [1.2, 1.7, -1.5],
+       "look": [-7.28, 1.35, -6.8],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-5.08, 0, -3.91],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [-4.23, 0, -6.4],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-5.29, 0, -5.65],
+         "attack_delay": 4.4
+        }
+       ],
+       "dialogue": "Idris: The suits! Some of them are full!",
+       "dialogue_fr": "Idris : Les scaphandres ! Certains sont occupés !"
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-0.1, 0, 8.5],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "eel_lurker",
+         "position": [2.3, 0, 7.4],
+         "attack_delay": 3.6
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "eel_lurker",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "husk_diver",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 5.7
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_29",
+         "asset": "bt_crate",
+         "position": [2.6, 0.5, -12],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, 5],
+       "look": [0.0, 1.35, -5.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "champion_eel",
+         "position": [0.0, 0, -8.2],
+         "attack_delay": 5.0
+        }
+       ],
+       "seconds": 4.4,
+       "dialogue": "Maëlle: Back! It's coming up through the floor!",
+       "dialogue_fr": "Maëlle : Recule ! Ça sort du plancher !",
+       "objective": "STOP THE EEL MOTHER",
+       "objective_fr": "ARRÊTEZ LA MÈRE DES ANGUILLES"
+      }
+     ],
+     "next": "bt_moon_pool_battle"
+    },
+    {
+     "id": "bt_moon_pool_battle",
+     "duration": 60,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer"
+     },
+     "rail": {
+      "x": 0,
+      "y": 1.8,
+      "z": 7.4,
+      "sweep": 0
+     },
+     "spawns": [],
+     "objective": "BRING DOWN DIVER ZERO",
+     "objective_fr": "ABATTEZ LE SCAPHANDRIER ZÉRO",
+     "dialogue": "Idris: First man down here. Hit the furnace in his chest!",
+     "dialogue_fr": "Idris : Le premier descendu ici. Vise la chaudière dans sa poitrine !",
+     "type": "boss",
+     "boss": "deep_diver",
+     "timing_mode": "dynamic_until_defeated",
+     "post_defeat_hold_seconds": 1.2,
+     "next": "chapter_complete",
+     "entrance": {
+      "at": [0, 0, 15.2],
+      "yaw": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "black_tide_05",
    "style": "sewer",
    "start": "bt_cable_tunnel",
    "boss": "tideheart",
@@ -1704,7 +7472,77 @@
       "dialogue": "It speaks through the wire. It knows all our names.",
       "dialogue_fr": "Ça parle dans le câble. Ça connaît tous nos noms."
      },
-     "next": "bt_sluice_choice"
+     "next": "bt_sluice_choice",
+     "waves": [
+      {
+       "stand": [0.3, 1.7, -1.5],
+       "look": [0.3, 1.35, -11.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "reef_crab",
+         "position": [-1.3, 0, -10.9],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "eel_lurker",
+         "position": [1.9, 0, -12.1],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "reef_crab",
+         "position": [0.4, 0, -13.1],
+         "attack_delay": 4.3
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "husk_diver",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 5.35
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "spore_drifter",
+         "position": [-2.3, 1.5, -12.9],
+         "attack_delay": 3.9
+        }
+       ],
+       "dialogue": "Maëlle: The cable's pulsing. Like a vein.",
+       "dialogue_fr": "Maëlle : Le câble bat. Comme une veine.",
+       "breakables": [
+        {
+         "id": "bt_crate_30",
+         "asset": "bt_crate",
+         "position": [2.5, 0.5, -11],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "bt_sluice_choice",
@@ -1789,7 +7627,65 @@
        "text": "The machines roar. So does something else.",
        "text_fr": "Les machines rugissent. Autre chose aussi."
       }
-     }
+     },
+     "waves": [
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 1.35, -11.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -10.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -11.6],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "reef_crab",
+         "position": [0.1, 0, -12.6],
+         "attack_delay": 4.3
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -10.4],
+         "attack_delay": 3.7
+        }
+       ],
+       "dialogue": "Idris: The wheel's turning. Hold here!",
+       "dialogue_fr": "Idris : La roue tourne. On tient ici !"
+      },
+      {
+       "stand": [0.0, 1.7, -1.5],
+       "look": [0.0, 1.35, -11.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -10.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "harpooner",
+         "position": [1.6, 0, -12.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "husk_diver",
+         "position": [0.1, 0, -13.1],
+         "attack_delay": 5.7
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "bt_bone_nave",
@@ -1870,7 +7766,77 @@
        "position": [2.7, 2.6, -11]
       }
      ],
-     "next": "bt_coral_ward"
+     "next": "bt_coral_ward",
+     "waves": [
+      {
+       "stand": [0.2, 1.7, -2],
+       "look": [0.2, 1.35, -12.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "bell_acolyte",
+         "position": [-1.4, 0, -11.4],
+         "attack_delay": 3.8
+        },
+        {
+         "delay": 1.15,
+         "actor": "spore_drifter",
+         "position": [1.8, 1.9, -12.6],
+         "attack_delay": 4.25
+        },
+        {
+         "delay": 2.1,
+         "actor": "bell_acolyte",
+         "position": [0.3, 0, -13.6],
+         "attack_delay": 4.5
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -4],
+       "look": [0.0, 1.35, -14.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -13.4],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "anchor_brute",
+         "position": [1.6, 0, -14.6],
+         "attack_delay": 5.55
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -15.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "bell_acolyte",
+         "position": [-2.3, 0, -13.4],
+         "attack_delay": 3.8
+        }
+       ],
+       "dialogue": "Maëlle: It built a church. Out of whales.",
+       "dialogue_fr": "Maëlle : Il s'est bâti une église. Avec des baleines.",
+       "breakables": [
+        {
+         "id": "bt_crate_31",
+         "asset": "bt_crate",
+         "position": [-2.6, 0.5, -11],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "bt_pump_hall",
@@ -1948,7 +7914,75 @@
        "spawn_pickup_on_break": true
       }
      ],
-     "next": "bt_coral_ward"
+     "next": "bt_coral_ward",
+     "waves": [
+      {
+       "stand": [1, 1.7, -1.5],
+       "look": [-5.95, 1.35, -8.69],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-4.09, 0, -4.93],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "husk_diver",
+         "position": [-2.66, 0, -7.14],
+         "attack_delay": 5.35
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [-3.87, 0, -6.66],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -2.5],
+       "look": [0.0, 1.35, -12.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -11.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "harpooner",
+         "position": [1.6, 0, -13.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -14.1],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "husk_diver",
+         "position": [-2.3, 0, -11.9],
+         "attack_delay": 5.0
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_32",
+         "asset": "bt_crate",
+         "position": [2.7, 0.5, -11],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "bt_coral_ward",
@@ -2024,6 +8058,648 @@
       "dialogue": "Leave me the flare. No? Then help me walk.",
       "dialogue_fr": "Laissez-moi la fusée. Non ? Alors aidez-moi à marcher."
      },
+     "waves": [
+      {
+       "stand": [0.0, 1.7, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "spore_drifter",
+         "position": [-1.6, 1.5, -12.4],
+         "attack_delay": 3.9
+        },
+        {
+         "delay": 1.15,
+         "actor": "drowned_walker",
+         "position": [1.6, 0, -13.6],
+         "attack_delay": 4.75
+        },
+        {
+         "delay": 2.1,
+         "actor": "spore_drifter",
+         "position": [0.1, 1.3, -14.6],
+         "attack_delay": 4.6
+        },
+        {
+         "delay": 3.05,
+         "actor": "drowned_walker",
+         "position": [-2.3, 0, -12.4],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -5],
+       "look": [0.0, 1.35, -15.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "eel_lurker",
+         "position": [-1.6, 0, -14.4],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -15.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "eel_lurker",
+         "position": [0.1, 0, -16.6],
+         "attack_delay": 4.3
+        },
+        {
+         "delay": 3.05,
+         "actor": "husk_diver",
+         "position": [-2.3, 0, -14.4],
+         "attack_delay": 5.0
+        }
+       ],
+       "dialogue": "Idris: They were patients. Remember that, after.",
+       "dialogue_fr": "Idris : C'étaient des patients. On s'en souviendra, après.",
+       "breakables": [
+        {
+         "id": "bt_crate_33",
+         "asset": "bt_crate",
+         "position": [-2.7, 0.5, -14],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next_success": "bt_brood",
+     "next_failure": "bt_salt_mine",
+     "transition": {
+      "success": {
+       "title": "WHERE IT BREEDS",
+       "title_fr": "LÀ OÙ IL SE REPRODUIT",
+       "text": "The survivor points at the warm door.",
+       "text_fr": "Le rescapé montre la porte tiède."
+      },
+      "failure": {
+       "title": "THE OLD MINE",
+       "title_fr": "L'ANCIENNE MINE",
+       "text": "Nobody left to show the way. Follow the salt.",
+       "text_fr": "Plus personne pour montrer le chemin. Suivez le sel."
+      }
+     }
+    },
+    {
+     "id": "bt_brood",
+     "duration": 8.5,
+     "style": "sewer",
+     "environment": {
+      "style": "sewer"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "spore_drifter",
+       "position": [-1.6, 1.5, -10.0],
+       "attack_delay": 3.9
+      },
+      {
+       "delay": 1.6,
+       "actor": "reef_crab",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 3.95
+      },
+      {
+       "delay": 2.8,
+       "actor": "spore_drifter",
+       "position": [0.1, 1.3, -12.2],
+       "attack_delay": 4.6
+      }
+     ],
+     "objective": "BURN A PATH THROUGH THE BROOD",
+     "objective_fr": "OUVREZ UN PASSAGE DANS LA COUVÉE",
+     "dialogue": "Maëlle: Eggs. It's all eggs.",
+     "dialogue_fr": "Maëlle : Des œufs. Ce ne sont que des œufs.",
+     "waves": [
+      {
+       "stand": [1.2, 1.7, -2],
+       "look": [-6.68, 1.35, -8.16],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "reef_crab",
+         "position": [-4.16, 0, -4.56],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "eel_lurker",
+         "position": [-3.06, 0, -6.95],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "reef_crab",
+         "position": [-4.19, 0, -6.31],
+         "attack_delay": 4.3
+        },
+        {
+         "delay": 3.05,
+         "actor": "reef_crab",
+         "position": [-4.5, 0, -4.12],
+         "attack_delay": 3.6
+        }
+       ],
+       "dialogue": "Idris: The left row's hatching!",
+       "dialogue_fr": "Idris : La rangée de gauche éclôt !"
+      },
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 1.35, -11.0],
+       "spawns": [],
+       "dialogue": "Maëlle: The wall! It's reaching!",
+       "dialogue_fr": "Maëlle : Le mur ! Il nous attrape !",
+       "objective": "CUT IT BACK",
+       "objective_fr": "TRANCHEZ-LE",
+       "menace": {
+        "kind": "tentacle",
+        "from": [0, 0.6, -16],
+        "seconds": 5.8,
+        "marks": [
+         [-1.1, 1.9, 0.9],
+         [1.1, 1.9, 0.9],
+         [0, 2.0, 0.9],
+         [-0.5, 0.9, 1.6],
+         [0.6, 0.9, 1.6]
+        ],
+        "win": "Idris: It can feel that. Good.",
+        "win_fr": "Idris : Il l'a senti. Tant mieux.",
+        "lose": "Maëlle: Let GO of me!",
+        "lose_fr": "Maëlle : LÂCHE-moi !"
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, 8.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "eel_lurker",
+         "position": [1.6, 0, 7.4],
+         "attack_delay": 3.6
+        },
+        {
+         "delay": 1.15,
+         "actor": "reef_crab",
+         "position": [-1.6, 0, 8.0],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "spore_drifter",
+         "position": [-0.1, 1.3, 8.5],
+         "attack_delay": 4.6
+        },
+        {
+         "delay": 3.05,
+         "actor": "reef_crab",
+         "position": [2.3, 0, 7.4],
+         "attack_delay": 3.6
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "eel_lurker",
+         "position": [1.6, 0, -15.1],
+         "attack_delay": 3.95
+        },
+        {
+         "delay": 2.1,
+         "actor": "spore_drifter",
+         "position": [0.1, 1.3, -16.1],
+         "attack_delay": 4.6
+        },
+        {
+         "delay": 3.05,
+         "actor": "husk_diver",
+         "position": [-2.3, 0, -13.9],
+         "attack_delay": 5.0
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_34",
+         "asset": "bt_crate",
+         "position": [2.6, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_drowned_fleet"
+    },
+    {
+     "id": "bt_salt_mine",
+     "duration": 8.5,
+     "style": "laboratory",
+     "environment": {
+      "style": "laboratory"
+     },
+     "rail": {
+      "x": 0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [-0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [-0.9, 2.4, 11.4],
+        "look": [5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [1.2, 2.0, 6.4],
+        "look": [-1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "drowned_walker",
+       "position": [-1.6, 0, -10.0],
+       "attack_delay": 4.4
+      },
+      {
+       "delay": 1.6,
+       "actor": "net_runner",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.05
+      },
+      {
+       "delay": 2.8,
+       "actor": "husk_diver",
+       "position": [0.1, 0, -12.2],
+       "attack_delay": 5.7
+      }
+     ],
+     "objective": "CROSS THE SALT MINE",
+     "objective_fr": "TRAVERSEZ LA MINE DE SEL",
+     "dialogue": "Idris: Salt keeps them slow. Only a little.",
+     "dialogue_fr": "Idris : Le sel les ralentit. Un peu.",
+     "waves": [
+      {
+       "stand": [-1.1, 1.7, -1.5],
+       "look": [6.56, 1.35, -7.93],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [2.52, 0, -6.21],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [4.63, 0, -4.63],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "drowned_walker",
+         "position": [4.24, 0, -5.87],
+         "attack_delay": 5.1
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 1.35, -11.0],
+       "spawns": [],
+       "dialogue": "Maëlle: Rockfall!",
+       "dialogue_fr": "Maëlle : Éboulement !",
+       "objective": "BREAK THE BOULDER",
+       "objective_fr": "BRISEZ LE ROCHER",
+       "menace": {
+        "kind": "boulder",
+        "from": [0, 1.4, -17],
+        "seconds": 5.8,
+        "marks": [
+         [-0.7, 0.5, 1.7],
+         [0.7, 0.5, 1.7],
+         [0, -0.4, 1.8],
+         [0, 1.0, 1.5]
+        ],
+        "win": "Idris: Gravel. My favourite kind of rock.",
+        "win_fr": "Idris : Du gravier. Mon genre de rocher préféré.",
+        "lose": "Maëlle: Anything broken? No? Then run.",
+        "lose_fr": "Maëlle : Rien de cassé ? Alors cours."
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -3.5],
+       "look": [0.0, 1.35, -13.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -12.9],
+         "attack_delay": 3.7,
+         "targets_civilian": true
+        },
+        {
+         "delay": 1.15,
+         "actor": "husk_diver",
+         "position": [1.6, 0, -14.1],
+         "attack_delay": 5.35
+        },
+        {
+         "delay": 2.1,
+         "actor": "net_runner",
+         "position": [0.1, 0, -15.1],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "drowned_walker",
+         "position": [-2.3, 0, -12.9],
+         "attack_delay": 4.4
+        }
+       ],
+       "civilian": {
+        "actor_id": "islander_miner",
+        "position": [1.5, 0, -12.1],
+        "deadline": 6.8,
+        "dialogue": "Forty of us went to the face this morning. What year is it?",
+        "dialogue_fr": "On était quarante au front de taille ce matin. On est en quelle année ?"
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -4.5],
+       "look": [0.0, 1.35, -14.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -13.9],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "harpooner",
+         "position": [1.6, 0, -15.1],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "husk_diver",
+         "position": [0.1, 0, -16.1],
+         "attack_delay": 5.7
+        },
+        {
+         "delay": 3.05,
+         "actor": "anchor_brute",
+         "position": [-2.3, 0, -13.9],
+         "attack_delay": 5.2
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_35",
+         "asset": "bt_crate",
+         "position": [-2.6, 0.5, -13],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      }
+     ],
+     "next": "bt_drowned_fleet"
+    },
+    {
+     "id": "bt_drowned_fleet",
+     "duration": 8.5,
+     "style": "roof",
+     "environment": {
+      "style": "roof"
+     },
+     "rail": {
+      "x": -0.3,
+      "y": 1.7,
+      "z": 1.2,
+      "origin": [0.9, 2.4, 11.4],
+      "points": [
+       {
+        "at": 0,
+        "position": [0.9, 2.4, 11.4],
+        "look": [-5, 3.6, -14]
+       },
+       {
+        "at": 0.5,
+        "position": [-1.2, 2.0, 6.4],
+        "look": [1.4, 2.6, -14]
+       },
+       {
+        "at": 1,
+        "position": [-0.3, 1.7, 1.2],
+        "look": [0, 1.35, -9]
+       }
+      ]
+     },
+     "spawns": [
+      {
+       "delay": 0.4,
+       "actor": "night_ray",
+       "position": [-1.6, 2.2, -10.0],
+       "attack_delay": 3.5
+      },
+      {
+       "delay": 1.6,
+       "actor": "harpooner",
+       "position": [1.6, 0, -11.2],
+       "attack_delay": 4.05
+      },
+      {
+       "delay": 2.8,
+       "actor": "night_ray",
+       "position": [0.1, 2.9, -12.2],
+       "attack_delay": 4.2
+      }
+     ],
+     "objective": "CROSS THE DROWNED FLEET",
+     "objective_fr": "TRAVERSEZ LA FLOTTE ENGLOUTIE",
+     "dialogue": "Maëlle: Every ship that never came home.",
+     "dialogue_fr": "Maëlle : Tous les navires jamais rentrés.",
+     "waves": [
+      {
+       "stand": [0.0, 1.7, -2],
+       "look": [0.0, 1.35, -12.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "drowned_walker",
+         "position": [-1.6, 0, -11.4],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 1.15,
+         "actor": "net_runner",
+         "position": [1.6, 0, -12.6],
+         "attack_delay": 4.05
+        },
+        {
+         "delay": 2.1,
+         "actor": "harpooner",
+         "position": [0.1, 0, -13.6],
+         "attack_delay": 4.4
+        },
+        {
+         "delay": 3.05,
+         "actor": "drowned_walker",
+         "position": [-2.3, 0, -11.4],
+         "attack_delay": 4.4
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -1],
+       "look": [0.0, 1.35, -11.0],
+       "spawns": [],
+       "dialogue": "Idris: Starboard! No, port! Both!",
+       "dialogue_fr": "Idris : À tribord ! Non, bâbord ! Les deux !",
+       "objective": "CUT IT BACK",
+       "objective_fr": "TRANCHEZ-LE",
+       "menace": {
+        "kind": "tentacle",
+        "from": [0, 0.6, -17],
+        "seconds": 5.4,
+        "marks": [
+         [-1.1, 1.9, 0.9],
+         [1.1, 1.9, 0.9],
+         [0, 2.0, 0.9],
+         [-0.5, 0.9, 1.6],
+         [0.6, 0.9, 1.6]
+        ],
+        "win": "Maëlle: Fewer arms. Better.",
+        "win_fr": "Maëlle : Moins de bras. C'est mieux.",
+        "lose": "Idris: I'm up. I'm up.",
+        "lose_fr": "Idris : Debout. Je suis debout."
+       }
+      },
+      {
+       "stand": [0.0, 1.7, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "night_ray",
+         "position": [-1.6, 2.2, -12.4],
+         "attack_delay": 3.5
+        },
+        {
+         "delay": 1.15,
+         "actor": "spore_drifter",
+         "position": [1.6, 1.9, -13.6],
+         "attack_delay": 4.25
+        },
+        {
+         "delay": 2.1,
+         "actor": "night_ray",
+         "position": [0.1, 2.9, -14.6],
+         "attack_delay": 4.2
+        },
+        {
+         "delay": 3.05,
+         "actor": "spore_drifter",
+         "position": [-2.3, 1.5, -12.4],
+         "attack_delay": 3.9
+        },
+        {
+         "delay": 4.0,
+         "actor": "night_ray",
+         "position": [2.2, 2.6, -13.6],
+         "attack_delay": 3.85
+        }
+       ],
+       "breakables": [
+        {
+         "id": "bt_crate_36",
+         "asset": "bt_crate",
+         "position": [2.6, 0.5, -11],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, 5],
+       "look": [0.0, 1.35, -5.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "champion_captain",
+         "position": [0.0, 0, -8.7],
+         "attack_delay": 5.0
+        }
+       ],
+       "seconds": 4.4,
+       "dialogue": "Maëlle: The fleet has a captain. Fall back!",
+       "dialogue_fr": "Maëlle : La flotte a un capitaine. Repli !",
+       "objective": "STOP THE FLEET CAPTAIN",
+       "objective_fr": "ARRÊTEZ LE CAPITAINE DE LA FLOTTE"
+      }
+     ],
      "next": "bt_last_tide"
     },
     {
@@ -2129,7 +8805,83 @@
        "position": [0, 2.7, -12]
       }
      ],
-     "next": "bt_tideheart_battle"
+     "next": "bt_tideheart_battle",
+     "waves": [
+      {
+       "stand": [0.0, 1.7, -1.5],
+       "look": [0.0, 1.35, -11.5],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "net_runner",
+         "position": [-1.6, 0, -10.9],
+         "attack_delay": 3.7
+        },
+        {
+         "delay": 1.15,
+         "actor": "husk_diver",
+         "position": [1.6, 0, -12.1],
+         "attack_delay": 5.35
+        },
+        {
+         "delay": 2.1,
+         "actor": "bell_acolyte",
+         "position": [0.1, 0, -13.1],
+         "attack_delay": 4.5
+        },
+        {
+         "delay": 3.05,
+         "actor": "net_runner",
+         "position": [-2.3, 0, -10.9],
+         "attack_delay": 3.7
+        }
+       ],
+       "dialogue": "Idris: One more room. Just one more.",
+       "dialogue_fr": "Idris : Encore une salle. Une seule.",
+       "breakables": [
+        {
+         "id": "bt_crate_37",
+         "asset": "bt_crate",
+         "position": [-2.7, 0.5, -11],
+         "health": 2,
+         "pickup": "life",
+         "spawn_pickup_on_break": true,
+         "blocks_enemy_motion": false,
+         "persist_broken_visual": false
+        }
+       ]
+      },
+      {
+       "stand": [0.0, 1.7, -3],
+       "look": [0.0, 1.35, -13.0],
+       "spawns": [
+        {
+         "delay": 0.2,
+         "actor": "husk_diver",
+         "position": [-1.6, 0, -12.4],
+         "attack_delay": 5.0
+        },
+        {
+         "delay": 1.15,
+         "actor": "anchor_brute",
+         "position": [1.6, 0, -13.6],
+         "attack_delay": 5.55
+        },
+        {
+         "delay": 2.1,
+         "actor": "husk_diver",
+         "position": [0.1, 0, -14.6],
+         "attack_delay": 5.7
+        },
+        {
+         "delay": 3.05,
+         "actor": "harpooner",
+         "position": [-2.3, 0, -12.4],
+         "attack_delay": 3.7
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "bt_tideheart_battle",

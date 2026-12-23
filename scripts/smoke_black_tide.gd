@@ -1,11 +1,12 @@
 extends SceneTree
 
 ## Validates the Black Tide data, then lets a bot really play one act (or all
-## three) at accelerated speed: `-- --act=2 --route=failure`.
+## five) at accelerated speed: `-- --act=2 --route=failure`.
 ## route=failure lets every branch fail, so both sides of the graph are driven.
 
 const TIMELINE := "res://data/runtime/black_tide_timeline.json"
-const MAX_GAME_SECONDS := 420.0
+const ACTS := 5
+const MAX_GAME_SECONDS := 700.0
 
 var game: Node
 var fail_branches := false
@@ -37,7 +38,7 @@ func _run() -> void:
 	var elapsed := 0.0
 	var node_time := 0.0
 	var previous := ""
-	while elapsed < MAX_GAME_SECONDS * (3.0 if act == 0 else 1.0):
+	while elapsed < MAX_GAME_SECONDS * (float(ACTS) if act == 0 else 1.0):
 		await process_frame
 		var delta := root.get_process_delta_time()
 		elapsed += delta
@@ -50,7 +51,7 @@ func _run() -> void:
 			previous = id
 			node_time = 0.0
 			visited.append(id)
-		if node_time > 150.0:
+		if node_time > 220.0:
 			_fail("stuck in %s (%s): %s %s" % [id, state, game.active_actors.map(func(actor: Node3D) -> Array: return [actor.get_meta("actor_id"), actor.position, actor.get_meta("health")]), game.route_condition_context])
 			return
 		# Nothing may interrupt the walk from one place to the next.
@@ -70,7 +71,7 @@ func _run() -> void:
 	if str(game.state) not in ["ending", "chapter_result"]:
 		_fail("campaign did not finish: %s in %s" % [game.state, game.current_node_id])
 		return
-	if game.session_bosses_defeated.size() != (3 if act == 0 else 1):
+	if game.session_bosses_defeated.size() != (ACTS if act == 0 else 1):
 		_fail("unexpected bosses: %s" % str(game.session_bosses_defeated.keys()))
 		return
 	if act == 0 and not str(game.pending_ending_id).begins_with("bt_"):
@@ -109,7 +110,12 @@ func _play(delta: float) -> void:
 			if not zone is Area3D or (role == "boss" and not game._boss_zone_is_vulnerable(str(zone.get_meta("zone")))):
 				continue
 			var depth: float = (game.camera_3d as Camera3D).global_position.distance_to(zone.global_position)
-			if depth >= best_depth or game.camera_3d.is_position_behind(zone.global_position):
+			# Marks first: the menace does not wait.
+			if role == "breakable" and actor.has_meta("mark"):
+				if fail_branches:
+					continue
+				depth *= 0.1
+			if depth >= best_depth or game.camera_3d.is_position_behind(zone.global_position) or not game.camera_3d.get_viewport().get_visible_rect().has_point(game.camera_3d.unproject_position(zone.global_position)):
 				continue
 			var hit := game._raycast_actor(game.camera_3d.unproject_position(zone.global_position)) as Dictionary
 			if hit.is_empty() or str((hit.actor as Node3D).get_meta("role")) != "civilian":
@@ -127,7 +133,7 @@ func _validate(campaign: Dictionary) -> Array[String]:
 	var check := func(condition: bool, message: String) -> void:
 		if not condition:
 			errors.append(message)
-	var original := load("res://src/gameplay/gameplay_runtime_original.gd") as GDScript
+	var original := load("res://src/gameplay/gameplay_runtime_events.gd") as GDScript
 	var actors := campaign.actors as Dictionary
 	for id: String in actors:
 		check.call(ResourceLoader.exists(actors[id].texture), "missing texture: " + id)
@@ -140,7 +146,7 @@ func _validate(campaign: Dictionary) -> Array[String]:
 			for zone: String in phase:
 				check.call(zones.has(zone), "%s has no zone %s" % [id, zone])
 	var seen := {}
-	var sets := (load("res://src/scenery/black_tide_sets.gd") as GDScript).new() as Node3D
+	var sets := (load("res://src/scenery/black_tide_station.gd") as GDScript).new() as Node3D
 	for chapter: Dictionary in campaign.chapters:
 		var nodes := {}
 		for node: Dictionary in chapter.nodes:
@@ -148,10 +154,19 @@ func _validate(campaign: Dictionary) -> Array[String]:
 			seen[node.id] = true
 			nodes[node.id] = node
 			check.call(sets.has_method(str(node.id)), "no 3D set for " + str(node.id))
-			for spawn: Dictionary in node.spawns:
-				check.call(actors.has(spawn.actor), "unknown actor in " + str(node.id))
-			if node.has("civilian"):
-				check.call(actors.has(node.civilian.actor_id), "unknown islander in " + str(node.id))
+			# A branch without switch or lever is decided by one islander or one menace.
+			var deciders := 0
+			for part: Dictionary in [node] + node.get("waves", []):
+				for spawn: Dictionary in part.spawns:
+					check.call(actors.has(spawn.actor), "unknown actor in " + str(node.id))
+				if part.has("civilian"):
+					deciders += 1
+					check.call(actors.has(part.civilian.actor_id), "unknown islander in " + str(node.id))
+				if part.has("menace"):
+					deciders += 1
+					check.call((part.menace.marks as Array).size() > 0, "menace without marks in " + str(node.id))
+			if node.has("next_success") and not node.has("breakable") and not node.has("route_condition"):
+				check.call(deciders == 1, "%d deciders for the branch of %s" % [deciders, node.id])
 		var reached := {}
 		var queue: Array = [chapter.start]
 		while not queue.is_empty():
@@ -175,7 +190,7 @@ func _validate(campaign: Dictionary) -> Array[String]:
 ## passage, and each walk hands over exactly where the next one begins.
 func _check_walks(campaign: Dictionary, original: GDScript) -> Array[String]:
 	var errors: Array[String] = []
-	var sets := load("res://src/scenery/black_tide_sets.gd") as GDScript
+	var sets := load("res://src/scenery/black_tide_station.gd") as GDScript
 	for chapter: Dictionary in campaign.chapters:
 		for node: Dictionary in chapter.nodes:
 			var place := sets.new() as Node3D
@@ -197,6 +212,14 @@ func _check_walks(campaign: Dictionary, original: GDScript) -> Array[String]:
 				var inside := entrance * Transform3D(Basis.IDENTITY, Vector3(0, 0, 5.4))
 				frames["entrance"] = inside
 				_trace(errors, solids, original.rail_walk(node, 12.0, inside * Vector3(0, 1.7, -1.7), inside.basis * Vector3(0, 0, -3.2), -inside.basis.z, true), "%s entrance" % node.id)
+			var aim := Vector3(0, 0, -1)
+			for wave: Dictionary in node.get("waves", []):
+				var move := original.wave_walk(stand, Vector3.ZERO, aim, wave) as RefCounted
+				_trace(errors, solids, move, "%s wave to %s" % [node.id, wave.stand])
+				stand = move.position_at(move.duration)
+				aim = move.aim_at(move.duration)
+				if aim.z > 0.7 and place.rear_door == null:
+					errors.append("%s: nothing behind the player to look at" % node.id)
 			for next: Variant in [node.get("next"), node.get("next_success"), node.get("next_failure")]:
 				if next == null or next == "chapter_complete":
 					continue
@@ -204,7 +227,7 @@ func _check_walks(campaign: Dictionary, original: GDScript) -> Array[String]:
 					errors.append("%s has no door to %s" % [node.id, next])
 					continue
 				frames[next] = place.gates[next].frame
-				_trace(errors, solids, original.exit_walk(stand, Vector3.ZERO, Vector3(0, 0, -1), place.gates[next]), "%s to %s" % [node.id, next])
+				_trace(errors, solids, original.exit_walk(stand, Vector3.ZERO, aim, place.gates[next]), "%s to %s" % [node.id, next])
 			for id: String in frames:
 				for x: float in [-1.0, 0.0, 1.0]:
 					for y: float in [0.3, 1.4, 2.6]:
@@ -215,6 +238,9 @@ func _check_walks(campaign: Dictionary, original: GDScript) -> Array[String]:
 
 
 func _is_leaf(item: Node, place: Node3D) -> bool:
+	# The door behind the player only appears once they are inside.
+	if place.rear_door != null and place.rear_door.is_ancestor_of(item):
+		return true
 	for gate: Dictionary in place.gates.values():
 		if gate.leaves.has(item.get_parent()):
 			return true

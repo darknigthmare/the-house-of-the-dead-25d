@@ -1,6 +1,6 @@
 extends "res://src/scenery/scenery_props.gd"
 
-## The 23 places of Black Tide. Each set keeps the fighting lane clear
+## The first 23 places of Black Tide. Each set keeps the fighting lane clear
 ## (|x| < 3.6 from z 8 to -15) and puts its landmark on the camera axis.
 
 const SKIES := {
@@ -400,7 +400,7 @@ func bt_crane_walk() -> void:
 	halo(Vector3(0, 2.0, -24.4), WARM, 7.0, 0.35)
 	light(Vector3(0, 2.6, -22.5), WARM, 3.6, 9.0)
 	mist(Vector3(0, -3.5, -12), Vector2(50, 50), "#8fb0bc", 0.2)
-	gate("bt_ferry_deck", Vector3(0, 0, -25.0), 0, "iron")
+	gate("bt_customs_house", Vector3(0, 0, -25.0), 0, "iron")
 
 
 ## Under the pier: forest of piles, planks overhead, water on both sides.
@@ -438,7 +438,7 @@ func bt_undertow() -> void:
 	box("quay", Vector3(7.0, 2.0, -27), Vector3(8.8, 6.0, 1.2))
 	arch("ashlar", Vector3(0, -0.4, -26.6), 5.2, 4.2, 0.6, 1.4)
 	pierced_wall("timber", Vector3(0, 1.8, -26.9), Vector3(5.6, 4.4, 0.16), [0.0])
-	gate("bt_ferry_deck", Vector3(0, 0, -26.7), 0, "timber", [], "", GREEN)
+	gate("bt_customs_house", Vector3(0, 0, -26.7), 0, "timber", [], "", GREEN)
 	halo(Vector3(0, 1.8, -29), "#8fe0dc", 12.0, 0.55)
 	mist(Vector3(0, 0.05, -10), Vector2(24, 30), "#7fd0c8", 0.2)
 
@@ -471,7 +471,7 @@ func bt_ferry_deck() -> void:
 		box("light:#ffb45e:1.7", Vector3(-2.5 + index * 1.25, 5.4, -22.17), Vector3(1.05, 1.0, 0.05))
 		if index != 2:
 			_porthole(Vector3(-3.6 + index * 1.8, 2.0, -20.48), 0.36)
-	gate("bt_ferryman_battle", Vector3(0, 0, -20.5), 0, "timber")
+	gate("bt_ferry_saloon", Vector3(0, 0, -20.5), 0, "timber")
 	for x: float in [-1.7, 1.7]:
 		lathe("paint_red", Vector3(x, 6.4, -28), [Vector2(1.0, 0), Vector2(0.85, 4.2), Vector2(0.95, 4.3), Vector2(0.95, 4.8), Vector2(0.001, 4.8)], Vector3(6, 0, 0), 18)
 		lathe("iron", Vector3(x, 9.7, -27.6), [Vector2(0.9, 0), Vector2(0.88, 0.8)], Vector3(6, 0, 0), 18)
@@ -826,7 +826,7 @@ func bt_chart_room() -> void:
 	light(Vector3(0, 3.2, -18.5), "#a4ccd6", 3.6, 11.0, false)
 	hanging_lamp(Vector3(0, 5.1, 3.0), 1.5, WARM, 3.4, 10.0)
 	hanging_lamp(Vector3(0, 5.1, -12.5), 1.4, WARM, 3.4, 10.0)
-	gate("bt_gallery_watch", Vector3(5.98, 0, -14.4), -90, "timber", [Vector3(0.2, 1.7, -6), Vector3(1.8, 1.7, -12.6)])
+	gate("bt_signal_room", Vector3(5.98, 0, -14.4), -90, "timber", [Vector3(0.2, 1.7, -6), Vector3(1.8, 1.7, -12.6)])
 
 
 ## Vaulted cellar taken by the sea.
@@ -866,7 +866,7 @@ func bt_flooded_cellar() -> void:
 	box("brick", Vector3(-6.0, 3.0, -26), Vector3(9.4, 7.0, 0.6))
 	box("brick", Vector3(6.0, 3.0, -26), Vector3(9.4, 7.0, 0.6))
 	pierced_wall("brick", Vector3(0, 4.3, -26), Vector3(2.8, 4.4, 0.5), [0.0], 2.1)
-	gate("bt_gallery_watch", Vector3(0, 2.1, -25.7), 0, "stone", [Vector3(0.2, 1.5, -10), Vector3(0, 1.9, -19)])
+	gate("bt_signal_room", Vector3(0, 2.1, -25.7), 0, "stone", [Vector3(0.2, 1.5, -10), Vector3(0, 1.9, -19)])
 	arch("ashlar", Vector3(0, 2.0, -25.7), 2.6, 3.4, 0.5, 0.7)
 	halo(Vector3(0, 3.8, -25.4), "#ffc983", 9.0, 0.6)
 	shaft(Vector3(0, 3.8, -25.8), Vector3(0, 0.2, -10), 2.2, 4.4, "#ffd38a", 0.2)
@@ -1219,13 +1219,14 @@ func bt_coral_ward() -> void:
 	# Operating theatre behind glass.
 	box("tile", Vector3(-5.6, 2.6, -25), Vector3(4.6, 5.4, 0.5))
 	box("tile", Vector3(5.6, 2.6, -25), Vector3(4.6, 5.4, 0.5))
-	pierced_wall("paint", Vector3(0, 2.6, -25.1), Vector3(6.6, 5.4, 0.2), [0.0])
+	pierced_wall("paint", Vector3(0, 2.6, -25.1), Vector3(6.6, 5.4, 0.2), [-1.65, 1.65])
 	for side: float in [-1.0, 1.0]:
-		box("light:#b85a60:0.9", Vector3(side * 2.35, 2.5, -24.98), Vector3(1.5, 3.6, 0.05))
-		for bar in 3:
-			box("iron", Vector3(side * (1.65 + bar * 0.7), 2.5, -24.92), Vector3(0.09, 3.7, 0.1))
-		coral_tree(Vector3(side * 2.6, 0, -23.4), 2.6)
-	gate("bt_last_tide", Vector3(0, 0, -25.0), 0, "iron", [], "", "#ff9aa8")
+		box("light:#b85a60:0.9", Vector3(side * 1.65, 4.2, -24.98), Vector3(2.6, 1.0, 0.05))
+		for bar in 4:
+			box("iron", Vector3(side * (0.6 + bar * 0.7), 4.2, -24.92), Vector3(0.09, 1.1, 0.1))
+		coral_tree(Vector3(side * 4.2, 0, -23.4), 2.6)
+	gate("bt_brood", Vector3(-1.65, 0, -25.0), 0, "iron", [Vector3(-0.6, 1.7, -14.0)], "", "#ff9aa8")
+	gate("bt_salt_mine", Vector3(1.65, 0, -25.0), 0, "iron", [Vector3(0.6, 1.7, -14.0)], "", "#cfeaf2")
 	halo(Vector3(0, 2.6, -24.2), "#ff7a88", 9.0, 0.45)
 	mist(Vector3(0, 0.3, -9), Vector2(13, 30), "#e0a8b0", 0.13)
 

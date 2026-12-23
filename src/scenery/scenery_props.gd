@@ -583,3 +583,72 @@ static func open_gate(leaves: Array[Node3D], seconds: float) -> void:
 		var turn := deg_to_rad(96.0) * (1.0 if index == 0 else -1.0)
 		var swing := leaf.create_tween().set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 		swing.tween_property(leaf, "rotation:y", leaf.rotation.y + turn, seconds)
+
+
+## Closed door shown behind the player once the entry passage is gone.
+var rear_door: Node3D
+
+
+## Wall behind the player, around the default entrance (sill at z 15.2).
+func rear(material: String, width: float, height: float, inside: String = "timber") -> void:
+	pierced_wall(material, Vector3(0, height * 0.5, 15.55), Vector3(width, height, 0.3), [0.0])
+	rear_door = moving(Vector3(0, 0, 15.4), 180, "still", 1.0, Vector3.UP, func() -> void:
+		_door_frame(inside)
+		box({"timber": "wood", "stone": "wood", "iron": "plate"}[inside], Vector3(0, DOOR.y * 0.5, -0.1), Vector3(DOOR.x + 0.1, DOOR.y, 0.12))
+		for level: float in [0.5, 1.4, 2.2]:
+			box("iron", Vector3(0, level, -0.02), Vector3(DOOR.x, 0.1, 0.06))
+	)
+	rear_door.visible = false
+
+
+func close_rear() -> void:
+	if rear_door != null:
+		rear_door.visible = true
+
+
+# --- Things that come at the player --------------------------------------------
+
+## Built at its own origin, front toward +Z; shot apart or taken in the face.
+func menace(kind: String) -> void:
+	match kind:
+		"container":
+			box("paint_red", Vector3(0, 0, 0), Vector3(5.2, 2.5, 2.4))
+			for index in 9:
+				box("rust", Vector3(-2.4 + index * 0.6, 0, 1.22), Vector3(0.12, 2.4, 0.08))
+			for x: float in [-2.2, 2.2]:
+				tube("iron", [Vector3(x, 1.2, 0), Vector3(0, 6.0, 0)], 0.05, -1.0, 1, 6)
+			tube("iron", [Vector3(0, 6.0, 0), Vector3(0, 16, 0)], 0.07, -1.0, 1, 6)
+		"chandelier":
+			for level in 3:
+				ring("brass", Vector3(0, level * 0.55, 0), 1.7 - level * 0.45, 0.09)
+				for index in 12 - level * 3:
+					var way := Vector3(0, level * 0.55, 1.7 - level * 0.45).rotated(Vector3.UP, TAU * index / (12.0 - level * 3))
+					post("bone", way, 0.04, 0.22)
+					ball("light:#ffb95e:4.0", way + Vector3(0, 0.3, 0), Vector3(0.09, 0.17, 0.09))
+					ball("glass", way - Vector3(0, 0.22, 0), Vector3(0.1, 0.3, 0.1))
+			tube("brass", [Vector3(0, 0, 0), Vector3(0, 2.2, 0)], 0.09)
+			halo(Vector3(0, 0.6, 0.6), WARM, 6.0, 0.6)
+		"boulder":
+			rock("reef", Vector3.ZERO, Vector3(3.0, 2.8, 2.8), 20.0)
+			anemones(Vector3(0, 0.9, 1.0), GREEN, 7, 0.9)
+		"tram":
+			box("paint_red", Vector3(0, 0.5, -2.0), Vector3(2.9, 1.3, 6.0))
+			box("paint_white", Vector3(0, 1.7, -2.0), Vector3(2.8, 1.2, 6.0))
+			box("slate", Vector3(0, 2.45, -2.0), Vector3(3.1, 0.25, 6.4))
+			for x: float in [-0.85, 0.0, 0.85]:
+				box("glass", Vector3(x, 1.7, 1.02), Vector3(0.7, 0.85, 0.05))
+			ball("light:#ffe6b0:6.0", Vector3(0, 0.7, 1.1), Vector3(0.45, 0.45, 0.2))
+			halo(Vector3(0, 0.7, 1.5), "#ffe6b0", 5.0, 0.9)
+			for x: float in [-1.0, 1.0]:
+				for z: float in [0.0, -3.6]:
+					post("iron", Vector3(x, -0.35, z), 0.5, 0.2, -1.0, Vector3(0, 0, 90), 16)
+		"tentacle":
+			for index in 3:
+				var x := (index - 1) * 1.1
+				tentacle([Vector3(x * 2.0, -3.5, -2.0), Vector3(x * 1.6, 0.4, -1.4), Vector3(x, 1.9, 0.0), Vector3(x * 0.4, 0.8, 1.2)], 0.62)
+			anemones(Vector3(0, 0.4, 0.6), "#ff8a70", 6, 0.8)
+		"bell":
+			lathe("brass", Vector3(0, -1.3, 0), [Vector2(1.5, 0), Vector2(1.38, 0.25), Vector2(1.0, 0.9), Vector2(0.86, 1.9), Vector2(0.6, 2.4), Vector2(0.001, 2.6)], Vector3.ZERO, 28)
+			ring("brass", Vector3(0, -1.1, 0), 1.48, 0.07)
+			tube("iron", [Vector3(0, 1.2, 0), Vector3(0, 12, 0)], 0.08, -1.0, 1, 6)
+	commit()

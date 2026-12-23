@@ -8,11 +8,13 @@ Le projet propose une campagne jouable en quatre chapitres avec embranchements, 
 
 ## Marée noire — campagne originale
 
-Campagne en trois actes accessible depuis le menu (1 ou 2 joueurs) : histoire, personnages, créatures, boss, niveaux et dessins propres à ce projet. Données : `data/runtime/black_tide_timeline.json`. Dessins : `node scripts/build_black_tide_art.cjs`. Test : `scripts/smoke_black_tide.gd`.
+Campagne en cinq actes (8 à 9 lieux par parcours et par acte) accessible depuis le menu (1 ou 2 joueurs) : histoire, personnages, créatures, boss, niveaux et dessins propres à ce projet. Données : `data/runtime/black_tide_timeline.json`. Dessins : `node scripts/build_black_tide_art.cjs`. Test : `scripts/smoke_black_tide.gd`.
 
-Les 23 lieux sont de vrais décors 3D construits au chargement : `src/scenery/black_tide_sets.gd` (un lieu par fonction), `scenery_props.gd` (maisons, bateaux, phare, machines…) et `scenery_kit.gd` (formes, matières, lumières, regroupement des maillages).
+Les 54 lieux sont de vrais décors 3D construits au chargement : `src/scenery/black_tide_sets.gd`, `black_tide_town.gd` et `black_tide_station.gd` (un lieu par fonction), `scenery_props.gd` (maisons, bateaux, phare, machines…) et `scenery_kit.gd` (formes, matières, lumières, regroupement des maillages).
 
 L'action est continue à l'intérieur d'un acte : la caméra traverse le lieu, passe une porte et ressort dans le suivant, sans panneau ni fondu. Une sortie se déclare avec `gate(...)` dans la fonction du lieu.
+
+Chaque lieu enchaîne plusieurs vagues, déclarées dans `waves` : assauts de côté ou dans le dos, pannes de lumière, survivants, caisses de soin, mini-boss et dangers à détruire avant l'impact. Le chemin dépend de leviers, d'interrupteurs, de sauvetages ou de ces dangers. Code : `src/gameplay/gameplay_runtime_events.gd`.
 
 ## Dossier Curien — sources du 20 novembre 2026, lots 1 à 6
 

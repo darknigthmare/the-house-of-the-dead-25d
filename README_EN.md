@@ -8,11 +8,13 @@ The project includes a playable four-chapter campaign with branches, scientists,
 
 ## Black Tide — original campaign
 
-Three-act campaign available from the menu (1 or 2 players), with its own story, characters, creatures, bosses, levels and art. Data: `data/runtime/black_tide_timeline.json`. Art: `node scripts/build_black_tide_art.cjs`. Test: `scripts/smoke_black_tide.gd`.
+Five-act campaign (8 to 9 places per route and act) available from the menu (1 or 2 players), with its own story, characters, creatures, bosses, levels and art. Data: `data/runtime/black_tide_timeline.json`. Art: `node scripts/build_black_tide_art.cjs`. Test: `scripts/smoke_black_tide.gd`.
 
-The 23 places are real 3D sets built at load time: `src/scenery/black_tide_sets.gd` (one function per place), `scenery_props.gd` (houses, boats, lighthouse, machines...) and `scenery_kit.gd` (shapes, materials, lights, mesh batching).
+The 54 places are real 3D sets built at load time: `src/scenery/black_tide_sets.gd`, `black_tide_town.gd` and `black_tide_station.gd` (one function per place), `scenery_props.gd` (houses, boats, lighthouse, machines...) and `scenery_kit.gd` (shapes, materials, lights, mesh batching).
 
 Play is continuous within an act: the camera walks through the place, passes a door and comes out in the next one, with no panel or fade. Declare a way out with `gate(...)` in the place's function.
+
+Each place chains several waves, declared in `waves`: attacks from the side or from behind, blackouts, survivors, health crates, mini-bosses and hazards to destroy before they hit. The route depends on levers, switches, rescues or those hazards. Code: `src/gameplay/gameplay_runtime_events.gd`.
 
 ## Dossier Curien — November 20, 2026 source update, batches 1 to 6
 

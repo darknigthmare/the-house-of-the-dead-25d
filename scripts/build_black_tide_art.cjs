@@ -1,5 +1,5 @@
 // Draws every Black Tide sprite sheet from code (original art, no
-// external source) and renders it with Chromium: node scripts/build_black_tide_art.cjs
+// external source) and renders it with Chromium: node scripts/build_black_tide_art.cjs [names]
 // Sheets hold six poses: idle, stride A, stride B, wind-up, strike, recoil.
 const { chromium } = require("playwright");
 const path = require("node:path");
@@ -84,6 +84,44 @@ const actors = {
     + p(`M192 134q-70-10-110 ${f * 0.4}t-72 ${f}q40 40 88 52t94 40q46-28 94-40t88-52q-32 ${-f * 0.6} -72 ${-f}t-110 ${-f * 0.4}z`, "#1f5560") + p(`M192 134q-40 30-34 74 18 40 34 58 16-18 34-58 6-44-34-74z`, "#2f7a80")
     + [0, 1, 2].map((i) => line(`M${166 - i * 4} ${184 + i * 14}l-22 8M${218 + i * 4} ${184 + i * 14}l22 8`, "#ffb44a", 6)).join("") + glow(174, 164, 7) + glow(210, 164, 7)
     + p(`M172 206q20 ${10 + q.open * 34} 40 0z`, "#0b1213") + line("M192 262q-14 46 10 84", "#1f5560", 9) + p("M196 338l22 2-8 28z", "#d9c79b") + `</g>`; },
+  bell_acolyte: (q) => { const h = limb(CX + 58, 206, q.ar - 20, -30, 60, 58, 26, "#34304a", "#93a79e");
+    return lean(q, p("M128 188q64-44 128 0l34 286q-34 18-56 0-20 16-42 0-22 18-44 0-24 18-54 0z", "#3d3856") + p("M192 170l64 18 34 286q-34 18-56 0-20 16-42 0z", "#282439")
+      + line("M160 220q-14 120-22 244M226 220q12 120 24 240", "#1b1829", 6) + line("M132 300q60 26 122 0", "#a88a4a", 9) + line("M206 306v70", "#a88a4a", 6)
+      + limb(CX - 58, 206, q.al, -30, 60, 58, 26, "#4a4468", "#93a79e").svg + face(CX, 142, 1.05, q.open, "#8ba097", "#7ff0d0")
+      + p("M192 60q-66 6-66 104 6 30 24 40-14-94 42-100 56 6 42 100 18-10 24-40 0-98-66-104z", "#4a4468") + p("M192 60q66 6 66 104-6 30-24 40 14-94-42-100z", "#2e2a42")
+      + h.svg + line(`M${h.x} ${h.y}v26`, "#8a7a5c", 7) + p(`M${h.x - 34} ${h.y + 84}q8-14 10-38 4-22 24-22t24 22q2 24 10 38z`, "#b48a3c") + glow(h.x, h.y + 88, 9, "#7ff0d0")) + barnacles(192, 440, 80, 20, 14); },
+  eel_lurker: (q) => { const s = POSES.indexOf(q), w = [0, 26, -26, -46, 40, 60][s], up = [0, -8, 4, -50, 34, 26][s];
+    return `<g transform="translate(34 74) scale(.82)">` + line(`M330 470q-70 24-130 0t-70-60q0-60 70-70t${40 + w * 0.3} ${-70 + up}`, "#17343b", 76) + line(`M330 470q-70 24-130 0t-70-60q0-60 70-70t${40 + w * 0.3} ${-70 + up}`, "#2d6068", 54)
+      + line(`M322 456q-64 16-118-6t-58-46q2-44 56-52`, "#7fd8c4", 7, 'stroke-dasharray="3 22"')
+      + `<g transform="translate(${w * 0.6} ${up})">` + p(`M150 268q-34-70 40-104 78-6 96 62-8 34-40 42l${-10} ${-10 - q.open * 10}q-46 26-86 10z`, "#2d6068") + p(`M158 276q44 30 92 -4l24 ${20 + q.open * 34}q-56 ${34 + q.open * 14} -108 6z`, "#1d434a")
+      + [0, 1, 2, 3, 4].map((i) => p(`M${164 + i * 20} ${268 - Math.abs(i - 2) * 2}l9 ${26 + q.open * 8} 9-26z`, "#e2dcc0")).join("") + [0, 1, 2, 3].map((i) => p(`M${174 + i * 20} ${304 + q.open * 24}l8 -22 8 22z`, "#e2dcc0")).join("")
+      + glow(184, 214, 11, "#c9ff8a") + glow(244, 212, 11, "#c9ff8a") + line(`M176 170q-40-50-20-92M204 160q-6-52 26-84M232 166q26-34 60-40`, "#3f7f80", 9) + "</g></g>"; },
+  husk_diver: (q) => legs(q, 326, 44, "#6b5836", 76) + p("M118 452h64v28h-70zM204 452h64l6 28h-70z", "#3b3f42") + lean(q,
+    limb(CX - 66, 206, q.al, -26, 64, 60, 42, "#8a7347", "#4d5558").svg + limb(CX + 66, 206, q.ar, 26, 64, 60, 42, "#6b5836", "#4d5558").svg
+    + p("M122 188q70-30 140 0l10 164q-80 26-160 0z", "#8a7347") + p("M192 176l70 12 10 164q-40 13-80 13z", "#665331") + line("M120 330q72 24 146 0", "#2f2a20", 14)
+    + p("M150 232h84v72h-84z", "#4b3a22") + glow(192, 268, 24, "#8affd0") + line("M150 268h84M192 232v72", "#2f2a20", 5) + line("M136 208q-34 70-8 150", "#26292b", 10)
+    + dot(192, 128, 64, "#a9803e") + p("M192 64a64 64 0 0 1 0 128z", "#7c5b2a") + dot(192, 132, 36, "#1a2a2c") + dot(192, 132, 40, "none", 'stroke="#d8ac5c" stroke-width="10"') + line("M170 112l18 22-10 24M206 104l-8 26", "#9adfd0", 4) + glow(180, 134, 5, "#8affd0") + glow(206, 134, 5, "#8affd0")
+    + dot(134, 128, 15, "#5a431f") + dot(250, 128, 15, "#5a431f") + p("M138 178h108l12 24H126z", "#c0934a") + barnacles(236, 90, 24, 24, 9)),
+  spore_drifter: (q) => { const f = [0, 10, -10, 22, -18, 6][POSES.indexOf(q)]; return `<g transform="translate(0 40)">`
+    + Array.from({ length: 9 }, (_, i) => line(`M${132 + i * 15} 236q${f + (i % 2 ? 16 : -16)} 60 ${-f * 0.6} 110t${i % 2 ? 14 : -14} ${70 + (i % 3) * 22}`, i % 2 ? "#a65a86" : "#7d3f72", 7 - (i % 3))).join("")
+    + p(`M96 ${232 + f * 0.5}q-6-134 96-140 102 6 96 140-22 24-40 2-22 22-56 4-34 18-56-4-20 22-40-2z`, "#b0628e") + p(`M192 92q102 6 96 ${140 + f * 0.5}-22 24-40 2-22 22-56 4z`, "#7f4177")
+    + glow(192, 178, 30, "#ffd08a") + line("M150 128q-26 40-24 84M234 128q26 40 24 84M192 100v36", "#e8a6c0", 6) + dot(150, 150, 8, "#f2c9d6") + dot(232, 164, 7, "#f2c9d6") + p(`M172 214q20 ${10 + q.open * 26} 40 0z`, "#1c0d18") + "</g>"; },
+  islander_nurse: (q) => human(q, "#c9d2d0", "#98a6a6", "#3f6f7a", "#4a2c1c", false),
+  islander_miner: (q) => human(q, "#b0652c", "#7d451d", "#d9b24a", "#8d8f8c", false) ,
+  boss_bellringer: (q) => lean({ bob: q.bob, lean: q.lean * 0.5 },
+    [-1, 1].map((s) => line(`M${192 + s * 60} 120q${s * 90} 40 ${s * 96} 180t${s * -10} 150`, "#8c7648", 10)).join("")
+    + limb(116, 226, q.al, -22, 98, 96, 46, "#51606a", "#8fa39c").svg + limb(268, 226, q.ar, 22, 98, 96, 46, "#3b4851", "#8fa39c").svg
+    + p("M112 208q80-34 160 0l36 270q-40 18-66-6-22 22-50 4-28 18-50-4-26 24-66 6z", "#3a3340") + p("M192 192l80 16 36 270q-40 18-66-6-22 22-50 4z", "#26212c") + line("M120 340q72 30 146 0", "#a88a4a", 12)
+    + p(`M142 262q50-26 100 0q-4 ${40 + q.open * 34} -50 ${48 + q.open * 34}t-50 ${-48 - q.open * 34}z`, "#12090c") + glow(192, 292, 26, "#ff9a4a") + [0, 1, 2, 3, 4].map((i) => p(`M${150 + i * 18} ${256 - (i % 2) * 2}l8 26 8-26z`, "#dcd2b0")).join("")
+    + p("M98 196q26-26 34-86 8-74 60-78 52 4 60 78 8 60 34 86-94 34-188 0z", "#b98f42") + p("M192 32q52 4 60 78 8 60 34 86-46 17-94 17z", "#856326") + line("M112 180q80 26 160 0M128 132q64 18 128 0", "#5e451c", 8) + line("M206 40l-16 46 22 34-14 44", "#231a0c", 7)
+    + glow(164, 154, 9, "#7ff0d0") + glow(220, 154, 9, "#7ff0d0") + kelp(192, 196, 90, 9, 150)),
+  boss_diver: (q) => { const a = limb(276, 226, q.ar * 0.8, 24, 92, 84, 58, "#5c6a6c", "");
+    return legs({ l: q.l * 0.5, r: q.r * 0.5 }, 350, 66, "#4c585a", 58) + p("M96 446h86v34H86zM202 446h86l10 34H202z", "#2b3335") + lean({ bob: q.bob, lean: q.lean * 0.5 },
+      limb(108, 226, q.al * 0.8, -24, 92, 84, 58, "#72817f", "#9aa7a2").svg + p("M90 214q102-54 204 0l-8 156q-94 34-188 0z", "#72817f") + p("M192 188q60 4 102 26l-8 156q-46 17-94 17z", "#505e5f")
+      + line("M98 262h188M96 316h190", "#333d3e", 7) + [0, 1, 2, 3, 4, 5].map((i) => dot(110 + i * 33, 240, 5, "#a7b2ac")).join("") + p("M140 270h104v76H140z", "#2b3335") + glow(192, 308, 30, "#8affd0") + line("M140 308h104M174 270v76M210 270v76", "#1b2223", 7)
+      + dot(192, 122, 84, "#8b7a4c") + p("M192 38a84 84 0 0 1 0 168z", "#65572f") + dot(192, 128, 46, "#12201f") + dot(192, 128, 50, "none", 'stroke="#c8a55a" stroke-width="13"') + glow(174, 126, 9, "#ff9a4a") + glow(212, 126, 9, "#ff9a4a") + p(`M172 148q20 ${8 + q.open * 26} 40 0z`, "#ff9a4a", 'opacity=".8"')
+      + dot(112, 108, 20, "#2b3335") + dot(272, 108, 20, "#2b3335") + dot(192, 48, 16, "#2b3335") + line("M130 190q-70 40-52 160M256 188q58 30 60 120", "#23292a", 14) + barnacles(140, 80, 40, 26, 14)
+      + a.svg + `<g transform="translate(${a.x} ${a.y}) rotate(${-(q.ar * 0.8 + 24)})">` + p("M-34-14h68l-10 54-24 64-24-64z", "#aab4b0") + line("M-28 8l52 18M-22 34l40 16M-12 62l24 10", "#4a5554", 7) + "</g>"); },
   islander_keeper: (q) => human(q, "#1d3148", "#16263a", "#b43a34", "#d9d6cd", true),
   islander_radio: (q) => human(q, "#4d6b3c", "#3a5230", "#2c2f33", "#5a3622", false),
   boss_ferryman: (q) => lean({ bob: q.bob, lean: q.lean * 0.5 },
@@ -123,9 +161,14 @@ const sheet = (draw) => `<svg xmlns="http://www.w3.org/2000/svg" width="${W * 6}
 
 const projectiles = {
   harpoon: () => line("M128 236V70", "#8a7a5c", 14) + p("M128 14l30 66-30-14-30 14z", "#c3ccca") + line("M128 200q-46 14-26 48", "#c2b48b", 6),
+  target: () => dot(128, 128, 96, "none", 'stroke="#ff7a3c" stroke-width="16"') + dot(128, 128, 58, "none", 'stroke="#ffd08a" stroke-width="12"') + glow(128, 128, 24, "#ff7a3c") + line("M128 8v44M128 204v44M8 128h44M204 128h44", "#ffd08a", 14),
+  supply_crate: () => p("M28 74h200v150H28z", "#8a6238") + p("M28 74l24-30h152l24 30z", "#a87c4a") + line("M28 124h200M28 174h200M78 74v150M178 74v150", "#4b341c", 8) + p("M104 112h48v72h-48z", "#d9d6c4") + p("M121 124h14v16h16v14h-16v18h-14v-18h-14v-14h14z", "#b43a34"),
   brine_orb: () => kelp(128, 150, 90, 6, 70) + dot(128, 118, 74, "#1f6b70") + dot(128, 118, 52, "#2f9a96") + glow(128, 118, 24) + barnacles(128, 118, 66, 66, 9),
 };
 const icon = (draw) => { seed = 7; return `<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"><defs>${FILTERS}</defs><g filter="url(#ink)">${draw()}</g></svg>`; };
+
+const only = process.argv.slice(2);
+const wanted = (drawings) => Object.entries(drawings).filter(([name]) => !only.length || only.includes(name));
 
 (async () => {
   const browser = await chromium.launch();
@@ -135,7 +178,7 @@ const icon = (draw) => { seed = 7; return `<svg xmlns="http://www.w3.org/2000/sv
     await page.setContent(`<style>*{margin:0}svg{display:block}</style>${svg}`);
     await page.screenshot({ path: path.join(OUT, `${name}.png`), omitBackground: true });
   };
-  for (const [name, draw] of Object.entries(actors)) await shoot(name, sheet(draw), W * 6, H);
-  for (const [name, draw] of Object.entries(projectiles)) await shoot(name, icon(draw), 256, 256);
+  for (const [name, draw] of wanted(actors)) await shoot(name, sheet(draw), W * 6, H);
+  for (const [name, draw] of wanted(projectiles)) await shoot(name, icon(draw), 256, 256);
   await browser.close();
 })();

@@ -225,7 +225,7 @@ func _begin_chapter(index: int) -> void:
 	_apply_node_entry_camera_pose(current_node)
 	state = "chapter_intro"
 	state_timer = 3.2
-	var roman: String = ["I", "II", "III", "IV"][chapter_index]
+	var roman: String = ["I", "II", "III", "IV", "V"][chapter_index]
 	var title := str(current_chapter.get("title", "UNKNOWN"))
 	_show_overlay("CHAPTER %s — %s" % [roman, title], str(current_chapter.get("intro", "")), state_timer)
 	chapter_label.text = _safe_ui_text("CHAPTER %s — %s" % [roman, title])

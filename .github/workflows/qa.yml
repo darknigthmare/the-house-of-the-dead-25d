@@ -64,8 +64,10 @@ jobs:
         timeout-minutes: 8
         run: |
           GODOT=".ci/godot/Godot_v${GODOT_VERSION}-stable_linux.x86_64"
-          "$GODOT" --headless --path . --script res://scripts/smoke_black_tide.gd
+          "$GODOT" --headless --path . --script res://scripts/smoke_black_tide.gd &
+          success=$!
           "$GODOT" --headless --path . --script res://scripts/smoke_black_tide.gd -- --route=failure
+          wait "$success"
       - name: Verify combat anthology, stories, archive challenges and Boss Rush records
         shell: bash
         run: |

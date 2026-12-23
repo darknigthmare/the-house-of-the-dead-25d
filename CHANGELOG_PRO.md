@@ -2,17 +2,19 @@
 
 ## Unreleased — Black Tide, original campaign
 
-- Added **Marée noire / Black Tide** (menu, 1–2 players, French and English): an original three-act campaign with its own story, characters, six creatures, three bosses, 23 sequences, branching routes and three endings. It is not a reproduction of any existing game's campaign.
+- Added **Marée noire / Black Tide** (menu, 1–2 players, French and English): an original five-act campaign with its own story, characters, ten creatures, five bosses, five mini-bosses, 54 sequences, branching routes and three endings. It is not a reproduction of any existing game's campaign.
 - Added a data-driven layer (`gameplay_runtime_original.gd`): actors, bosses, projectiles, scenes and endings are declared in `data/runtime/black_tide_timeline.json`.
 - Bosses change weak points, attacks and reinforcements by phase. Enough damage on the weak point during a wind-up breaks the attack.
 - Added combo scoring (x2/x3/x4), adaptive rank and a final S–D grade, for this campaign only. Arcade scoring and ending thresholds are unchanged.
 - Fixed a possible soft-lock in the shared runtime: a high flyer could hover above the frame, unable to attack or be shot. Flyers now glide to eye level near the camera.
-- Replaced the shared corridor and flat backdrops of this campaign with **23 authored 3D sets**, one per sequence, each with its own landmark: harbour street, market hall, breakwater and wreck, crane walk, ferry, lighthouse, lens workshop, sluices, whale-rib nave, pump hall, coral ward, heart chamber.
+- Replaced the shared corridor and flat backdrops of this campaign with **54 authored 3D sets**, one per sequence, each with its own landmark: harbour street, market hall, breakwater and wreck, crane walk, ferry, lighthouse, lens workshop, sluices, whale-rib nave, pump hall, coral ward, heart chamber.
 - Added wet surfaces with puddles and rain ripples, moving sea, storm sky, moon shadows, light shafts, mist, rain, lightning, glow and filmic tone mapping, all on the existing Compatibility renderer. Boats, lamps, flywheels and lighthouse beams move.
 - Added authored camera moves to the 20 rail sequences, and side entrances for five enemies.
 - Fixed a second soft-lock in the shared runtime: an enemy in reach but outside the frame stopped there forever, unable to strike or be shot. It now keeps closing in until visible.
 - **Continuous play**: every act of this campaign is one unbroken camera move (`src/rail/camera_walk.gd`). The camera walks through each place and out of a real door; the next place is swapped in while the camera is inside a closed passage. No panel, fade or cut between two sequences.
 - Each side of a branch has its own visible door. A cleared fight moves on at once instead of waiting for the end of the rail. Seven places open with an ambush near the door.
+- **Full-length campaign**: two new acts (the drowned town, the station below) and 31 new places. Every place now chains two to five waves without a cut; the camera turns, backs away or looks behind between them (`src/gameplay/gameplay_runtime_events.gd`).
+- New events: rear ambushes, blackouts lit by muzzle flashes, hazards to shoot apart before they hit, survivors in mid-fight, health crates and one mini-boss per act. Routes are decided by levers, switches, rescues or hazards.
 - Players can now shoot while moving between sequences, in every rail-shooter campaign. The arcade campaign also no longer shows a panel before branches and bosses; its short fade between two places remains.
 - An act's places, ambiences and sprites are prepared behind its title card, so doorways do not stall.
 - `scripts/smoke_black_tide.gd` also walks all doors and fails if scenery blocks the camera or enters a passage, or if a walk is interrupted.

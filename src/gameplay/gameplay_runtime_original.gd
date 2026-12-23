@@ -4,7 +4,7 @@ extends "res://src/gameplay/gameplay_runtime_presentation.gd"
 ## bosses, endings, combo scoring and adaptive rank. Every override falls back
 ## to the arcade runtime when the loaded campaign declares nothing.
 
-const BlackTideSetsScript := preload("res://src/scenery/black_tide_sets.gd")
+const BlackTideSetsScript := preload("res://src/scenery/black_tide_station.gd")
 const CameraWalkScript := preload("res://src/rail/camera_walk.gd")
 const WALK_SPEED := 6.4
 const AIRLOCK_SPEED := 3.2
@@ -112,6 +112,11 @@ func _take_set(node_id: String) -> Node3D:
 	return fresh
 
 
+## Five acts share the four chapter themes; the last one keeps the finale.
+func _set_music_for_chapter(index: int) -> void:
+	super._set_music_for_chapter(([0, 1, 2, 0, 3][clampi(index, 0, 4)] as int) if _is_original() else index)
+
+
 func _begin_chapter(index: int) -> void:
 	walk = null
 	_free_airlock()
@@ -191,15 +196,18 @@ static func exit_walk(from: Vector3, speed: Vector3, aim: Vector3, gate: Diction
 	var frame := gate.frame as Transform3D
 	var out := -frame.basis.z
 	var route: Array[Vector3] = []
+	var onward := (frame.origin - from) * Vector3(1, 0, 1)
+	onward = onward.normalized()
 	for via: Vector3 in gate.via:
 		# A quick player may leave before the end of the rail, another one after it.
-		if (via - from).dot(aim) > 1.5:
+		if (via - from).dot(onward) > 1.5:
 			route.append(via)
 	route.append(frame * Vector3(0, EYE, 3.0))
 	route.append(frame * Vector3(0, EYE, 0.2))
 	route.append(frame * Vector3(0, EYE, -SWAP_DEPTH))
 	var stops: Array = []
-	var time := 0.45
+	# Turning back from a fight at the side or behind takes its time.
+	var time := 0.45 + aim.angle_to(onward) * 0.35
 	var at := from
 	for index in route.size():
 		var last := index >= route.size() - 2
@@ -244,6 +252,7 @@ func _apply_node_entry_camera_pose(node_data: Dictionary) -> void:
 	if not _is_original() or airlock == null:
 		super._apply_node_entry_camera_pose(node_data)
 		if _is_original() and state == "chapter_intro":
+			scenery.close_rear()
 			_start_walk(rail_walk(node_data, rail_duration, camera_3d.position, Vector3.ZERO, -camera_3d.basis.z, false))
 		return
 	rail_duration = SequenceTimingPolicyScript.rail_duration(node_data, SequenceTimingPolicyScript.campaign_policy(campaign))
@@ -272,6 +281,7 @@ func _update_camera_rail(delta: float) -> void:
 	scenery.follow(camera_3d, 8.0 if under_roof else 0.0)
 	if state != "node_transition" and airlock != null and walk_time > 2.6:
 		_free_airlock()
+		scenery.close_rear()
 
 
 func _update_sequence_transition_camera() -> void:
