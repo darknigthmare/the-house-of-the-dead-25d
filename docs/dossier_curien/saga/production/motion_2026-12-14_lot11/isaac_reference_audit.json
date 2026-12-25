@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "fighter_id": "isaac",
+  "source_baseline_commit": "334de2ade179ce40946988e4ff0b470afdb9cafc",
+  "references": [
+    {
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+      "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7",
+      "bytes": 1462153,
+      "source_url": "https://www.gamegrin.com/assets/game/house-of-the-dead-overkill/artwork/house-of-the-dead-overkill-artwork-1.JPG",
+      "source_kind": "original_game_promotional_media_rehosted",
+      "visually_inspected": true,
+      "role": "Isaac on the right: full-color face, cap, jacket cut, white shirt, gold chain, jeans, visible shoes and large angular silver handgun; the other character is excluded."
+    },
+    {
+      "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_manual_characters_p18_19.png",
+      "sha256": "daaa25164d77a2d7266afafa8515d1013ad56074c686bff0f9faa52ccdbbf0ed",
+      "bytes": 674593,
+      "source_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246580/manuals/TOTDO_STEAM_MANUAL_ENG.PDF",
+      "source_kind": "official_sega_manual_on_steam_cdn",
+      "visually_inspected": true,
+      "role": "Page index9, printed18-19: Detective Washington monochrome portrait confirms cap, face, short facial hair, simple collar and round shirt neckline; no color inference from this page."
+    }
+  ],
+  "reference_pdf_sha256": "d1fff6c9200c2810370c856f48270fd7ce2dc1d62f745983af4190f8b55b4c7d",
+  "findings": [
+    {
+      "legacy": "Yellow open collared buttoned shirt",
+      "source": "White crew-neck T-shirt and small gold chain"
+    },
+    {
+      "legacy": "Leather-seamed brown cap",
+      "source": "Dark gray-brown checked cloth flat cap"
+    },
+    {
+      "legacy": "Large lapels and brass-button flap pockets",
+      "source": "Simple turned-down collar and horizontal chest seam"
+    },
+    {
+      "legacy": "Dark blue jeans and shiny brown shoes",
+      "source": "Washed blue jeans and ochre-brown shoes"
+    },
+    {
+      "legacy": "Short pump shotgun",
+      "source": "Large silver angular handgun in the inspected promotional render"
+    }
+  ],
+  "runtime_decision": "Unify guard, windup, contact, recoil and selection portrait to the inspected model; add recovery, walk1, walk2 and reload using the same design. The existing Isaac stagger profile, damage, ammunition and timing are preserved. No new weapon-selection system is implied.",
+  "limitations": [
+    "Promotional render and manual support visible identity details; no universal cross-edition certification.",
+    "The inspected render is an original-era promotional appearance, not an original animation frame.",
+    "Exact firearm model, inner mechanism and unseen details are not certified; the reload is a 2D game adaptation.",
+    "No complete walk or combat animation cycle is certified by these key poses."
+  ],
+  "canonical_1_to_1_certified": false
+}

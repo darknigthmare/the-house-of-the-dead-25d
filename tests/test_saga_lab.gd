@@ -109,4 +109,5 @@ func run():
 	a.audio_player.stop()
 	a.queue_free()
 	await process_frame
+	await create_timer(0.1).timeout
 	quit(int(errors>0))

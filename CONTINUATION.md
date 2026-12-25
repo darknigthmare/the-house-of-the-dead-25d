@@ -1,5 +1,29 @@
 # Continuation
 
+## Dossier Curien — lot 9, 2026-12-14
+
+This continuation adds **14 native PNGs (17,399,366 bytes)**: twelve missing named poses for James, Gary, G, Chariot and Magician, and two explicit revisions of Kate reception's registered reload/crouch drawings. The minimum named-pose gap matrix moves **254 → 242**. The revision contract binds the current accepted identity, old path and SHA-256; it preserves historical PNGs and first-accepted priority for ordinary duplicates. Motion now has **74 preserved source entries / 72 active visuals**, including the unchanged selection portrait.
+
+New James/Gary drawings follow the original-era SEGA color references. Their six older poses each still need the same hair, weapon and palette corrections; that fidelity debt is recorded separately from missing poses. Magician's two movement slots use adapted floating key poses, without claiming verified arcade frames or changing movement physics. The two Kate revisions address the previously listed collar/necklace follow-up while preserving the original files.
+
+The three pack lists include lot9, the builder uses the exact shared HOTD2 bullet-HUD contract, and the Lab test allows stopped audio playback to drain before shutdown. The gallery remains at 99 cards, with one active episode HUD support and five archive-only supports. **480 Curien PNGs** are present; lots 7–9 total **41 new game PNGs / 42,026,892 bytes**.
+
+Use [the lot-9 report](docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/BILAN_LOT.md), [native provenance](docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json), [current gaps](docs/dossier_curien/saga/production/motion_2026-12-14_lot9/MANQUANTS.json) and the [source review](docs/dossier_curien/sources_art/references-2026-12-14/FIDELITE_LOT9.md). Local [Motion validation](docs/dossier_curien/saga/production/motion_2026-12-14_lot9/VALIDATION.json) and the [general suite](docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/VALIDATION.json) pass: 2,835 counted Godot checks, 29 archive exercises and the opening smoke, all final processes without diagnostics. The general suite records 786 matching input fingerprints. Its opening and Rush tests also drain stopped audio before exit; three unchanged historical background fixtures were added only to the scoped temporary test project. The HUD test now participates in the existing GitHub CI loop. No complete animation, canonical 1:1 certification or new PCK/web export is implied. Earlier lot sections below retain their historical completion state.
+
+## Dossier Curien — lot 8, 2026-12-14
+
+This continuation adds **13 native PNGs (13,354,322 bytes)**: seven corrections of existing Kate reception visuals (six combat states and her unarmed selection portrait), plus six genuinely missing poses for Kate, G and Chariot. The named minimum pose gap matrix moves **260 → 254**; corrected existing drawings are not counted as resolved gaps. Historical source PNGs remain intact. The dated Motion collections now register 60 visuals, including one selection illustration.
+
+The HOTD2 bullet support now drives six ammunition slots for James and Gary in the classic HOTD2 Dossier Curien route only. It reads actual ammunition and reload state without changing combat rules. The visual archive remains at 99 cards; the other five support drawings retain their archive-only status.
+
+Use [the lot-8 report](docs/dossier_curien/saga/production/continuation_2026-12-14_lot8/BILAN_LOT.md) and [the final runtime validation after CI follow-up](docs/dossier_curien/saga/production/ci_fix_2026-12-14_lot8/VALIDATION.json) for the current receipts. The initial [motion](docs/dossier_curien/saga/production/motion_2026-12-14_lot8/VALIDATION.json) and [HUD](docs/dossier_curien/saga/production/support_hud_2026-12-14_lot8/VALIDATION.json) receipts describe commit 35cb004. The CI follow-up registers reviewed Motion silhouette bounds for the generic visual catalogue while retaining anatomical body scale and the existing smoke assertion. These are authored key poses, not complete animation clips or certified canonical 1:1 frames. Kate's lot-7 reload/crouch still need the collar opening and necklace detail reconciled with the newly inspected official close-up. No new PCK/web export is included.
+
+## Dossier Curien — lot 7, 2026-12-14
+
+The historical lot-7 continuation added **14 native PNGs**: eight combat key poses (Rogan, G, Chariot and Kate reception) and six episode-specific visual-archive supports (three items, two HUD elements and Drake's separated dagger). Its named minimum pose gap matrix moved **268 → 260**. Its visual archives contained **99 entries**, including six support records that did not yet activate pickups, HUD replacement or hostile-projectile gameplay. The lot-8 section above supersedes the current bullet-HUD status.
+
+Use [the lot-7 report](docs/dossier_curien/saga/production/continuation_2026-12-14_lot7/BILAN_LOT.md), its two validation receipts and the dated motion/support manifests for current scope and remaining work. The eight additions are key poses, not complete animation clips. Kate's older reception states still need their weapon continuity reviewed. Canonical 1:1 fidelity and a new web/PCK export remain separate gates.
+
 ## Unreleased development after v0.5.0 — current worktree
 
 This section describes verified post-v0.5.0 work and publication evidence. It does not modify or supersede the tagged archives, GitHub Release or historical v0.5.0 deployment documented below.

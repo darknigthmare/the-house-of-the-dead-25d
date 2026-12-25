@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "method": "Read-only PIL alpha inspection and byte comparison against the native imagegen output; no image reencoding or edits.",
+  "native_png": 14,
+  "native_bytes": 17399366,
+  "all_identical_to_native_output": true,
+  "assets": [
+    {
+      "id": "kate_soiree_reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "bff7b4299256327ac1e371220f5b6de38497d78599d0b51ad0a333aeea25eb1e",
+      "native_bytes": 1715378,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 1141140,
+      "review_bbox_alpha_gt16": [
+        208,
+        67,
+        852,
+        1486
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "kate_soiree_crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "bf2d756493548d2e7f7ba3143902a325d4ea101ac0dcfe21b87e8ae6d4c01a28",
+      "native_bytes": 1139199,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1076764,
+      "review_bbox_alpha_gt16": [
+        150,
+        119,
+        1132,
+        1146
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "james_recovery",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "b98b915a58685d1694cbe22e711d2727b47d4f0419b36e5634d2cd93dc096299",
+      "native_bytes": 1517527,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 1116408,
+      "review_bbox_alpha_gt16": [
+        151,
+        76,
+        864,
+        1462
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "gary_recovery",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "8b8deae5a22dfd4bb84bd7f66dec733f07eaccf741239259de082a9a1ab1a92a",
+      "native_bytes": 786395,
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1169927,
+      "review_bbox_alpha_gt16": [
+        198,
+        71,
+        887,
+        1386
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "james_reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "a3df239e299b52037ac7eb6665740e4f55da8d9e66010be7423332ebedfca70f",
+      "native_bytes": 1565782,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 1118240,
+      "review_bbox_alpha_gt16": [
+        196,
+        55,
+        822,
+        1501
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "gary_reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "e4541fedc6b11042f3984c2eb9e8ba4bc60f156b97a8169f1f277e69bdf75ff1",
+      "native_bytes": 770243,
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1193981,
+      "review_bbox_alpha_gt16": [
+        252,
+        69,
+        838,
+        1388
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "james_crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "60889fc4b8801b9799f6096717bd593a5e47c50c150f7e786156f6fea22249cf",
+      "native_bytes": 973263,
+      "dimensions": [
+        1225,
+        1284
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1035398,
+      "review_bbox_alpha_gt16": [
+        137,
+        129,
+        1045,
+        1190
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "gary_crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "323532aecf9db7d80fa0f4f2a96bf435260a17dd4117cd97e5eefef52da3c507",
+      "native_bytes": 962423,
+      "dimensions": [
+        1377,
+        1142
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1074641,
+      "review_bbox_alpha_gt16": [
+        249,
+        68,
+        1110,
+        1104
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "g_block",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "0eb3ce229435a1605ce33e6ffbaab75f079afc6127c40321e1b6fc33931774fa",
+      "native_bytes": 766848,
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1148673,
+      "review_bbox_alpha_gt16": [
+        174,
+        61,
+        995,
+        1267
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "g_crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "a6b665c83025031162092c00e15e4b3d3b449519cbeb6170a85326af10818516",
+      "native_bytes": 698922,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "fully_transparent_pixels": 1145838,
+      "review_bbox_alpha_gt16": [
+        239,
+        200,
+        959,
+        1110
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "chariot_crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "d6a99c75176e23bdeead676f2cbd38ed7c6d70ac2546d4468e9a48133b4784df",
+      "native_bytes": 1610089,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 1181595,
+      "review_bbox_alpha_gt16": [
+        131,
+        240,
+        1466,
+        1004
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "chariot_crouch_guard",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "afd9a12ff85ee3fc6b69dde82534c9e161720b0c8ff2aff85eff3dae291b3f1a",
+      "native_bytes": 1687302,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 1160331,
+      "review_bbox_alpha_gt16": [
+        196,
+        36,
+        1454,
+        988
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "magician_walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "1e4cd33acf9a04051f1c106bb85481e9c4c25bc12cb4f88bd255732c7916f94d",
+      "native_bytes": 1590053,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 1233510,
+      "review_bbox_alpha_gt16": [
+        125,
+        50,
+        892,
+        1400
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    },
+    {
+      "id": "magician_walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png",
+      "visual_inspection_completed": true,
+      "alpha_channel_inspected": true,
+      "source_bytes_unchanged": true,
+      "canonical_1_to_1_certified": false,
+      "sha256": "a8216be2bd487318fd01f317500f70805ed095038327b6f9dc76f559b4ad5c64",
+      "native_bytes": 1615942,
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "fully_transparent_pixels": 1216687,
+      "review_bbox_alpha_gt16": [
+        173,
+        41,
+        875,
+        1406
+      ],
+      "framing": "full_body_and_equipment_inside_canvas",
+      "rgb_preview_halo_not_used_as_alpha_evidence": true
+    }
+  ]
+}

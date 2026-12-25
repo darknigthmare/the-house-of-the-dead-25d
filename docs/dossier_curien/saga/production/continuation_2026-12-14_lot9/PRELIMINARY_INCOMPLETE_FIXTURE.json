@@ -1,0 +1,28 @@
+[
+  {
+    "name": "smoke-curien",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--script",
+      "res://scripts/smoke_dossier_curien.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 2.321,
+    "log": "docs/dossier_curien/saga/production/continuation_2026-12-14_lot9/qa_logs/smoke-curien-incomplete-fixture.txt",
+    "sha256": "a747245d1c982b18ad704c1e6b314e1dfa59dd9ccdfa72e9785628a1277558e5",
+    "diagnostics": [
+      "ERROR: Resource file not found: res://assets/environments/mansion-exterior.png (expected type: unknown)",
+      "WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details)."
+    ],
+    "summary_lines": [
+      "       [2] run (res://scripts/smoke_dossier_curien.gd:38)",
+      "DOSSIER CURIEN SMOKE: 0 failure(s)"
+    ],
+    "log_normalization": "Trailing horizontal whitespace and terminal blank lines removed only; original process output hash retained.",
+    "original_process_output_sha256": "a747245d1c982b18ad704c1e6b314e1dfa59dd9ccdfa72e9785628a1277558e5",
+    "script_sha256": "17a798a34ed7a8dafbf90215e1c3e1c02f9cf421c79df7fbfc16eb1276ae2728"
+  }
+]

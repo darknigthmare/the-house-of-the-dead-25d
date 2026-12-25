@@ -1,0 +1,690 @@
+{
+  "schema_version": 1,
+  "scope": "Existing static boss assets; review tasks, not confirmed missing files. Cameos and paired encounters require role review.",
+  "tasks": [
+    {
+      "id": "justice_ex",
+      "episode": "hotd_ex",
+      "name": "Justice — EX",
+      "base_path": "assets/dossier_curien/expansion/hotd_ex/justice_ex_guard.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_needs_visual_reference_qa",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "temperance_ex",
+      "episode": "hotd_ex",
+      "name": "Temperance — EX cameo",
+      "base_path": "assets/dossier_curien/expansion/hotd_ex/temperance_ex_guard.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "empress_ex",
+      "episode": "hotd_ex",
+      "name": "The Empress — EX",
+      "base_path": "assets/dossier_curien/expansion/hotd_ex/empress_ex_guard.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_needs_visual_reference_qa",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "lovers_ex",
+      "episode": "hotd_ex",
+      "name": "The Lovers — EX cameo",
+      "base_path": "assets/dossier_curien/expansion/hotd_ex/lovers_ex_guard.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "star_ex",
+      "episode": "hotd_ex",
+      "name": "The Star masqué — EX",
+      "base_path": "assets/dossier_curien/expansion/hotd_ex/star_ex_guard.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_needs_visual_reference_qa",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "uds03",
+      "episode": "zombie_revenge",
+      "name": "UDS-03",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/uds03_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "neclien",
+      "episode": "zombie_revenge",
+      "name": "UDS-03 Neclien",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/neclien_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "uds04c",
+      "episode": "zombie_revenge",
+      "name": "UDS-04C",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/uds04c_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "uds05",
+      "episode": "zombie_revenge",
+      "name": "UDS-05",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/uds05_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "uds06b",
+      "episode": "zombie_revenge",
+      "name": "UDS-06B",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/uds06b_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_needs_provenance_review",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "zed",
+      "episode": "zombie_revenge",
+      "name": "ZED",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/zed_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "uds02",
+      "episode": "zombie_revenge",
+      "name": "UDS-02",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/uds02_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "generated_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "black_magician",
+      "episode": "zombie_revenge",
+      "name": "Black Magician Type 01",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/black_magician_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "generated_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "uds_tpii_00",
+      "episode": "zombie_revenge",
+      "name": "UDS-TP II 00",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/uds_tpii_00_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "generated_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "uds_tpii_01",
+      "episode": "zombie_revenge",
+      "name": "UDS-TP II 01",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/uds_tpii_01_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "generated_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "nikelle",
+      "episode": "zombie_revenge",
+      "name": "UDS-07 Nikelle",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/nikelle_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "generated_needs_visual_reference_qa",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "warm_hedlin",
+      "episode": "zombie_revenge",
+      "name": "Warm Hedlin (Worm Hedlin)",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/warm_hedlin_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "generated_needs_visual_reference_qa",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "shell_hedlin",
+      "episode": "zombie_revenge",
+      "name": "Shell Hedlin",
+      "base_path": "assets/dossier_curien/expansion/zombie_revenge_bosses/shell_hedlin_idle.png",
+      "source": "data/assets/dossier_curien_expansion.json",
+      "status": "generated_needs_visual_reference_qa",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "hangedman",
+      "episode": "hotd",
+      "name": "Hangedman — Type 041",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20/bosses/hangedman_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "hermit",
+      "episode": "hotd",
+      "name": "Hermit — Type 6803",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20/bosses/hermit_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "fool",
+      "episode": "hotd3",
+      "name": "Fool — Type 0028",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/fool_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot2.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "kuarl",
+      "episode": "hotd2",
+      "name": "Kuarl — Judgment",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/kuarl_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot2.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "strength",
+      "episode": "hotd2",
+      "name": "Strength — Type 205",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/strength_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot2.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "sun",
+      "episode": "hotd3",
+      "name": "Sun — Type 8830",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/sun_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot2.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "tower",
+      "episode": "hotd2",
+      "name": "Tower — Type 8000",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/tower_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot2.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "zeal",
+      "episode": "hotd2",
+      "name": "Zeal — Judgment",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot2/bosses/zeal_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot2.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "brutus",
+      "episode": "overkill",
+      "name": "Brutus",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot3/bosses/brutus_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot3.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "crawler",
+      "episode": "overkill",
+      "name": "Crawler",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot3/bosses/crawler_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot3.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "high_priestess",
+      "episode": "scarlet_dawn",
+      "name": "High Priestess",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot3/bosses/high_priestess_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot3.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "screamer",
+      "episode": "overkill",
+      "name": "Screamer",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot3/bosses/screamer_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot3.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "coco",
+      "episode": "overkill",
+      "name": "Coco",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot4/bosses/coco_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot4.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "lobber",
+      "episode": "overkill",
+      "name": "Lobber",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot4/bosses/lobber_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot4.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "meat_katie",
+      "episode": "overkill",
+      "name": "Meat Katie",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot4/bosses/meat_katie_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot4.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "nigel_sebastian",
+      "episode": "overkill",
+      "name": "Nigel & Sebastian",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot4/bosses/nigel_sebastian_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot4.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "sindy",
+      "episode": "overkill",
+      "name": "Sindy",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot4/bosses/sindy_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot4.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    },
+    {
+      "id": "hangedman_scarlet_dawn",
+      "episode": "scarlet_dawn",
+      "name": "Hangedman — Scarlet Dawn",
+      "base_path": "assets/dossier_curien/gallery_2026-11-20_lot5/bosses/hangedman_scarlet_dawn_base.png",
+      "source": "data/assets/dossier_curien_gallery_2026-11-20_lot5.json",
+      "status": "static_reference_reviewed",
+      "work": [
+        "reference_review",
+        "phase_design",
+        "independent_parts_review",
+        "animation",
+        "collision",
+        "runtime_integration",
+        "test"
+      ],
+      "playable": false,
+      "animation_complete": false
+    }
+  ]
+}

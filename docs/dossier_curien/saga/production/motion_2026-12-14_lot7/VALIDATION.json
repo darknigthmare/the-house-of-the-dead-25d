@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "status": "targeted_checks_passed_with_shutdown_warning",
+  "source_baseline_commit": "d09741d5cd731762c28ee3f8383fee621d32c376",
+  "scope": "Eight additive named poses in Dossier Curien; no full animation, canonical certification, native combat capture or export claimed.",
+  "motion_lot": {
+    "assets": 8,
+    "bytes": 6591692,
+    "provisional": false,
+    "native_generation_source_hashes_compared_before_restart": 8
+  },
+  "motion_catalogue": {
+    "assets": 47,
+    "bytes": 49252655,
+    "collections": [
+      {
+        "assets": 30,
+        "bytes": 35895640
+      },
+      {
+        "assets": 9,
+        "bytes": 6765323
+      },
+      {
+        "assets": 8,
+        "bytes": 6591692
+      }
+    ]
+  },
+  "gaps": {
+    "before": 268,
+    "after": 260,
+    "resolved_this_lot": 8,
+    "baseline": 299,
+    "resolved_total": 39
+  },
+  "results_obtained_before_restart": {
+    "node_self_test": {
+      "command": "node scripts/verify_dossier_curien_motion.mjs --self-test",
+      "exit_code": 0,
+      "cases_passed": 15,
+      "output": "SAGA MOTION MANIFEST SELF-TEST: 15 cases passed."
+    },
+    "node_release": {
+      "command": "node scripts/verify_dossier_curien_motion.mjs",
+      "exit_code": 0,
+      "assets": 47,
+      "bytes": 49252655,
+      "all_three_collections_accepted": true
+    },
+    "initial_checkout_import": {
+      "command": "godot --headless --path . --editor --import",
+      "status": "failed",
+      "reason": "Workspace volume full; texture/cache and import-descriptor writes failed. This attempt is not validation evidence."
+    },
+    "reduced_copy_import": {
+      "command": "godot --headless --path /tmp/hotd-lot7-motion-3_zkq_zq --editor --import",
+      "exit_code": 0,
+      "errors_found_in_inspected_log": 0,
+      "warnings_found_in_inspected_log": 0,
+      "real_png_imports": true,
+      "mock_texture_loader_used": false
+    },
+    "godot_motion": {
+      "command": "godot --headless --path /tmp/hotd-lot7-motion-3_zkq_zq --script res://tests/test_saga_motion.gd",
+      "engine": "4.7.2.stable.official.ed1daf0bf",
+      "exit_code": 0,
+      "checks": 276,
+      "failures": 0,
+      "output": "SAGA MOTION: 276 checks, 0 failures",
+      "shutdown_warning": "WARNING: 4 ObjectDB instances were leaked at exit (run with --verbose for details).",
+      "shutdown_instances": 4,
+      "shutdown_warning_resolved": false
+    },
+    "verbose_followup": {
+      "status": "not_started",
+      "reason": "exec-server transport disconnected; recovery timed out after 45 seconds. No diagnostic result was obtained."
+    }
+  },
+  "reduced_validation_copy": {
+    "path": "/tmp/hotd-lot7-motion-3_zkq_zq",
+    "png_count": 88,
+    "png_bytes": 81204908,
+    "code_data_scenes_copied_without_modification": true,
+    "png_copies_compared_byte_for_byte": true,
+    "source_fingerprint_comparison_after_test": {
+      "changed_paths": [],
+      "observed_output": "Changed source fingerprints: []"
+    },
+    "original_snapshot_file": "validation_snapshot.json",
+    "original_logs": [
+      "import.log",
+      "motion-test.log"
+    ],
+    "preservation_status": "Temporary copy, logs and snapshot were removed by the environment restart; directory absence confirmed afterwards.",
+    "individual_at_test_fingerprints_recovered": false,
+    "evidence_limit": "Test results and empty change comparison were returned by the executor before disconnect. Individual snapshot hashes were not printed and are not reconstructed as historical evidence."
+  },
+  "after_restart_checks": {
+    "temporary_copy_exists": false,
+    "native_png_hashes_match_manifest": true,
+    "new_import_descriptors": 8,
+    "import_descriptors_nonempty_and_structurally_valid": true,
+    "godot_import_rerun": false,
+    "godot_test_rerun": false
+  },
+  "new_import_descriptors": [
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png.import",
+      "bytes": 981,
+      "sha256": "73709586bec717c7516b8a37ef0db7cb4d21d179e2c91e4918fab216c910dcf0",
+      "structure_valid": true
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png.import",
+      "bytes": 973,
+      "sha256": "44a954be0a0cada969bfcfab6f84743dc9e458b01eb2a0319ea4d77ffe1eb30e",
+      "structure_valid": true
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png.import",
+      "bytes": 985,
+      "sha256": "4f81243cfd34fa7a188a941709977c9af5d5dd67e312f5db70f5742cfad4d686",
+      "structure_valid": true
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png.import",
+      "bytes": 988,
+      "sha256": "6057277774b58d2d2372a0a70c6f295299e14efeacdb3d2dcff5365d8cd22bd1",
+      "structure_valid": true
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png.import",
+      "bytes": 981,
+      "sha256": "418f5a3d5b454e3c86492a8ac1a8064f35be289945e1d9743df771ae98261725",
+      "structure_valid": true
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png.import",
+      "bytes": 988,
+      "sha256": "928a52d0d61be49f81ece80beff58e8e794faae1858a84e5ada411c70126f5bf",
+      "structure_valid": true
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png.import",
+      "bytes": 1003,
+      "sha256": "6fb7e675aee4385c385adff1766043eabda5bd683e558659ed6badd562d45782",
+      "structure_valid": true
+    },
+    {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_reload.png.import",
+      "bytes": 1002,
+      "sha256": "0399f5556896ad04f1b8824945ca5f685fb8f7f14600157398a3f98eb3956b0f",
+      "structure_valid": true
+    }
+  ],
+  "current_checkpoint_fingerprints": {
+    "meaning": "Hashes measured after reconnection for this written checkpoint, not a reconstruction of the lost temporary test snapshot.",
+    "files_sha256": {
+      "data/assets/dossier_curien_motion_2026-12-14_lot7.json": "4e76019f3221c5d4105ad3579f36125380000b2370afa33448477814dfe4200b",
+      "src/dossier_curien/saga_motion.gd": "8d844f2b8c89350e5a0e493fe889a8e291b08230dc4fb6aff37df49ec40111e8",
+      "src/dossier_curien/presentation.gd": "1decf51c0715b8007e5aef413b3dbc186d09fe598b755576e6a82095368a8a93",
+      "src/dossier_curien/combatant.gd": "2500c5f7ad6a5ccaf36d71a56ae6c2acbf3bfe5a4d4bf7da8963829a06a34826",
+      "tests/test_saga_motion.gd": "7c77d714fe17601d163ff95d97bedc6428891c8f3d0fa471274feccf14d57f21",
+      "scripts/verify_dossier_curien_motion.mjs": "49a0cdfe8e9bbf59aecaca19cc7a557ddacf1aa0798b6304f8aab51ba60d7b23",
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json": "a07664f2962609270d4dda8cf9ce25d206d88752c19ad55776da621c951332d1",
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/calibration.json": "e15bb8abf1f9e37b5ae55ac16faa26be191526b4e7d42965d3f36d10f5413427",
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/MANQUANTS.json": "dfb50eb51d42716dcb7c5c8d36269ca79979bf09ce8944c3de25ea7556276a99",
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/build_manifest.py": "700ff1c1ce94d22b0e1f34377907f8b2d2386b9d0c4bf292f349553645071422",
+      "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/RAPPORT.md": "53e2a34f3442bb7032c1d1324b4cf37329f4a391f7d96690e72929a83b1e4892"
+    }
+  },
+  "native_combat_capture": {
+    "status": "not_performed"
+  },
+  "remaining_limits": [
+    "Four ObjectDB shutdown instances remain unexplained.",
+    "Two walking drawings still alternate with existing guard art; the second is a raised-knee passing pose.",
+    "Historical Kate reception guard, attacks and walking art still need MP7 continuity review.",
+    "Head/sole landmarks are manual estimates, not source-game skeletal measurements."
+  ]
+}

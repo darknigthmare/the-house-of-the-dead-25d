@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "source_baseline_commit": "d09741d5cd731762c28ee3f8383fee621d32c376",
+  "assets": [
+    {
+      "id": "rogan_walk1",
+      "fighter_id": "rogan",
+      "art_id": "rogan",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-4cc9c9e2-9017-4adb-9044-37a96b21ad11.png",
+      "prompt": "Use case: identity-preserve. Asset type: one individual game sprite, chronological walk keyframe for Thomas Rogan, original The House of the Dead appearance as in the supplied existing project sprite. Input image is the EXACT identity/costume/rendering reference. Preserve exactly his brown swept hair, youthful angular face, knee-length warm brown detective coat, white shirt, black tie, grey waistcoat and grey trousers, brown shoes, black semiautomatic pistol. Same detailed crisp arcade fighting-game sprite drawing, same pixel texture and lighting. Change only pose: walking cautiously toward screen RIGHT in three-quarter side view, near leg steps FORWARD to the right with heel touching the baseline, far leg trails left with heel lifting; knees relaxed, distinct walking contact rather than static combat lunge. Hold the pistol with both hands close to chest pointing right, muzzle completely clear of body. Coat tails follow the stride. Full body and entire pistol inside frame with generous transparent margins; centered square canvas; head size and standing height match reference. One single isolated character, no grid, no labels, no duplicate, no floor, no shadow plane, no glow, no solid background. True RGBA transparent background.",
+      "references": [
+        "assets/dossier_curien/rogan_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "initial",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/rogan_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "sources": [
+        {
+          "url": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/d09741d5cd731762c28ee3f8383fee621d32c376/assets/dossier_curien/rogan_guard.png",
+          "kind": "Existing project sprite; continuity reference, not a Sega master"
+        }
+      ],
+      "limitations": [
+        "Pose clé créée pour le mode Dossier Curien ; les images intermédiaires et les clips directionnels du rail shooter restent à produire.",
+        "Fidélité canonique 1:1 non certifiée ; une référence de garde ne constitue pas un relevé des frames originales.",
+        "Deux dessins de marche distincts ajoutés par personnage, avec un appui et une phase de passage ; cycle de marche complet et cadence originale non certifiés."
+      ],
+      "qa": {
+        "full_silhouette_inside_canvas": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false
+      }
+    },
+    {
+      "id": "rogan_walk2",
+      "fighter_id": "rogan",
+      "art_id": "rogan",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-eb1f2dce-b475-4521-a5c6-8bac7c050d34.png",
+      "prompt": "Use case: precise-object-edit. Edit target is supplied Thomas Rogan sprite. Keep HEAD, FACE, CLOTHES, COLORS, PISTOL, HANDS, TORSO ORIENTATION and crisp arcade pixel rendering exactly unchanged. Correct ONLY walking leg phase and coat folds to produce a DISTINCT PASSING-STEP keyframe, still facing RIGHT. CRITICAL DIFFERENCE FROM INPUT: feet must NOT remain spread in a long forward/back stride. Instead place the supporting FAR LEG almost vertical under the hips with that shoe FLAT on the ground near the image center. Raise the NEAR KNEE forward toward screen RIGHT at about 45 degrees; bend its shin back/down so the raised shoe is clearly OFF THE GROUND near supporting shin level. The moving foot passes the planted leg. Two legs, no extra leg. Coat hangs closer to body to reveal the lifted knee; same length. This is the intermediate passing step, not another two-foot contact. Full single character, same proportions/scale, entire head and shoes and gun inside square canvas. Genuine transparent RGBA background, no motion blur, no ground, no shadows, no labels, no duplicate sprite.",
+      "references": [
+        "assets/dossier_curien/rogan_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "passing_corrected",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/generated_images/exec-39a2cd11-12f6-47f1-a0ed-cda356969ea2.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "sources": [
+        {
+          "url": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/d09741d5cd731762c28ee3f8383fee621d32c376/assets/dossier_curien/rogan_guard.png",
+          "kind": "Existing project sprite; continuity reference, not a Sega master"
+        }
+      ],
+      "limitations": [
+        "Pose clé créée pour le mode Dossier Curien ; les images intermédiaires et les clips directionnels du rail shooter restent à produire.",
+        "Fidélité canonique 1:1 non certifiée ; une référence de garde ne constitue pas un relevé des frames originales.",
+        "Deux dessins de marche distincts ajoutés par personnage, avec un appui et une phase de passage ; cycle de marche complet et cadence originale non certifiés."
+      ],
+      "qa": {
+        "full_silhouette_inside_canvas": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false
+      }
+    },
+    {
+      "id": "rogan_reload",
+      "fighter_id": "rogan",
+      "art_id": "rogan",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-92e71bff-d752-4553-b92d-11a3ccb59ba6.png",
+      "prompt": "Use case: identity-preserve. Single standalone reload key pose sprite of Thomas Rogan in original The House of the Dead appearance. Supplied image is EXACT character, clothing, pistol and pixel art reference. Preserve brown swept hair, youthful angular face, knee-length warm brown coat, white shirt, black tie, grey waistcoat and trousers, brown shoes, exact black pistol. Change ONLY pose: face RIGHT in three-quarter side view, almost upright steady feet apart, right hand holds black pistol in front of chest at slight upward/right angle, left hand seats one black magazine into bottom of pistol grip in a clear believable reload. Hands have correct anatomy and distinct grips; one gun and one magazine, no extra props. Maintain original detailed crisp arcade sprite pixel texture, proportions, palette and lighting. Full head-to-shoes figure and complete gun within centered square image, generous empty transparent margin all around. No muzzle flash, bullets, lettering, grids, multiple views, floor, drop shadow, glow, solid background. Actual RGBA transparency.",
+      "references": [
+        "assets/dossier_curien/rogan_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "initial",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/rogan_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "sources": [
+        {
+          "url": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/d09741d5cd731762c28ee3f8383fee621d32c376/assets/dossier_curien/rogan_guard.png",
+          "kind": "Existing project sprite; continuity reference, not a Sega master"
+        }
+      ],
+      "limitations": [
+        "Pose clé créée pour le mode Dossier Curien ; les images intermédiaires et les clips directionnels du rail shooter restent à produire.",
+        "Fidélité canonique 1:1 non certifiée ; une référence de garde ne constitue pas un relevé des frames originales."
+      ],
+      "qa": {
+        "full_silhouette_inside_canvas": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false
+      }
+    },
+    {
+      "id": "g_reload",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-8a40f9cc-7eae-4e1f-ba55-25d43d51f860.png",
+      "prompt": "Use case: identity-preserve. Asset type: one individual reload key pose sprite for Agent G, original The House of the Dead, in the established game's exact art style. Input image is identity/costume/style reference. Preserve the same young clean-shaven face and black slicked short hair, navy-black suit, dark blue shirt, muted blue-grey tie, black trousers and black formal shoes, same black semiautomatic pistol. Same detailed crisp arcade sprite drawing and pixel density. Change only action: facing screen RIGHT in three-quarter side profile, grounded upright stable stance, right hand holds pistol at chest level angled slightly upward and toward right; LEFT hand inserts a short single black pistol magazine into the bottom of the pistol grip. Magazine meets the grip naturally, clearly visible. Anatomically correct two hands and fingers, no extra guns or magazines, no muzzle flash. Full head-to-shoes figure and pistol within square frame, generous clear alpha margins; maintain body proportions and standing scale of input. One character only, no labels, no grid, no duplicate, no floor, no shadow plane, no halo, no added accessories. True transparent RGBA background.",
+      "references": [
+        "assets/dossier_curien/g_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "initial",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/g_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "sources": [
+        {
+          "url": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/d09741d5cd731762c28ee3f8383fee621d32c376/assets/dossier_curien/g_guard.png",
+          "kind": "Existing project sprite; continuity reference, not a Sega master"
+        }
+      ],
+      "limitations": [
+        "Pose clé créée pour le mode Dossier Curien ; les images intermédiaires et les clips directionnels du rail shooter restent à produire.",
+        "Fidélité canonique 1:1 non certifiée ; une référence de garde ne constitue pas un relevé des frames originales."
+      ],
+      "qa": {
+        "full_silhouette_inside_canvas": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false
+      }
+    },
+    {
+      "id": "chariot_walk1",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-bb42b76c-77ba-4dd4-89d4-7e45848f1791.png",
+      "prompt": "Use case: identity-preserve. One individual walking keyframe sprite of Chariot Type 27 in the original House of the Dead costume, exactly matching input project identity. Preserve green-grey segmented heavy armor, rounded shoulders, all brown leather straps and metal buckles, dark ribbed face covering, compact circular breathing vent, narrow red eye lenses, damaged red weak point on anatomical RIGHT breastplate, dark navy forearm and shin wrappings. Preserve exact enormous single halberd: steel shaft, long curved silver crescent blade with irregular rusty-red interior, NO new second axe blade or spearhead. Facing screen RIGHT in three-quarter side view, first cautious heavy walking contact: near armored leg steps forward right with heel planted, far leg trails left with heel lifting. Torso a little forward, arms maintain correct two-handed hold along shaft, halberd remains diagonally rising towards upper right. Full figure, feet, pole bottom and FULL blade MUST fit with at least 8 percent transparent margins; make figure smaller if needed to fit halberd. Same highly detailed semi-realistic painted game-sprite style as source, no cartoon redesign. Single sprite only, no labels, no duplicate, no grid, no ground, no cast-shadow patch, no magic glow. Genuine transparent RGBA canvas.",
+      "references": [
+        "assets/dossier_curien/chariot_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "initial",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/chariot_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "sources": [
+        {
+          "url": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/d09741d5cd731762c28ee3f8383fee621d32c376/assets/dossier_curien/chariot_guard.png",
+          "kind": "Existing project sprite; continuity reference, not a Sega master"
+        }
+      ],
+      "limitations": [
+        "Pose clé créée pour le mode Dossier Curien ; les images intermédiaires et les clips directionnels du rail shooter restent à produire.",
+        "Fidélité canonique 1:1 non certifiée ; une référence de garde ne constitue pas un relevé des frames originales.",
+        "Deux dessins de marche distincts ajoutés par personnage, avec un appui et une phase de passage ; cycle de marche complet et cadence originale non certifiés."
+      ],
+      "qa": {
+        "full_silhouette_inside_canvas": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false
+      }
+    },
+    {
+      "id": "chariot_walk2",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-26a036a5-f63a-4d38-b475-2ef7ea6a7302.png",
+      "prompt": "Use case: identity-preserve. Single individual CHARIOT Type 27 walking PASSING-STEP sprite. Image1 is previous long-stride walking contact to complement; Image2 is armor identity reference. Keep original green-grey heavy armor, dark navy wrap layers, brown leather straps with metallic buckles, rounded helmet/shoulders, red eye lenses, circular mask vent, red anatomical RIGHT chest weakpoint. Keep exact long single crescent-blade halberd, steel pole and rusty-red mottled blade, same two-handed grasp and angle rising upper-right. Change LEG PHASE clearly: still faces RIGHT, supporting FAR armored leg almost straight under hips with boot flat at center. NEAR knee bends and lifts forward to screen right; near boot passes off the ground beside supporting shin. Feet no longer widely split like image1. Heavy deliberate marching step, not jump. Preserve body/weapon proportions and detailed painted semi-realistic arcade sprite rendering. Entire blade, pole and body inside frame with wide transparent margins, no clipping. Single isolated figure only. No labels/grid, no duplicate, no floor, no shadow plane, no blur, no aura. Genuine RGBA transparency.",
+      "references": [
+        "assets/dossier_curien/chariot_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "initial",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/generated_images/exec-bb42b76c-77ba-4dd4-89d4-7e45848f1791.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/chariot_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "sources": [
+        {
+          "url": "https://github.com/darknigthmare/the-house-of-the-dead-25d/blob/d09741d5cd731762c28ee3f8383fee621d32c376/assets/dossier_curien/chariot_guard.png",
+          "kind": "Existing project sprite; continuity reference, not a Sega master"
+        }
+      ],
+      "limitations": [
+        "Pose clé créée pour le mode Dossier Curien ; les images intermédiaires et les clips directionnels du rail shooter restent à produire.",
+        "Fidélité canonique 1:1 non certifiée ; une référence de garde ne constitue pas un relevé des frames originales.",
+        "Deux dessins de marche distincts ajoutés par personnage, avec un appui et une phase de passage ; cycle de marche complet et cadence originale non certifiés."
+      ],
+      "qa": {
+        "full_silhouette_inside_canvas": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false
+      }
+    },
+    {
+      "id": "kate_soiree_reload",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_reload.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-c3a63385-1294-4173-a243-104c1dc80d2f.png",
+      "prompt": "Use case: precise-object-edit. Image1 is the sprite edit target; image2 is SEGA's official Scarlet Dawn Kate Green appearance reference. Preserve image1's full-body RIGHT-facing reloading pose, adult face, blonde updo, image scale, drawing style, red satin high collar long slit dress, black floral lace and black strappy heels. FIX THE FIREARM: replace the old boxy Uzi with the exact BLACK HK MP7 from official image2. The MP7 has a long slim top Picatinny rail, clean rectangular compact upper receiver, a narrower visible short barrel with cylindrical flash suppressor, a small forward vertical folding grip ahead of the trigger, magazine through the pistol grip and compact/retracted rear stock rails. NO Uzi wraparound chunky box, no three large horizontal fake vent slots, no suppressor, no scope. Right hand holds pistol grip; left hand inserts ONE straight slim black magazine into grip bottom. Gun faces RIGHT. Maintain plausible fingers/grips. Also match official image2's asymmetrical floral lace pattern across torso and diagonal skirt hem; no invented accessories. Official artwork's white presentation outline is NOT part of the costume: do not copy any white outline. Keep the fine detailed game-sprite art, whole figure and entire gun/shoes inside canvas with generous margins. True RGBA transparent background; no backdrop, floor, shadow patch, halo, text or duplicate.",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "mp7_corrected",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/generated_images/exec-9e63123b-44ba-4387-b36f-a406ec83dc3f.png",
+          "/workspace/scratch/eaf7c0681a0b/references/kate_scarlet_official.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "SEGA official costume render"
+        }
+      ],
+      "limitations": [
+        "Pose clé créée pour le mode Dossier Curien ; les images intermédiaires et les clips directionnels du rail shooter restent à produire.",
+        "Fidélité canonique 1:1 non certifiée ; une référence de garde ne constitue pas un relevé des frames originales.",
+        "Les deux nouvelles poses rapprochent l’équipement du MP7 de la référence Scarlet Dawn ; les anciennes gardes, marches et attaques du costume restent à réaligner sur cette arme. Les détails fins de dentelle et proportions du MP7 demandent encore comparaison rapprochée."
+      ],
+      "qa": {
+        "full_silhouette_inside_canvas": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false
+      }
+    },
+    {
+      "id": "kate_soiree_crouch",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+      "source_generation_path": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-214e7b04-69eb-41b0-8b3f-6a50091ff012.png",
+      "prompt": "Use case: identity-preserve. One adult Kate Green SCARLET DAWN reception costume sprite, low crouch ready pose facing RIGHT. Image1 is authoritative costume and MP7 reference. Image2 is ONLY the established detailed painted fighting-game sprite style/face reference; its boxy Uzi is wrong, do not reproduce it. Preserve official red satin high-collar long split dress, asymmetric black floral lace across torso and full lace sleeves, blonde pinned updo, modest pearl/crystal necklace and bracelets, black pointed strappy heels. Correct firearm is BLACK HK MP7: slim Picatinny top rail, compact long rectangular receiver, short visible muzzle with cylindrical flash hider, pistol grip with straight magazine and a separate small forward folding grip, collapsed rear stock. Crouch naturally: torso upright but low, near knee bent in front towards right, far knee lowered behind almost to ground, feet support her weight. Both hands hold MP7 aiming RIGHT at chest height, right hand trigger grip, left hand foregrip. Dress folds drape over bent thighs naturally, correct gravity, no added skin exposure. Same adult proportions/head size, full figure with both shoes and whole MP7 visible in square canvas, large transparent margins. This is a true low pose, not a standing pose made shorter. Crisp high-detail sprite rendering, not photographic. No official white cutout outline, no lettering, no floor/shadow patch, no muzzle flash, no extra limbs or weapons. Genuine RGBA transparency.",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "initial",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/references/kate_scarlet_official.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/kate_soiree_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true
+      },
+      "sources": [
+        {
+          "url": "https://hod.sega.jp/images/top/chara_player_img/01.png",
+          "kind": "SEGA official costume render"
+        }
+      ],
+      "limitations": [
+        "Pose clé créée pour le mode Dossier Curien ; les images intermédiaires et les clips directionnels du rail shooter restent à produire.",
+        "Fidélité canonique 1:1 non certifiée ; une référence de garde ne constitue pas un relevé des frames originales.",
+        "Les deux nouvelles poses rapprochent l’équipement du MP7 de la référence Scarlet Dawn ; les anciennes gardes, marches et attaques du costume restent à réaligner sur cette arme. Les détails fins de dentelle et proportions du MP7 demandent encore comparaison rapprochée."
+      ],
+      "qa": {
+        "full_silhouette_inside_canvas": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false
+      }
+    }
+  ],
+  "selection_notes": [
+    {
+      "id": "rogan_walk2",
+      "excluded_generation": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-39a2cd11-12f6-47f1-a0ed-cda356969ea2.png",
+      "reason": "Le pas répète trop étroitement le contact de marche1. Nouvelle phase de passage retenue."
+    },
+    {
+      "id": "kate_soiree_reload",
+      "excluded_generation": "/workspace/scratch/eaf7c0681a0b/generated_images/exec-9e63123b-44ba-4387-b36f-a406ec83dc3f.png",
+      "reason": "L’arme reprend l’Uzi de l’ancienne adaptation ; reprise du MP7 demandée après examen de la référence officielle."
+    },
+    {
+      "id": "alpha_preview_diagnostic",
+      "note": "L’aperçu outil montrait du RGB brun autour de certaines Kate et un halo autour des objets. Les mesures du PNG ont confirmé alpha=0 dans ces zones ; elles ne sont pas un fond visible lors d’un compositage respectant l’alpha. Les variantes de nettoyage générées ensuite ne sont pas nécessaires et ne sont pas intégrées. Un maximum alpha254 est valide ; aucun canal n’a été forcé à255."
+    }
+  ]
+}

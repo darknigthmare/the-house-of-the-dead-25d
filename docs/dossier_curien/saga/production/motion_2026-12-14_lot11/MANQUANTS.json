@@ -1,0 +1,4117 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "baseline_named_pose_gaps": 299,
+  "remaining_named_pose_gaps": 229,
+  "resolved_named_pose_gaps": 70,
+  "by_pose": {
+    "block": 19,
+    "crouch": 17,
+    "crouch_guard": 18,
+    "finish": 24,
+    "jump_fall": 24,
+    "jump_rise": 23,
+    "recovery": 12,
+    "reload": 4,
+    "taunt": 24,
+    "throw": 24,
+    "victory": 24,
+    "walk1": 8,
+    "walk2": 8
+  },
+  "resolved": [
+    {
+      "fighter_id": "rogan",
+      "pose": "jump_rise",
+      "legacy_path": "assets/dossier_curien/rogan_jump_rise.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png"
+    },
+    {
+      "fighter_id": "rogan",
+      "pose": "crouch",
+      "legacy_path": "assets/dossier_curien/rogan_crouch.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png"
+    },
+    {
+      "fighter_id": "zobio",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/zobio_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png"
+    },
+    {
+      "fighter_id": "zobio",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/saga/zobio_walk1.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png"
+    },
+    {
+      "fighter_id": "zobio",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/saga/zobio_walk2.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png"
+    },
+    {
+      "fighter_id": "stick",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/stick_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png"
+    },
+    {
+      "fighter_id": "stick",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/saga/stick_walk1.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png"
+    },
+    {
+      "fighter_id": "stick",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/saga/stick_walk2.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+    },
+    {
+      "fighter_id": "zobiko",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/zobiko_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png"
+    },
+    {
+      "fighter_id": "zobiko",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/saga/zobiko_walk1.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png"
+    },
+    {
+      "fighter_id": "zobiko",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/saga/zobiko_walk2.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/rikiya_recovery.png"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_walk1.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/rikiya_walk1.png"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_walk2.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/rikiya_walk2.png"
+    },
+    {
+      "fighter_id": "linda",
+      "pose": "jump_rise",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/linda_jump_rise.png"
+    },
+    {
+      "fighter_id": "linda",
+      "pose": "jump_fall",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/linda_jump_fall.png"
+    },
+    {
+      "fighter_id": "linda",
+      "pose": "block",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/linda_block.png"
+    },
+    {
+      "fighter_id": "linda",
+      "pose": "throw",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/linda_throw.png"
+    },
+    {
+      "fighter_id": "linda",
+      "pose": "victory",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/linda_victory.png"
+    },
+    {
+      "fighter_id": "linda",
+      "pose": "taunt",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/linda_taunt.png"
+    },
+    {
+      "fighter_id": "linda",
+      "pose": "finish",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/linda_finish.png"
+    },
+    {
+      "fighter_id": "linda",
+      "pose": "reload",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-19/linda_reload.png"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "crouch",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_crouch.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_crouch.png",
+      "runtime_condition": "action empty; grounded; crouching; not guarding",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-11-20_lot6/rikiya_crouch_generation.json"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "crouch_guard",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_crouch_guard.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_crouch_guard.png",
+      "runtime_condition": "action empty; grounded; crouching and guarding",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-11-20_lot6/rikiya_crouch_guard_generation.json"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "block",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_block.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_block.png",
+      "runtime_condition": "action empty; grounded; not crouching; block_ticks > 0 or stationary guard",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-11-20_lot6/rikiya_block_generation.json"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "jump_rise",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_jump_rise.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_jump_rise.png",
+      "runtime_condition": "action empty; altitude > 0 or vy > 0; vy > 0",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-11-20_lot6/rikiya_jump_rise_generation.json"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "jump_fall",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_jump_fall.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_jump_fall.png",
+      "runtime_condition": "action empty; altitude > 0; vy <= 0",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-11-20_lot6/rikiya_jump_fall_generation.json"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "throw",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_throw.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_throw.png",
+      "runtime_condition": "action == throw; dedicated art precedes generic attack keyframes",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-11-20_lot6/rikiya_throw_generation.json"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "victory",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_victory.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_victory.png",
+      "runtime_condition": "arena winner in finish, round or result phase (including its paused equivalent)",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-11-20_lot6/rikiya_victory_generation.json"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "taunt",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_taunt.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_taunt.png",
+      "runtime_condition": "action empty; grounded; not crouching, moving or guarding; taunt_ticks > 0",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-11-20_lot6/rikiya_taunt_generation.json"
+    },
+    {
+      "fighter_id": "rikiya",
+      "pose": "finish",
+      "legacy_path": "assets/dossier_curien/saga/rikiya_finish.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_finish.png",
+      "runtime_condition": "arena winner in cinematic phase (including its paused equivalent)",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-11-20_lot6/rikiya_finish_generation.json"
+    },
+    {
+      "fighter_id": "rogan",
+      "art_id": "rogan",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/rogan_walk1.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+      "runtime_condition": "action empty; moving and grounded; both walk poses available; first authored slot in existing four-slot gait (reversed when guarding)",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json"
+    },
+    {
+      "fighter_id": "rogan",
+      "art_id": "rogan",
+      "pose": "reload",
+      "legacy_path": "assets/dossier_curien/rogan_reload.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+      "runtime_condition": "action == reload; dedicated drawing precedes the generic action fallback; original ammunition and reload timing retained",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json"
+    },
+    {
+      "fighter_id": "rogan",
+      "art_id": "rogan",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/rogan_walk2.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png",
+      "runtime_condition": "action empty; moving and grounded; both walk poses available; second authored slot in existing four-slot gait (reversed when guarding)",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json"
+    },
+    {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "reload",
+      "legacy_path": "assets/dossier_curien/g_reload.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+      "runtime_condition": "action == reload; dedicated drawing precedes the generic action fallback; original ammunition and reload timing retained",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json"
+    },
+    {
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/chariot_walk1.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+      "runtime_condition": "action empty; moving and grounded; both walk poses available; first authored slot in existing four-slot gait (reversed when guarding)",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json"
+    },
+    {
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/chariot_walk2.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+      "runtime_condition": "action empty; moving and grounded; both walk poses available; second authored slot in existing four-slot gait (reversed when guarding)",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json"
+    },
+    {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_crouch.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+      "runtime_condition": "action empty; grounded and crouching; also used by low guard while its dedicated crouch_guard drawing is absent",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json"
+    },
+    {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "reload",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_reload.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_reload.png",
+      "runtime_condition": "action == reload; dedicated drawing precedes the generic action fallback; original ammunition and reload timing retained",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json"
+    },
+    {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/g_walk1.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+      "runtime_condition": "Grounded movement with both walk drawings available; first authored slot of the existing gait.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json"
+    },
+    {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/g_walk2.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+      "runtime_condition": "Grounded movement with both walk drawings available; second authored slot of the existing gait.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json"
+    },
+    {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "crouch",
+      "legacy_path": "assets/dossier_curien/g_crouch.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+      "runtime_condition": "Grounded down input without action; reused for low guard if dedicated low-guard art is absent.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json"
+    },
+    {
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "block",
+      "legacy_path": "assets/dossier_curien/chariot_block.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+      "runtime_condition": "Existing standing blocked-impact timer, or stationary standing guard.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json"
+    },
+    {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+      "runtime_condition": "Special recovery outside pulse-contact windows, until the existing action ends.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json"
+    },
+    {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch_guard",
+      "legacy_path": "assets/dossier_curien/saga/kate_soiree_crouch_guard.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png",
+      "runtime_condition": "Grounded down-back input without action; dedicated low-guard drawing.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot8/generation_inputs.json"
+    },
+    {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "block",
+      "legacy_path": "assets/dossier_curien/g_block.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+      "runtime_condition": "Existing standing blocked-impact timer, or stationary standing guard.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "crouch_guard",
+      "legacy_path": "assets/dossier_curien/g_crouch_guard.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png",
+      "runtime_condition": "Grounded down-back input without action; dedicated low guard.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "crouch",
+      "legacy_path": "assets/dossier_curien/chariot_crouch.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+      "runtime_condition": "Grounded down input without action, using anatomical standing-equivalent scale.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "crouch_guard",
+      "legacy_path": "assets/dossier_curien/chariot_crouch_guard.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png",
+      "runtime_condition": "Grounded down-back input without action; dedicated low guard.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "magician",
+      "art_id": "magician",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/magician_walk1.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+      "runtime_condition": "First authored walking slot during grounded movement. The drawing depicts an adapted floating phase, not a certified original ground-contact frame.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "magician",
+      "art_id": "magician",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/magician_walk2.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png",
+      "runtime_condition": "Second authored walking slot during grounded movement. The drawing depicts an adapted floating phase, not a certified original ground-contact frame.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/james_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+      "runtime_condition": "Existing special recovery outside contact windows; no change to ammunition or action duration.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "reload",
+      "legacy_path": "assets/dossier_curien/saga/james_reload.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+      "runtime_condition": "Existing reload action until its final timing tick; no early ammunition refill.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "crouch",
+      "legacy_path": "assets/dossier_curien/saga/james_crouch.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+      "runtime_condition": "Grounded down input without action, using anatomical standing-equivalent scale.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/gary_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+      "runtime_condition": "Existing special recovery outside contact windows; no change to ammunition or action duration.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "reload",
+      "legacy_path": "assets/dossier_curien/saga/gary_reload.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+      "runtime_condition": "Existing reload action until its final timing tick; no early ammunition refill.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "crouch",
+      "legacy_path": "assets/dossier_curien/saga/gary_crouch.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+      "runtime_condition": "Grounded down input without action, using anatomical standing-equivalent scale.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json"
+    },
+    {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "block",
+      "legacy_path": "assets/dossier_curien/saga/james_block.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+      "runtime_condition": "Existing standing blocked-impact timer, or stationary standing guard.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json"
+    },
+    {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "crouch_guard",
+      "legacy_path": "assets/dossier_curien/saga/james_crouch_guard.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png",
+      "runtime_condition": "Grounded down-back input without action; dedicated low-guard drawing.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json"
+    },
+    {
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "block",
+      "legacy_path": "assets/dossier_curien/saga/gary_block.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+      "runtime_condition": "Existing standing blocked-impact timer, or stationary standing guard.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json"
+    },
+    {
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "crouch_guard",
+      "legacy_path": "assets/dossier_curien/saga/gary_crouch_guard.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png",
+      "runtime_condition": "Grounded down-back input without action; dedicated low-guard drawing.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/generation_inputs.json"
+    },
+    {
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/lisa_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+      "runtime_condition": "Existing special-action recovery after the contact window and before the unchanged action duration ends.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "reload",
+      "legacy_path": "assets/dossier_curien/saga/lisa_reload.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+      "runtime_condition": "Existing grounded reload action; Lisa inserts one shell at tick 18, Isaac refills at tick 34, with no change to ammunition rules.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "crouch",
+      "legacy_path": "assets/dossier_curien/saga/lisa_crouch.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+      "runtime_condition": "Grounded down input without action or guard; a dedicated low drawing uses standing-equivalent anatomical scale.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "block",
+      "legacy_path": "assets/dossier_curien/saga/lisa_block.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+      "runtime_condition": "Existing standing blocked-impact timer, or stationary standing guard.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "crouch_guard",
+      "legacy_path": "assets/dossier_curien/saga/lisa_crouch_guard.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png",
+      "runtime_condition": "Grounded down-back input without action; dedicated low-guard drawing.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/isaac_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+      "runtime_condition": "Existing special-action recovery after the contact window and before the unchanged action duration ends.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/saga/isaac_walk1.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+      "runtime_condition": "Grounded movement with both authored walk drawings available; first existing gait slot.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/saga/isaac_walk2.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+      "runtime_condition": "Grounded movement with both authored walk drawings available; second existing gait slot.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "reload",
+      "legacy_path": "assets/dossier_curien/saga/isaac_reload.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png",
+      "runtime_condition": "Existing grounded reload action; Lisa inserts one shell at tick 18, Isaac refills at tick 34, with no change to ammunition rules.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    }
+  ],
+  "characters": [
+    {
+      "id": "rogan",
+      "name": "Thomas Rogan",
+      "variant": "base",
+      "game": "curien",
+      "present_poses": [
+        "contact",
+        "crouch",
+        "guard",
+        "jump_rise",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/rogan_jump_fall.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/rogan_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/rogan_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/rogan_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/rogan_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/rogan_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/rogan_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": true,
+      "motion_pose_paths": {
+        "crouch": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+        "jump_rise": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png"
+      },
+      "named_pose_matrix_complete": false,
+      "animation_complete": false,
+      "two_walk_drawings": true
+    },
+    {
+      "id": "g",
+      "name": "Agent G",
+      "variant": "base",
+      "game": "curien",
+      "present_poses": [
+        "block",
+        "contact",
+        "crouch",
+        "crouch_guard",
+        "guard",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/g_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/g_jump_fall.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/g_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/g_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/g_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/g_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png"
+      },
+      "named_pose_matrix_complete": false,
+      "animation_complete": false,
+      "two_walk_drawings": true,
+      "walk_review_note": "Two distinct walking drawings are available: a leading-foot stride and a raised-knee passing pose. A second opposite heel-strike and full intermediate gait are not certified by these two frames."
+    },
+    {
+      "id": "chariot",
+      "name": "Chariot",
+      "variant": "base",
+      "game": "curien",
+      "present_poses": [
+        "block",
+        "contact",
+        "crouch",
+        "crouch_guard",
+        "guard",
+        "recoil",
+        "recovery",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/chariot_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/chariot_jump_fall.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/chariot_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/chariot_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/chariot_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/chariot_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": true,
+      "motion_pose_paths": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot8/chariot_block.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot9/chariot_crouch_guard.png"
+      },
+      "named_pose_matrix_complete": false,
+      "animation_complete": false,
+      "two_walk_drawings": true
+    },
+    {
+      "id": "magician",
+      "name": "Magician",
+      "variant": "base",
+      "game": "curien",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "recovery",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/magician_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/magician_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/magician_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/magician_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/magician_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/magician_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/magician_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/magician_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/magician_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot9/magician_walk2.png"
+      },
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false,
+      "walk_review_note": "Two adapted floating-movement drawings occupy the walk1/walk2 selector slots. Ground-contact steps, a complete original flight clip and a full locomotion cycle are not certified by this inventory."
+    },
+    {
+      "id": "james",
+      "name": "James Taylor",
+      "variant": "base",
+      "game": "hotd2",
+      "present_poses": [
+        "block",
+        "contact",
+        "crouch",
+        "crouch_guard",
+        "guard",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/james_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/james_jump_fall.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/james_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/james_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/james_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/james_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/james_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png"
+      },
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false,
+      "selection_portrait_path": "assets/dossier_curien/motion_2026-12-14_lot10/james_select.png",
+      "walk_review_note": "Two revised authored gait drawings occupy the existing walk1/walk2 slots. Opposite foot-contact pairing, intermediate frames and a complete original locomotion clip are not certified by this inventory."
+    },
+    {
+      "id": "lisa",
+      "name": "Lisa Rogan",
+      "variant": "base",
+      "game": "hotd3",
+      "present_poses": [
+        "block",
+        "contact",
+        "crouch",
+        "crouch_guard",
+        "guard",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/lisa_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/lisa_jump_fall.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/lisa_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/lisa_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/lisa_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/lisa_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png"
+      },
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false,
+      "selection_portrait_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_select.png",
+      "walk_review_note": "Two authored gait drawings occupy walk1/walk2: corrected Lisa sources and newly supplied Isaac slots. Opposite foot-contact pairing, intermediate frames and a complete original locomotion clip are not certified by this inventory."
+    },
+    {
+      "id": "kate",
+      "name": "Kate Green",
+      "variant": "base",
+      "game": "hotd4",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/kate_recovery.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/kate_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/kate_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/kate_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/kate_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/kate_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/kate_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/kate_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/kate_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/kate_finish.png"
+        },
+        {
+          "pose": "reload",
+          "path": "assets/dossier_curien/saga/kate_reload.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": true,
+      "motion_pose_paths": {},
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "ryan",
+      "name": "Ryan Taylor",
+      "variant": "base",
+      "game": "scarlet",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/ryan_recovery.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/ryan_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/ryan_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/ryan_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/ryan_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/ryan_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/ryan_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/ryan_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/ryan_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/ryan_finish.png"
+        },
+        {
+          "pose": "reload",
+          "path": "assets/dossier_curien/saga/ryan_reload.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": true,
+      "motion_pose_paths": {},
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "isaac",
+      "name": "Isaac Washington",
+      "variant": "base",
+      "game": "overkill",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/isaac_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/isaac_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/isaac_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/isaac_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/isaac_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/isaac_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/isaac_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/isaac_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/isaac_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png"
+      },
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false,
+      "selection_portrait_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_select.png",
+      "walk_review_note": "Two authored gait drawings occupy walk1/walk2: corrected Lisa sources and newly supplied Isaac slots. Opposite foot-contact pairing, intermediate frames and a complete original locomotion clip are not certified by this inventory."
+    },
+    {
+      "id": "zobio",
+      "name": "Zobio",
+      "variant": "base",
+      "game": "ex",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "recovery",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/zobio_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/zobio_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/zobio_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/zobio_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/zobio_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/zobio_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/zobio_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/zobio_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/zobio_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobio_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobio_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobio_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobio_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobio_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobio_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobio_windup.png"
+      },
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "stick",
+      "name": "Stick Breitling",
+      "variant": "base",
+      "game": "revenge",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "recovery",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/stick_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/stick_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/stick_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/stick_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/stick_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/stick_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/stick_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/stick_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/stick_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/stick_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/stick_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/stick_walk2.png"
+      },
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "hierophant",
+      "name": "Hierophant",
+      "variant": "base",
+      "game": "hotd2",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/hierophant_recovery.png"
+        },
+        {
+          "pose": "walk1",
+          "path": "assets/dossier_curien/saga/hierophant_walk1.png"
+        },
+        {
+          "pose": "walk2",
+          "path": "assets/dossier_curien/saga/hierophant_walk2.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/hierophant_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/hierophant_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/hierophant_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/hierophant_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/hierophant_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/hierophant_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/hierophant_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/hierophant_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/hierophant_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {},
+      "two_walk_drawings": false,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "death",
+      "name": "Death",
+      "variant": "base",
+      "game": "hotd3",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/death_recovery.png"
+        },
+        {
+          "pose": "walk1",
+          "path": "assets/dossier_curien/saga/death_walk1.png"
+        },
+        {
+          "pose": "walk2",
+          "path": "assets/dossier_curien/saga/death_walk2.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/death_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/death_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/death_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/death_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/death_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/death_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/death_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/death_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/death_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {},
+      "two_walk_drawings": false,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "justice",
+      "name": "Justice",
+      "variant": "base",
+      "game": "hotd4",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/justice_recovery.png"
+        },
+        {
+          "pose": "walk1",
+          "path": "assets/dossier_curien/saga/justice_walk1.png"
+        },
+        {
+          "pose": "walk2",
+          "path": "assets/dossier_curien/saga/justice_walk2.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/justice_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/justice_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/justice_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/justice_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/justice_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/justice_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/justice_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/justice_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/justice_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {},
+      "two_walk_drawings": false,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper Guns",
+      "variant": "base",
+      "game": "overkill",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/jasper_recovery.png"
+        },
+        {
+          "pose": "walk1",
+          "path": "assets/dossier_curien/saga/jasper_walk1.png"
+        },
+        {
+          "pose": "walk2",
+          "path": "assets/dossier_curien/saga/jasper_walk2.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/jasper_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/jasper_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/jasper_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/jasper_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/jasper_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/jasper_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/jasper_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/jasper_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/jasper_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {},
+      "two_walk_drawings": false,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "zobiko",
+      "name": "Zobiko",
+      "variant": "base",
+      "game": "ex",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "recovery",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/zobiko_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/zobiko_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/zobiko_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/zobiko_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/zobiko_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/zobiko_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/zobiko_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/zobiko_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/zobiko_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "contact": "assets/dossier_curien/motion_2026-11-19/zobiko_contact.png",
+        "guard": "assets/dossier_curien/motion_2026-11-19/zobiko_guard.png",
+        "recoil": "assets/dossier_curien/motion_2026-11-19/zobiko_recoil.png",
+        "recovery": "assets/dossier_curien/motion_2026-11-19/zobiko_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/zobiko_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/zobiko_walk2.png",
+        "windup": "assets/dossier_curien/motion_2026-11-19/zobiko_windup.png"
+      },
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "rikiya",
+      "name": "Rikiya Busujima",
+      "variant": "base",
+      "game": "revenge",
+      "present_poses": [
+        "block",
+        "contact",
+        "crouch",
+        "crouch_guard",
+        "finish",
+        "guard",
+        "jump_fall",
+        "jump_rise",
+        "recoil",
+        "recovery",
+        "taunt",
+        "throw",
+        "victory",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "recovery": "assets/dossier_curien/motion_2026-11-19/rikiya_recovery.png",
+        "walk1": "assets/dossier_curien/motion_2026-11-19/rikiya_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-11-19/rikiya_walk2.png",
+        "crouch": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_crouch.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_crouch_guard.png",
+        "block": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_block.png",
+        "jump_rise": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_jump_rise.png",
+        "jump_fall": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_jump_fall.png",
+        "throw": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_throw.png",
+        "victory": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_victory.png",
+        "taunt": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_taunt.png",
+        "finish": "assets/dossier_curien/motion_2026-11-20_lot6/rikiya_finish.png"
+      },
+      "named_pose_matrix_complete": true,
+      "animation_complete": false,
+      "two_walk_drawings": true
+    },
+    {
+      "id": "emperor",
+      "name": "Emperor",
+      "variant": "base",
+      "game": "hotd2",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/emperor_recovery.png"
+        },
+        {
+          "pose": "walk1",
+          "path": "assets/dossier_curien/saga/emperor_walk1.png"
+        },
+        {
+          "pose": "walk2",
+          "path": "assets/dossier_curien/saga/emperor_walk2.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/emperor_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/emperor_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/emperor_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/emperor_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/emperor_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/emperor_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/emperor_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/emperor_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/emperor_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {},
+      "two_walk_drawings": false,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "wheel",
+      "name": "Wheel of Fate",
+      "variant": "base",
+      "game": "hotd3",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/wheel_recovery.png"
+        },
+        {
+          "pose": "walk1",
+          "path": "assets/dossier_curien/saga/wheel_walk1.png"
+        },
+        {
+          "pose": "walk2",
+          "path": "assets/dossier_curien/saga/wheel_walk2.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/wheel_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/wheel_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/wheel_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/wheel_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/wheel_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/wheel_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/wheel_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/wheel_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/wheel_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {},
+      "two_walk_drawings": false,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "gary",
+      "name": "Gary Stewart",
+      "variant": "base",
+      "game": "hotd2",
+      "present_poses": [
+        "block",
+        "contact",
+        "crouch",
+        "crouch_guard",
+        "guard",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/gary_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/gary_jump_fall.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/gary_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/gary_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/gary_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/gary_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/gary_reload.png",
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+        "block": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png"
+      },
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false,
+      "selection_portrait_path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_select.png",
+      "walk_review_note": "Two revised authored gait drawings occupy the existing walk1/walk2 slots. Opposite foot-contact pairing, intermediate frames and a complete original locomotion clip are not certified by this inventory."
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel Curien",
+      "variant": "base",
+      "game": "hotd3",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/daniel_recovery.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/daniel_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/daniel_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/daniel_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/daniel_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/daniel_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/daniel_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/daniel_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/daniel_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/daniel_finish.png"
+        },
+        {
+          "pose": "reload",
+          "path": "assets/dossier_curien/saga/daniel_reload.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": true,
+      "motion_pose_paths": {},
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "world",
+      "name": "The World",
+      "variant": "base",
+      "game": "hotd4",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/world_recovery.png"
+        },
+        {
+          "pose": "walk1",
+          "path": "assets/dossier_curien/saga/world_walk1.png"
+        },
+        {
+          "pose": "walk2",
+          "path": "assets/dossier_curien/saga/world_walk2.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/world_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/world_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/world_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/world_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/world_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/world_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/world_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/world_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/world_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {},
+      "two_walk_drawings": false,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "moon",
+      "name": "Moon",
+      "variant": "base",
+      "game": "scarlet",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/moon_recovery.png"
+        },
+        {
+          "pose": "walk1",
+          "path": "assets/dossier_curien/saga/moon_walk1.png"
+        },
+        {
+          "pose": "walk2",
+          "path": "assets/dossier_curien/saga/moon_walk2.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/moon_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/moon_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/moon_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/moon_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/moon_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/moon_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/moon_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/moon_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/moon_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {},
+      "two_walk_drawings": false,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "kate_soiree",
+      "name": "Kate Green",
+      "variant": "Scarlet Dawn — réception",
+      "game": "scarlet_dawn",
+      "present_poses": [
+        "contact",
+        "crouch",
+        "crouch_guard",
+        "guard",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/kate_soiree_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/kate_soiree_jump_fall.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/kate_soiree_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/kate_soiree_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/kate_soiree_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/kate_soiree_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/kate_soiree_finish.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": false,
+      "motion_pose_paths": {
+        "crouch": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+        "reload": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+        "guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+        "windup": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_windup.png",
+        "contact": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_contact.png",
+        "recoil": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recoil.png",
+        "walk1": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png",
+        "walk2": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png",
+        "recovery": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_recovery.png",
+        "crouch_guard": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_crouch_guard.png"
+      },
+      "named_pose_matrix_complete": false,
+      "animation_complete": false,
+      "selection_portrait_path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_select.png",
+      "two_walk_drawings": true,
+      "walk_review_note": "Two distinct walking drawings are available: a leading-foot stride and a raised-knee passing pose. A second opposite heel-strike and full intermediate gait are not certified by these two frames."
+    },
+    {
+      "id": "ryan_soiree",
+      "name": "Ryan Taylor",
+      "variant": "Scarlet Dawn — réception",
+      "game": "scarlet",
+      "present_poses": [
+        "contact",
+        "guard",
+        "recoil",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "missing_poses": [
+        {
+          "pose": "recovery",
+          "path": "assets/dossier_curien/saga/ryan_soiree_recovery.png"
+        },
+        {
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/saga/ryan_soiree_jump_rise.png"
+        },
+        {
+          "pose": "jump_fall",
+          "path": "assets/dossier_curien/saga/ryan_soiree_jump_fall.png"
+        },
+        {
+          "pose": "crouch",
+          "path": "assets/dossier_curien/saga/ryan_soiree_crouch.png"
+        },
+        {
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/saga/ryan_soiree_crouch_guard.png"
+        },
+        {
+          "pose": "block",
+          "path": "assets/dossier_curien/saga/ryan_soiree_block.png"
+        },
+        {
+          "pose": "throw",
+          "path": "assets/dossier_curien/saga/ryan_soiree_throw.png"
+        },
+        {
+          "pose": "victory",
+          "path": "assets/dossier_curien/saga/ryan_soiree_victory.png"
+        },
+        {
+          "pose": "taunt",
+          "path": "assets/dossier_curien/saga/ryan_soiree_taunt.png"
+        },
+        {
+          "pose": "finish",
+          "path": "assets/dossier_curien/saga/ryan_soiree_finish.png"
+        },
+        {
+          "pose": "reload",
+          "path": "assets/dossier_curien/saga/ryan_soiree_reload.png"
+        }
+      ],
+      "portrait_present": true,
+      "two_walk_contacts": true,
+      "motion_pose_paths": {},
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": false,
+      "animation_complete": false
+    },
+    {
+      "id": "linda",
+      "name": "Linda Rotta",
+      "game": "zombie_revenge",
+      "present_poses": [
+        "block",
+        "contact",
+        "crouch",
+        "crouch_guard",
+        "finish",
+        "guard",
+        "jump_fall",
+        "jump_rise",
+        "recoil",
+        "recovery",
+        "reload",
+        "slide_contact",
+        "taunt",
+        "throw",
+        "victory",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "motion_pose_paths": {
+        "block": "assets/dossier_curien/motion_2026-11-19/linda_block.png",
+        "finish": "assets/dossier_curien/motion_2026-11-19/linda_finish.png",
+        "jump_fall": "assets/dossier_curien/motion_2026-11-19/linda_jump_fall.png",
+        "jump_rise": "assets/dossier_curien/motion_2026-11-19/linda_jump_rise.png",
+        "reload": "assets/dossier_curien/motion_2026-11-19/linda_reload.png",
+        "taunt": "assets/dossier_curien/motion_2026-11-19/linda_taunt.png",
+        "throw": "assets/dossier_curien/motion_2026-11-19/linda_throw.png",
+        "victory": "assets/dossier_curien/motion_2026-11-19/linda_victory.png"
+      },
+      "missing_poses": [],
+      "two_walk_drawings": true,
+      "named_pose_matrix_complete": true,
+      "animation_complete": false
+    }
+  ],
+  "historical_masters_unrecovered": 204,
+  "scope_note": "Nine new Lisa/Isaac combat poses resolve nine historical gaps. Ten legacy combat corrections and two selection-portrait corrections have exact preserved path/hash targets and resolve no gap. The five deferred Rogan/G proposals remain missing. Selection portraits never enter present_poses or the named-pose matrix. No registered Motion entry is replaced by this lot; the two historical Kate revisions and their preserved superseded sources remain recorded. Each character's motion_pose_paths records combat drawings and selection_portrait_path records its selection illustration. Four separately recorded open fidelity tasks cover the Rogan/G base models and the remaining Lisa/Isaac narratives; they do not alter named-pose gap counts. Full animation and canonical fidelity remain separate.",
+  "source_baseline": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/MANQUANTS.json",
+  "source_baseline_sha256": "2aefcc1675d1890694d23fa4d59a2c799c3e82a03879bc4802e7a9801b0afd78",
+  "prior_remaining_named_pose_gaps": 238,
+  "resolved_this_lot": [
+    {
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/lisa_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recovery.png",
+      "runtime_condition": "Existing special-action recovery after the contact window and before the unchanged action duration ends.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "reload",
+      "legacy_path": "assets/dossier_curien/saga/lisa_reload.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_reload.png",
+      "runtime_condition": "Existing grounded reload action; Lisa inserts one shell at tick 18, Isaac refills at tick 34, with no change to ammunition rules.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "crouch",
+      "legacy_path": "assets/dossier_curien/saga/lisa_crouch.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch.png",
+      "runtime_condition": "Grounded down input without action or guard; a dedicated low drawing uses standing-equivalent anatomical scale.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "block",
+      "legacy_path": "assets/dossier_curien/saga/lisa_block.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_block.png",
+      "runtime_condition": "Existing standing blocked-impact timer, or stationary standing guard.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "crouch_guard",
+      "legacy_path": "assets/dossier_curien/saga/lisa_crouch_guard.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_crouch_guard.png",
+      "runtime_condition": "Grounded down-back input without action; dedicated low-guard drawing.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "recovery",
+      "legacy_path": "assets/dossier_curien/saga/isaac_recovery.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+      "runtime_condition": "Existing special-action recovery after the contact window and before the unchanged action duration ends.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "walk1",
+      "legacy_path": "assets/dossier_curien/saga/isaac_walk1.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+      "runtime_condition": "Grounded movement with both authored walk drawings available; first existing gait slot.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "walk2",
+      "legacy_path": "assets/dossier_curien/saga/isaac_walk2.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+      "runtime_condition": "Grounded movement with both authored walk drawings available; second existing gait slot.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    },
+    {
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "reload",
+      "legacy_path": "assets/dossier_curien/saga/isaac_reload.png",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png",
+      "runtime_condition": "Existing grounded reload action; Lisa inserts one shell at tick 18, Isaac refills at tick 34, with no change to ammunition rules.",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/generation_inputs.json"
+    }
+  ],
+  "delta": {
+    "before": 238,
+    "after": 229,
+    "resolved": 9
+  },
+  "historical_environment_snapshot": {
+    "source": "docs/dossier_curien/saga/production/motion_2026-11-19/MANQUANTS.json",
+    "existing_arenas": 18,
+    "missing_existing_arena_layers": 0
+  },
+  "metadata_corrections": [
+    {
+      "art_id": "kate_soiree",
+      "field": "game",
+      "from": "hotd4",
+      "to": "scarlet_dawn",
+      "reason": "The reception costume belongs to Scarlet Dawn; fighter_id remains kate in combat and art_id remains kate_soiree."
+    }
+  ],
+  "historical_source_metadata": {
+    "extension_from_initial_lot6": {
+      "before": 271,
+      "after": 268,
+      "resolved": 3,
+      "poses": [
+        "victory",
+        "taunt",
+        "finish"
+      ],
+      "previous_review": "docs/dossier_curien/saga/production/motion_2026-11-20_lot6/pre_extension/FINAL_REVIEW_6_POSES.json"
+    }
+  },
+  "fidelity_followups": [
+    {
+      "art_id": "kate_soiree",
+      "status": "addressed_for_listed_poses",
+      "counted_as_named_pose_gap": false,
+      "existing_poses_to_review": [
+        "guard",
+        "windup",
+        "contact",
+        "recoil",
+        "walk1",
+        "walk2"
+      ],
+      "reason": "Only the new reload and crouch drawings use the corrected Scarlet Dawn MP7 reference. Historical guard, attacks and walking art remain unchanged and require continuity review; the complete costume is not declared corrected.",
+      "addressed_by_lot": "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+      "addressed_entries": [
+        "kate_soiree_guard",
+        "kate_soiree_windup",
+        "kate_soiree_contact",
+        "kate_soiree_recoil",
+        "kate_soiree_walk1",
+        "kate_soiree_walk2"
+      ],
+      "resolution_note": "The six listed legacy states now have dated corrected runtime drawings; original PNGs remain preserved. This closes the listed continuity task, not a canonical 1:1 certification or full animation audit."
+    },
+    {
+      "art_id": "kate_soiree",
+      "status": "addressed_for_listed_poses",
+      "counted_as_named_pose_gap": false,
+      "existing_poses_to_review": [
+        "reload",
+        "crouch"
+      ],
+      "source_collection": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+      "reason": "These two lot-7 drawings already carry the MP7 but retain the closed collar and compact necklace from the earlier adaptation. Align the collar opening and silver jewellery with the newly reviewed official-reference details. They are preserved unchanged in lot 8 and are not counted as new missing poses.",
+      "addressed_by_lot": "data/assets/dossier_curien_motion_2026-12-14_lot9.json",
+      "addressed_entries": [
+        "kate_soiree_reload",
+        "kate_soiree_crouch"
+      ],
+      "resolution_note": "Exact path/hash revisions supply the reviewed collar opening and necklace. Historical sources remain unchanged; this is not canonical 1:1 certification."
+    },
+    {
+      "art_id": "james",
+      "status": "addressed_for_listed_poses",
+      "counted_as_named_pose_gap": false,
+      "existing_poses_to_review": [
+        "guard",
+        "windup",
+        "contact",
+        "recoil",
+        "walk1",
+        "walk2"
+      ],
+      "reason": "The new HOTD2 poses follow the supplied official references with a silver pistol and shorter dark hairstyle. Existing six combat drawings still need harmonization; the new missing-pose count does not resolve these fidelity corrections.",
+      "addressed_by_lot": "data/assets/dossier_curien_motion_2026-12-14_lot10.json",
+      "addressed_entries": [
+        "james_guard",
+        "james_windup",
+        "james_contact",
+        "james_recoil",
+        "james_walk1",
+        "james_walk2"
+      ],
+      "resolution_note": "The six listed legacy states now have dated reference-guided runtime drawings, with exact preserved path/hash targets. This closes their listed continuity task, not canonical 1:1 certification or a full animation audit."
+    },
+    {
+      "art_id": "gary",
+      "status": "addressed_for_listed_poses",
+      "counted_as_named_pose_gap": false,
+      "existing_poses_to_review": [
+        "guard",
+        "windup",
+        "contact",
+        "recoil",
+        "walk1",
+        "walk2"
+      ],
+      "reason": "The new HOTD2 poses follow the supplied official references with a silver pistol, brown hair and navy suit. Existing six combat drawings still need harmonization; the new missing-pose count does not resolve these fidelity corrections.",
+      "addressed_by_lot": "data/assets/dossier_curien_motion_2026-12-14_lot10.json",
+      "addressed_entries": [
+        "gary_guard",
+        "gary_windup",
+        "gary_contact",
+        "gary_recoil",
+        "gary_walk1",
+        "gary_walk2"
+      ],
+      "resolution_note": "The six listed legacy states now have dated reference-guided runtime drawings, with exact preserved path/hash targets. This closes their listed continuity task, not canonical 1:1 certification or a full animation audit."
+    },
+    {
+      "id": "rogan_base_model_fidelity",
+      "art_id": "rogan",
+      "status": "open",
+      "category": "base_character_model_fidelity",
+      "counted_as_named_pose_gap": false,
+      "source_review": {
+        "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/ROGAN_G_FIDELITY_FOLLOWUP.json",
+        "sha256": "ebb805c512ed7f6f9681744c27635272e922589bd05708126a2645030f821487"
+      },
+      "scope": "Review the entire active HOTD1 base model coherently: combat poses, selection portrait and any listed narrative or conditional atlas resources. Do not mix the arcade costume with another release variant.",
+      "existing_poses_to_review": [
+        "contact",
+        "crouch",
+        "guard",
+        "jump_rise",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "review_targets": [
+        {
+          "id": "rogan_contact",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "contact",
+          "path": "assets/dossier_curien/rogan_contact.png",
+          "sha256": "90be155e83df651ec88efc6f0f6107118e26b2320056c4e217d2b1f56623cafc",
+          "bytes": 774576,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_crouch",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "crouch",
+          "path": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+          "sha256": "d4d65d7c6453d612faf68a1dd33d413dcee607fe552ab7142925cfc074bafa6f",
+          "bytes": 1299986,
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_guard",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "guard",
+          "path": "assets/dossier_curien/rogan_guard.png",
+          "sha256": "a8aeaa9d9be3c5b00b1b3d5bb85d7d345b0dc7c3dc7350a330e78162be7f7916",
+          "bytes": 469130,
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_jump_rise",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+          "sha256": "82992346b67d245ad78bdc762a639bb14459b67c36548bf1daa6b8ddd380dfbe",
+          "bytes": 1276194,
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_recoil",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "recoil",
+          "path": "assets/dossier_curien/rogan_recoil.png",
+          "sha256": "3eb7f96dfea94995a3160db54b77d5f30f0857e43bb17d28db300893126df0de",
+          "bytes": 820987,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_recovery",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "recovery",
+          "path": "assets/dossier_curien/rogan_recovery.png",
+          "sha256": "6942f046e734d17000c5de3d08fd4bde0c665ddbe5750b31081d3320776bfbb7",
+          "bytes": 745628,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_reload",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "reload",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+          "sha256": "67638e7a1b332fa96168a73358c6b062afde0d84b150cf4566632808b7043695",
+          "bytes": 660372,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_walk1",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "walk1",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+          "sha256": "c3e5b7a142c751e5723fd79282ba865feac0f9e3223ae0cf96da6a0c17cf0042",
+          "bytes": 691654,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_walk2",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "walk2",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png",
+          "sha256": "1a892e7ad824a48c2e553d225f7a29ebc51ed140bd3a84edb6bc669ef3dbf1ee",
+          "bytes": 602887,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_windup",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "windup",
+          "path": "assets/dossier_curien/rogan_windup.png",
+          "sha256": "b9fccf0dd617c4a136dc7418709a9d80870cc868219c94f14b97451ca1c482a9",
+          "bytes": 683450,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_select",
+          "fighter_id": "rogan",
+          "role": "selection_illustration",
+          "pose": "select",
+          "path": "assets/dossier_curien/rogan_select.png",
+          "sha256": "ae6f753801ee3106fcfb66d952722a5c46f9c3cd0d2da3ac091b1f2fd5134881",
+          "bytes": 1115708,
+          "dimensions": [
+            832,
+            832
+          ],
+          "selection_rule": "presentation.gd illustration, phase select, classic_art",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Corriger visage/coiffure/costume en continuité avec le modèle validé ; jamais texture de combat."
+        },
+        {
+          "id": "rogan_intro",
+          "fighter_id": "rogan",
+          "role": "story_illustration",
+          "pose": "intro",
+          "path": "assets/dossier_curien/rogan_intro.png",
+          "sha256": "78da84e11516c10cd479d51dbda9066ad68c0a5c66be5cbc9fcb5b808f972294",
+          "bytes": 2471758,
+          "dimensions": [
+            1600,
+            900
+          ],
+          "selection_rule": "presentation.gd illustration, chosen == 0, Curien intro/rival/result",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Réexaminer Rogan et harmoniser si son apparence legacy est présente ; ne pas annoncer un défaut non inspecté."
+        },
+        {
+          "id": "rogan_rival",
+          "fighter_id": "rogan",
+          "role": "story_illustration",
+          "pose": "rival",
+          "path": "assets/dossier_curien/rogan_rival.png",
+          "sha256": "a447830ba8fbf2c905e39a033d75291d937d4b504f5519b2fa1dd4a7ab27c7f3",
+          "bytes": 2279970,
+          "dimensions": [
+            1600,
+            900
+          ],
+          "selection_rule": "presentation.gd illustration, chosen == 0, Curien intro/rival/result",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Réexaminer Rogan et harmoniser si son apparence legacy est présente ; ne pas annoncer un défaut non inspecté."
+        },
+        {
+          "id": "rogan_ending",
+          "fighter_id": "rogan",
+          "role": "story_illustration",
+          "pose": "ending",
+          "path": "assets/dossier_curien/rogan_ending.png",
+          "sha256": "a243d7ca6f283995ef7803cde9bf619a6bed4d7ef61baf12e7ba4501106184ea",
+          "bytes": 2404587,
+          "dimensions": [
+            1600,
+            900
+          ],
+          "selection_rule": "presentation.gd illustration, chosen == 0, Curien intro/rival/result",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Réexaminer Rogan et harmoniser si son apparence legacy est présente ; ne pas annoncer un défaut non inspecté."
+        }
+      ],
+      "conditional_atlas_fallbacks": [
+        {
+          "fighter_id": "rogan",
+          "role": "conditional_atlas_fallback_reference",
+          "path": "assets/sprites_v2/heroes/thomas_rogan/thomas_rogan__v2__action_cycle__8dirx8f.png",
+          "present_in_checkout": false,
+          "sha256": "754ce2649c5e347f7a11f728f61b832bd3ddb8f340487d0e3d2dbf09a5002c7b",
+          "selection_rule": "presentation.gd draw_fighter else branch, atlas(), rows 6/2 by facing",
+          "followup": "Chemin déclaré par le runtime et suivi dans Git, absent du checkout partiel local. Réexaminer la portée effective et harmoniser si activé ; jamais comptabiliser ces cellules comme poses nommées autonomes.",
+          "tracked_at_baseline_commit": true,
+          "bytes": 2456917,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "hash_source": "git show baseline:path"
+        }
+      ],
+      "observations": [
+        {
+          "id": "rogan_hair",
+          "fighter_id": "rogan",
+          "status": "confirmed_shape_mismatch_and_unresolved_color_conflict",
+          "evidence_sources": [
+            "sega_hotd1_manual",
+            "sega_hotd1_rogan_render"
+          ],
+          "legacy_evidence": [
+            "rogan_guard",
+            "rogan_select",
+            "rogan_walk1"
+          ],
+          "original": "Cheveux courts redressés, front découvert. Le manuel indique blond ; le rendu couleur donne un brun sombre sous un éclairage chaud.",
+          "project": "Mèche longue et ondulée balayée sur le côté, volume châtain/cuivré.",
+          "action": "Corriger la coupe partout. Recouper la nuance sur une seconde source couleur d’époque avant de la figer ; ne pas traduire automatiquement le mot blond en jaune vif."
+        },
+        {
+          "id": "rogan_undercoat",
+          "fighter_id": "rogan",
+          "status": "confirmed",
+          "evidence_sources": [
+            "sega_hotd1_rogan_render"
+          ],
+          "legacy_evidence": [
+            "rogan_guard",
+            "rogan_walk1"
+          ],
+          "original": "Manteau brun long ouvert sur une veste de costume grise à longs pans, chemise blanche, cravate sombre et pantalon gris.",
+          "project": "Manteau brun sur gilet court gris à rangée de petits boutons et pointes à la taille.",
+          "action": "Restituer les couches, revers et longueur de veste ; préserver le manteau propre à l’apparence arcade, sans le confondre avec la variante Saturn en veste courte."
+        },
+        {
+          "id": "weapons",
+          "fighter_id": "rogan_and_g",
+          "status": "requires_dedicated_silhouette_review_not_model_certified",
+          "evidence_sources": [
+            "sega_hotd1_manual",
+            "sega_hotd1_rogan_render",
+            "sega_hotd1_g_render"
+          ],
+          "legacy_evidence": [
+            "rogan_guard",
+            "g_guard",
+            "g_block"
+          ],
+          "original": "Pistolets noirs spécifiques aux rendus et silhouettes distinctes suivant le personnage et la source.",
+          "project": "Les générations antérieures ont surtout copié le pistolet noir générique de la garde.",
+          "action": "Comparer directement profils, culasse, pontet et poignée aux images originales ; ne pas affirmer un modèle réel exact depuis ces petits rendus. Retirer tout flash peint uniquement via génération si confirmé lors de la revue."
+        }
+      ],
+      "review_limitations": [
+        "Seuls les deux gardes, les deux portraits, rogan_walk1 et g_block ont été visuellement inspectés dans cet audit ; les autres entrées sont un inventaire de ressources actives à revoir, pas des défauts individuellement certifiés.",
+        "Les références originales ne fournissent pas les cinq keyframes de combat 2D manquants ; leurs futures poses resteront des reconstructions.",
+        "Le manteau arcade de Rogan ne doit pas être supprimé en copiant une variante de rendu Saturn/PC.",
+        "Aucun PNG de jeu, .import, code, manifeste ou compteur de manquants n’a été modifié par cet audit."
+      ],
+      "canonical_1_to_1_certified": false
+    },
+    {
+      "id": "g_base_model_fidelity",
+      "art_id": "g",
+      "status": "open",
+      "category": "base_character_model_fidelity",
+      "counted_as_named_pose_gap": false,
+      "source_review": {
+        "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/ROGAN_G_FIDELITY_FOLLOWUP.json",
+        "sha256": "ebb805c512ed7f6f9681744c27635272e922589bd05708126a2645030f821487"
+      },
+      "scope": "Review the entire active HOTD1 base model coherently: combat poses, selection portrait and any listed narrative or conditional atlas resources. Do not mix the arcade costume with another release variant.",
+      "existing_poses_to_review": [
+        "block",
+        "contact",
+        "crouch",
+        "crouch_guard",
+        "guard",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "review_targets": [
+        {
+          "id": "g_block",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "block",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+          "sha256": "0eb3ce229435a1605ce33e6ffbaab75f079afc6127c40321e1b6fc33931774fa",
+          "bytes": 766848,
+          "dimensions": [
+            1199,
+            1312
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_contact",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "contact",
+          "path": "assets/dossier_curien/g_contact.png",
+          "sha256": "024133b59ca76a6fbc4af04610a727e25f3c13519af85c5682beb663a4b7b170",
+          "bytes": 534446,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_crouch",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "crouch",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+          "sha256": "ff8ba54e319a7c1cd392ca99a3ee1583691d693897570d9ddc3cccf80ce5dda0",
+          "bytes": 644626,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_crouch_guard",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png",
+          "sha256": "a6b665c83025031162092c00e15e4b3d3b449519cbeb6170a85326af10818516",
+          "bytes": 698922,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_guard",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "guard",
+          "path": "assets/dossier_curien/g_guard.png",
+          "sha256": "87e721884ef400c9dec8db297beac5a332227d0f275b329488f37026e4669859",
+          "bytes": 318328,
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_recoil",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "recoil",
+          "path": "assets/dossier_curien/g_recoil.png",
+          "sha256": "7fd3d7a2b57f9d6dfd4343c7dc34a91d6d57e20b32c57a66b93c432cb1ea299b",
+          "bytes": 585946,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_recovery",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "recovery",
+          "path": "assets/dossier_curien/g_recovery.png",
+          "sha256": "bf0aeaba105749ed37eb6dd4f5ea23ce087d5722b0d7d8022026f1d2771382c1",
+          "bytes": 505987,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_reload",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "reload",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+          "sha256": "d2ceda619587979bbddaa32b2037dcda1fddb64dd75e00103de7b960f2b74781",
+          "bytes": 517764,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_walk1",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "walk1",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+          "sha256": "d20ae72808a02fbd546be2539c2b6620655321baecae22916f053edcfd529aa1",
+          "bytes": 424684,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_walk2",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "walk2",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+          "sha256": "26df4a85584a482248d114f73e530b3933190993c1fb2e421451efe540032605",
+          "bytes": 391978,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_windup",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "windup",
+          "path": "assets/dossier_curien/g_windup.png",
+          "sha256": "a5239c05f5ad4c15ef7bd749b944bf85a3a66ef89d83f3c3169b49b467153dc6",
+          "bytes": 506216,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_select",
+          "fighter_id": "g",
+          "role": "selection_illustration",
+          "pose": "select",
+          "path": "assets/dossier_curien/g_select.png",
+          "sha256": "d10a8713905cab244a40e1785e0a3a1015b0c81d2bd77a5788505e0d1dc9193c",
+          "bytes": 978639,
+          "dimensions": [
+            832,
+            832
+          ],
+          "selection_rule": "presentation.gd illustration, phase select, classic_art",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Corriger visage/coiffure/costume en continuité avec le modèle validé ; jamais texture de combat."
+        }
+      ],
+      "conditional_atlas_fallbacks": [
+        {
+          "fighter_id": "g",
+          "role": "conditional_atlas_fallback_reference",
+          "path": "assets/sprites_v2/heroes/agent_g/agent_g__v2__action_cycle__8dirx8f.png",
+          "present_in_checkout": false,
+          "sha256": "ee93962ab1fc8744aed3344f4f85d5edf3b55f13a5d0912ecdea27ddb3a3528b",
+          "selection_rule": "presentation.gd draw_fighter else branch, atlas(), rows 6/2 by facing",
+          "followup": "Chemin déclaré par le runtime et suivi dans Git, absent du checkout partiel local. Réexaminer la portée effective et harmoniser si activé ; jamais comptabiliser ces cellules comme poses nommées autonomes.",
+          "tracked_at_baseline_commit": true,
+          "bytes": 2236459,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "hash_source": "git show baseline:path"
+        }
+      ],
+      "observations": [
+        {
+          "id": "g_coat",
+          "fighter_id": "g",
+          "status": "confirmed",
+          "evidence_sources": [
+            "sega_hotd1_g_render"
+          ],
+          "legacy_evidence": [
+            "g_guard",
+            "g_block"
+          ],
+          "original": "Longue veste/manteau marine à pans descendant jusqu’aux genoux ; chemise bleue et cravate sombre.",
+          "project": "Veste de costume courte arrêtée aux hanches.",
+          "action": "Corriger le vêtement dans tous les états actifs, y compris marche, accroupi, garde et portraits. Prévoir des pans lisibles sans changer l’anatomie ni les appuis."
+        },
+        {
+          "id": "g_hair_face",
+          "fighter_id": "g",
+          "status": "confirmed_hair_mismatch_face_review_needed",
+          "evidence_sources": [
+            "sega_hotd1_manual",
+            "sega_hotd1_g_render"
+          ],
+          "legacy_evidence": [
+            "g_guard",
+            "g_select",
+            "g_block"
+          ],
+          "original": "Cheveux noirs courts et plaqués, faible hauteur ; visage long et anguleux.",
+          "project": "Coiffure volumineuse en banane, traits rajeunis et plus compacts.",
+          "action": "Réduire le volume de coiffure et retrouver les proportions du visage, en conservant la lisibilité du rendu 2D."
+        },
+        {
+          "id": "weapons",
+          "fighter_id": "rogan_and_g",
+          "status": "requires_dedicated_silhouette_review_not_model_certified",
+          "evidence_sources": [
+            "sega_hotd1_manual",
+            "sega_hotd1_rogan_render",
+            "sega_hotd1_g_render"
+          ],
+          "legacy_evidence": [
+            "rogan_guard",
+            "g_guard",
+            "g_block"
+          ],
+          "original": "Pistolets noirs spécifiques aux rendus et silhouettes distinctes suivant le personnage et la source.",
+          "project": "Les générations antérieures ont surtout copié le pistolet noir générique de la garde.",
+          "action": "Comparer directement profils, culasse, pontet et poignée aux images originales ; ne pas affirmer un modèle réel exact depuis ces petits rendus. Retirer tout flash peint uniquement via génération si confirmé lors de la revue."
+        }
+      ],
+      "review_limitations": [
+        "Seuls les deux gardes, les deux portraits, rogan_walk1 et g_block ont été visuellement inspectés dans cet audit ; les autres entrées sont un inventaire de ressources actives à revoir, pas des défauts individuellement certifiés.",
+        "Les références originales ne fournissent pas les cinq keyframes de combat 2D manquants ; leurs futures poses resteront des reconstructions.",
+        "Le manteau arcade de Rogan ne doit pas être supprimé en copiant une variante de rendu Saturn/PC.",
+        "Aucun PNG de jeu, .import, code, manifeste ou compteur de manquants n’a été modifié par cet audit."
+      ],
+      "canonical_1_to_1_certified": false
+    },
+    {
+      "id": "lisa_narrative_fidelity",
+      "art_id": "lisa",
+      "status": "open",
+      "category": "narrative_illustration_fidelity",
+      "counted_as_named_pose_gap": false,
+      "source_review": {
+        "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/NARRATIVE_FIDELITE_FOLLOWUPS.json",
+        "sha256": "61fc21a7961ce3e3bdebf56b19d6366eaed66da2efebbdcad77d4d9942c7b5c4"
+      },
+      "scope": "Lisa's existing HOTD3 intro and ending illustrations only; she is absent from the rival image.",
+      "review_targets": [
+        {
+          "id": "hotd3_intro",
+          "fighter_id": "lisa",
+          "path": "assets/dossier_curien/saga/hotd3_intro.png",
+          "sha256": "e58d5cd50efaed012da9acedd5df37bc59796fcd162101fb79128ba1eb62ba4c",
+          "bytes": 2280051,
+          "visually_inspected": true,
+          "status": "legacy_model_details_still_present",
+          "findings": [
+            "Lisa still wears goggles on the head and a pocketed cargo trouser silhouette.",
+            "The dark smooth-barrel shotgun differs from the long ventilated final-game silhouette used in the corrected combat drawings."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        },
+        {
+          "id": "hotd3_ending",
+          "fighter_id": "lisa",
+          "path": "assets/dossier_curien/saga/hotd3_ending.png",
+          "sha256": "563d58c90080fc65c693bc49e905e560e7a32342df56e99803bd9e22cbc8ca1d",
+          "bytes": 2189053,
+          "visually_inspected": true,
+          "status": "legacy_model_details_still_present",
+          "findings": [
+            "Lisa still has goggles on the head, pocketed cargo trousers and a short raised hem exposing the waist.",
+            "The shotgun resting in the foreground has the former smooth-barrel configuration rather than the corrected ventilated silhouette."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        }
+      ],
+      "excluded_reviewed_images": [
+        {
+          "id": "hotd3_rival",
+          "fighter_id": "lisa",
+          "path": "assets/dossier_curien/saga/hotd3_rival.png",
+          "sha256": "f8f89814ec85fc0087a48591e3435e0c16a94245d710f2d574f7fc0192c5113a",
+          "bytes": 2336465,
+          "visually_inspected": true,
+          "status": "target_character_not_depicted",
+          "findings": [
+            "Scene depicts Death, with no Lisa visible. No Lisa costume discontinuity is claimed from this illustration. Boss fidelity was not evaluated in this follow-up."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        }
+      ],
+      "runtime_selector": "src/dossier_curien/presentation.gd:illustration",
+      "later_work": "Revise affected narratives together against the approved per-character models and original-era sources in a later scoped lot. Preserve current native images and their hashes.",
+      "limitations": "The lot-11 combat/selection correction does not update narrative images. Per-image findings restrict which clothing, accessory or firearm mismatches are claimed; no unseen detail or boss fidelity is certified.",
+      "canonical_1_to_1_certified": false
+    },
+    {
+      "id": "isaac_narrative_fidelity",
+      "art_id": "isaac",
+      "status": "open",
+      "category": "narrative_illustration_fidelity",
+      "counted_as_named_pose_gap": false,
+      "source_review": {
+        "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/NARRATIVE_FIDELITE_FOLLOWUPS.json",
+        "sha256": "61fc21a7961ce3e3bdebf56b19d6366eaed66da2efebbdcad77d4d9942c7b5c4"
+      },
+      "scope": "Isaac's existing Overkill intro, rival and ending illustrations, limited to the details actually visible in each scene.",
+      "review_targets": [
+        {
+          "id": "overkill_intro",
+          "fighter_id": "isaac",
+          "path": "assets/dossier_curien/saga/overkill_intro.png",
+          "sha256": "edda351cf3fc0e67a0d48c68e2bc5a0ab323ad5fa23f2ab120652058f15a026e",
+          "bytes": 2303983,
+          "visually_inspected": true,
+          "status": "visible_accessory_discontinuity_requires_followup",
+          "findings": [
+            "A close-up partial Isaac with cap/reflected face wears a black glove and a strapped/buckled sleeve cuff, whereas the source model and new combat drawings have bare hands and simple jacket cuffs.",
+            "His shirt and firearm are not visible here; no yellow-shirt or shotgun claim is made for this scene."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        },
+        {
+          "id": "overkill_rival",
+          "fighter_id": "isaac",
+          "path": "assets/dossier_curien/saga/overkill_rival.png",
+          "sha256": "14d5d171dbe988a6a19ec803fc5bcd6df390c6509cc4c79b9b80a65c1fb2fda0",
+          "bytes": 2536561,
+          "visually_inspected": true,
+          "status": "legacy_model_details_still_present",
+          "findings": [
+            "Isaac wears a yellow collared button shirt instead of the white crew-neck shirt and visible chain.",
+            "He carries the old pump shotgun instead of the long silver handgun used in the corrected model."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        },
+        {
+          "id": "overkill_ending",
+          "fighter_id": "isaac",
+          "path": "assets/dossier_curien/saga/overkill_ending.png",
+          "sha256": "7d1efcdf01a36e0a9e9f76f163362ac67433b1aac74342b72ba591da9be91ab7",
+          "bytes": 2257845,
+          "visually_inspected": true,
+          "status": "legacy_model_details_still_present",
+          "findings": [
+            "Isaac still wears the yellow collared button shirt and the former highly detailed lapelled jacket configuration.",
+            "No held firearm is visible; the confirmed mismatch here concerns clothing."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        }
+      ],
+      "excluded_reviewed_images": [],
+      "runtime_selector": "src/dossier_curien/presentation.gd:illustration",
+      "later_work": "Revise affected narratives together against the approved per-character models and original-era sources in a later scoped lot. Preserve current native images and their hashes.",
+      "limitations": "The lot-11 combat/selection correction does not update narrative images. Per-image findings restrict which clothing, accessory or firearm mismatches are claimed; no unseen detail or boss fidelity is certified.",
+      "canonical_1_to_1_certified": false
+    }
+  ],
+  "corrections_this_lot": [
+    {
+      "id": "lisa_guard",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "guard",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_guard.png",
+        "sha256": "9eae65e1f0b631527c575a522a78a890779ca4f5f1e587743075c9a329793ba2",
+        "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "lisa_windup",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "windup",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_windup.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_windup.png",
+        "sha256": "e1fb0e8b54a0e684ba3ca4ce1f97c4f5159e759f597e90a2d267ade9fb0bd835",
+        "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "lisa_contact",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "contact",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_contact.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_contact.png",
+        "sha256": "eb21c6a20e79917f9fdb016159ed3095f7bcefc0ff33272625f90bf6be48745a",
+        "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "lisa_recoil",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "recoil",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_recoil.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_recoil.png",
+        "sha256": "e5692637d492354eb3377c235f0cf4f7f091c8d27f9079596fccc7f0015870d0",
+        "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "lisa_walk1",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "walk1",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk1.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_walk1.png",
+        "sha256": "c19593f1ecd59a51e0d8270534c1beee4a369259011ee5f3ed803058d46f2fe9",
+        "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "lisa_walk2",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "walk2",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_walk2.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_walk2.png",
+        "sha256": "0b4cf948e7813643f0d6a85c59a62c1b7192fe3dd47335b5b7a31d508a529150",
+        "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "lisa_select",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "select",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_select.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/lisa_select.png",
+        "sha256": "4a7b97b1f77eb446942fca73c5386a0c1d5671ca8259b01b253b9c2b214971b6",
+        "reason": "Harmonize this existing selection illustration with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "isaac_guard",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "guard",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/isaac_guard.png",
+        "sha256": "64be5ea484c49379008f91deba085c3dbcff04bdbbfc6eaa73244887b9eeec3c",
+        "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "isaac_windup",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "windup",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/isaac_windup.png",
+        "sha256": "8534e36f483cc4963541bf736a28148005d65bb9c22a4345c51e2fc1d770ad01",
+        "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "isaac_contact",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "contact",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/isaac_contact.png",
+        "sha256": "27df310f6ed0aea3b515361540c138422f358233863187749b6a3b8ec0b7a4e1",
+        "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "isaac_recoil",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "recoil",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/isaac_recoil.png",
+        "sha256": "3f5340a57ca4b1a5c7f537c00d3ae45d83dc7955bb132da264571bb09d01b8f0",
+        "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "isaac_select",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "select",
+      "runtime_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_select.png",
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/isaac_select.png",
+        "sha256": "3a330dda844e4ad96b7b833bc9b9592f64bdb29adb50c2fb31e4729a4fbc390d",
+        "reason": "Harmonize this existing selection illustration with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+      },
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false
+    }
+  ],
+  "fidelity_followups_opened_this_lot": [
+    {
+      "id": "rogan_base_model_fidelity",
+      "art_id": "rogan",
+      "status": "open",
+      "category": "base_character_model_fidelity",
+      "counted_as_named_pose_gap": false,
+      "source_review": {
+        "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/ROGAN_G_FIDELITY_FOLLOWUP.json",
+        "sha256": "ebb805c512ed7f6f9681744c27635272e922589bd05708126a2645030f821487"
+      },
+      "scope": "Review the entire active HOTD1 base model coherently: combat poses, selection portrait and any listed narrative or conditional atlas resources. Do not mix the arcade costume with another release variant.",
+      "existing_poses_to_review": [
+        "contact",
+        "crouch",
+        "guard",
+        "jump_rise",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "review_targets": [
+        {
+          "id": "rogan_contact",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "contact",
+          "path": "assets/dossier_curien/rogan_contact.png",
+          "sha256": "90be155e83df651ec88efc6f0f6107118e26b2320056c4e217d2b1f56623cafc",
+          "bytes": 774576,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_crouch",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "crouch",
+          "path": "assets/dossier_curien/motion_2026-11-19/rogan_crouch.png",
+          "sha256": "d4d65d7c6453d612faf68a1dd33d413dcee607fe552ab7142925cfc074bafa6f",
+          "bytes": 1299986,
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_guard",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "guard",
+          "path": "assets/dossier_curien/rogan_guard.png",
+          "sha256": "a8aeaa9d9be3c5b00b1b3d5bb85d7d345b0dc7c3dc7350a330e78162be7f7916",
+          "bytes": 469130,
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_jump_rise",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "jump_rise",
+          "path": "assets/dossier_curien/motion_2026-11-19/rogan_jump_rise.png",
+          "sha256": "82992346b67d245ad78bdc762a639bb14459b67c36548bf1daa6b8ddd380dfbe",
+          "bytes": 1276194,
+          "dimensions": [
+            1024,
+            1536
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_recoil",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "recoil",
+          "path": "assets/dossier_curien/rogan_recoil.png",
+          "sha256": "3eb7f96dfea94995a3160db54b77d5f30f0857e43bb17d28db300893126df0de",
+          "bytes": 820987,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_recovery",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "recovery",
+          "path": "assets/dossier_curien/rogan_recovery.png",
+          "sha256": "6942f046e734d17000c5de3d08fd4bde0c665ddbe5750b31081d3320776bfbb7",
+          "bytes": 745628,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_reload",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "reload",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+          "sha256": "67638e7a1b332fa96168a73358c6b062afde0d84b150cf4566632808b7043695",
+          "bytes": 660372,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_walk1",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "walk1",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+          "sha256": "c3e5b7a142c751e5723fd79282ba865feac0f9e3223ae0cf96da6a0c17cf0042",
+          "bytes": 691654,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_walk2",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "walk2",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png",
+          "sha256": "1a892e7ad824a48c2e553d225f7a29ebc51ed140bd3a84edb6bc669ef3dbf1ee",
+          "bytes": 602887,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_windup",
+          "fighter_id": "rogan",
+          "role": "combat_pose",
+          "pose": "windup",
+          "path": "assets/dossier_curien/rogan_windup.png",
+          "sha256": "b9fccf0dd617c4a136dc7418709a9d80870cc868219c94f14b97451ca1c482a9",
+          "bytes": 683450,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "rogan_select",
+          "fighter_id": "rogan",
+          "role": "selection_illustration",
+          "pose": "select",
+          "path": "assets/dossier_curien/rogan_select.png",
+          "sha256": "ae6f753801ee3106fcfb66d952722a5c46f9c3cd0d2da3ac091b1f2fd5134881",
+          "bytes": 1115708,
+          "dimensions": [
+            832,
+            832
+          ],
+          "selection_rule": "presentation.gd illustration, phase select, classic_art",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Corriger visage/coiffure/costume en continuité avec le modèle validé ; jamais texture de combat."
+        },
+        {
+          "id": "rogan_intro",
+          "fighter_id": "rogan",
+          "role": "story_illustration",
+          "pose": "intro",
+          "path": "assets/dossier_curien/rogan_intro.png",
+          "sha256": "78da84e11516c10cd479d51dbda9066ad68c0a5c66be5cbc9fcb5b808f972294",
+          "bytes": 2471758,
+          "dimensions": [
+            1600,
+            900
+          ],
+          "selection_rule": "presentation.gd illustration, chosen == 0, Curien intro/rival/result",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Réexaminer Rogan et harmoniser si son apparence legacy est présente ; ne pas annoncer un défaut non inspecté."
+        },
+        {
+          "id": "rogan_rival",
+          "fighter_id": "rogan",
+          "role": "story_illustration",
+          "pose": "rival",
+          "path": "assets/dossier_curien/rogan_rival.png",
+          "sha256": "a447830ba8fbf2c905e39a033d75291d937d4b504f5519b2fa1dd4a7ab27c7f3",
+          "bytes": 2279970,
+          "dimensions": [
+            1600,
+            900
+          ],
+          "selection_rule": "presentation.gd illustration, chosen == 0, Curien intro/rival/result",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Réexaminer Rogan et harmoniser si son apparence legacy est présente ; ne pas annoncer un défaut non inspecté."
+        },
+        {
+          "id": "rogan_ending",
+          "fighter_id": "rogan",
+          "role": "story_illustration",
+          "pose": "ending",
+          "path": "assets/dossier_curien/rogan_ending.png",
+          "sha256": "a243d7ca6f283995ef7803cde9bf619a6bed4d7ef61baf12e7ba4501106184ea",
+          "bytes": 2404587,
+          "dimensions": [
+            1600,
+            900
+          ],
+          "selection_rule": "presentation.gd illustration, chosen == 0, Curien intro/rival/result",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Réexaminer Rogan et harmoniser si son apparence legacy est présente ; ne pas annoncer un défaut non inspecté."
+        }
+      ],
+      "conditional_atlas_fallbacks": [
+        {
+          "fighter_id": "rogan",
+          "role": "conditional_atlas_fallback_reference",
+          "path": "assets/sprites_v2/heroes/thomas_rogan/thomas_rogan__v2__action_cycle__8dirx8f.png",
+          "present_in_checkout": false,
+          "sha256": "754ce2649c5e347f7a11f728f61b832bd3ddb8f340487d0e3d2dbf09a5002c7b",
+          "selection_rule": "presentation.gd draw_fighter else branch, atlas(), rows 6/2 by facing",
+          "followup": "Chemin déclaré par le runtime et suivi dans Git, absent du checkout partiel local. Réexaminer la portée effective et harmoniser si activé ; jamais comptabiliser ces cellules comme poses nommées autonomes.",
+          "tracked_at_baseline_commit": true,
+          "bytes": 2456917,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "hash_source": "git show baseline:path"
+        }
+      ],
+      "observations": [
+        {
+          "id": "rogan_hair",
+          "fighter_id": "rogan",
+          "status": "confirmed_shape_mismatch_and_unresolved_color_conflict",
+          "evidence_sources": [
+            "sega_hotd1_manual",
+            "sega_hotd1_rogan_render"
+          ],
+          "legacy_evidence": [
+            "rogan_guard",
+            "rogan_select",
+            "rogan_walk1"
+          ],
+          "original": "Cheveux courts redressés, front découvert. Le manuel indique blond ; le rendu couleur donne un brun sombre sous un éclairage chaud.",
+          "project": "Mèche longue et ondulée balayée sur le côté, volume châtain/cuivré.",
+          "action": "Corriger la coupe partout. Recouper la nuance sur une seconde source couleur d’époque avant de la figer ; ne pas traduire automatiquement le mot blond en jaune vif."
+        },
+        {
+          "id": "rogan_undercoat",
+          "fighter_id": "rogan",
+          "status": "confirmed",
+          "evidence_sources": [
+            "sega_hotd1_rogan_render"
+          ],
+          "legacy_evidence": [
+            "rogan_guard",
+            "rogan_walk1"
+          ],
+          "original": "Manteau brun long ouvert sur une veste de costume grise à longs pans, chemise blanche, cravate sombre et pantalon gris.",
+          "project": "Manteau brun sur gilet court gris à rangée de petits boutons et pointes à la taille.",
+          "action": "Restituer les couches, revers et longueur de veste ; préserver le manteau propre à l’apparence arcade, sans le confondre avec la variante Saturn en veste courte."
+        },
+        {
+          "id": "weapons",
+          "fighter_id": "rogan_and_g",
+          "status": "requires_dedicated_silhouette_review_not_model_certified",
+          "evidence_sources": [
+            "sega_hotd1_manual",
+            "sega_hotd1_rogan_render",
+            "sega_hotd1_g_render"
+          ],
+          "legacy_evidence": [
+            "rogan_guard",
+            "g_guard",
+            "g_block"
+          ],
+          "original": "Pistolets noirs spécifiques aux rendus et silhouettes distinctes suivant le personnage et la source.",
+          "project": "Les générations antérieures ont surtout copié le pistolet noir générique de la garde.",
+          "action": "Comparer directement profils, culasse, pontet et poignée aux images originales ; ne pas affirmer un modèle réel exact depuis ces petits rendus. Retirer tout flash peint uniquement via génération si confirmé lors de la revue."
+        }
+      ],
+      "review_limitations": [
+        "Seuls les deux gardes, les deux portraits, rogan_walk1 et g_block ont été visuellement inspectés dans cet audit ; les autres entrées sont un inventaire de ressources actives à revoir, pas des défauts individuellement certifiés.",
+        "Les références originales ne fournissent pas les cinq keyframes de combat 2D manquants ; leurs futures poses resteront des reconstructions.",
+        "Le manteau arcade de Rogan ne doit pas être supprimé en copiant une variante de rendu Saturn/PC.",
+        "Aucun PNG de jeu, .import, code, manifeste ou compteur de manquants n’a été modifié par cet audit."
+      ],
+      "canonical_1_to_1_certified": false
+    },
+    {
+      "id": "g_base_model_fidelity",
+      "art_id": "g",
+      "status": "open",
+      "category": "base_character_model_fidelity",
+      "counted_as_named_pose_gap": false,
+      "source_review": {
+        "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/ROGAN_G_FIDELITY_FOLLOWUP.json",
+        "sha256": "ebb805c512ed7f6f9681744c27635272e922589bd05708126a2645030f821487"
+      },
+      "scope": "Review the entire active HOTD1 base model coherently: combat poses, selection portrait and any listed narrative or conditional atlas resources. Do not mix the arcade costume with another release variant.",
+      "existing_poses_to_review": [
+        "block",
+        "contact",
+        "crouch",
+        "crouch_guard",
+        "guard",
+        "recoil",
+        "recovery",
+        "reload",
+        "walk1",
+        "walk2",
+        "windup"
+      ],
+      "review_targets": [
+        {
+          "id": "g_block",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "block",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot9/g_block.png",
+          "sha256": "0eb3ce229435a1605ce33e6ffbaab75f079afc6127c40321e1b6fc33931774fa",
+          "bytes": 766848,
+          "dimensions": [
+            1199,
+            1312
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_contact",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "contact",
+          "path": "assets/dossier_curien/g_contact.png",
+          "sha256": "024133b59ca76a6fbc4af04610a727e25f3c13519af85c5682beb663a4b7b170",
+          "bytes": 534446,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_crouch",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "crouch",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_crouch.png",
+          "sha256": "ff8ba54e319a7c1cd392ca99a3ee1583691d693897570d9ddc3cccf80ce5dda0",
+          "bytes": 644626,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_crouch_guard",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "crouch_guard",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot9/g_crouch_guard.png",
+          "sha256": "a6b665c83025031162092c00e15e4b3d3b449519cbeb6170a85326af10818516",
+          "bytes": 698922,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_guard",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "guard",
+          "path": "assets/dossier_curien/g_guard.png",
+          "sha256": "87e721884ef400c9dec8db297beac5a332227d0f275b329488f37026e4669859",
+          "bytes": 318328,
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_recoil",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "recoil",
+          "path": "assets/dossier_curien/g_recoil.png",
+          "sha256": "7fd3d7a2b57f9d6dfd4343c7dc34a91d6d57e20b32c57a66b93c432cb1ea299b",
+          "bytes": 585946,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_recovery",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "recovery",
+          "path": "assets/dossier_curien/g_recovery.png",
+          "sha256": "bf0aeaba105749ed37eb6dd4f5ea23ce087d5722b0d7d8022026f1d2771382c1",
+          "bytes": 505987,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_reload",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "reload",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+          "sha256": "d2ceda619587979bbddaa32b2037dcda1fddb64dd75e00103de7b960f2b74781",
+          "bytes": 517764,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_walk1",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "walk1",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk1.png",
+          "sha256": "d20ae72808a02fbd546be2539c2b6620655321baecae22916f053edcfd529aa1",
+          "bytes": 424684,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_walk2",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "walk2",
+          "path": "assets/dossier_curien/motion_2026-12-14_lot8/g_walk2.png",
+          "sha256": "26df4a85584a482248d114f73e530b3933190993c1fb2e421451efe540032605",
+          "bytes": 391978,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_windup",
+          "fighter_id": "g",
+          "role": "combat_pose",
+          "pose": "windup",
+          "path": "assets/dossier_curien/g_windup.png",
+          "sha256": "a5239c05f5ad4c15ef7bd749b944bf85a3a66ef89d83f3c3169b49b467153dc6",
+          "bytes": 506216,
+          "dimensions": [
+            1254,
+            1254
+          ],
+          "selection_rule": "motion.entries then classic_art fallback",
+          "visually_inspected_in_this_audit": false,
+          "followup": "Harmoniser avec le modèle HOTD1 corrigé ; conserver geste, fonction et calibration anatomique."
+        },
+        {
+          "id": "g_select",
+          "fighter_id": "g",
+          "role": "selection_illustration",
+          "pose": "select",
+          "path": "assets/dossier_curien/g_select.png",
+          "sha256": "d10a8713905cab244a40e1785e0a3a1015b0c81d2bd77a5788505e0d1dc9193c",
+          "bytes": 978639,
+          "dimensions": [
+            832,
+            832
+          ],
+          "selection_rule": "presentation.gd illustration, phase select, classic_art",
+          "visually_inspected_in_this_audit": true,
+          "followup": "Corriger visage/coiffure/costume en continuité avec le modèle validé ; jamais texture de combat."
+        }
+      ],
+      "conditional_atlas_fallbacks": [
+        {
+          "fighter_id": "g",
+          "role": "conditional_atlas_fallback_reference",
+          "path": "assets/sprites_v2/heroes/agent_g/agent_g__v2__action_cycle__8dirx8f.png",
+          "present_in_checkout": false,
+          "sha256": "ee93962ab1fc8744aed3344f4f85d5edf3b55f13a5d0912ecdea27ddb3a3528b",
+          "selection_rule": "presentation.gd draw_fighter else branch, atlas(), rows 6/2 by facing",
+          "followup": "Chemin déclaré par le runtime et suivi dans Git, absent du checkout partiel local. Réexaminer la portée effective et harmoniser si activé ; jamais comptabiliser ces cellules comme poses nommées autonomes.",
+          "tracked_at_baseline_commit": true,
+          "bytes": 2236459,
+          "dimensions": [
+            2048,
+            2048
+          ],
+          "hash_source": "git show baseline:path"
+        }
+      ],
+      "observations": [
+        {
+          "id": "g_coat",
+          "fighter_id": "g",
+          "status": "confirmed",
+          "evidence_sources": [
+            "sega_hotd1_g_render"
+          ],
+          "legacy_evidence": [
+            "g_guard",
+            "g_block"
+          ],
+          "original": "Longue veste/manteau marine à pans descendant jusqu’aux genoux ; chemise bleue et cravate sombre.",
+          "project": "Veste de costume courte arrêtée aux hanches.",
+          "action": "Corriger le vêtement dans tous les états actifs, y compris marche, accroupi, garde et portraits. Prévoir des pans lisibles sans changer l’anatomie ni les appuis."
+        },
+        {
+          "id": "g_hair_face",
+          "fighter_id": "g",
+          "status": "confirmed_hair_mismatch_face_review_needed",
+          "evidence_sources": [
+            "sega_hotd1_manual",
+            "sega_hotd1_g_render"
+          ],
+          "legacy_evidence": [
+            "g_guard",
+            "g_select",
+            "g_block"
+          ],
+          "original": "Cheveux noirs courts et plaqués, faible hauteur ; visage long et anguleux.",
+          "project": "Coiffure volumineuse en banane, traits rajeunis et plus compacts.",
+          "action": "Réduire le volume de coiffure et retrouver les proportions du visage, en conservant la lisibilité du rendu 2D."
+        },
+        {
+          "id": "weapons",
+          "fighter_id": "rogan_and_g",
+          "status": "requires_dedicated_silhouette_review_not_model_certified",
+          "evidence_sources": [
+            "sega_hotd1_manual",
+            "sega_hotd1_rogan_render",
+            "sega_hotd1_g_render"
+          ],
+          "legacy_evidence": [
+            "rogan_guard",
+            "g_guard",
+            "g_block"
+          ],
+          "original": "Pistolets noirs spécifiques aux rendus et silhouettes distinctes suivant le personnage et la source.",
+          "project": "Les générations antérieures ont surtout copié le pistolet noir générique de la garde.",
+          "action": "Comparer directement profils, culasse, pontet et poignée aux images originales ; ne pas affirmer un modèle réel exact depuis ces petits rendus. Retirer tout flash peint uniquement via génération si confirmé lors de la revue."
+        }
+      ],
+      "review_limitations": [
+        "Seuls les deux gardes, les deux portraits, rogan_walk1 et g_block ont été visuellement inspectés dans cet audit ; les autres entrées sont un inventaire de ressources actives à revoir, pas des défauts individuellement certifiés.",
+        "Les références originales ne fournissent pas les cinq keyframes de combat 2D manquants ; leurs futures poses resteront des reconstructions.",
+        "Le manteau arcade de Rogan ne doit pas être supprimé en copiant une variante de rendu Saturn/PC.",
+        "Aucun PNG de jeu, .import, code, manifeste ou compteur de manquants n’a été modifié par cet audit."
+      ],
+      "canonical_1_to_1_certified": false
+    },
+    {
+      "id": "lisa_narrative_fidelity",
+      "art_id": "lisa",
+      "status": "open",
+      "category": "narrative_illustration_fidelity",
+      "counted_as_named_pose_gap": false,
+      "source_review": {
+        "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/NARRATIVE_FIDELITE_FOLLOWUPS.json",
+        "sha256": "61fc21a7961ce3e3bdebf56b19d6366eaed66da2efebbdcad77d4d9942c7b5c4"
+      },
+      "scope": "Lisa's existing HOTD3 intro and ending illustrations only; she is absent from the rival image.",
+      "review_targets": [
+        {
+          "id": "hotd3_intro",
+          "fighter_id": "lisa",
+          "path": "assets/dossier_curien/saga/hotd3_intro.png",
+          "sha256": "e58d5cd50efaed012da9acedd5df37bc59796fcd162101fb79128ba1eb62ba4c",
+          "bytes": 2280051,
+          "visually_inspected": true,
+          "status": "legacy_model_details_still_present",
+          "findings": [
+            "Lisa still wears goggles on the head and a pocketed cargo trouser silhouette.",
+            "The dark smooth-barrel shotgun differs from the long ventilated final-game silhouette used in the corrected combat drawings."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        },
+        {
+          "id": "hotd3_ending",
+          "fighter_id": "lisa",
+          "path": "assets/dossier_curien/saga/hotd3_ending.png",
+          "sha256": "563d58c90080fc65c693bc49e905e560e7a32342df56e99803bd9e22cbc8ca1d",
+          "bytes": 2189053,
+          "visually_inspected": true,
+          "status": "legacy_model_details_still_present",
+          "findings": [
+            "Lisa still has goggles on the head, pocketed cargo trousers and a short raised hem exposing the waist.",
+            "The shotgun resting in the foreground has the former smooth-barrel configuration rather than the corrected ventilated silhouette."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        }
+      ],
+      "excluded_reviewed_images": [
+        {
+          "id": "hotd3_rival",
+          "fighter_id": "lisa",
+          "path": "assets/dossier_curien/saga/hotd3_rival.png",
+          "sha256": "f8f89814ec85fc0087a48591e3435e0c16a94245d710f2d574f7fc0192c5113a",
+          "bytes": 2336465,
+          "visually_inspected": true,
+          "status": "target_character_not_depicted",
+          "findings": [
+            "Scene depicts Death, with no Lisa visible. No Lisa costume discontinuity is claimed from this illustration. Boss fidelity was not evaluated in this follow-up."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        }
+      ],
+      "runtime_selector": "src/dossier_curien/presentation.gd:illustration",
+      "later_work": "Revise affected narratives together against the approved per-character models and original-era sources in a later scoped lot. Preserve current native images and their hashes.",
+      "limitations": "The lot-11 combat/selection correction does not update narrative images. Per-image findings restrict which clothing, accessory or firearm mismatches are claimed; no unseen detail or boss fidelity is certified.",
+      "canonical_1_to_1_certified": false
+    },
+    {
+      "id": "isaac_narrative_fidelity",
+      "art_id": "isaac",
+      "status": "open",
+      "category": "narrative_illustration_fidelity",
+      "counted_as_named_pose_gap": false,
+      "source_review": {
+        "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/NARRATIVE_FIDELITE_FOLLOWUPS.json",
+        "sha256": "61fc21a7961ce3e3bdebf56b19d6366eaed66da2efebbdcad77d4d9942c7b5c4"
+      },
+      "scope": "Isaac's existing Overkill intro, rival and ending illustrations, limited to the details actually visible in each scene.",
+      "review_targets": [
+        {
+          "id": "overkill_intro",
+          "fighter_id": "isaac",
+          "path": "assets/dossier_curien/saga/overkill_intro.png",
+          "sha256": "edda351cf3fc0e67a0d48c68e2bc5a0ab323ad5fa23f2ab120652058f15a026e",
+          "bytes": 2303983,
+          "visually_inspected": true,
+          "status": "visible_accessory_discontinuity_requires_followup",
+          "findings": [
+            "A close-up partial Isaac with cap/reflected face wears a black glove and a strapped/buckled sleeve cuff, whereas the source model and new combat drawings have bare hands and simple jacket cuffs.",
+            "His shirt and firearm are not visible here; no yellow-shirt or shotgun claim is made for this scene."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        },
+        {
+          "id": "overkill_rival",
+          "fighter_id": "isaac",
+          "path": "assets/dossier_curien/saga/overkill_rival.png",
+          "sha256": "14d5d171dbe988a6a19ec803fc5bcd6df390c6509cc4c79b9b80a65c1fb2fda0",
+          "bytes": 2536561,
+          "visually_inspected": true,
+          "status": "legacy_model_details_still_present",
+          "findings": [
+            "Isaac wears a yellow collared button shirt instead of the white crew-neck shirt and visible chain.",
+            "He carries the old pump shotgun instead of the long silver handgun used in the corrected model."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        },
+        {
+          "id": "overkill_ending",
+          "fighter_id": "isaac",
+          "path": "assets/dossier_curien/saga/overkill_ending.png",
+          "sha256": "7d1efcdf01a36e0a9e9f76f163362ac67433b1aac74342b72ba591da9be91ab7",
+          "bytes": 2257845,
+          "visually_inspected": true,
+          "status": "legacy_model_details_still_present",
+          "findings": [
+            "Isaac still wears the yellow collared button shirt and the former highly detailed lapelled jacket configuration.",
+            "No held firearm is visible; the confirmed mismatch here concerns clothing."
+          ],
+          "modified": false,
+          "counts_as_named_pose_resolution": false
+        }
+      ],
+      "excluded_reviewed_images": [],
+      "runtime_selector": "src/dossier_curien/presentation.gd:illustration",
+      "later_work": "Revise affected narratives together against the approved per-character models and original-era sources in a later scoped lot. Preserve current native images and their hashes.",
+      "limitations": "The lot-11 combat/selection correction does not update narrative images. Per-image findings restrict which clothing, accessory or firearm mismatches are claimed; no unseen detail or boss fidelity is certified.",
+      "canonical_1_to_1_certified": false
+    }
+  ]
+}

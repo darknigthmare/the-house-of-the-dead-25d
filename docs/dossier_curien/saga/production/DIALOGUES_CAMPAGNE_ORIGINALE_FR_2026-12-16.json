@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "canon": false,
+  "status": "draft",
+  "source_blob": "e0f6e608fdb26920360f9b4a38a3863eb53affd6",
+  "locale": "fr",
+  "chapters": [
+    {
+      "id": "oc_encounter_1",
+      "stage": "Poste AMS condamné",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Le poste ne répond plus."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Opérateur radio."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Journal des transmissions."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Sentinel."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Le signal est rétabli."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_2",
+      "stage": "Quai de quarantaine",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Les cargaisons ont été abandonnées."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Docker réfugié."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Manifeste de cargaison."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Ferryman."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Le quai est sécurisé."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_3",
+      "stage": "Clinique isolée",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Il reste des patients dans les chambres."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Patients isolés."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Registre clinique."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Suture."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "L'aile médicale est accessible."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_4",
+      "stage": "Centre de tri",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Ces transferts ne figurent sur aucun registre public."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Technicien."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Bordereau de transfert."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Compactor."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Nous avons identifié le prochain site."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_5",
+      "stage": "Archives souterraines",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Les archives ont été volontairement isolées."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Archiviste."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Index expérimental."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Archivist."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Les dossiers indiquent un réseau souterrain."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_6",
+      "stage": "Station de pompage",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "La station menace de déborder."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Agent de maintenance."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Journal des pompes."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Siphon."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Le passage est dégagé."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_7",
+      "stage": "Serre expérimentale",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "La végétation a envahi les installations."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Botaniste."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Registre de culture."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Briar."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Nous avons franchi la serre."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_8",
+      "stage": "Dépôt ferroviaire",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Les wagons transportaient des sujets expérimentaux."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Conducteur."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Plan des transferts."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Switchback."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "La voie est libre."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_9",
+      "stage": "Parking effondré",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "La sortie principale est condamnée."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Survivant bloqué."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Rapport de sécurité."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Warden."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Une issue est ouverte."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_10",
+      "stage": "Laboratoire cryogénique",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Certaines capsules sont encore occupées."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Sujet non contaminé."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Journal cryogénique."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Rime."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Le secteur froid est sécurisé."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_11",
+      "stage": "Usine de filtration",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Les filtres ne répondent plus."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Opérateur."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Relevés de filtration."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Filter."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "La circulation est rétablie."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_12",
+      "stage": "Salle des générateurs",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Le réseau électrique devient instable."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Électricien."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Journal des alarmes."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Dynamo."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Les générateurs sont isolés."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_13",
+      "stage": "Morgue industrielle",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Les identités doivent être préservées."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Employé."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Registre des victimes."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Pallbearer."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Nous avons terminé le relevé."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_14",
+      "stage": "Tour de surveillance",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Les moniteurs montrent des secteurs encore actifs."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Guetteur."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Enregistrement vidéo."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Watchtower."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "La surveillance est rétablie."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_15",
+      "stage": "Centre de télécommunications",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Il faut transmettre ce que nous savons."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Technicien radio."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Copie des preuves."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Relay."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Le relais est disponible."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_16",
+      "stage": "Atelier de prothèses",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Les machines poursuivent leur programme."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Ingénieur."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Inventaire des prothèses."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Artificer."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "L'atelier est neutralisé."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_17",
+      "stage": "Tunnel de maintenance",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Le tunnel mène au dernier complexe."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Équipe de secours."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Plan du réseau."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Burrow."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Le passage est ouvert."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_18",
+      "stage": "Réservoir biologique",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Le réservoir est toujours actif."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Chercheur."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Échantillon documentaire."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Bloom."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Le secteur est isolé."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_19",
+      "stage": "Chambre de confinement",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "Le confinement ne distingue plus les survivants."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Détenu non contaminé."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Journal de confinement."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Lock."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Les sas sont ouverts."
+        }
+      ]
+    },
+    {
+      "id": "oc_encounter_20",
+      "stage": "Observatoire de recherche",
+      "cues": [
+        {
+          "id": "intro",
+          "speaker": "mission_control",
+          "text": "C'est notre dernière fenêtre d'évacuation."
+        },
+        {
+          "id": "rescue_success",
+          "speaker": "field_agent",
+          "text": "Objectif de sauvetage confirmé : Derniers survivants."
+        },
+        {
+          "id": "evidence_success",
+          "speaker": "field_agent",
+          "text": "Élément récupéré : Archive finale."
+        },
+        {
+          "id": "boss_warning",
+          "speaker": "mission_control",
+          "text": "Contact hostile identifié : Eclipse."
+        },
+        {
+          "id": "outro",
+          "speaker": "mission_control",
+          "text": "Mission terminée. Vérification des objectifs."
+        }
+      ]
+    }
+  ],
+  "subtitle_policy": {
+    "speaker_labels": true,
+    "skip_allowed": true,
+    "voice_optional": true
+  },
+  "limitations": "Original draft dialogue; generic speaker roles pending casting; no recordings or runtime bindings."
+}

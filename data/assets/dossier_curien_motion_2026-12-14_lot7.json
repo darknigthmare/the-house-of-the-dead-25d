@@ -1,0 +1,660 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "repository": "darknigthmare/the-house-of-the-dead-25d",
+  "source_commit": "d09741d5cd731762c28ee3f8383fee621d32c376",
+  "scope": "Eight additional named key poses: two walking drawings each for Rogan and Chariot, Rogan/G reload, and Kate reception reload/crouch. Consumed by existing movement/reload/low-state selection. No new combatant, moves, complete animation or canonical certification.",
+  "provisional": false,
+  "summary": {
+    "assets": 8,
+    "bytes": 6591692,
+    "unique_sha256": 8,
+    "by_origin": {
+      "generated_imagegen_native": 8
+    }
+  },
+  "assets": [
+    {
+      "id": "rogan_walk1",
+      "fighter_id": "rogan",
+      "art_id": "rogan",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk1.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        23,
+        17,
+        1185,
+        1254
+      ],
+      "visible_bbox": [
+        252,
+        75,
+        927,
+        1161
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        252,
+        74,
+        928,
+        1162
+      ],
+      "opaque_edge_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 691654,
+      "sha256": "c3e5b7a142c751e5723fd79282ba865feac0f9e3223ae0cf96da6a0c17cf0042",
+      "pivot_px": [
+        620,
+        1161
+      ],
+      "standing_height_px": 1071.711,
+      "anchors_px": {
+        "leading_heel": [
+          751,
+          1161
+        ],
+        "trailing_toe": [
+          395,
+          1152
+        ],
+        "barrel_review": [
+          917,
+          306
+        ]
+      },
+      "calibration_notes": "Manual crown-to-chin span 180 px versus reference 152 px. Standing-equivalent scale preserves the reference renderer's head scale; weapon extents and crouch silhouette height are excluded. Anchors are review landmarks; these non-firing poses add no projectile emitter.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json",
+      "provenance_asset_id": "rogan_walk1",
+      "references": [
+        "assets/dossier_curien/rogan_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "action empty; moving and grounded; both walk poses available; first authored slot in existing four-slot gait (reversed when guarding)"
+      }
+    },
+    {
+      "id": "g_reload",
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/g_reload.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        49,
+        37,
+        1226,
+        1222
+      ],
+      "visible_bbox": [
+        419,
+        70,
+        879,
+        1173
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        419,
+        69,
+        880,
+        1174
+      ],
+      "opaque_edge_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 517764,
+      "sha256": "d2ceda619587979bbddaa32b2037dcda1fddb64dd75e00103de7b960f2b74781",
+      "pivot_px": [
+        600,
+        1173
+      ],
+      "standing_height_px": 1079.038,
+      "anchors_px": {
+        "left_sole": [
+          479,
+          1173
+        ],
+        "right_sole": [
+          718,
+          1164
+        ],
+        "barrel_review": [
+          871,
+          189
+        ]
+      },
+      "calibration_notes": "Manual crown-to-chin span 155 px versus reference 130 px. Standing-equivalent scale preserves the reference renderer's head scale; weapon extents and crouch silhouette height are excluded. Anchors are review landmarks; these non-firing poses add no projectile emitter.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json",
+      "provenance_asset_id": "g_reload",
+      "references": [
+        "assets/dossier_curien/g_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "action == reload; dedicated drawing precedes the generic action fallback; original ammunition and reload timing retained"
+      }
+    },
+    {
+      "id": "rogan_reload",
+      "fighter_id": "rogan",
+      "art_id": "rogan",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_reload.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        0,
+        1176,
+        1231
+      ],
+      "visible_bbox": [
+        398,
+        63,
+        865,
+        1184
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        397,
+        63,
+        866,
+        1185
+      ],
+      "opaque_edge_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 660372,
+      "sha256": "67638e7a1b332fa96168a73358c6b062afde0d84b150cf4566632808b7043695",
+      "pivot_px": [
+        630,
+        1184
+      ],
+      "standing_height_px": 1119.342,
+      "anchors_px": {
+        "left_sole": [
+          448,
+          1184
+        ],
+        "right_sole": [
+          785,
+          1179
+        ],
+        "barrel_review": [
+          852,
+          225
+        ]
+      },
+      "calibration_notes": "Manual crown-to-chin span 188 px versus reference 152 px. Standing-equivalent scale preserves the reference renderer's head scale; weapon extents and crouch silhouette height are excluded. Anchors are review landmarks; these non-firing poses add no projectile emitter.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json",
+      "provenance_asset_id": "rogan_reload",
+      "references": [
+        "assets/dossier_curien/rogan_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "action == reload; dedicated drawing precedes the generic action fallback; original ammunition and reload timing retained"
+      }
+    },
+    {
+      "id": "chariot_walk1",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "walk1",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk1.png",
+      "dimensions": [
+        1420,
+        1108
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        21,
+        1398,
+        1108
+      ],
+      "visible_bbox": [
+        321,
+        83,
+        1302,
+        1027
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        320,
+        82,
+        1303,
+        1027
+      ],
+      "opaque_edge_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 617250,
+      "sha256": "0efaf5f29a91a93558f096e88262eb2376b44640e11d111091b8a8c6e5b72a2b",
+      "pivot_px": [
+        660,
+        1027
+      ],
+      "standing_height_px": 929.795,
+      "anchors_px": {
+        "leading_heel": [
+          842,
+          1026
+        ],
+        "trailing_toe": [
+          408,
+          1027
+        ],
+        "weapon_grip": [
+          649,
+          609
+        ]
+      },
+      "calibration_notes": "Manual crown-to-chin span 150 px versus reference 146 px. Standing-equivalent scale preserves the reference renderer's head scale; weapon extents and crouch silhouette height are excluded. Anchors are review landmarks; these non-firing poses add no projectile emitter.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json",
+      "provenance_asset_id": "chariot_walk1",
+      "references": [
+        "assets/dossier_curien/chariot_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "action empty; moving and grounded; both walk poses available; first authored slot in existing four-slot gait (reversed when guarding)"
+      }
+    },
+    {
+      "id": "rogan_walk2",
+      "fighter_id": "rogan",
+      "art_id": "rogan",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/rogan_walk2.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        65,
+        23,
+        1232,
+        1220
+      ],
+      "visible_bbox": [
+        446,
+        69,
+        910,
+        1152
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        445,
+        69,
+        911,
+        1153
+      ],
+      "opaque_edge_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 602887,
+      "sha256": "1a892e7ad824a48c2e553d225f7a29ebc51ed140bd3a84edb6bc669ef3dbf1ee",
+      "pivot_px": [
+        620,
+        1152
+      ],
+      "standing_height_px": 1125.296,
+      "anchors_px": {
+        "support_sole": [
+          585,
+          1152
+        ],
+        "raised_sole": [
+          739,
+          972
+        ],
+        "barrel_review": [
+          902,
+          301
+        ]
+      },
+      "calibration_notes": "Manual crown-to-chin span 189 px versus reference 152 px. Standing-equivalent scale preserves the reference renderer's head scale; weapon extents and crouch silhouette height are excluded. Anchors are review landmarks; these non-firing poses add no projectile emitter.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json",
+      "provenance_asset_id": "rogan_walk2",
+      "references": [
+        "assets/dossier_curien/rogan_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "action empty; moving and grounded; both walk poses available; second authored slot in existing four-slot gait (reversed when guarding)"
+      }
+    },
+    {
+      "id": "chariot_walk2",
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "walk2",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/chariot_walk2.png",
+      "dimensions": [
+        1420,
+        1108
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        55,
+        37,
+        1368,
+        1058
+      ],
+      "visible_bbox": [
+        442,
+        42,
+        1238,
+        1041
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        441,
+        41,
+        1239,
+        1042
+      ],
+      "opaque_edge_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 617553,
+      "sha256": "8475268a58794c11db2d84152bd04695d0be559da9825a65525963d91af3ed80",
+      "pivot_px": [
+        620,
+        1041
+      ],
+      "standing_height_px": 948.39,
+      "anchors_px": {
+        "support_sole": [
+          603,
+          1041
+        ],
+        "raised_sole": [
+          741,
+          888
+        ],
+        "weapon_grip": [
+          614,
+          558
+        ]
+      },
+      "calibration_notes": "Manual crown-to-chin span 153 px versus reference 146 px. Standing-equivalent scale preserves the reference renderer's head scale; weapon extents and crouch silhouette height are excluded. Anchors are review landmarks; these non-firing poses add no projectile emitter.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json",
+      "provenance_asset_id": "chariot_walk2",
+      "references": [
+        "assets/dossier_curien/chariot_guard.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "action empty; moving and grounded; both walk poses available; second authored slot in existing four-slot gait (reversed when guarding)"
+      }
+    },
+    {
+      "id": "kate_soiree_crouch",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "alpha_bbox": [
+        0,
+        9,
+        1240,
+        1254
+      ],
+      "visible_bbox": [
+        153,
+        136,
+        1132,
+        1143
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        152,
+        135,
+        1133,
+        1144
+      ],
+      "opaque_edge_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 1176103,
+      "sha256": "45e6a1a8b04d504aba5d1d5104228d60f74743ebe9a0e54bb8c5b98f152f7bd0",
+      "pivot_px": [
+        540,
+        1134
+      ],
+      "standing_height_px": 1477.551,
+      "anchors_px": {
+        "rear_shoe_support": [
+          224,
+          1132
+        ],
+        "front_shoe_support": [
+          860,
+          1134
+        ],
+        "hem_contact": [
+          428,
+          1143
+        ],
+        "barrel_review": [
+          1128,
+          409
+        ]
+      },
+      "calibration_notes": "Manual crown-to-chin span 240 px versus reference 147 px. Standing-equivalent scale preserves the reference renderer's head scale; weapon extents and crouch silhouette height are excluded. Anchors are review landmarks; these non-firing poses add no projectile emitter.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_crouch",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "action empty; grounded and crouching; also used by low guard while its dedicated crouch_guard drawing is absent"
+      }
+    },
+    {
+      "id": "kate_soiree_reload",
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "reload",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_reload.png",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "mode": "RGBA",
+      "alpha_extrema": [
+        0,
+        254
+      ],
+      "alpha_bbox": [
+        0,
+        15,
+        1006,
+        1536
+      ],
+      "visible_bbox": [
+        207,
+        70,
+        848,
+        1485
+      ],
+      "visible_alpha_threshold": 127,
+      "review_bbox_alpha_gt16": [
+        207,
+        69,
+        849,
+        1486
+      ],
+      "opaque_edge_pixels": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": 1708109,
+      "sha256": "acaba497e56d073a4057aee59d3d46495084d62010f2792e9befe7f2c82c2dfa",
+      "pivot_px": [
+        480,
+        1485
+      ],
+      "standing_height_px": 1323.639,
+      "anchors_px": {
+        "left_shoe_support": [
+          247,
+          1485
+        ],
+        "right_shoe_support": [
+          720,
+          1481
+        ],
+        "magazine_hand": [
+          634,
+          543
+        ],
+        "barrel_review": [
+          845,
+          364
+        ]
+      },
+      "calibration_notes": "Manual crown-to-chin span 215 px versus reference 147 px. Standing-equivalent scale preserves the reference renderer's head scale; weapon extents and crouch silhouette height are excluded. Anchors are review landmarks; these non-firing poses add no projectile emitter.",
+      "calibration_provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/calibration.json",
+      "provenance": "docs/dossier_curien/saga/production/motion_2026-12-14_lot7/generation_inputs.json",
+      "provenance_asset_id": "kate_soiree_reload",
+      "references": [
+        "assets/dossier_curien/saga/kate_soiree_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/kate_scarlet_official.png"
+      ],
+      "origin": "generated_imagegen_native",
+      "native_source_compared": true,
+      "native_output_copied_without_pixel_changes": true,
+      "animation_complete": false,
+      "canonical_1_to_1_certified": false,
+      "status": "native_pixels_visually_reviewed_runtime_calibration",
+      "runtime_consumption": {
+        "selector": "src/dossier_curien/presentation.gd:pose_suffix",
+        "condition": "action == reload; dedicated drawing precedes the generic action fallback; original ammunition and reload timing retained"
+      }
+    }
+  ]
+}

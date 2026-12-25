@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "status": "passed_final_eighteen",
+  "source_baseline_commit": "a5c06f9780fc76eeabb3d397a6db161df7929b81",
+  "temporary_project": "/tmp/hotd-support-gallery-yptacn90",
+  "godot_version": "4.7.2.stable.official.ed1daf0bf",
+  "scope": "Final lot-10 Motion integration for18 native PNGs. Release validation of all Motion collections, targeted Motion runtime scenarios, Saga smoke for shared bounds/selection regressions, HOTD2 HUD and parse-only checks of the three changed pack scripts. No PCK export, new web build or interactive graphical playthrough is represented.",
+  "native_outputs": {
+    "pngs": 18,
+    "bytes": 15935526,
+    "legacy_fidelity_corrections": 14,
+    "corrected_selection_portraits": 2,
+    "new_named_guards": 4,
+    "remaining_named_pose_gaps": 238,
+    "provisional": false,
+    "manifest": "data/assets/dossier_curien_motion_2026-12-14_lot10.json",
+    "manifest_sha256": "dd47fde4f078690ad5e9185d07e6fd5c7c8c90bf16d0e7244df646f56944e029"
+  },
+  "runs": [
+    {
+      "name": "node-motion",
+      "command": [
+        "node",
+        "scripts/verify_dossier_curien_motion.mjs"
+      ],
+      "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+      "exit_code": 0,
+      "seconds": 6.453,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/node-motion.txt",
+      "sha256": "1d3409341a84b57c027847a45779d3b4f678e022d1cebff59fcc7a8c45ad0428",
+      "diagnostics": [],
+      "summary_lines": [
+        "SAGA MOTION MANIFEST: {\"assets\":92,\"active_assets\":90,\"superseded_assets\":2,\"bytes\":95941869,\"active_bytes\":93057657,\"collections\":[{\"manifest\":\"data/assets/dossier_curien_motion.json\",\"assets\":30,\"bytes\":35895640},{\"manifest\":\"data/assets/dossier_curien_motion_2026-11-20_lot6.json\",\"assets\":9,\"bytes\":6765323},{\"manifest\":\"data/assets/dossier_curien_motion_2026-12-14_lot7.json\",\"assets\":8,\"bytes\":6591692},{\"manifest\":\"data/assets/dossier_curien_motion_2026-12-14_lot8.json\",\"assets\":13,\"bytes\":13354322},{\"manifest\":\"data/assets/dossier_curien_motion_2026-12-14_lot9.json\",\"assets\":14,\"bytes\":17399366},{\"manifest\":\"data/assets/dossier_curien_motion_2026-12-14_lot10.json\",\"assets\":18,\"bytes\":15935526}]}"
+      ]
+    },
+    {
+      "name": "node-motion-self-test",
+      "command": [
+        "node",
+        "scripts/verify_dossier_curien_motion.mjs",
+        "--self-test"
+      ],
+      "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+      "exit_code": 0,
+      "seconds": 5.149,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/node-motion-self-test.txt",
+      "sha256": "a79088b2b6b8148457e93a9c7667fb75ee64d17e0d37c1dfa5f87bb98808d4b8",
+      "diagnostics": [],
+      "summary_lines": [
+        "SAGA MOTION MANIFEST SELF-TEST: 34 cases passed."
+      ]
+    },
+    {
+      "name": "godot-motion",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_motion.gd"
+      ],
+      "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+      "exit_code": 0,
+      "seconds": 19.393,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/godot-motion.txt",
+      "sha256": "7aa889fa27eb90358b6b6b50457ea081b4b6d8e3e7a25c57ee8f83ffa7234cd6",
+      "diagnostics": [],
+      "summary_lines": [
+        "SAGA MOTION: 568 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "smoke-saga",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://scripts/smoke_dossier_saga.gd"
+      ],
+      "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+      "exit_code": 0,
+      "seconds": 7.891,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/smoke-saga.txt",
+      "sha256": "dc4a5aff1fc84eeb52327d6ec4bfc6285ce1d5afa1dce7fb933620f676bd15ea",
+      "diagnostics": [],
+      "summary_lines": [
+        "DOSSIER SAGA: 854 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "saga-hud",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_hud.gd"
+      ],
+      "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+      "exit_code": 0,
+      "seconds": 0.476,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/saga-hud.txt",
+      "sha256": "cc15c280d038c6d4ee2315fe9ba5f4f0c8a82b87138b481ed277cd5409d3133a",
+      "diagnostics": [],
+      "summary_lines": [
+        "SAGA HUD: 140 checks, 0 failures"
+      ]
+    },
+    {
+      "name": "parse-build-pack",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://scripts/build_dossier_curien_pack.gd",
+        "--check-only"
+      ],
+      "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+      "exit_code": 0,
+      "seconds": 0.306,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/parse-build-pack.txt",
+      "sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "diagnostics": [],
+      "summary_lines": []
+    },
+    {
+      "name": "parse-verify-pack",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://scripts/verify_dossier_curien_pack.gd",
+        "--check-only"
+      ],
+      "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+      "exit_code": 0,
+      "seconds": 0.303,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/parse-verify-pack.txt",
+      "sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "diagnostics": [],
+      "summary_lines": []
+    },
+    {
+      "name": "parse-build-compat",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://scripts/build_dossier_curien_compat.gd",
+        "--check-only"
+      ],
+      "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+      "exit_code": 0,
+      "seconds": 0.304,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/parse-build-compat.txt",
+      "sha256": "6d1c065383a27c36804949b6ffa4b09714470b112e5dacc0bd5aeb7b9c147c4e",
+      "diagnostics": [],
+      "summary_lines": []
+    },
+    {
+      "name": "diff-check",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+      "exit_code": 0,
+      "seconds": 0.007,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/diff-check.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "diagnostics": [],
+      "summary_lines": []
+    }
+  ],
+  "godot_results": {
+    "godot-motion": {
+      "checks": 568,
+      "failures": 0
+    },
+    "smoke-saga": {
+      "checks": 854,
+      "failures": 0
+    },
+    "saga-hud": {
+      "checks": 140,
+      "failures": 0
+    }
+  },
+  "godot_total_checks": 1562,
+  "godot_total_failures": 0,
+  "godot_diagnostics": [],
+  "node_self_test_cases": 34,
+  "node_real_result": {
+    "assets": 92,
+    "active_assets": 90,
+    "superseded_assets": 2,
+    "bytes": 95941869,
+    "active_bytes": 93057657,
+    "collections": [
+      {
+        "manifest": "data/assets/dossier_curien_motion.json",
+        "assets": 30,
+        "bytes": 35895640
+      },
+      {
+        "manifest": "data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+        "assets": 9,
+        "bytes": 6765323
+      },
+      {
+        "manifest": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+        "assets": 8,
+        "bytes": 6591692
+      },
+      {
+        "manifest": "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+        "assets": 13,
+        "bytes": 13354322
+      },
+      {
+        "manifest": "data/assets/dossier_curien_motion_2026-12-14_lot9.json",
+        "assets": 14,
+        "bytes": 17399366
+      },
+      {
+        "manifest": "data/assets/dossier_curien_motion_2026-12-14_lot10.json",
+        "assets": 18,
+        "bytes": 15935526
+      }
+    ]
+  },
+  "active_runtime_roles": {
+    "combat_poses": 87,
+    "selection_illustrations": 3
+  },
+  "changed_pack_scripts_parse_results": {
+    "checked": 3,
+    "exit_zero": 3,
+    "build_or_export_executed": false
+  },
+  "runtime_coverage": [
+    "All eighteen final textures resolve through the real presentation loader, with fourteen legacy PNGs preserved by resource existence and exact SHA-256.",
+    "The actual James/Gary selection layouts draw the new portraits; entering combat selects guard rather than selection art.",
+    "Actual forward/backward walking consumes both corrected walk drawings in both facings, retaining anatomical canvas scale and planted pivots.",
+    "The generic visible-bounds catalog matches native alpha>16 measurements for all four corrected James/Gary walking drawings; prior Kate/legacy regression checks remain active.",
+    "Real down-back commands select the two low guards. Real blocked light attacks select the standing guards with unchanged health/ammunition; unblocked hits select the corrected recoil.",
+    "Actual special commands draw the measured muzzle emitter at the point obtained from the painted texture rectangle and transform, in both facings and both player sides with a nonidentity arena transform.",
+    "James retains flash ticks10/11/12/15/16/17 and hit ticks10/15; Gary retains flash ticks15/16/17 and hit tick15. Damage, ammunition cost, the38-tick actions and Gary40-unit retreat remain unchanged.",
+    "Nonfiring phases clear old emitters/flashes; the lot-9 recovery/reload/crouch scenarios remain in the passing Motion test.",
+    "Saga smoke preserves24 playable fighters and33 registered arenas; HOTD2 HUD follows James/Gary actual ammunition and reload timing."
+  ],
+  "unchanged_gameplay_and_presentation_sources": [
+    {
+      "path": "src/dossier_curien/presentation.gd",
+      "sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423",
+      "identical_to_baseline_commit": true
+    },
+    {
+      "path": "src/dossier_curien/combatant.gd",
+      "sha256": "2500c5f7ad6a5ccaf36d71a56ae6c2acbf3bfe5a4d4bf7da8963829a06a34826",
+      "identical_to_baseline_commit": true
+    }
+  ],
+  "legacy_sources_preserved": [
+    {
+      "path": "assets/dossier_curien/saga/james_guard.png",
+      "sha256": "610078facb3648f328a5440a027ed7e01db9378551d519984872090dda7b19e3",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/james_windup.png",
+      "sha256": "99a687a4d5f6b88c087d658f7171a667427580696b4d7cea070a75dcb92ad448",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/james_contact.png",
+      "sha256": "dbbe1d72fe7f9d758790c899f7118fa1bec08d400549ad462b208f0a51e77eae",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/james_recoil.png",
+      "sha256": "baf328a8afe7609ea7e569439c121d0bf7ccc033e7b94316caba49e6fd18982b",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/james_walk1.png",
+      "sha256": "ba39d3957ac2dd428ee872af76614ce05fe61642eaa8ef38ab2e04e2f91b0a58",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/james_walk2.png",
+      "sha256": "648ca26c6b5893d68ac25d4ab8e8030f0032ed88e88da79789257830e30391d4",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/gary_guard.png",
+      "sha256": "a711392dcee59836a07fec7f342263a3752521c88a6df30b013b0d20b97e9afe",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/gary_windup.png",
+      "sha256": "04f97e70e4abcc000597f37ff7c259863263db4712d23a54f598890108002a85",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/gary_contact.png",
+      "sha256": "69e9ee98336c5c9fb01bfd65254a6f02ce83c0bdec2259442295ffdfd79d1045",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/gary_recoil.png",
+      "sha256": "468d838d846945b653348d68a242fe96bb1b1bce65184ddf6a1cbbc13aeb3f46",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/gary_walk1.png",
+      "sha256": "f9929b2a7a2ca5df4ef861772ca7e3bfb1b9ddb896793d1845af4a1023f47576",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/gary_walk2.png",
+      "sha256": "b4ed8969429f20bf29aa9c10f77732c608e92870c3da9eace15c7bd7cc4905cd",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/james_select.png",
+      "sha256": "915f0cdebbb7dcc52fa2da8c9e3c93281d583c07fbf57d71264a088df10f355d",
+      "preserved": true
+    },
+    {
+      "path": "assets/dossier_curien/saga/gary_select.png",
+      "sha256": "0ef3816f8882c7f43630c34c3ebdc085c3004b9cffe81d188df9bc173dfa64b9",
+      "preserved": true
+    }
+  ],
+  "imports": {
+    "receipt": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/IMPORT_CHECKS.json",
+    "sha256": "783982bfb490cf512fb938ed1a10a30abf70e5edc1d285f633d053622c5586da",
+    "initial_new_pngs": 16,
+    "additional_selection_portraits": 2,
+    "import_runs": [
+      {
+        "name": "godot-incremental-import",
+        "command": [
+          "godot",
+          "--headless",
+          "--path",
+          "/tmp/hotd-support-gallery-yptacn90",
+          "--editor",
+          "--import"
+        ],
+        "exit_code": 0,
+        "seconds": 7.212,
+        "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/godot-incremental-import.txt",
+        "sha256": "fc66f129a3b9011a6df40c8c7cb86fbcf9d0890d00704ad4334cad4240db1ffb",
+        "diagnostics": [],
+        "main_checkout_imported": false,
+        "runtime_validation_started": false,
+        "node_release_gate_started": false
+      },
+      {
+        "name": "godot-portrait-incremental-import",
+        "command": [
+          "godot",
+          "--headless",
+          "--path",
+          "/tmp/hotd-support-gallery-yptacn90",
+          "--editor",
+          "--import"
+        ],
+        "working_directory": "/workspace/scratch/eaf7c0681a0b/hotd",
+        "exit_code": 0,
+        "seconds": 7.621,
+        "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/qa_logs/godot-portrait-incremental-import.txt",
+        "sha256": "f575dd0159304e2f3efb5e8ad98d0c0341c8e84680374eefcefcda3ceddc2679",
+        "diagnostics": [],
+        "summary_lines": []
+      }
+    ],
+    "native_pngs_unchanged": 18,
+    "import_sidecars_copied_back": 18,
+    "cache_source_md5_matches": 18,
+    "main_checkout_imported": false
+  },
+  "tested_input_snapshot": {
+    "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/TESTED_INPUTS.json",
+    "sha256": "a0573aa5be0b586b99d926d8eb326d0786c90d3923fec5659a7e6f8850cabc52",
+    "recorded_inputs": 859,
+    "fixture_inputs": 829,
+    "node_only_inputs": 30,
+    "all_recorded_inputs_match_checkout_after_final_test": true,
+    "all_recorded_fixture_inputs_unchanged_after_final_test": true,
+    "scope_note": "Existing lot-9 continuation fixture dependency envelope plus lot-10 manifests, native art/import sidecars and production inputs. This hashes the resources available to the tests, not a per-file execution trace. Node-only references are identified separately. Texture caches are verified through import receipts, not duplicated in this snapshot."
+  },
+  "preliminary_runtime_runs": [],
+  "runtime_test_corrections_needed": false,
+  "limits": [
+    "These are drawn key poses and selection portraits, not complete original animation or canonical1:1 certification.",
+    "Muzzle checks establish agreement between measured metadata and the actual rendered geometry; they do not establish original firearm-mesh identity.",
+    "The input snapshot is a dependency envelope plus recorded Node references, not a tracing claim that every file was loaded or every script executed.",
+    "Three pack scripts were parsed only; no pack build, mounted-pack validation, new web export, deployed-preview verification or live controller session was executed.",
+    "The859-entry snapshot is unchanged after this suite. Production summaries added later are not runtime inputs and are not represented as executed tests."
+  ]
+}

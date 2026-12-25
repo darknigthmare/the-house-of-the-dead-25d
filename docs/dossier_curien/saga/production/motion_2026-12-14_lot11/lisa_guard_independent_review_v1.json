@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "reviewer": "independent /root/hotd_audit",
+  "status": "glove_tone_requires_source_check_before_propagation",
+  "canonical_1_to_1_certified": false,
+  "reviewed_asset": {
+    "path": "assets/dossier_curien/motion_2026-12-14_lot11/lisa_guard.png",
+    "sha256": "f92fca01f8c6f952cdbca7deee42ec4709954c3b2fa9946c90c6850911eef864",
+    "bytes": 1692669,
+    "dimensions": [
+      1024,
+      1536
+    ]
+  },
+  "visual_inspection_completed": true,
+  "alpha_check": {
+    "mode": "RGBA",
+    "extrema": [
+      0,
+      254
+    ],
+    "bbox_gt16": [
+      153,
+      58,
+      909,
+      1472
+    ],
+    "visible_border_contact": false,
+    "rgb_preview_halo_not_alpha_evidence": true,
+    "background_sample_alpha": [
+      {
+        "point": [
+          0,
+          0
+        ],
+        "alpha": 0
+      },
+      {
+        "point": [
+          512,
+          10
+        ],
+        "alpha": 0
+      },
+      {
+        "point": [
+          200,
+          300
+        ],
+        "alpha": 0
+      },
+      {
+        "point": [
+          900,
+          900
+        ],
+        "alpha": 0
+      },
+      {
+        "point": [
+          80,
+          1400
+        ],
+        "alpha": 0
+      }
+    ]
+  },
+  "accepted_visual_findings": [
+    "Short blond hair, sleeveless orange zip-front top, dog tag, dark blue-green trousers, brown tall laced boots and long ventilated shotgun form a coherent HOTD3 interpretation against the provided manual and game screenshot.",
+    "Full body, shotgun and both boots are inside the frame; no painted muzzle flash or projectile observed."
+  ],
+  "source_question": {
+    "area": "glove tone",
+    "finding": "Generated gloves are light tan. Manual character render shows substantially darker gloves extending over the wrists. The small color screenshot does not clearly establish a light tan color.",
+    "next_step": "Check higher-resolution original color reference, or use dark gloves consistent with the tonal evidence. Do not infer exact black RGB from a monochrome manual alone.",
+    "reported_to": [
+      "/root",
+      "/root/gary_art"
+    ]
+  },
+  "pixels_modified": false
+}

@@ -1,0 +1,824 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "source_baseline_commit": "334de2ade179ce40946988e4ff0b470afdb9cafc",
+  "scope": "Nine Isaac drawings: four missing named combat poses, four legacy combat corrections and one legacy selection portrait correction.",
+  "generation_output_count_for_isaac": 10,
+  "selected_game_asset_count": 9,
+  "tool_calls_rejected_without_output": 1,
+  "nonselected_attempts": [
+    {
+      "id": "isaac_guard_initial",
+      "reason": "Independent visual review found handgun too compact/slim relative to original promotional render; not active in runtime.",
+      "spec": {
+        "id": "isaac_guard",
+        "pose": "guard",
+        "prompt": "Use case: identity-preserve / faithful reference adaptation. Create ONE native transparent full-body 2D fighting-game character sprite of Detective ISAAC WASHINGTON from The House of the Dead: Overkill. Image 1 is the existing project's GUARD drawing and controls only the detailed hand-painted arcade sprite style, screen-right facing three-quarter orientation, balanced two-foot stance and readiness gesture. Image 2 is the authoritative original-era SEGA promotional character render: ISAAC is the man ON THE RIGHT, behind the man with sunglasses. Reproduce only Isaac. Image 3 is the official SEGA manual: the portrait labelled Detective Washington confirms his face/cap/collar. The existing drawing has incorrect costume and firearm details; correct these rather than preserving them. Isaac is an athletic broad-shouldered adult Black man with close black moustache and goatee, serious expression, dark gray-brown small-check fabric flat cap with a short brim, plain dark chestnut-brown leather jacket with a simple turned-down shirt-style collar and a horizontal chest seam. Open front reveals a plain WHITE CREW-NECK T-SHIRT and a small thin gold chain at the neck. Washed medium-light blue straight jeans, simple ochre-brown low shoes with dark soles. No yellow shirt, no shirt buttons underneath, no large biker lapels, no gold patch-pocket buttons, no sunglasses. His ONE weapon is the large silver-gray angular SEMIAUTOMATIC HANDGUN with dark grip visible in his own hands in Image 2. Remove the old shotgun completely. Hold that single pistol with right hand gripping and left hand supporting, near chest/upper abdomen, muzzle aimed screen-right and slightly down, index off trigger. This is a ready GUARD stance, not firing. Keep the whole cap, both hands, whole pistol, entire body and both shoes within canvas, at least 6 percent clear padding around the silhouette. Crisp restrained painted-pixel arcade contours and textured shading as Image 1; not a photo or plastic 3D render. Exactly one person and one complete gun, no duplicated limbs or loose equipment. Real RGBA transparency, no background, floor, shadow oval, smoke, muzzle flash, projectile, text, logo, watermark, UI or sheet. Do not copy the other person from the promotional image.",
+        "references": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/isaac_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_manual_characters_p18_19.png"
+        ]
+      },
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-b4c79dcb-7857-49fe-973a-86c5614c5a90.png",
+      "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/isaac_guard_initial_weapon_review.png",
+      "sha256": "9bafdf973b27cc9c396097ea572ec0b826815304a2c18783582dc2a10e304337",
+      "counts_as_delivered_game_asset": false
+    },
+    {
+      "id": "isaac_guard_targeted_revision",
+      "result": "no_output_tool_moderation_blocked_violence",
+      "request_id": "25b532d3-ff68-4b27-8df3-4b2cf9c2db9a",
+      "spec": {
+        "id": "isaac_guard",
+        "pose": "guard",
+        "prompt": "Use case: identity-preserve targeted visual correction. Edit IMAGE 1, the existing transparent 2D Isaac Washington guard sprite. Keep his complete body, precise posture, face, cap, outfit, white T-shirt, gold chain, blue jeans, ochre shoes, hand-painted arcade shading and right-facing orientation unchanged. IMAGE 2 is the authoritative original promotional render; the relevant firearm belongs to Isaac, the man ON THE RIGHT in the brown jacket, not the other man. Correct ONLY the weapon silhouette and the necessary supporting-finger placement: the current gun in Image 1 is too compact and slim. Reproduce the distinctly LONG and MASSIVE silver-gray angular semiautomatic handgun of the source. Keep its rear grip attached to the existing right hand, but extend its large forward barrel assembly by approximately 30 percent, preserving a tall chunky rectangular front profile with the substantial lower-front volume visible in the reference. The broad angular upper barrel block must remain thick to the flat squared muzzle, not taper into a thin conventional short-slide pistol. Overall weapon length relative to his head must follow the source, without making a fantastical huge gun. Preserve the dark grip, silver metallic body, clear angular squared front and basic contours from Image 2; no accessory, scope, suppressor, logo or newly invented detail. ONE complete handgun only, held low-ready across his torso toward screen-right, not firing. His left supporting hand rests naturally under/around the front of the right-hand grip and lower frame, without covering the front barrel or fusing fingers. Entire gun and both shoes remain comfortably within the canvas. Do not change any costume details or add a yellow shirt or long gun. Genuine transparent RGBA background, no ground, cast shadow, glow, text, watermarks, muzzle flash, smoke, bullets, loose props, second person or extra limb. Preserve the complete character as one independent sprite.",
+        "references": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/isaac_guard_initial_weapon_review.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg"
+        ]
+      },
+      "note": "No file generated. Subsequent completed request described an entire non-firing character illustration and used general visual reference matching.",
+      "counts_as_delivered_game_asset": false
+    }
+  ],
+  "assets": [
+    {
+      "id": "isaac_guard",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "guard",
+      "prompt": "Create one complete 2D arcade character illustration of Detective Isaac Washington from The House of the Dead: Overkill, calmly holding his pistol in a non-firing ready pose. Reference 1 is the original promotional artwork: use only Isaac, the man on the right in a brown jacket. It is the authority for his face, clothing and the appearance of his silver pistol. Reference 2 is our painted game sprite and guides the exact right-facing stance and the painted arcade art style. Keep that sprite's outfit and posture: checked gray-brown flat cap, trimmed moustache and goatee, dark brown jacket with simple collar and chest seam, white crew-neck T-shirt, small gold chain, washed blue jeans and ochre shoes. Draw the silver pistol according to the shape and proportions visible in reference 1, with its recognizable long angular silhouette; the pistol in reference 2 was drawn too short. Both hands hold this single pistol close to the torso, muzzle toward screen-right and slightly down. The figure is standing alert without shooting, threatening a person or performing an attack. Only one person. Entire head, both hands, whole pistol and both shoes fully visible with clear margins. Crisp detailed painted 2D sprite style consistent with reference 2. A single isolated character on genuine transparent RGBA background, without scenery, floor, shadow oval, words, labels, logo, smoke or firing effects.",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-09c703f6-fae7-4f77-a8ce-d939415e0c93.png",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+      "references": [
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/isaac_guard_initial_weapon_review.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "second_completed_output_after_weapon_silhouette_review",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/isaac_guard_initial_weapon_review.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/isaac_guard_initial_weapon_review.png",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/isaac_guard_initial_weapon_review.png",
+            "sha256": "9bafdf973b27cc9c396097ea572ec0b826815304a2c18783582dc2a10e304337"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gamegrin.com/assets/game/house-of-the-dead-overkill/artwork/house-of-the-dead-overkill-artwork-1.JPG",
+          "page_url": "https://www.gamegrin.com/directory/game/house-of-the-dead-overkill/images",
+          "kind": "Original-era promotional character render rehosted by GameGrin; Isaac is the figure on the right, not Agent G."
+        },
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246580/manuals/TOTDO_STEAM_MANUAL_ENG.PDF",
+          "kind": "SEGA manual on Steam CDN, PDF page index 9 / printed page 19; monochrome portrait confirms face, cap and shirt neckline, not colors."
+        }
+      ],
+      "limitations": [
+        "Adaptation peinte pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Le rendu promotionnel et le manuel vérifient les détails visibles ; les poses ne sont pas des images extraites de l’animation originale.",
+        "Le grand pistolet argent reprend la silhouette de la référence ; son modèle mécanique exact et les détails cachés ne sont pas certifiés.",
+        "Les deux dessins de marche distinguent une foulée et un passage avec pied levé ; ils ne constituent pas un cycle complet.",
+        "Les anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938",
+        "native_bytes": 991645,
+        "dimensions": [
+          1199,
+          1312
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1160526,
+        "review_bbox_alpha_gt16": [
+          218,
+          53,
+          970,
+          1259
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/isaac_guard.png",
+        "sha256": "64be5ea484c49379008f91deba085c3dbcff04bdbbfc6eaa73244887b9eeec3c",
+        "reason": "Harmonisation au rendu original inspecté : casquette à carreaux, col simple, tee-shirt blanc, chaîne, jean bleu délavé, chaussures ocre et grand pistolet argent ; l’ancien haut jaune et le fusil étaient sans appui dans la source citée."
+      }
+    },
+    {
+      "id": "isaac_windup",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "windup",
+      "prompt": "One complete independent 2D arcade character sprite of adult Detective Isaac Washington from The House of the Dead: Overkill. Image 1 is our approved painted guard and fixes the character identity, precise costume colors, body proportions and long angular silver-gray pistol. Image 2 is the original promotional artwork: use only Isaac, the man ON THE RIGHT in a brown jacket, to confirm identity and the pistol silhouette. Image 3 is the OLD project pose; use ONLY its gesture and overall body orientation, never its incorrect yellow shirt, old cap or shotgun. Follow Image 1: gray-brown checked flat cap, close black moustache and goatee, dark brown jacket with simple collar and chest seam, white crew-neck T-shirt, thin gold chain, washed blue straight jeans, ochre-brown shoes with dark soles. Keep the same single long, angular silver pistol with dark grip from Images 1 and 2. Crisp detailed painted 2D arcade sprite shading, fine restrained texture, realistic adult anatomy. Face and body generally toward screen-right. Entire cap, all limbs, both hands, whole pistol and both shoes fully within the canvas with clear transparent padding. Exactly one person and one complete weapon. Genuine RGBA transparency, no background, floor, shadow oval, words, label, logo, sheet, second figure, extra fingers, smoke, bullets or painted firing effects. POSE: a coiled preparation stance based on the old pose. Lean his torso forward, flex both knees, weight lowered, elbows tucked and the pistol held compactly near his waist in both hands with muzzle forward and slightly down. He is gathering his balance before lifting the weapon; do not make a neutral straight guard or repeat the reference's posture. His body and hands remain natural; no target or other person.",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-18935be2-b24e-4dda-a87d-c0d7e17f4e06.png",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_windup.png",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+        "assets/dossier_curien/saga/isaac_windup.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/isaac_windup.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/isaac_windup.png",
+            "preserved_path": "assets/dossier_curien/saga/isaac_windup.png",
+            "sha256": "8534e36f483cc4963541bf736a28148005d65bb9c22a4345c51e2fc1d770ad01"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gamegrin.com/assets/game/house-of-the-dead-overkill/artwork/house-of-the-dead-overkill-artwork-1.JPG",
+          "page_url": "https://www.gamegrin.com/directory/game/house-of-the-dead-overkill/images",
+          "kind": "Original-era promotional character render rehosted by GameGrin; Isaac is the figure on the right, not Agent G."
+        },
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246580/manuals/TOTDO_STEAM_MANUAL_ENG.PDF",
+          "kind": "SEGA manual on Steam CDN, PDF page index 9 / printed page 19; monochrome portrait confirms face, cap and shirt neckline, not colors."
+        }
+      ],
+      "limitations": [
+        "Adaptation peinte pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Le rendu promotionnel et le manuel vérifient les détails visibles ; les poses ne sont pas des images extraites de l’animation originale.",
+        "Le grand pistolet argent reprend la silhouette de la référence ; son modèle mécanique exact et les détails cachés ne sont pas certifiés.",
+        "Les deux dessins de marche distinguent une foulée et un passage avec pied levé ; ils ne constituent pas un cycle complet.",
+        "Les anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "e8632a2d7c41a10f2850b475914d09bb252f09b9eaf369539cbd0296155ae8da",
+        "native_bytes": 1173841,
+        "dimensions": [
+          1312,
+          1199
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1089571,
+        "review_bbox_alpha_gt16": [
+          183,
+          67,
+          1124,
+          1155
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/isaac_windup.png",
+        "sha256": "8534e36f483cc4963541bf736a28148005d65bb9c22a4345c51e2fc1d770ad01",
+        "reason": "Harmonisation au rendu original inspecté : casquette à carreaux, col simple, tee-shirt blanc, chaîne, jean bleu délavé, chaussures ocre et grand pistolet argent ; l’ancien haut jaune et le fusil étaient sans appui dans la source citée."
+      }
+    },
+    {
+      "id": "isaac_contact",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "contact",
+      "prompt": "One complete independent 2D arcade character sprite of adult Detective Isaac Washington from The House of the Dead: Overkill. Image 1 is our approved painted guard and fixes the character identity, precise costume colors, body proportions and long angular silver-gray pistol. Image 2 is the original promotional artwork: use only Isaac, the man ON THE RIGHT in a brown jacket, to confirm identity and the pistol silhouette. Image 3 is the OLD project pose; use ONLY its gesture and overall body orientation, never its incorrect yellow shirt, old cap or shotgun. Follow Image 1: gray-brown checked flat cap, close black moustache and goatee, dark brown jacket with simple collar and chest seam, white crew-neck T-shirt, thin gold chain, washed blue straight jeans, ochre-brown shoes with dark soles. Keep the same single long, angular silver pistol with dark grip from Images 1 and 2. Crisp detailed painted 2D arcade sprite shading, fine restrained texture, realistic adult anatomy. Face and body generally toward screen-right. Entire cap, all limbs, both hands, whole pistol and both shoes fully within the canvas with clear transparent padding. Exactly one person and one complete weapon. Genuine RGBA transparency, no background, floor, shadow oval, words, label, logo, sheet, second figure, extra fingers, smoke, bullets or painted firing effects. POSE: the single action key used for the game's firing stance, adapted from the old pose. Preserve the wide planted stance, front knee bent, rear leg extended and torso slightly leaning backward. Hold the SILVER PISTOL with both hands extended toward screen-right, muzzle only mildly raised, approximately horizontal. His gaze follows the line of the pistol. Show the complete visible muzzle so a separate game effect can be aligned later. Draw ONLY the man and weapon: no discharge, flash, smoke, projectile, shell case, target, impact or victim. The screenshot is a clean static pose.",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-f72abfb4-38ca-43ca-a555-2ede85c2b0aa.png",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_contact.png",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+        "assets/dossier_curien/saga/isaac_contact.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/isaac_contact.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/isaac_contact.png",
+            "preserved_path": "assets/dossier_curien/saga/isaac_contact.png",
+            "sha256": "27df310f6ed0aea3b515361540c138422f358233863187749b6a3b8ec0b7a4e1"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gamegrin.com/assets/game/house-of-the-dead-overkill/artwork/house-of-the-dead-overkill-artwork-1.JPG",
+          "page_url": "https://www.gamegrin.com/directory/game/house-of-the-dead-overkill/images",
+          "kind": "Original-era promotional character render rehosted by GameGrin; Isaac is the figure on the right, not Agent G."
+        },
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246580/manuals/TOTDO_STEAM_MANUAL_ENG.PDF",
+          "kind": "SEGA manual on Steam CDN, PDF page index 9 / printed page 19; monochrome portrait confirms face, cap and shirt neckline, not colors."
+        }
+      ],
+      "limitations": [
+        "Adaptation peinte pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Le rendu promotionnel et le manuel vérifient les détails visibles ; les poses ne sont pas des images extraites de l’animation originale.",
+        "Le grand pistolet argent reprend la silhouette de la référence ; son modèle mécanique exact et les détails cachés ne sont pas certifiés.",
+        "Les deux dessins de marche distinguent une foulée et un passage avec pied levé ; ils ne constituent pas un cycle complet.",
+        "Les anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "4bc6b1c8d2462b0cb950481844ebfd59c23b819084769d8cd27f096d64178c8d",
+        "native_bytes": 1073049,
+        "dimensions": [
+          1377,
+          1142
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1133636,
+        "review_bbox_alpha_gt16": [
+          156,
+          19,
+          1165,
+          1119
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/isaac_contact.png",
+        "sha256": "27df310f6ed0aea3b515361540c138422f358233863187749b6a3b8ec0b7a4e1",
+        "reason": "Harmonisation au rendu original inspecté : casquette à carreaux, col simple, tee-shirt blanc, chaîne, jean bleu délavé, chaussures ocre et grand pistolet argent ; l’ancien haut jaune et le fusil étaient sans appui dans la source citée."
+      }
+    },
+    {
+      "id": "isaac_recoil",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "recoil",
+      "prompt": "One complete independent 2D arcade character sprite of adult Detective Isaac Washington from The House of the Dead: Overkill. Image 1 is our approved painted guard and fixes the character identity, precise costume colors, body proportions and long angular silver-gray pistol. Image 2 is the original promotional artwork: use only Isaac, the man ON THE RIGHT in a brown jacket, to confirm identity and the pistol silhouette. Image 3 is the OLD project pose; use ONLY its gesture and overall body orientation, never its incorrect yellow shirt, old cap or shotgun. Follow Image 1: gray-brown checked flat cap, close black moustache and goatee, dark brown jacket with simple collar and chest seam, white crew-neck T-shirt, thin gold chain, washed blue straight jeans, ochre-brown shoes with dark soles. Keep the same single long, angular silver pistol with dark grip from Images 1 and 2. Crisp detailed painted 2D arcade sprite shading, fine restrained texture, realistic adult anatomy. Face and body generally toward screen-right. Entire cap, all limbs, both hands, whole pistol and both shoes fully within the canvas with clear transparent padding. Exactly one person and one complete weapon. Genuine RGBA transparency, no background, floor, shadow oval, words, label, logo, sheet, second figure, extra fingers, smoke, bullets or painted firing effects. POSE: the old sprite's uninjured startled reaction. Preserve its back-arched torso and head tilted backward, eyes tense, mouth slightly open, knees bent and wide planted feet. His hands retain the single silver pistol near the lower chest, pointed screen-right and a little down, while the shoulders pull backward. This is a stylized reaction pose without wounds, blood, violence, opponent, visible impact or effects. Keep his cap in place and the outfit unchanged. It must remain distinct from the composed guard and the extended-arm aiming state.",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-46563422-7998-4b5b-a27c-36d1e3a3078a.png",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recoil.png",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+        "assets/dossier_curien/saga/isaac_recoil.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/isaac_recoil.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/isaac_recoil.png",
+            "preserved_path": "assets/dossier_curien/saga/isaac_recoil.png",
+            "sha256": "3f5340a57ca4b1a5c7f537c00d3ae45d83dc7955bb132da264571bb09d01b8f0"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gamegrin.com/assets/game/house-of-the-dead-overkill/artwork/house-of-the-dead-overkill-artwork-1.JPG",
+          "page_url": "https://www.gamegrin.com/directory/game/house-of-the-dead-overkill/images",
+          "kind": "Original-era promotional character render rehosted by GameGrin; Isaac is the figure on the right, not Agent G."
+        },
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246580/manuals/TOTDO_STEAM_MANUAL_ENG.PDF",
+          "kind": "SEGA manual on Steam CDN, PDF page index 9 / printed page 19; monochrome portrait confirms face, cap and shirt neckline, not colors."
+        }
+      ],
+      "limitations": [
+        "Adaptation peinte pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Le rendu promotionnel et le manuel vérifient les détails visibles ; les poses ne sont pas des images extraites de l’animation originale.",
+        "Le grand pistolet argent reprend la silhouette de la référence ; son modèle mécanique exact et les détails cachés ne sont pas certifiés.",
+        "Les deux dessins de marche distinguent une foulée et un passage avec pied levé ; ils ne constituent pas un cycle complet.",
+        "Les anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "6f17c51a0bb7f53b75eff7986a6ef3b69c9bcebfd634f1d3f9a9e0e9680f34f4",
+        "native_bytes": 986523,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1169815,
+        "review_bbox_alpha_gt16": [
+          167,
+          96,
+          1088,
+          1178
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/isaac_recoil.png",
+        "sha256": "3f5340a57ca4b1a5c7f537c00d3ae45d83dc7955bb132da264571bb09d01b8f0",
+        "reason": "Harmonisation au rendu original inspecté : casquette à carreaux, col simple, tee-shirt blanc, chaîne, jean bleu délavé, chaussures ocre et grand pistolet argent ; l’ancien haut jaune et le fusil étaient sans appui dans la source citée."
+      }
+    },
+    {
+      "id": "isaac_recovery",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "recovery",
+      "prompt": "Create one independent native transparent 2D arcade character sprite of Detective Isaac Washington from The House of the Dead: Overkill. Image 1 is our approved painted guard and fixes the exact painted style, adult identity, silhouette, colors and long angular silver-gray handgun. Image 2 is the original promotional artwork: ONLY Isaac, the man ON THE RIGHT in a brown jacket, confirms the visible design. Reproduce his checked gray-brown flat cap, close black moustache and goatee, dark brown jacket with simple collar and horizontal chest seam, white crew-neck T-shirt, thin gold chain, washed blue straight jeans and ochre-brown low shoes with dark soles. Keep the same single recognizable long angular silver-gray pistol with dark grip from Image 1. Do not introduce the old yellow shirt, shotgun, sunglasses or extra equipment. Crisp detailed painted 2D arcade contours and restrained textured shading; not photographic or a plastic render. One character only, genuine RGBA transparency, no background, floor, shadow oval, words, label, logo, sheet, second figure, extra limbs, smoke or firing effects. Entire cap, hands, pistol, body and both shoes fully within the canvas with generous clear margins. POSE: one post-action recovery key, facing screen-right. He gathers his balance back toward neutral, torso leaning slightly forward, front knee softly bent, back foot drawing closer than in the guard, shoulders relaxing. His right hand retains the pistol low beside his right waist with muzzle diagonally down toward screen-right, and his left open hand is returning toward the pistol from above near the chest, fingers natural and clearly separated from it. Both feet grounded. Focused calm expression looking forward. Show a distinct settling gesture, not a firing stance or a startled recoil. No target, attack or injury.",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-6cbb6146-c807-4abd-8ec4-f3b6347f4a87.png",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_recovery.png",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gamegrin.com/assets/game/house-of-the-dead-overkill/artwork/house-of-the-dead-overkill-artwork-1.JPG",
+          "page_url": "https://www.gamegrin.com/directory/game/house-of-the-dead-overkill/images",
+          "kind": "Original-era promotional character render rehosted by GameGrin; Isaac is the figure on the right, not Agent G."
+        },
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246580/manuals/TOTDO_STEAM_MANUAL_ENG.PDF",
+          "kind": "SEGA manual on Steam CDN, PDF page index 9 / printed page 19; monochrome portrait confirms face, cap and shirt neckline, not colors."
+        }
+      ],
+      "limitations": [
+        "Adaptation peinte pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Le rendu promotionnel et le manuel vérifient les détails visibles ; les poses ne sont pas des images extraites de l’animation originale.",
+        "Le grand pistolet argent reprend la silhouette de la référence ; son modèle mécanique exact et les détails cachés ne sont pas certifiés.",
+        "Les deux dessins de marche distinguent une foulée et un passage avec pied levé ; ils ne constituent pas un cycle complet.",
+        "Les anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "5f2a22c0e4518555ca97151a2ee95c4a2021a3480297c5077c774ad066d4d51d",
+        "native_bytes": 948463,
+        "dimensions": [
+          1199,
+          1312
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1190214,
+        "review_bbox_alpha_gt16": [
+          296,
+          28,
+          804,
+          1285
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "isaac_walk1",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "walk1",
+      "prompt": "Create one independent native transparent 2D arcade character sprite of Detective Isaac Washington from The House of the Dead: Overkill. Image 1 is our approved painted guard and fixes the exact painted style, adult identity, silhouette, colors and long angular silver-gray handgun. Image 2 is the original promotional artwork: ONLY Isaac, the man ON THE RIGHT in a brown jacket, confirms the visible design. Reproduce his checked gray-brown flat cap, close black moustache and goatee, dark brown jacket with simple collar and horizontal chest seam, white crew-neck T-shirt, thin gold chain, washed blue straight jeans and ochre-brown low shoes with dark soles. Keep the same single recognizable long angular silver-gray pistol with dark grip from Image 1. Do not introduce the old yellow shirt, shotgun, sunglasses or extra equipment. Crisp detailed painted 2D arcade contours and restrained textured shading; not photographic or a plastic render. One character only, genuine RGBA transparency, no background, floor, shadow oval, words, label, logo, sheet, second figure, extra limbs, smoke or firing effects. Entire cap, hands, pistol, body and both shoes fully within the canvas with generous clear margins. POSE: one deliberate walking stride toward screen-right, three-quarter lateral view. His anatomical RIGHT leg is extended forward toward screen-right, heel touching ground; his anatomical LEFT leg trails diagonally back toward screen-left with heel lifted and toe supporting. Hips travel forward, torso upright with a mild forward inclination. Hold the pistol in a compact two-handed ready carry near his chest, aimed slightly down toward screen-right, without firing. A controlled walking step, not sprinting, lunging, posing in neutral guard or doing a split. Keep natural leg lengths, believable joints and clearly visible separate shoes. No motion trails or target.",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-fe99d852-c004-41dd-b793-c69e942775d3.png",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk1.png",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gamegrin.com/assets/game/house-of-the-dead-overkill/artwork/house-of-the-dead-overkill-artwork-1.JPG",
+          "page_url": "https://www.gamegrin.com/directory/game/house-of-the-dead-overkill/images",
+          "kind": "Original-era promotional character render rehosted by GameGrin; Isaac is the figure on the right, not Agent G."
+        },
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246580/manuals/TOTDO_STEAM_MANUAL_ENG.PDF",
+          "kind": "SEGA manual on Steam CDN, PDF page index 9 / printed page 19; monochrome portrait confirms face, cap and shirt neckline, not colors."
+        }
+      ],
+      "limitations": [
+        "Adaptation peinte pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Le rendu promotionnel et le manuel vérifient les détails visibles ; les poses ne sont pas des images extraites de l’animation originale.",
+        "Le grand pistolet argent reprend la silhouette de la référence ; son modèle mécanique exact et les détails cachés ne sont pas certifiés.",
+        "Les deux dessins de marche distinguent une foulée et un passage avec pied levé ; ils ne constituent pas un cycle complet.",
+        "Les anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "a035865eb885d61300378ffb985050de7b6deb4cf81080ec14edecd71324ff28",
+        "native_bytes": 874548,
+        "dimensions": [
+          1199,
+          1312
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1218047,
+        "review_bbox_alpha_gt16": [
+          192,
+          45,
+          946,
+          1262
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "isaac_walk2",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "walk2",
+      "prompt": "Create one independent native transparent 2D arcade character sprite of Detective Isaac Washington from The House of the Dead: Overkill. Image 1 is our approved painted guard and fixes the exact painted style, adult identity, silhouette, colors and long angular silver-gray handgun. Image 2 is the original promotional artwork: ONLY Isaac, the man ON THE RIGHT in a brown jacket, confirms the visible design. Reproduce his checked gray-brown flat cap, close black moustache and goatee, dark brown jacket with simple collar and horizontal chest seam, white crew-neck T-shirt, thin gold chain, washed blue straight jeans and ochre-brown low shoes with dark soles. Keep the same single recognizable long angular silver-gray pistol with dark grip from Image 1. Do not introduce the old yellow shirt, shotgun, sunglasses or extra equipment. Crisp detailed painted 2D arcade contours and restrained textured shading; not photographic or a plastic render. One character only, genuine RGBA transparency, no background, floor, shadow oval, words, label, logo, sheet, second figure, extra limbs, smoke or firing effects. Entire cap, hands, pistol, body and both shoes fully within the canvas with generous clear margins. POSE: one walking PASSING key toward screen-right, clearly distinct from a wide-stride key. His anatomical RIGHT leg is planted almost straight beneath his hips supporting his weight. His anatomical LEFT leg is swinging past with knee modestly raised forward toward screen-right and foot off the ground beside the supporting lower leg. Show the soles/feet as two separate readable shapes. Hips slightly advanced, torso upright, steady head. Hold the same pistol with both hands compactly near chest, muzzle slightly down toward screen-right, without firing. Natural controlled walking motion; not a run, leap, standing guard or long lunge. No motion trails or target.",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-c66a3b77-ccb4-4c62-a696-ef26337a62d7.png",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_walk2.png",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gamegrin.com/assets/game/house-of-the-dead-overkill/artwork/house-of-the-dead-overkill-artwork-1.JPG",
+          "page_url": "https://www.gamegrin.com/directory/game/house-of-the-dead-overkill/images",
+          "kind": "Original-era promotional character render rehosted by GameGrin; Isaac is the figure on the right, not Agent G."
+        },
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246580/manuals/TOTDO_STEAM_MANUAL_ENG.PDF",
+          "kind": "SEGA manual on Steam CDN, PDF page index 9 / printed page 19; monochrome portrait confirms face, cap and shirt neckline, not colors."
+        }
+      ],
+      "limitations": [
+        "Adaptation peinte pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Le rendu promotionnel et le manuel vérifient les détails visibles ; les poses ne sont pas des images extraites de l’animation originale.",
+        "Le grand pistolet argent reprend la silhouette de la référence ; son modèle mécanique exact et les détails cachés ne sont pas certifiés.",
+        "Les deux dessins de marche distinguent une foulée et un passage avec pied levé ; ils ne constituent pas un cycle complet.",
+        "Les anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "2bf97ac3036e1718f39f268d8047e46dec70f9bdf326266722a127dde318adb0",
+        "native_bytes": 1754816,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_pixels": 1169027,
+        "review_bbox_alpha_gt16": [
+          224,
+          69,
+          841,
+          1468
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "isaac_reload",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "reload",
+      "prompt": "Create one independent native transparent 2D arcade character sprite of Detective Isaac Washington from The House of the Dead: Overkill. Image 1 is our approved painted guard and fixes the exact painted style, adult identity, silhouette, colors and long angular silver-gray handgun. Image 2 is the original promotional artwork: ONLY Isaac, the man ON THE RIGHT in a brown jacket, confirms the visible design. Reproduce his checked gray-brown flat cap, close black moustache and goatee, dark brown jacket with simple collar and horizontal chest seam, white crew-neck T-shirt, thin gold chain, washed blue straight jeans and ochre-brown low shoes with dark soles. Keep the same single recognizable long angular silver-gray pistol with dark grip from Image 1. Do not introduce the old yellow shirt, shotgun, sunglasses or extra equipment. Crisp detailed painted 2D arcade contours and restrained textured shading; not photographic or a plastic render. One character only, genuine RGBA transparency, no background, floor, shadow oval, words, label, logo, sheet, second figure, extra limbs, smoke or firing effects. Entire cap, hands, pistol, body and both shoes fully within the canvas with generous clear margins. POSE: one clearly readable reload gesture for a fictional 2D game animation. Adult character standing steadily with relaxed bent knees, face toward screen-right but eyes briefly lowered to his hands. Right hand holds his single silver pistol near the lower chest, pointed diagonally up-right and away from his body. Left hand holds one simple dark magazine immediately beneath the pistol grip in a natural insertion gesture. Both hands and the magazine are visible and separate, no duplicated pistol or floating objects. This is a static character drawing only: do not show internal mechanisms, cutaways, instructions, diagrams or text. Keep his complete body and shoes in frame. There is no firing or target.",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-d94f586f-629d-41e4-91cb-0fcdc6b1d481.png",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_reload.png",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gamegrin.com/assets/game/house-of-the-dead-overkill/artwork/house-of-the-dead-overkill-artwork-1.JPG",
+          "page_url": "https://www.gamegrin.com/directory/game/house-of-the-dead-overkill/images",
+          "kind": "Original-era promotional character render rehosted by GameGrin; Isaac is the figure on the right, not Agent G."
+        },
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246580/manuals/TOTDO_STEAM_MANUAL_ENG.PDF",
+          "kind": "SEGA manual on Steam CDN, PDF page index 9 / printed page 19; monochrome portrait confirms face, cap and shirt neckline, not colors."
+        }
+      ],
+      "limitations": [
+        "Adaptation peinte pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Le rendu promotionnel et le manuel vérifient les détails visibles ; les poses ne sont pas des images extraites de l’animation originale.",
+        "Le grand pistolet argent reprend la silhouette de la référence ; son modèle mécanique exact et les détails cachés ne sont pas certifiés.",
+        "Les deux dessins de marche distinguent une foulée et un passage avec pied levé ; ils ne constituent pas un cycle complet.",
+        "Les anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime.",
+        "Geste de rechargement créé pour le jeu 2D, sans certification de l’animation ou de la mécanique de l’arme d’origine."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "d2d630e3e977a53bc341d21b52f8f7f9d5bd91370372cbd84927f69ea561d796",
+        "native_bytes": 937490,
+        "dimensions": [
+          1199,
+          1312
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1193277,
+        "review_bbox_alpha_gt16": [
+          251,
+          41,
+          937,
+          1267
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "isaac_select",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "select",
+      "prompt": "Create one independent native transparent 2D arcade character sprite of Detective Isaac Washington from The House of the Dead: Overkill. Image 1 is our approved painted guard and fixes the exact painted style, adult identity, silhouette, colors and long angular silver-gray handgun. Image 2 is the original promotional artwork: ONLY Isaac, the man ON THE RIGHT in a brown jacket, confirms the visible design. Reproduce his checked gray-brown flat cap, close black moustache and goatee, dark brown jacket with simple collar and horizontal chest seam, white crew-neck T-shirt, thin gold chain, washed blue straight jeans and ochre-brown low shoes with dark soles. Keep the same single recognizable long angular silver-gray pistol with dark grip from Image 1. Do not introduce the old yellow shirt, shotgun, sunglasses or extra equipment. Crisp detailed painted 2D arcade contours and restrained textured shading; not photographic or a plastic render. One character only, genuine RGBA transparency, no background, floor, shadow oval, words, label, logo, sheet, second figure, extra limbs, smoke or firing effects. Image 3 is the old selection portrait and is a composition reference ONLY: retain its armed bust, slight three-quarter body and intent face looking a little toward screen-left. Replace the old yellow shirt, leather cap, large lapels and shotgun with the corrected model from Image 1. Draw from the complete cap down to the belt/upper hips with an intentional clean portrait crop below the jacket hem, no legs required. His single long silver pistol is held naturally near the lower torso in both hands and points toward screen-right, with the whole pistol and all fingers inside the image. Keep the cap and both shoulders fully inside the frame with clear transparent margins, facial likeness and small gold chain readable. The lower-torso portrait crop is intentional; no separate background panel or border.",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-c9fe740c-f001-4b29-9c09-51e4f0f22aa1.png",
+      "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_select.png",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+        "assets/dossier_curien/saga/isaac_select.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/isaac_select.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+            "sha256": "0e3ae8f5925b9c26062fc3f89bc2b17dae2736269bd293b25eeca225477b8938"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+            "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/isaac_select.png",
+            "preserved_path": "assets/dossier_curien/saga/isaac_select.png",
+            "sha256": "3a330dda844e4ad96b7b833bc9b9592f64bdb29adb50c2fb31e4729a4fbc390d"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.gamegrin.com/assets/game/house-of-the-dead-overkill/artwork/house-of-the-dead-overkill-artwork-1.JPG",
+          "page_url": "https://www.gamegrin.com/directory/game/house-of-the-dead-overkill/images",
+          "kind": "Original-era promotional character render rehosted by GameGrin; Isaac is the figure on the right, not Agent G."
+        },
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/246580/manuals/TOTDO_STEAM_MANUAL_ENG.PDF",
+          "kind": "SEGA manual on Steam CDN, PDF page index 9 / printed page 19; monochrome portrait confirms face, cap and shirt neckline, not colors."
+        }
+      ],
+      "limitations": [
+        "Adaptation peinte pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Le rendu promotionnel et le manuel vérifient les détails visibles ; les poses ne sont pas des images extraites de l’animation originale.",
+        "Le grand pistolet argent reprend la silhouette de la référence ; son modèle mécanique exact et les détails cachés ne sont pas certifiés.",
+        "Les deux dessins de marche distinguent une foulée et un passage avec pied levé ; ils ne constituent pas un cycle complet.",
+        "Les anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime.",
+        "Le buste se termine volontairement sous la veste, à l’intérieur du canvas ; ce portrait ne fournit pas de pose de combat."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "505efa00f70944616b405fd36fd46fac30afabea4a3c4c5e01d6cb96f3fd8094",
+        "native_bytes": 1759872,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 787188,
+        "review_bbox_alpha_gt16": [
+          81,
+          15,
+          1199,
+          1244
+        ],
+        "framing": "intentional_lower_torso_selection_bust_crop",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      },
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/isaac_select.png",
+        "sha256": "3a330dda844e4ad96b7b833bc9b9592f64bdb29adb50c2fb31e4729a4fbc390d",
+        "reason": "Harmonisation au rendu original inspecté : casquette à carreaux, col simple, tee-shirt blanc, chaîne, jean bleu délavé, chaussures ocre et grand pistolet argent ; l’ancien haut jaune et le fusil étaient sans appui dans la source citée."
+      },
+      "runtime_role": "selection_illustration"
+    }
+  ]
+}

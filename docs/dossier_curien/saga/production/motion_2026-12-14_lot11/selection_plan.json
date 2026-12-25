@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "source_baseline_commit": "334de2ade179ce40946988e4ff0b470afdb9cafc",
+  "source_baseline_tree_sha": "2b4162fd91119f7682366c065952c6962e2db6c8",
+  "source_gap_matrix": "docs/dossier_curien/saga/production/motion_2026-12-14_lot10/MANQUANTS.json",
+  "source_gap_matrix_sha256": "2aefcc1675d1890694d23fa4d59a2c799c3e82a03879bc4802e7a9801b0afd78",
+  "historical_manifests": [
+    {
+      "path": "data/assets/dossier_curien_motion.json",
+      "sha256": "d1eb9878ecb1d55a63a71ec544d3e4e888954f08a1e77f123976427551618270"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+      "sha256": "10e88a6fbd0c29b438e2516222a0b78086d0a53ac6d96ca0e43b4018bdd47b7e"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+      "sha256": "4e76019f3221c5d4105ad3579f36125380000b2370afa33448477814dfe4200b"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+      "sha256": "32de1118c8109313ec3012dcf0e6e94297c9d837aea5e2de2bdb7dbca47542ac"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot9.json",
+      "sha256": "ccae67d82cced795c2cae1ebf4a3b7db19f272ec271278c56817568e9506ccf7"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot10.json",
+      "sha256": "dd47fde4f078690ad5e9185d07e6fd5c7c8c90bf16d0e7244df646f56944e029"
+    }
+  ],
+  "anatomical_reference_source": {
+    "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/reference_calibration.json",
+    "sha256": "43406fe01b6d8e147f824bfcf212ad431b75d47ac158134bebd162b2ba73554e",
+    "reference_ids": [
+      "lisa",
+      "isaac"
+    ],
+    "scope": "Preserve each legacy guard display scale through manually reviewed head landmarks. Primary source details govern new appearance."
+  },
+  "scope": {
+    "native_pngs": 21,
+    "legacy_fidelity_corrections": 12,
+    "combat_corrections": 10,
+    "selection_portrait_corrections": 2,
+    "registered_revisions_this_lot": 0,
+    "new_named_pose_resolutions": 9,
+    "remaining_before": 238,
+    "remaining_after": 229,
+    "raw_entries_before": 92,
+    "active_visuals_before": 90,
+    "raw_entries_after": 113,
+    "active_visuals_after": 111,
+    "registered_revisions_after": 2,
+    "active_combat_poses_after": 106,
+    "active_selection_portraits_after": 5
+  },
+  "replacement_policy": "Add 21 new Motion entries ahead of legacy saga fallback paths. None is already registered in the six baseline Motion collections. Twelve identify exact legacy path/hash targets and nine resolve prior missing named poses. Preserve every historical manifest and PNG; no registered replaces declaration is introduced.",
+  "calibration_policy": {
+    "standing_scale": "reference.standing_height_px * measured_head_span / reference.head_landmark_span_px",
+    "optional_head_axis_px": "Two reviewed native crown/chin points; use Euclidean distance when supplied, with both points inside the canvas and a positive norm. Retain the vertical crown-to-chin calculation when absent.",
+    "data_retention": "Keep all supplied anchors, pivots, head landmarks and optional head-axis points. Native bounds are inspection metrics and never define anatomical stature.",
+    "emitter_ids": [
+      "lisa_contact",
+      "isaac_contact"
+    ],
+    "emitter_scope": "Only these two contact drawings supply a measured native firearm muzzle; the existing spread or stagger effect remains separate from the PNG.",
+    "portrait_edge_policy": "Selection portraits may explicitly declare only bottom edge contact for an intentional bust crop. Top, left and right retain transparent margins. All nineteen combat drawings retain the complete body and equipment inside the canvas and may declare no edge contact.",
+    "selection_layout": "Portraits use runtime_role=selection_illustration and the existing illustration selector. Anatomical metadata remains review data; combat pivots and standing-equivalent scale do not drive portrait layout. No portrait emitter is allowed."
+  },
+  "corrections": [
+    {
+      "id": "lisa_guard",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "guard",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/lisa_guard.png",
+      "legacy_sha256": "9eae65e1f0b631527c575a522a78a890779ca4f5f1e587743075c9a329793ba2",
+      "legacy_bytes": 485820,
+      "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "lisa_windup",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "windup",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/lisa_windup.png",
+      "legacy_sha256": "e1fb0e8b54a0e684ba3ca4ce1f97c4f5159e759f597e90a2d267ade9fb0bd835",
+      "legacy_bytes": 576402,
+      "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "lisa_contact",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "contact",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/lisa_contact.png",
+      "legacy_sha256": "eb21c6a20e79917f9fdb016159ed3095f7bcefc0ff33272625f90bf6be48745a",
+      "legacy_bytes": 561622,
+      "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "lisa_recoil",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "recoil",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/lisa_recoil.png",
+      "legacy_sha256": "e5692637d492354eb3377c235f0cf4f7f091c8d27f9079596fccc7f0015870d0",
+      "legacy_bytes": 514508,
+      "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "lisa_walk1",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "walk1",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/lisa_walk1.png",
+      "legacy_sha256": "c19593f1ecd59a51e0d8270534c1beee4a369259011ee5f3ed803058d46f2fe9",
+      "legacy_bytes": 690567,
+      "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "lisa_walk2",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "walk2",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/lisa_walk2.png",
+      "legacy_sha256": "0b4cf948e7813643f0d6a85c59a62c1b7192fe3dd47335b5b7a31d508a529150",
+      "legacy_bytes": 696011,
+      "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "lisa_select",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "select",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/lisa_select.png",
+      "legacy_sha256": "4a7b97b1f77eb446942fca73c5386a0c1d5671ca8259b01b253b9c2b214971b6",
+      "legacy_bytes": 684536,
+      "reason": "Harmonize this existing selection illustration with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "isaac_guard",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "guard",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/isaac_guard.png",
+      "legacy_sha256": "64be5ea484c49379008f91deba085c3dbcff04bdbbfc6eaa73244887b9eeec3c",
+      "legacy_bytes": 595313,
+      "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "isaac_windup",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "windup",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/isaac_windup.png",
+      "legacy_sha256": "8534e36f483cc4963541bf736a28148005d65bb9c22a4345c51e2fc1d770ad01",
+      "legacy_bytes": 719251,
+      "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "isaac_contact",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "contact",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/isaac_contact.png",
+      "legacy_sha256": "27df310f6ed0aea3b515361540c138422f358233863187749b6a3b8ec0b7a4e1",
+      "legacy_bytes": 680462,
+      "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "isaac_recoil",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "recoil",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/isaac_recoil.png",
+      "legacy_sha256": "3f5340a57ca4b1a5c7f537c00d3ae45d83dc7955bb132da264571bb09d01b8f0",
+      "legacy_bytes": 621432,
+      "reason": "Harmonize this existing combat state with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    },
+    {
+      "id": "isaac_select",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "select",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/isaac_select.png",
+      "legacy_sha256": "3a330dda844e4ad96b7b833bc9b9592f64bdb29adb50c2fb31e4729a4fbc390d",
+      "legacy_bytes": 853092,
+      "reason": "Harmonize this existing selection illustration with the preserved primary character reference and the other lot-11 drawings. Preserve the exact historical PNG; this correction resolves no named-pose gap."
+    }
+  ],
+  "new_named_poses": [
+    {
+      "id": "lisa_recovery",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "recovery",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "lisa_reload",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "reload",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "lisa_crouch",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "crouch",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "lisa_block",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "block",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "lisa_crouch_guard",
+      "fighter_id": "lisa",
+      "art_id": "lisa",
+      "pose": "crouch_guard",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "isaac_recovery",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "recovery",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "isaac_walk1",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "walk1",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "isaac_walk2",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "walk2",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "isaac_reload",
+      "fighter_id": "isaac",
+      "art_id": "isaac",
+      "pose": "reload",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    }
+  ],
+  "deferred_named_poses": [
+    "rogan_block",
+    "rogan_crouch_guard",
+    "rogan_jump_fall",
+    "g_jump_rise",
+    "g_jump_fall"
+  ],
+  "counting_note": "Ten legacy combat corrections and two selection-portrait corrections resolve no gaps. Only the nine listed missing Lisa/Isaac combat poses reduce238 to229. Portraits never enter present_poses. Rogan/G proposals are deferred and remain missing. No new fighter, costume identity, complete animation or canonical1:1 certification is claimed.",
+  "fidelity_followup_sources": [
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/ROGAN_G_FIDELITY_FOLLOWUP.json",
+      "sha256": "ebb805c512ed7f6f9681744c27635272e922589bd05708126a2645030f821487"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot11/NARRATIVE_FIDELITE_FOLLOWUPS.json",
+      "sha256": "61fc21a7961ce3e3bdebf56b19d6366eaed66da2efebbdcad77d4d9942c7b5c4"
+    }
+  ],
+  "fidelity_followup_policy": "Append four open, separately identified fidelity tasks: Rogan base model, G base model, Lisa narrative intro/ending, and Isaac narrative intro/rival/ending. Preserve the four historical closed tasks verbatim. Each new task records its exact source review path/hash and counts as no named-pose gap. Lisa is absent from hotd3_rival; exclude that illustration from her correction targets."
+}

@@ -30,6 +30,48 @@ func filter_for(gallery, game: String) -> int:
 		if gallery.filters[index].game == game: return index
 	return -1
 
+func support_collection() -> void:
+	var stamp := str(Time.get_ticks_usec())
+	var base_path := "user://support_base_" + stamp + ".json"
+	var support_path := "user://support_collection_" + stamp + ".json"
+	var base := {"id":"preserved_subject", "name":"Existing", "game":"zombie_revenge", "game_label":"Zombie Revenge", "category":"character_base", "path":fixture_art(Bestiary.ART_ROOT + "__fixture_preserved_subject.png")}
+	var entries := []
+	for category: String in Bestiary.SUPPORT_CATEGORIES:
+		entries.append({"id":"fixture_" + category, "name":"Support " + category, "game":"hotd2", "game_label":"The House of the Dead 2", "category":category, "path":fixture_art(Bestiary.SUPPORT_ART_ROOT + "__fixture_" + category + ".png"), "gallery":true, "playable":false, "animation_complete":false, "runtime_role":"bestiary", "gameplay_enabled":false, "integration_status":"archive_only", "status":"static_needs_visual_reference_qa"})
+	var active: Dictionary = entries[0].duplicate()
+	active.id = "support_active"
+	active.gameplay_enabled = true
+	var implicit: Dictionary = entries[0].duplicate()
+	implicit.id = "support_implicit"
+	implicit.erase("integration_status")
+	var foreign: Dictionary = entries[0].duplicate()
+	foreign.id = "support_foreign"
+	foreign.path = base.path
+	var duplicate: Dictionary = entries[0].duplicate()
+	duplicate.id = base.id
+	var character: Dictionary = entries[0].duplicate()
+	character.id = "support_character"
+	character.category = "character_base"
+	var invalid_entries := entries.duplicate()
+	invalid_entries.append_array([active, implicit, foreign, duplicate, character])
+	var collections := [{"manifest":support_path, "art_root":Bestiary.SUPPORT_ART_ROOT}]
+	write_manifest(base_path, [base])
+	write_manifest(support_path, invalid_entries)
+	var gallery := Bestiary.new()
+	check(gallery.load_manifest(base_path, collections) and gallery.assets.size() == 4, "Three archival support categories append without admitting false gameplay claims, duplicate subjects or foreign roots")
+	check(gallery.assets.any(func(entry): return entry.id == base.id and entry.path == base.path), "Support collection preserves the earlier character and its artwork")
+	var labels := {"projectile_asset":"Projectile · non jouable", "item_asset":"Objet · non jouable", "hud_asset":"Élément du HUD · non jouable"}
+	for entry in entries:
+		check(gallery.assets.any(func(loaded): return loaded.id == entry.id), "Support category remains visible: " + str(entry.category))
+		check(gallery.fighter_id(entry) < 0 and gallery.role_label(entry) == labels[entry.category], "Support category cannot become a fighter: " + str(entry.category))
+		check(gallery.status_label(entry) == "Référence visuelle à confirmer", "Pending visual status stays visible for support: " + str(entry.category))
+	gallery.filter_index = filter_for(gallery, "hotd2")
+	check(gallery.filtered().size() == 3, "Episode filter includes the three archival support categories")
+	write_manifest(support_path, "malformed")
+	check(gallery.load_manifest(base_path, collections) and gallery.assets.size() == 1 and gallery.assets[0].id == base.id, "Malformed support collection preserves the earlier character without stale support cards")
+	DirAccess.remove_absolute(ProjectSettings.globalize_path(base_path))
+	DirAccess.remove_absolute(ProjectSettings.globalize_path(support_path))
+
 func _initialize() -> void:
 	var stamp := str(Time.get_ticks_usec())
 	var base_path := "user://gallery_base_" + stamp + ".json"
@@ -198,6 +240,7 @@ func _initialize() -> void:
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(lot4_path))
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(lot5_path))
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(lot6_path))
+	support_collection()
 	fixture_textures.clear()
 	print("SAGA GALLERY: %d checks, %d failures" % [checks, failures])
 	quit(1 if failures else 0)

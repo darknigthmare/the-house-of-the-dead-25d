@@ -2,6 +2,7 @@ extends RefCounted
 
 const Fighter := preload("res://src/dossier_curien/combatant.gd")
 const Motion := preload("res://src/dossier_curien/saga_motion.gd")
+const EpisodeHud := preload("res://src/dossier_curien/saga_hud.gd")
 const ART := "res://assets/dossier_curien/"
 const EXPANSION_ART := {"linda_guard":"res://assets/dossier_curien/expansion/zombie_revenge_characters/linda_rotta_base.png"}
 const Saga := preload("res://src/dossier_curien/saga.gd")
@@ -41,6 +42,7 @@ var pose_emitters := {}
 var pose_profiles: Dictionary = {}
 var saga_props: Array = []
 var motion := Motion.new()
+var episode_hud := EpisodeHud.new()
 var pose_anchors := {}
 var rendered_pose_emitters := {}
 
@@ -49,6 +51,7 @@ static func floor_y(stage: int) -> float:
 	return 651.0 if stage == 3 else 601.0
 
 func load_textures() -> void:
+	episode_hud.load_manifest()
 	contact_emitters.clear()
 	visible_rects.clear()
 	pose_emitters.clear()
@@ -93,6 +96,8 @@ func load_textures() -> void:
 	for key in motion.entries:
 		var entry: Dictionary = motion.entries[key]
 		var dimensions: Array = entry.dimensions
+		var bounds := motion_visible_bounds(entry)
+		if bounds.has_area(): visible_rects[entry.path] = bounds
 		pose_profiles[key] = {"pivot":[entry.pivot_px[0]/float(dimensions[0]),entry.pivot_px[1]/float(dimensions[1])],
 			"source_size":dimensions,"body_fraction":float(entry.standing_height_px)/float(dimensions[1])}
 		# Replacement art must not inherit a previous drawing's muzzle.
@@ -106,6 +111,19 @@ static func finite_numbers(value: Variant, count: int) -> bool:
 	for number in value:
 		if typeof(number) not in [TYPE_INT,TYPE_FLOAT] or not is_finite(float(number)): return false
 	return true
+
+static func motion_visible_bounds(entry: Dictionary) -> Rect2:
+	var dimensions = entry.get("dimensions")
+	if not finite_numbers(dimensions,2) or dimensions[0] <= 0 or dimensions[1] <= 0: return Rect2()
+	# Prefer reviewed alpha-16 silhouettes. Older Motion collections only carry
+	# visible-alpha or any-alpha boxes; validate each fallback independently.
+	for field in ["review_bbox_alpha_gt16", "visible_bbox", "alpha_bbox"]:
+		var box = entry.get(field)
+		if not finite_numbers(box,4): continue
+		if box[0] < 0 or box[1] < 0 or box[2] > dimensions[0] or box[3] > dimensions[1]: continue
+		if box[2] <= box[0] or box[3] <= box[1]: continue
+		return Rect2(box[0],box[1],box[2]-box[0],box[3]-box[1])
+	return Rect2()
 
 # Use the same native pixels, rectangle and transform as the painted body.
 # The returned point is in arena coordinates; origin_transform is applied once
@@ -276,8 +294,9 @@ func prop_at(c, id: String, x: float, bottom: float, h: float) -> void:
 	var index: int = int(c.elapsed / 12.0) % frames if prop_profiles[id].has("animate") else 0
 	c.draw_texture_rect_region(tex,Rect2(x-w/2,bottom-h,w,h),Rect2(cell.x * index,0,cell.x,cell.y))
 
-# Native masters retain their source pixels. Registered alpha bounds use a
-# 16/255 threshold so nearly invisible generator speckles do not move the feet.
+# Native masters retain their source pixels. Prefer reviewed alpha-16 bounds;
+# older Motion collections retain their recorded visible/any-alpha bounds.
+# Body scale still comes from anatomical pose profiles, not these rectangles.
 # Measurements are loaded once; drawing never reads back GPU texture data.
 func visible_bounds(tex: Texture2D) -> Rect2:
 	return visible_rects.get(tex.resource_path, Rect2(Vector2.ZERO, tex.get_size()))
@@ -420,8 +439,9 @@ func draw_fighter(c, f, side: int) -> void:
 		var h := (height + breathing) / float(metrics.get("body_fraction",905.0/1024.0))
 		if not authored_pose.is_empty(): h = Motion.canvas_size(authored_pose,height+breathing).y
 		elif painted_low: h = linda_low_canvas_size(art.get_size(),height+breathing).y
-		# Kate's two outfits keep the earlier alpha-16 body calibration.
-		if f.id == 6 and displayed_pose in ["_walk1", "_walk2"]:
+		# Legacy Kate walking art keeps its earlier alpha-16 calibration.
+		# Registered Motion drawings already carry their native scale and pivot.
+		if f.id == 6 and displayed_pose in ["_walk1", "_walk2"] and authored_pose.is_empty():
 			var bounds := visible_bounds(art)
 			if bounds.has_area():
 				h = (height + breathing) * art.get_height() / bounds.size.y
@@ -643,7 +663,12 @@ func hud(c) -> void:
 		var status: String = ("%s   %d / %d" % [move_name,f.ammo,f.profile.ammo]) if int(f.profile.ammo) > 0 else move_name
 		if f.combo > 1: status += "     %d COUPS" % f.combo
 		if f.guarding: status += "     GARDE"
-		heading(c,Vector2(x,91),status,17,BONE,469,align)
+		var status_width := 469.0
+		if episode_hud.applies_to(c, f):
+			var width := episode_hud.row_width()
+			status_width -= width + 12.0
+			episode_hud.draw_ammunition(c, f, Vector2(x + 469.0 - width, 68.0))
+		heading(c,Vector2(x,91),status,17,BONE,status_width,align)
 	heading(c,Vector2(520,52),"∞" if c.mode==4 else str(ceili(float(c.clock_ticks)/60)),42,BONE,240,HORIZONTAL_ALIGNMENT_CENTER)
 	heading(c,Vector2(520,83),"%d    /    %d" % [c.wins[0],c.wins[1]],18,GOLD,240,HORIZONTAL_ALIGNMENT_CENTER)
 	c.draw_rect(Rect2(0,664,1280,56),Color("10151cdd"))

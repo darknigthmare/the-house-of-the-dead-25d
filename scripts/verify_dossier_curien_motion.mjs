@@ -12,6 +12,11 @@ const ART_ROOT = 'assets/dossier_curien/motion_2026-11-19';
 const COLLECTIONS = [
   { manifest: MANIFEST, artRoot: ART_ROOT },
   { manifest: 'data/assets/dossier_curien_motion_2026-11-20_lot6.json', artRoot: 'assets/dossier_curien/motion_2026-11-20_lot6' },
+  { manifest: 'data/assets/dossier_curien_motion_2026-12-14_lot7.json', artRoot: 'assets/dossier_curien/motion_2026-12-14_lot7' },
+  { manifest: 'data/assets/dossier_curien_motion_2026-12-14_lot8.json', artRoot: 'assets/dossier_curien/motion_2026-12-14_lot8' },
+  { manifest: 'data/assets/dossier_curien_motion_2026-12-14_lot9.json', artRoot: 'assets/dossier_curien/motion_2026-12-14_lot9' },
+  { manifest: 'data/assets/dossier_curien_motion_2026-12-14_lot10.json', artRoot: 'assets/dossier_curien/motion_2026-12-14_lot10' },
+  { manifest: 'data/assets/dossier_curien_motion_2026-12-14_lot11.json', artRoot: 'assets/dossier_curien/motion_2026-12-14_lot11' },
 ];
 const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
 const ensure = (condition, message) => { if (!condition) throw new Error(message); };
@@ -108,7 +113,7 @@ function rgbaMetrics(data, label, visibleThreshold) {
   return { dimensions: [width, height], alpha_extrema: [alphaMin, alphaMax], alpha_bbox: bounds[0], visible_bbox: bounds[1] };
 }
 
-const POSES = new Set(['guard','windup','contact','recoil','recovery','jump_rise','jump_fall','crouch','crouch_guard','block','throw','victory','taunt','finish','reload','walk1','walk2','slide_contact']);
+const POSES = new Set(['guard','windup','contact','recoil','recovery','jump_rise','jump_fall','crouch','crouch_guard','block','throw','victory','taunt','finish','reload','walk1','walk2','slide_contact','select']);
 const point = value => Array.isArray(value) && value.length === 2 && value.every(Number.isFinite);
 const within = (value, dimensions) => point(value) && value.every((n,i) => n >= 0 && n <= dimensions[i]);
 
@@ -116,13 +121,36 @@ function validate(data, root, allowProvisional = false, artRoot = ART_ROOT) {
   ensure(record(data) && data.schema_version === 1 && Array.isArray(data.assets) && data.assets.length, 'Motion manifest must contain nonempty schema-1 assets');
   ensure(allowProvisional || data.provisional !== true, 'Provisional motion manifest is not a release validation');
   const keys = new Set(), paths = new Set();
-  let totalBytes = 0;
+  let totalBytes = 0, correctedExisting = 0, revisedRegistered = 0, namedResolutions = 0, selectionIllustrations = 0;
   for (const asset of data.assets) {
     ensure(record(asset), 'Motion asset must be an object');
     ensure(allowProvisional || asset.provenance_pending !== true, 'Pending provenance cannot pass the release gate');
     const artId = asset.art_id ?? asset.fighter_id;
     ensure(/^[a-z0-9_]+$/.test(asset.fighter_id ?? '') && /^[a-z0-9_]+$/.test(artId ?? '') && POSES.has(asset.pose), 'Invalid fighter, art identity or pose');
     const key = artId + '_' + asset.pose;
+    if (asset.pose === 'select') {
+      ensure(asset.runtime_role === 'selection_illustration' && asset.counts_as_named_pose_resolution === false && asset.emitter_px === undefined,
+        `${key}: selection illustration must stay outside combat-pose resolutions and emitters`);
+      selectionIllustrations++;
+    }
+    ensure(asset.replaces === undefined || asset.change_kind === 'registered_fidelity_revision', `${key}: replacement requires an explicit registered revision`);
+    if (asset.change_kind !== undefined) {
+      ensure(['legacy_fidelity_correction', 'registered_fidelity_revision', 'missing_named_pose'].includes(asset.change_kind), `${key}: unknown motion change kind`);
+      const correction = asset.change_kind !== 'missing_named_pose';
+      ensure(asset.counts_as_named_pose_resolution === !correction, `${key}: correction cannot count as a newly resolved pose`);
+      if (asset.change_kind === 'legacy_fidelity_correction') {
+        ensure(record(asset.legacy_replacement) && asset.legacy_replacement.path !== asset.path, `${key}: correction requires its preserved legacy drawing`);
+        const legacy = readFileSync(checkedPath(root, asset.legacy_replacement.path, `${key} legacy reference`, 'assets/dossier_curien'));
+        ensure(hash(legacy) === asset.legacy_replacement.sha256, `${key}: legacy drawing SHA-256 mismatch`);
+        correctedExisting++;
+      } else if (asset.change_kind === 'registered_fidelity_revision') {
+        ensure(record(asset.replaces) && equal(Object.keys(asset.replaces).sort(), ['path','sha256']), `${key}: revision requires an exact path/SHA-256 declaration`);
+        ensure(asset.replaces.path !== asset.path && COLLECTIONS.some(collection => typeof asset.replaces.path === 'string' && asset.replaces.path.startsWith(collection.artRoot + '/')), `${key}: revision must target a distinct registered Motion source`);
+        const previous = readFileSync(checkedPath(root, asset.replaces.path, `${key} revision target`, 'assets/dossier_curien'));
+        ensure(typeof asset.replaces.sha256 === 'string' && /^[a-f0-9]{64}$/.test(asset.replaces.sha256) && hash(previous) === asset.replaces.sha256, `${key}: revision target SHA-256 mismatch`);
+        correctedExisting++; revisedRegistered++;
+      } else namedResolutions++;
+    }
     ensure(!keys.has(key), `Duplicate pose: ${key}`); keys.add(key);
     ensure(!paths.has(asset.path), `Duplicate path: ${asset.path}`); paths.add(asset.path);
     ensure(typeof asset.path === 'string' && asset.path.endsWith('.png'), `${key}: expected PNG path`);
@@ -150,25 +178,36 @@ function validate(data, root, allowProvisional = false, artRoot = ART_ROOT) {
   ensure(actual.length === paths.size && actual.every(path => paths.has(path)), 'Uncatalogued motion PNG or stale manifest count');
   if (data.summary?.assets !== undefined) ensure(data.summary.assets === keys.size, 'Stale summary.assets');
   if (data.summary?.bytes !== undefined) ensure(data.summary.bytes === totalBytes, 'Stale summary.bytes');
+  if (data.summary?.corrected_existing_visuals !== undefined) ensure(data.summary.corrected_existing_visuals === correctedExisting, 'Stale summary.corrected_existing_visuals');
+  if (data.summary?.revised_registered_visuals !== undefined) ensure(data.summary.revised_registered_visuals === revisedRegistered, 'Stale summary.revised_registered_visuals');
+  if (data.summary?.resolved_named_pose_gaps !== undefined) ensure(data.summary.resolved_named_pose_gaps === namedResolutions, 'Stale summary.resolved_named_pose_gaps');
+  if (data.summary?.selection_illustrations !== undefined) ensure(data.summary.selection_illustrations === selectionIllustrations, 'Stale summary.selection_illustrations');
   return { assets: keys.size, bytes: totalBytes };
 }
 
 function validateCollections(root, allowProvisional = false) {
-  const keys = new Set(), paths = new Set(), collections = [];
+  const active = new Map(), paths = new Set(), collections = [];
   let assets = 0, bytes = 0;
   for (const collection of COLLECTIONS) {
     const data = JSON.parse(readFileSync(join(root, collection.manifest), 'utf8'));
     const result = validate(data, root, allowProvisional, collection.artRoot);
     for (const asset of data.assets) {
       const key = (asset.art_id ?? asset.fighter_id) + '_' + asset.pose;
-      ensure(!keys.has(key), `Duplicate pose across motion collections: ${key}`);
+      const previous = active.get(key);
+      if (asset.replaces !== undefined) {
+        ensure(previous, `Revision target is not active: ${key}`);
+        ensure(previous.fighter_id === asset.fighter_id && (previous.art_id ?? previous.fighter_id) === (asset.art_id ?? asset.fighter_id) && previous.pose === asset.pose,
+          `Revision changes fighter/art identity or pose: ${key}`);
+        ensure(previous.path === asset.replaces.path && previous.sha256 === asset.replaces.sha256, `Revision target is stale or mismatched: ${key}`);
+      } else ensure(!previous, `Duplicate pose across motion collections: ${key}`);
       ensure(!paths.has(asset.path), `Duplicate path across motion collections: ${asset.path}`);
-      keys.add(key); paths.add(asset.path);
+      active.set(key, asset); paths.add(asset.path);
     }
     assets += result.assets; bytes += result.bytes;
     collections.push({ manifest: collection.manifest, ...result });
   }
-  return { assets, bytes, collections };
+  const activeBytes = [...active.values()].reduce((total, asset) => total + asset.bytes, 0);
+  return { assets, active_assets: active.size, superseded_assets: assets-active.size, bytes, active_bytes: activeBytes, collections };
 }
 
 function selfTest() {
@@ -191,6 +230,26 @@ function selfTest() {
     rejects(data => { data.assets.push(structuredClone(data.assets[0])); }, /Duplicate pose/);
     rejects(data => { data.provisional = true; }, /Provisional motion manifest/);
     rejects(data => { data.assets[0].provenance_pending = true; }, /Pending provenance/);
+    const portrait = structuredClone(valid);
+    Object.assign(portrait.assets[0], { pose: 'select', runtime_role: 'selection_illustration', counts_as_named_pose_resolution: false });
+    assert.equal(validate(portrait, fixture).assets, 1); cases++;
+    portrait.assets[0].counts_as_named_pose_resolution = true;
+    assert.throws(() => validate(portrait, fixture), /selection illustration/); cases++;
+    const legacyPath = 'assets/dossier_curien/saga/linda_block.png';
+    mkdirSync(join(fixture, dirname(legacyPath)), { recursive: true });
+    writeFileSync(join(fixture, legacyPath), sample);
+    const correction = structuredClone(valid);
+    Object.assign(correction.assets[0], { change_kind: 'legacy_fidelity_correction', counts_as_named_pose_resolution: false, legacy_replacement: { path: legacyPath, sha256: hash(sample) } });
+    correction.summary = { corrected_existing_visuals: 1, resolved_named_pose_gaps: 0 };
+    assert.equal(validate(correction, fixture).assets, 1); cases++;
+    for (const [mutate, expected] of [
+      [data => { data.assets[0].legacy_replacement.sha256 = '0'.repeat(64); }, /legacy drawing SHA-256 mismatch/],
+      [data => { data.assets[0].counts_as_named_pose_resolution = true; }, /correction cannot count/],
+      [data => { data.summary.resolved_named_pose_gaps = 1; }, /Stale summary.resolved_named_pose_gaps/],
+    ]) {
+      const candidate = structuredClone(correction); mutate(candidate);
+      assert.throws(() => validate(candidate, fixture), expected); cases++;
+    }
     writeFileSync(join(fixture, ART_ROOT, 'undeclared.png'), sample);
     assert.throws(() => validate(valid, fixture), /Uncatalogued motion PNG/); cases++;
     rmSync(join(fixture, ART_ROOT, 'undeclared.png'));
@@ -204,10 +263,60 @@ function selfTest() {
     mkdirSync(join(fixture, dirname(MANIFEST)), { recursive: true });
     writeFileSync(join(fixture, MANIFEST), JSON.stringify(valid));
     writeFileSync(join(fixture, COLLECTIONS[1].manifest), JSON.stringify(addition));
-    assert.equal(validateCollections(fixture).assets, 2); cases++;
+    // Future dated collections must participate in both release validation and
+    // this fixture; the test must not silently assume only two manifests.
+    for (let index = 2; index < COLLECTIONS.length; index++) {
+      const collection = COLLECTIONS[index], next = structuredClone(valid);
+      next.assets[0].fighter_id = `fixture_${index}`;
+      next.assets[0].pose = 'reload';
+      next.assets[0].path = collection.artRoot + `/fixture_${index}_reload.png`;
+      mkdirSync(join(fixture, collection.artRoot), { recursive: true });
+      writeFileSync(join(fixture, next.assets[0].path), sample);
+      writeFileSync(join(fixture, collection.manifest), JSON.stringify(next));
+    }
+    assert.equal(validateCollections(fixture).assets, COLLECTIONS.length); cases++;
     addition.assets[0].fighter_id = 'linda'; addition.assets[0].pose = 'block';
     writeFileSync(join(fixture, COLLECTIONS[1].manifest), JSON.stringify(addition));
     assert.throws(() => validateCollections(fixture), /Duplicate pose across motion collections/); cases++;
+    const revision = structuredClone(addition);
+    Object.assign(revision.assets[0], { change_kind: 'registered_fidelity_revision', counts_as_named_pose_resolution: false,
+      replaces: { path, sha256: hash(sample) } });
+    revision.summary = { corrected_existing_visuals: 1, revised_registered_visuals: 1, resolved_named_pose_gaps: 0 };
+    const saveRevision = candidate => writeFileSync(join(fixture, COLLECTIONS[1].manifest), JSON.stringify(candidate));
+    saveRevision(revision);
+    const revised = validateCollections(fixture);
+    assert.equal(revised.assets, COLLECTIONS.length);
+    assert.equal(revised.active_assets, COLLECTIONS.length-1);
+    assert.equal(revised.superseded_assets, 1);
+    assert.equal(revised.active_bytes, (COLLECTIONS.length-1)*sample.length); cases++;
+    for (const [mutate, pattern] of [
+      [data => { data.assets[0].replaces.sha256 = '0'.repeat(64); }, /revision target SHA-256 mismatch/],
+      [data => { data.assets[0].replaces.extra = true; }, /exact path\/SHA-256 declaration/],
+      [data => { delete data.assets[0].change_kind; }, /explicit registered revision/],
+      [data => { delete data.assets[0].replaces; }, /exact path\/SHA-256 declaration/],
+      [data => { data.assets[0].counts_as_named_pose_resolution = true; }, /correction cannot count/],
+      [data => { data.assets[0].art_id = 'missing_target'; }, /Revision target is not active/],
+      [data => { data.assets[0].art_id = 'linda'; data.assets[0].fighter_id = 'other_fighter'; }, /Revision changes fighter\/art identity/],
+      [data => { data.assets[0].replaces.path = data.assets[0].path; }, /distinct registered Motion source/],
+      [data => { data.assets[0].replaces.path = COLLECTIONS[2].artRoot + '/fixture_2_reload.png'; }, /Revision target is stale or mismatched/],
+      [data => { data.summary.revised_registered_visuals = 0; }, /Stale summary.revised_registered_visuals/],
+    ]) {
+      const candidate = structuredClone(revision); mutate(candidate); saveRevision(candidate);
+      assert.throws(() => validateCollections(fixture), pattern); cases++;
+    }
+    saveRevision(revision);
+    // A later revision must target the currently accepted revision, not an
+    // older source that still exists on disk with an otherwise valid hash.
+    const thirdPath = join(fixture, COLLECTIONS[2].manifest);
+    const third = readFileSync(thirdPath);
+    const stale = structuredClone(revision);
+    stale.assets[0].path = COLLECTIONS[2].artRoot + '/fixture_2_reload.png';
+    writeFileSync(thirdPath, JSON.stringify(stale));
+    assert.throws(() => validateCollections(fixture), /Revision target is stale or mismatched/); cases++;
+    stale.assets[0].replaces = { path: revision.assets[0].path, sha256: revision.assets[0].sha256 };
+    writeFileSync(thirdPath, JSON.stringify(stale));
+    assert.equal(validateCollections(fixture).superseded_assets, 2); cases++;
+    writeFileSync(thirdPath, third);
   } finally { rmSync(fixture, { recursive: true, force: true }); }
   console.log(`SAGA MOTION MANIFEST SELF-TEST: ${cases} cases passed.`);
 }

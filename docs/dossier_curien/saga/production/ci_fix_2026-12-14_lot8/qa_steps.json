@@ -1,0 +1,157 @@
+[
+  {
+    "name": "smoke-saga",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--script",
+      "res://scripts/smoke_dossier_saga.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 7.193,
+    "log": "docs/dossier_curien/saga/production/ci_fix_2026-12-14_lot8/qa_logs/smoke-saga.txt",
+    "sha256": "dc4a5aff1fc84eeb52327d6ec4bfc6285ce1d5afa1dce7fb933620f676bd15ea",
+    "diagnostics": [],
+    "script_sha256": "f380c022d2fe1f5e6bac265b683839d1e9ec8b0cd4892654bf46d89e034712fb",
+    "presentation_sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423"
+  },
+  {
+    "name": "saga-expansion",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--script",
+      "res://tests/test_saga_expansion.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 5.248,
+    "log": "docs/dossier_curien/saga/production/ci_fix_2026-12-14_lot8/qa_logs/saga-expansion.txt",
+    "sha256": "172217b7b626276baf4dca60ba4630026e5fb2b35463b073f466eb2aa3e0eda5",
+    "diagnostics": [],
+    "script_sha256": "f33e0d6a593a3411dbb1afc546bab9396f100c7fc7667da4c6ceac1975faf75b",
+    "presentation_sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423"
+  },
+  {
+    "name": "saga-gallery",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--script",
+      "res://tests/test_saga_gallery.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 0.265,
+    "log": "docs/dossier_curien/saga/production/ci_fix_2026-12-14_lot8/qa_logs/saga-gallery.txt",
+    "sha256": "84e0f85b3dcc886d631a6e8ce7bb33e90f863ad75ac573ee97968f253df72d1b",
+    "diagnostics": [],
+    "script_sha256": "0b5ca577ea6d1f90db1a2bbb4724d65a4b35e3f10e78e44e1a90468c2c3344c6",
+    "presentation_sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423"
+  },
+  {
+    "name": "saga-motion-before-native-buffer",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--script",
+      "res://tests/test_saga_motion.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 7.706,
+    "log": "docs/dossier_curien/saga/production/ci_fix_2026-12-14_lot8/qa_logs/saga-motion-before-native-buffer.txt",
+    "sha256": "1f3675d468cc8a572cb2ee4d222c94ac28bd0456296a73f249331f0e70ad83ed",
+    "diagnostics": [
+      "WARNING: Loaded resource as image file, this will not work on export: 'res://assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk1.png'. Instead, import the image file as an Image resource and load it normally as a resource.",
+      "WARNING: Loaded resource as image file, this will not work on export: 'res://assets/dossier_curien/saga/kate_walk1.png'. Instead, import the image file as an Image resource and load it normally as a resource.",
+      "WARNING: Loaded resource as image file, this will not work on export: 'res://assets/dossier_curien/saga/kate_soiree_walk1.png'. Instead, import the image file as an Image resource and load it normally as a resource.",
+      "WARNING: Loaded resource as image file, this will not work on export: 'res://assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_walk2.png'. Instead, import the image file as an Image resource and load it normally as a resource.",
+      "WARNING: Loaded resource as image file, this will not work on export: 'res://assets/dossier_curien/saga/kate_walk2.png'. Instead, import the image file as an Image resource and load it normally as a resource.",
+      "WARNING: Loaded resource as image file, this will not work on export: 'res://assets/dossier_curien/saga/kate_soiree_walk2.png'. Instead, import the image file as an Image resource and load it normally as a resource.",
+      "WARNING: Loaded resource as image file, this will not work on export: 'res://assets/dossier_curien/motion_2026-11-19/linda_block.png'. Instead, import the image file as an Image resource and load it normally as a resource."
+    ],
+    "script_sha256": "f300b9a9156d256efe0e5de88b73a66f85f07f4f66c6983876e23d80e94aefc6",
+    "presentation_sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423",
+    "superseded_by": "saga-motion"
+  },
+  {
+    "name": "saga-motion",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--script",
+      "res://tests/test_saga_motion.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 8.393,
+    "log": "docs/dossier_curien/saga/production/ci_fix_2026-12-14_lot8/qa_logs/saga-motion.txt",
+    "sha256": "8df304e0e4f286286591614f37f3a05c5e78dbfaae26302fdd0095525cb900d3",
+    "diagnostics": [],
+    "script_sha256": "aea9959b15d4472bf2636aca9c5d1804f3ed0e8525a0393f0b3c943ab270e8df",
+    "presentation_sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423"
+  },
+  {
+    "name": "saga-rush",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--script",
+      "res://tests/test_saga_rush.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 1.978,
+    "log": "docs/dossier_curien/saga/production/ci_fix_2026-12-14_lot8/qa_logs/saga-rush.txt",
+    "sha256": "964eebd83781dde4a1e8569b2a0dee8aabc98b145914164feb6db1fe0a04c0b7",
+    "diagnostics": [],
+    "script_sha256": "084a15ed6e9168e56f0fd0bda3b87484f122b691f8ca54607fd78255f382c4ce",
+    "presentation_sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423"
+  },
+  {
+    "name": "saga-lab",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--script",
+      "res://tests/test_saga_lab.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 2.171,
+    "log": "docs/dossier_curien/saga/production/ci_fix_2026-12-14_lot8/qa_logs/saga-lab.txt",
+    "sha256": "17020766af0894e1460f318c38ea14e0c571206b53a7f2b647faf8333823b817",
+    "diagnostics": [
+      "WARNING: 6 ObjectDB instances were leaked at exit (run with `--verbose` for details)."
+    ],
+    "script_sha256": "0cdc88b98ac33aeec6d21a43903bdc7ecf969baf77007b793bd4d3482647aa2d",
+    "presentation_sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423"
+  },
+  {
+    "name": "saga-hud",
+    "command": [
+      "godot",
+      "--headless",
+      "--path",
+      "/tmp/hotd-support-gallery-yptacn90",
+      "--script",
+      "res://tests/test_saga_hud.gd"
+    ],
+    "exit_code": 0,
+    "seconds": 0.366,
+    "log": "docs/dossier_curien/saga/production/ci_fix_2026-12-14_lot8/qa_logs/saga-hud.txt",
+    "sha256": "cc15c280d038c6d4ee2315fe9ba5f4f0c8a82b87138b481ed277cd5409d3133a",
+    "diagnostics": [],
+    "script_sha256": "3c30a06344893429922d97906e0a769634b9b5513b6fc0d1ddd4f4e9cad00e20",
+    "presentation_sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423"
+  }
+]

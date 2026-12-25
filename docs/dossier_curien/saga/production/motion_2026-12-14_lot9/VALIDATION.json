@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "status": "passed",
+  "source_baseline_commit": "359cdff8c7a3140cee22d6dfb43582a1c17189eb",
+  "scope": "Lot9 Motion: fourteen unchanged native PNGs, two exact registered revisions, twelve new named poses, actual rendering dispatch/geometry and combat commands. Other Saga/HUD checks are recorded separately by the parent task.",
+  "counts": {
+    "new_runtime_pngs": 14,
+    "new_runtime_native_bytes": 17399366,
+    "registered_revisions": 2,
+    "resolved_new_named_pose_gaps": 12,
+    "raw_manifest_entries": 74,
+    "active_visuals": 72,
+    "active_combat_poses": 71,
+    "active_selection_portraits": 1,
+    "all_native_source_bytes": 80006343,
+    "active_native_source_bytes": 77122131,
+    "prior_remaining_gaps": 254,
+    "remaining_named_pose_gaps": 242,
+    "resolved_named_pose_gaps_since_initial_inventory": 57
+  },
+  "registered_revisions": [
+    {
+      "id": "kate_soiree_reload",
+      "previous": {
+        "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_reload.png",
+        "sha256": "acaba497e56d073a4057aee59d3d46495084d62010f2792e9befe7f2c82c2dfa"
+      },
+      "active": {
+        "path": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_reload.png",
+        "sha256": "bff7b4299256327ac1e371220f5b6de38497d78599d0b51ad0a333aeea25eb1e"
+      },
+      "counts_as_named_pose_resolution": false
+    },
+    {
+      "id": "kate_soiree_crouch",
+      "previous": {
+        "path": "assets/dossier_curien/motion_2026-12-14_lot7/kate_soiree_crouch.png",
+        "sha256": "45e6a1a8b04d504aba5d1d5104228d60f74743ebe9a0e54bb8c5b98f152f7bd0"
+      },
+      "active": {
+        "path": "assets/dossier_curien/motion_2026-12-14_lot9/kate_soiree_crouch.png",
+        "sha256": "bf2d756493548d2e7f7ba3143902a325d4ea101ac0dcfe21b87e8ae6d4c01a28"
+      },
+      "counts_as_named_pose_resolution": false
+    }
+  ],
+  "revision_contract": {
+    "declaration": "replaces has exactly path and sha256; repository-relative historical Motion path.",
+    "identity": "Same fighter_id, art_id and pose as the currently accepted entry.",
+    "required_category": "registered_fidelity_revision and counts_as_named_pose_resolution=false.",
+    "validation": "Node compares every native source hash; the runtime compares the declaration against the accepted entry metadata and validates the new texture and dimensions before assignment.",
+    "rejected_candidates": "Missing/stale target, bad hash, changed identity/pose, malformed declaration, reused path, missing texture or invalid calibration leave the previous entry active.",
+    "ordinary_duplicate": "First accepted identity wins; no global ordering change and no duplicate identity accepted twice within one collection.",
+    "historical_sources": "All four preceding manifests match the baseline commit; the two superseded native PNGs remain unchanged and directly loadable."
+  },
+  "checks": [
+    {
+      "name": "godot-incremental-import",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--editor",
+        "--import"
+      ],
+      "exit_code": 0,
+      "seconds": 7.467,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/qa_logs/godot-incremental-import.txt",
+      "sha256": "d1911cb77f7d664431d2764e255ec8a41d35cb13b0360371efa13c5a47313628",
+      "diagnostics": []
+    },
+    {
+      "name": "builder-final",
+      "command": [
+        "python",
+        "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/build_manifest.py"
+      ],
+      "exit_code": 0,
+      "seconds": 1.029,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/qa_logs/builder-final.txt",
+      "sha256": "f36f40949e948f899da1ef1f8774214211b59133263e017329747c3eafc64a9d",
+      "diagnostics": []
+    },
+    {
+      "name": "node-motion",
+      "command": [
+        "node",
+        "scripts/verify_dossier_curien_motion.mjs"
+      ],
+      "exit_code": 0,
+      "seconds": 4.852,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/qa_logs/node-motion.txt",
+      "sha256": "6c65302062a8c5e653938ac994d35db12303c51dce3fa60728b24788b074d048",
+      "diagnostics": []
+    },
+    {
+      "name": "node-motion-self-test",
+      "command": [
+        "node",
+        "scripts/verify_dossier_curien_motion.mjs",
+        "--self-test"
+      ],
+      "exit_code": 0,
+      "seconds": 3.996,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/qa_logs/node-motion-self-test.txt",
+      "sha256": "a79088b2b6b8148457e93a9c7667fb75ee64d17e0d37c1dfa5f87bb98808d4b8",
+      "diagnostics": []
+    },
+    {
+      "name": "godot-kate-detail-reimport",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--editor",
+        "--import"
+      ],
+      "exit_code": 0,
+      "seconds": 5.908,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/qa_logs/godot-kate-detail-reimport.txt",
+      "sha256": "e0cafbd32ce7095f3dd9816d6daa42b7779d9c944884e7185ad4555e2e585e14",
+      "diagnostics": []
+    },
+    {
+      "name": "godot-motion",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_motion.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 13.483,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/qa_logs/godot-motion.txt",
+      "sha256": "ee3240537f784dd9f7129f9d33adc999c3d3101131f828cf70462b2563bdb192",
+      "diagnostics": []
+    }
+  ],
+  "godot_motion_checks": 445,
+  "godot_motion_failures": 0,
+  "godot_motion_diagnostics": [],
+  "node_self_test_cases": 34,
+  "node_real_result": {
+    "assets": 74,
+    "active_assets": 72,
+    "superseded_assets": 2,
+    "bytes": 80006343,
+    "active_bytes": 77122131,
+    "collections": [
+      {
+        "manifest": "data/assets/dossier_curien_motion.json",
+        "assets": 30,
+        "bytes": 35895640
+      },
+      {
+        "manifest": "data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+        "assets": 9,
+        "bytes": 6765323
+      },
+      {
+        "manifest": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+        "assets": 8,
+        "bytes": 6591692
+      },
+      {
+        "manifest": "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+        "assets": 13,
+        "bytes": 13354322
+      },
+      {
+        "manifest": "data/assets/dossier_curien_motion_2026-12-14_lot9.json",
+        "assets": 14,
+        "bytes": 17399366
+      }
+    ]
+  },
+  "preliminary_run": [
+    {
+      "name": "godot-motion-before-kate-details",
+      "command": [
+        "godot",
+        "--headless",
+        "--path",
+        "/tmp/hotd-support-gallery-yptacn90",
+        "--script",
+        "res://tests/test_saga_motion.gd"
+      ],
+      "exit_code": 0,
+      "seconds": 12.052,
+      "log": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/qa_logs/godot-motion-before-kate-details.txt",
+      "sha256": "ee3240537f784dd9f7129f9d33adc999c3d3101131f828cf70462b2563bdb192",
+      "diagnostics": [],
+      "superseded_by": "godot-motion",
+      "source_snapshot": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/PRELIMINARY_TESTED_INPUTS.json"
+    }
+  ],
+  "final_kate_reload_revision": {
+    "initial_native_total_bytes": 17398172,
+    "final_native_total_bytes": 17399366,
+    "reason": "Independent visual review found a missing visible earring and an opening below the collar that was too short.",
+    "candidate_archive": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/review_sources/kate_soiree_reload_candidate1.png",
+    "candidate_is_runtime_asset": false,
+    "final_source_reinspected": true,
+    "same_canvas": [
+      1024,
+      1536
+    ],
+    "calibration_adjustment": "Crown updated from69 to68px; native pivot remains[480,1485]; review anchors record earring and neckline.",
+    "final_reimported_pngs": 1,
+    "final_runtime_retest": "445/0 with final native source and rebuilt manifest; preliminary snapshot retained separately."
+  },
+  "runtime_coverage": [
+    "All fourteen selected native textures and reviewed bounds resolve through the real presentation loader.",
+    "The two Kate revision declarations bind their preserved lot7 source paths and SHA-256 values; unmodified lot7 entries retain their original selected textures.",
+    "Actual James/Gary special commands consume recovery with no firing flash, preserve shot cost and return to neutral.",
+    "Actual James/Gary/Kate reload commands consume the final drawings through the penultimate tick and refill only at the existing final tick.",
+    "Actual down commands consume James/Gary/Kate/Chariot crouch at anatomical standing-equivalent scale.",
+    "Actual down-back commands consume G/Chariot low guard; a real blocked impact consumes G block without damage.",
+    "Actual Magician movement consumes both adapted floating phases in both facings, using the registered canvas and virtual floor origin.",
+    "Existing selection, measured contact emitters, walk geometry, native alpha-bound checks, action timing and match-end regressions remain included."
+  ],
+  "import": {
+    "project": "/tmp/hotd-support-gallery-yptacn90",
+    "existing_imports_reused": true,
+    "initial_new_pngs": 14,
+    "additional_final_detail_reimports": 1,
+    "main_checkout_imported": false,
+    "final_import_sidecars_copied_back": 14,
+    "cache_source_md5_matches_final_pngs": 14
+  },
+  "tested_input_snapshot": {
+    "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/TESTED_INPUTS.json",
+    "sha256": "0b580ba4f638f846f8666562940764a54240a70bee3f008fc24dcc431b3f5f23",
+    "recorded_inputs": 322,
+    "all_match_checkout_after_final_test": true,
+    "scope_note": "Project snapshot captured after the final Motion run, broader than the files actually executed or loaded by that test. Recorded inclusion does not claim that every script was executed.",
+    "comparison_time": "Immediately after the final Motion run and before the parent continuation test-only teardown changes.",
+    "later_test_only_changes": [
+      {
+        "path": "scripts/smoke_dossier_curien.gd",
+        "snapshot_sha256": "17a798a34ed7a8dafbf90215e1c3e1c02f9cf421c79df7fbfc16eb1276ae2728",
+        "executed_by_motion_test": false,
+        "reason": "Parent continuation adjusted audio teardown after the Motion receipt; the final script and its execution are covered by the separate continuation validation."
+      },
+      {
+        "path": "tests/test_saga_rush.gd",
+        "snapshot_sha256": "084a15ed6e9168e56f0fd0bda3b87484f122b691f8ca54607fd78255f382c4ce",
+        "executed_by_motion_test": false,
+        "reason": "Parent continuation adjusted audio teardown after the Motion receipt; the final script and its execution are covered by the separate continuation validation."
+      }
+    ]
+  },
+  "import_checks": {
+    "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/IMPORT_CHECKS.json",
+    "sha256": "b1a0532025766436824855c89d1c4f49dc6c50aecfcd3bb952690670b205b2b2"
+  },
+  "final_input_fingerprints": [
+    {
+      "path": "src/dossier_curien/saga_motion.gd",
+      "sha256": "d280d6b6154c55590ed0860ca705799941f1e6d4c863e53bb392ae2fd8a437ed"
+    },
+    {
+      "path": "scripts/verify_dossier_curien_motion.mjs",
+      "sha256": "125ecd576375c04be3295de49b7522fc2ec509f6b56afafb3151eb63c08ea54b"
+    },
+    {
+      "path": "tests/test_saga_motion.gd",
+      "sha256": "5c6e6cd09d0c30048d26f127cfef2bd6f003f79f8b8a56ffdc594feb877c7058"
+    },
+    {
+      "path": "src/dossier_curien/presentation.gd",
+      "sha256": "3e2f2194427f624ace023bfb4ba944193fdcac47091dd2a787597a44dac53423"
+    },
+    {
+      "path": "src/dossier_curien/combatant.gd",
+      "sha256": "2500c5f7ad6a5ccaf36d71a56ae6c2acbf3bfe5a4d4bf7da8963829a06a34826"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot9.json",
+      "sha256": "ccae67d82cced795c2cae1ebf4a3b7db19f272ec271278c56817568e9506ccf7"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/selection_plan.json",
+      "sha256": "65323f913001f0c7b7b283a238ba57bfa6f4b9e55ef124388d849205bbd0f705"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+      "sha256": "59c94f97c7c472b4170e851d908dcce0cf91370a74f468179bdcd0420ab0883d"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/generation_inputs.json",
+      "sha256": "916c78d11c57abc1d245f17d1d219ed1c2cfcf81b0a40c893b35a7fccadc4944"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/NATIVE_CHECKS.json",
+      "sha256": "fe70c4aa35c6051a654a3941e0a2f9785c0cd1744d3d800bfd5b09ff5efdcd6a"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/build_manifest.py",
+      "sha256": "5045e5b688c09bd17280afeb29fb045459487c2caefdf7b252b64c1c3d3f694c"
+    },
+    {
+      "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/MANQUANTS.json",
+      "sha256": "aa375f0786c27a46a9ebfb3ebb9ee354d317d2175bf42ae34738ec2f2d579363"
+    }
+  ],
+  "historical_manifests_preserved": [
+    {
+      "path": "data/assets/dossier_curien_motion.json",
+      "sha256": "d1eb9878ecb1d55a63a71ec544d3e4e888954f08a1e77f123976427551618270"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+      "sha256": "10e88a6fbd0c29b438e2516222a0b78086d0a53ac6d96ca0e43b4018bdd47b7e"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+      "sha256": "4e76019f3221c5d4105ad3579f36125380000b2370afa33448477814dfe4200b"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+      "sha256": "32de1118c8109313ec3012dcf0e6e94297c9d837aea5e2de2bdb7dbca47542ac"
+    }
+  ],
+  "independent_review": {
+    "reviewer": "audit_repo",
+    "scope": "Runtime/Node revision contract, atomic acceptance, preserved historical tests and raw-versus-active package counts.",
+    "concrete_defects_reported": 0
+  },
+  "limits": [
+    "Named drawings and two revisions only; not complete original animation or canonical1:1 certification.",
+    "Magician walk1/walk2 are adapted floating movement phases using the existing walking selector; no new flight simulation, altitude or collision behavior.",
+    "The six older combat drawings of James and the six of Gary still require visual harmonization with the new reference details; these are separate fidelity followups, not named-pose resolutions.",
+    "Manual head-to-chin/mask calibration preserves the adopted display-scale basis; native proportion and garment-pattern differences remain possible.",
+    "No interactive graphical/controller playthrough, screenshot, export or PCK build is claimed by this Motion receipt.",
+    "The initial445/0 log precedes the final Kate detail revision; only the final445/0 input snapshot identifies the shipped candidate."
+  ]
+}

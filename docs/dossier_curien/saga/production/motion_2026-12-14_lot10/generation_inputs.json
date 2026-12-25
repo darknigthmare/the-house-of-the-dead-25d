@@ -1,0 +1,1686 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "source_baseline_commit": "064520290fe779cffc47926ff12feae013cd3f51",
+  "source_local_equivalent_commit": "a5c06f9780fc76eeabb3d397a6db161df7929b81",
+  "source_tree": "63c03dec34fb27bed598141f639c4768ec41ae9f",
+  "scope": "Twelve James/Gary combat-model corrections, two matching selection portraits and four missing defensive poses; immutable native PNGs with separate runtime muzzle effects.",
+  "assets": [
+    {
+      "id": "james_guard",
+      "pose": "guard",
+      "prompt": "Use case: identity-preserve. Asset type: one native transparent full-body 2D fighting-game character sprite. Edit Image 1, the existing James Taylor HOTD2 guard sprite. Image 2 is the authoritative SEGA HOTD2 promotional character model for hairstyle, clothing colors and silver handgun; Image 3 is the project's already-corrected recovery sprite for visual consistency. Preserve the exact guard gesture, body orientation facing screen-right, stance, feet placement, hands around the pistol and entire-body framing of Image 1. Correct James to short very dark brown hair with small separated forward tips as Image 2, removing the long brown swept wave. Light cool grey suit with white shirt and muted grey-green tie, very dark dress shoes. Replace the almost black pistol with the compact silver metallic pistol and dark grip visible in the SEGA reference; keep its direction and its grip within the same hands, add no accessories or markings. Match the detailed crisp painted-pixel 2D sprite rendering of Image 3. Adult clean-shaven face, no change of character, no new costume. Keep all anatomy, hair, gun and both shoes entirely within canvas with generous clear margins. A single independent sprite, actual RGBA transparency, no background, no ground, no halo, no cast shadow, no text, no watermark, no painted muzzle flash or projectile. Do not copy the promotional watermark. Preserve the original posture rather than the running pose in Image 2.",
+      "change_kind": "legacy_fidelity_correction",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-cb9dc073-3a89-4c55-b079-0dd44f55ff2b.png",
+      "fighter_id": "james",
+      "art_id": "james",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_guard.png",
+            "preserved_path": "assets/dossier_curien/saga/james_guard.png",
+            "sha256": "610078facb3648f328a5440a027ed7e01db9378551d519984872090dda7b19e3"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "sha256": "3de1b873292da6600e12be93979595141daee4817c1f5c6f3fd919fc41476043"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+            "sha256": "b98b915a58685d1694cbe22e711d2727b47d4f0419b36e5634d2cd93dc096299"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod02.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé par PNG ; les interpolations, timings et vues directionnelles complets restent à examiner.",
+        "Le rendu SEGA confirme la silhouette et le fini métallique du pistolet, pas son modèle mécanique exact.",
+        "Les six anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0",
+        "native_bytes": 715265,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1243349,
+        "review_bbox_alpha_gt16": [
+          300,
+          68,
+          956,
+          1175
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "james_block",
+      "pose": "block",
+      "prompt": "Use case: identity-preserve. Asset type: one native transparent full-body 2D fighting-game sprite. Depict James Taylor from the original The House of the Dead 2 performing a distinct STANDING DEFENSIVE BLOCK facing screen-right. Image 1 is the project's guard posture reference; Image 2 is the authoritative SEGA character reference; Image 3 establishes the corrected sprite appearance. Preserve James's identity: short very dark brown hair with small separated fringe, light cool grey suit, white shirt, muted grey-green tie, very dark dress shoes and compact SILVER metallic pistol with dark grip. Change only the action to a defensive standing brace: feet planted apart, knees bent slightly, torso braced away from a strike arriving from the right, left forearm raised in front of his face protecting the temple, right hand holding the pistol securely close to his upper chest with muzzle pointed safely toward screen-right, visibly not firing. Both shoes firmly planted. Clear silhouette, two arms two hands, normal anatomy, no extra equipment. Same detailed crisp painted-pixel 2D sprite style and proportions as Image 3, not photorealistic. Entire body, weapon and shoes included with transparent margin all around. Single sprite, true transparent RGBA background, no floor, no shadow/halo, no background image, no text/watermark, no projectile or flash.",
+      "change_kind": "missing_named_pose",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-952c1ab7-8f36-4607-a025-4fe36a61be7d.png",
+      "fighter_id": "james",
+      "art_id": "james",
+      "counts_as_named_pose_resolution": true,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_block.png",
+      "references": [
+        "assets/dossier_curien/saga/james_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_guard.png",
+            "preserved_path": "assets/dossier_curien/saga/james_guard.png",
+            "sha256": "610078facb3648f328a5440a027ed7e01db9378551d519984872090dda7b19e3"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "sha256": "3de1b873292da6600e12be93979595141daee4817c1f5c6f3fd919fc41476043"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/james_recovery.png",
+            "sha256": "b98b915a58685d1694cbe22e711d2727b47d4f0419b36e5634d2cd93dc096299"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod02.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé par PNG ; les interpolations, timings et vues directionnelles complets restent à examiner.",
+        "Le rendu SEGA confirme la silhouette et le fini métallique du pistolet, pas son modèle mécanique exact.",
+        "Les six anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "a42b1068489a3c50a7c76e5c30e20a9cd302f1bd03cf7f24561b15fa229de274",
+        "native_bytes": 1628183,
+        "dimensions": [
+          1024,
+          1536
+        ],
+        "alpha_extrema": [
+          0,
+          254
+        ],
+        "fully_transparent_pixels": 1104358,
+        "review_bbox_alpha_gt16": [
+          95,
+          118,
+          907,
+          1434
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "james_windup",
+      "pose": "windup",
+      "prompt": "Use case: identity-preserve. Asset type: single transparent full-body 2D game character sprite. Edit Image 1, an existing James Taylor pose from the House of the Dead 2D project. Image 2 is the authoritative original HOTD2 SEGA promotional model for identity, hairstyle, costume and weapon; Image 3 is the newly corrected neutral sprite for continuity. Preserve the lowered forward-leaning preparation gesture: bent knees, forward torso, both hands hold the pistol close by his face before extending to shoot. Keep his exact left-to-right orientation and both planted shoes from Image 1. Correct the model to the SAME James as Image 3: short very dark brown hair with small separated forward tips, no long swept brown wave; light cool grey suit, white shirt, muted grey-green tie, very dark dress shoes. The pistol is compact silver metal with dark grip, matching the visible SEGA reference and Image 3, not an all-black weapon; no new attachment or marking. Keep the pose from Image 1 rather than copying Image 2's running pose or Image 3's neutral stance. Same finely detailed painted-pixel sprite rendering as Image 3, sharp coherent outlines, normal adult anatomy. Entire body, hair, both shoes and weapon within canvas, generous transparent margins beyond every extremity. Actual alpha transparency, no background, floor, halo, cast shadow, text or watermark. Exactly one character and one pose. No painted projectile, flash or muzzle smoke.",
+      "change_kind": "legacy_fidelity_correction",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-615d3885-ccfc-48be-88b3-66021eebda5d.png",
+      "fighter_id": "james",
+      "art_id": "james",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_windup.png",
+      "references": [
+        "assets/dossier_curien/saga/james_windup.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_windup.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_windup.png",
+            "preserved_path": "assets/dossier_curien/saga/james_windup.png",
+            "sha256": "99a687a4d5f6b88c087d658f7171a667427580696b4d7cea070a75dcb92ad448"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "sha256": "3de1b873292da6600e12be93979595141daee4817c1f5c6f3fd919fc41476043"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod02.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé par PNG ; les interpolations, timings et vues directionnelles complets restent à examiner.",
+        "Le rendu SEGA confirme la silhouette et le fini métallique du pistolet, pas son modèle mécanique exact.",
+        "Les six anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "d8cf4d75c36782f65190a49ced376719fc0e34af1b2bef557957c95e1afc62ac",
+        "native_bytes": 742990,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1237766,
+        "review_bbox_alpha_gt16": [
+          263,
+          127,
+          990,
+          1158
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "james_contact",
+      "pose": "contact",
+      "prompt": "Use case: identity-preserve. Asset type: single transparent full-body 2D game character sprite. Edit Image 1, an existing James Taylor pose from the House of the Dead 2D project. Image 2 is the authoritative original HOTD2 SEGA promotional model for identity, hairstyle, costume and weapon; Image 3 is the newly corrected neutral sprite for continuity. Preserve the wide forward lunge and both arms fully extended horizontally toward screen-right, aiming at chest level. IMPORTANT remove the orange painted muzzle flash from Image 1 completely; show only the clean silver barrel tip with clear transparent margin beyond it. No smoke, light burst, bullet or cartridge in the image. Keep the two-handed aiming gesture. Correct the model to the SAME James as Image 3: short very dark brown hair with small separated forward tips, no long swept brown wave; light cool grey suit, white shirt, muted grey-green tie, very dark dress shoes. The pistol is compact silver metal with dark grip, matching the visible SEGA reference and Image 3, not an all-black weapon; no new attachment or marking. Keep the pose from Image 1 rather than copying Image 2's running pose or Image 3's neutral stance. Same finely detailed painted-pixel sprite rendering as Image 3, sharp coherent outlines, normal adult anatomy. Entire body, hair, both shoes and weapon within canvas, generous transparent margins beyond every extremity. Actual alpha transparency, no background, floor, halo, cast shadow, text or watermark. Exactly one character and one pose. No painted projectile, flash or muzzle smoke.",
+      "change_kind": "legacy_fidelity_correction",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-0dd47aff-377a-4bf9-a5f2-cdfb1b2bb710.png",
+      "fighter_id": "james",
+      "art_id": "james",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_contact.png",
+      "references": [
+        "assets/dossier_curien/saga/james_contact.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_contact.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_contact.png",
+            "preserved_path": "assets/dossier_curien/saga/james_contact.png",
+            "sha256": "dbbe1d72fe7f9d758790c899f7118fa1bec08d400549ad462b208f0a51e77eae"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "sha256": "3de1b873292da6600e12be93979595141daee4817c1f5c6f3fd919fc41476043"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod02.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé par PNG ; les interpolations, timings et vues directionnelles complets restent à examiner.",
+        "Le rendu SEGA confirme la silhouette et le fini métallique du pistolet, pas son modèle mécanique exact.",
+        "Les six anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "8d0953894861eb63110f695a4a5d1a9989fb0468c8ac43c15949bc911b734966",
+        "native_bytes": 747080,
+        "dimensions": [
+          1274,
+          1235
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1231758,
+        "review_bbox_alpha_gt16": [
+          260,
+          108,
+          1185,
+          1157
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "james_recoil",
+      "pose": "recoil",
+      "prompt": "Use case: identity-preserve. Asset type: single transparent full-body 2D game character sprite. Edit Image 1, an existing James Taylor pose from the House of the Dead 2D project. Image 2 is the authoritative original HOTD2 SEGA promotional model for identity, hairstyle, costume and weapon; Image 3 is the newly corrected neutral sprite for continuity. Preserve the backward-leaning hit reaction with clenched teeth, raised shoulders and pistol drawn back close to his upper torso; both feet visible, forward leg extended and rear knee bent as Image 1. This is a hurt reaction, not a firing flash. Correct the model to the SAME James as Image 3: short very dark brown hair with small separated forward tips, no long swept brown wave; light cool grey suit, white shirt, muted grey-green tie, very dark dress shoes. The pistol is compact silver metal with dark grip, matching the visible SEGA reference and Image 3, not an all-black weapon; no new attachment or marking. Keep the pose from Image 1 rather than copying Image 2's running pose or Image 3's neutral stance. Same finely detailed painted-pixel sprite rendering as Image 3, sharp coherent outlines, normal adult anatomy. Entire body, hair, both shoes and weapon within canvas, generous transparent margins beyond every extremity. Actual alpha transparency, no background, floor, halo, cast shadow, text or watermark. Exactly one character and one pose. No painted projectile, flash or muzzle smoke.",
+      "change_kind": "legacy_fidelity_correction",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-113e339b-a5af-4267-9219-e33651210d64.png",
+      "fighter_id": "james",
+      "art_id": "james",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_recoil.png",
+      "references": [
+        "assets/dossier_curien/saga/james_recoil.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_recoil.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_recoil.png",
+            "preserved_path": "assets/dossier_curien/saga/james_recoil.png",
+            "sha256": "baf328a8afe7609ea7e569439c121d0bf7ccc033e7b94316caba49e6fd18982b"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "sha256": "3de1b873292da6600e12be93979595141daee4817c1f5c6f3fd919fc41476043"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod02.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé par PNG ; les interpolations, timings et vues directionnelles complets restent à examiner.",
+        "Le rendu SEGA confirme la silhouette et le fini métallique du pistolet, pas son modèle mécanique exact.",
+        "Les six anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "7dbc598be8f1076190bc4e1dc07d3afd6d14bb7e0828e77f059daa28dd6d582e",
+        "native_bytes": 824740,
+        "dimensions": [
+          1199,
+          1312
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1199323,
+        "review_bbox_alpha_gt16": [
+          186,
+          101,
+          1053,
+          1212
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "james_walk1",
+      "pose": "walk1",
+      "prompt": "Use case: identity-preserve. Asset type: single transparent full-body 2D game character sprite. Edit Image 1, an existing James Taylor pose from the House of the Dead 2D project. Image 2 is the authoritative original HOTD2 SEGA promotional model for identity, hairstyle, costume and weapon; Image 3 is the newly corrected neutral sprite for continuity. Preserve the first careful walking phase in Image 1 with the rightmost foot reaching forward to screen-right and the rear heel lifted. Pistol held in two hands near chest, torso facing right, controlled stride. Keep the exact foot placement from Image 1. Correct the model to the SAME James as Image 3: short very dark brown hair with small separated forward tips, no long swept brown wave; light cool grey suit, white shirt, muted grey-green tie, very dark dress shoes. The pistol is compact silver metal with dark grip, matching the visible SEGA reference and Image 3, not an all-black weapon; no new attachment or marking. Keep the pose from Image 1 rather than copying Image 2's running pose or Image 3's neutral stance. Same finely detailed painted-pixel sprite rendering as Image 3, sharp coherent outlines, normal adult anatomy. Entire body, hair, both shoes and weapon within canvas, generous transparent margins beyond every extremity. Actual alpha transparency, no background, floor, halo, cast shadow, text or watermark. Exactly one character and one pose. No painted projectile, flash or muzzle smoke.",
+      "change_kind": "legacy_fidelity_correction",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-c07e0f40-8ff3-44c3-8598-4bd1e464c5eb.png",
+      "fighter_id": "james",
+      "art_id": "james",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk1.png",
+      "references": [
+        "assets/dossier_curien/saga/james_walk1.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_walk1.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_walk1.png",
+            "preserved_path": "assets/dossier_curien/saga/james_walk1.png",
+            "sha256": "ba39d3957ac2dd428ee872af76614ce05fe61642eaa8ef38ab2e04e2f91b0a58"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "sha256": "3de1b873292da6600e12be93979595141daee4817c1f5c6f3fd919fc41476043"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod02.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé par PNG ; les interpolations, timings et vues directionnelles complets restent à examiner.",
+        "Le rendu SEGA confirme la silhouette et le fini métallique du pistolet, pas son modèle mécanique exact.",
+        "Les six anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "5d1c0fa8224ed0cf040acc80407a5c578c6b1f619472cdb7aede0163a6cfe257",
+        "native_bytes": 706704,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1255165,
+        "review_bbox_alpha_gt16": [
+          218,
+          68,
+          991,
+          1173
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "james_walk2",
+      "pose": "walk2",
+      "prompt": "Use case: identity-preserve. Asset type: single transparent full-body 2D game character sprite. Edit Image 1, an existing James Taylor pose from the House of the Dead 2D project. Image 2 is the authoritative original HOTD2 SEGA promotional model for identity, hairstyle, costume and weapon; Image 3 is the newly corrected neutral sprite for continuity. Preserve the second walking phase in Image 1 with a longer stride and a straighter leading knee, one sole contacting ground and trailing heel raised, pistol held close in two hands. Maintain the distinct phase from the guard pose and do not add motion lines. Correct the model to the SAME James as Image 3: short very dark brown hair with small separated forward tips, no long swept brown wave; light cool grey suit, white shirt, muted grey-green tie, very dark dress shoes. The pistol is compact silver metal with dark grip, matching the visible SEGA reference and Image 3, not an all-black weapon; no new attachment or marking. Keep the pose from Image 1 rather than copying Image 2's running pose or Image 3's neutral stance. Same finely detailed painted-pixel sprite rendering as Image 3, sharp coherent outlines, normal adult anatomy. Entire body, hair, both shoes and weapon within canvas, generous transparent margins beyond every extremity. Actual alpha transparency, no background, floor, halo, cast shadow, text or watermark. Exactly one character and one pose. No painted projectile, flash or muzzle smoke.",
+      "change_kind": "legacy_fidelity_correction",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-c2d07785-2c21-43f5-9749-5e22e7450322.png",
+      "fighter_id": "james",
+      "art_id": "james",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_walk2.png",
+      "references": [
+        "assets/dossier_curien/saga/james_walk2.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_walk2.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_walk2.png",
+            "preserved_path": "assets/dossier_curien/saga/james_walk2.png",
+            "sha256": "648ca26c6b5893d68ac25d4ab8e8030f0032ed88e88da79789257830e30391d4"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "sha256": "3de1b873292da6600e12be93979595141daee4817c1f5c6f3fd919fc41476043"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod02.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé par PNG ; les interpolations, timings et vues directionnelles complets restent à examiner.",
+        "Le rendu SEGA confirme la silhouette et le fini métallique du pistolet, pas son modèle mécanique exact.",
+        "Les six anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "9cc68b5f7f0dd42e6468627fc013eb24a0b694c61cf88aed10371c67f619a4cd",
+        "native_bytes": 712368,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1259491,
+        "review_bbox_alpha_gt16": [
+          158,
+          73,
+          1040,
+          1177
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "james_crouch_guard",
+      "pose": "crouch_guard",
+      "prompt": "Use case: identity-preserve. Asset type: one native transparent full-body 2D fighting-game character sprite. Change Image 1's James Taylor kneeling aim into a distinct CROUCHING DEFENSIVE GUARD facing screen-right. Image 2 is the authoritative SEGA HOTD2 model; Image 3 is the corrected neutral sprite. Keep James's identity exactly consistent with Image 3: short very dark brown hair with small forward tips, light cool grey suit, white shirt, muted grey-green tie, very dark shoes, compact silver metallic pistol with a dark grip. Preserve the low kneeling silhouette and the two leg positions from Image 1: rear knee down and front foot flat. Change his arms: left forearm raised in front of forehead protecting the head from a strike arriving at the right, right hand holding the pistol tucked close to chest and safely directed toward screen-right, clearly not aiming with two outstretched hands. Lower his shoulders and brace body defensively. Distinct from ordinary crouch and standing block. Entire head, both shoes, kneeling leg and weapon included with clear transparent margins. Crisp detailed painted-pixel 2D sprite style consistent with Image 3, no photorealism. Single sprite, true transparent RGBA canvas, no scene, no ground, no halo, no cast shadow, no text/watermark, no projectile or flash.",
+      "change_kind": "missing_named_pose",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-c32a7af7-028e-4685-b575-9170f5869cc1.png",
+      "fighter_id": "james",
+      "art_id": "james",
+      "counts_as_named_pose_resolution": true,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_crouch_guard.png",
+      "references": [
+        "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/james_crouch.png",
+            "sha256": "60889fc4b8801b9799f6096717bd593a5e47c50c150f7e786156f6fea22249cf"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "sha256": "3de1b873292da6600e12be93979595141daee4817c1f5c6f3fd919fc41476043"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod02.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction pour le mode de combat 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé par PNG ; les interpolations, timings et vues directionnelles complets restent à examiner.",
+        "Le rendu SEGA confirme la silhouette et le fini métallique du pistolet, pas son modèle mécanique exact.",
+        "Les six anciens PNG restent conservés ; la correction concerne leurs remplaçants actifs au runtime."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "bd0165761d759f04d4234c338e148fb121af8430eec599c1642448337c505768",
+        "native_bytes": 1038875,
+        "dimensions": [
+          1225,
+          1284
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1057233,
+        "review_bbox_alpha_gt16": [
+          128,
+          190,
+          1013,
+          1188
+        ],
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "james_select",
+      "pose": "select",
+      "prompt": "Use case: identity-preserve. Asset type: one native transparent character-selection bust portrait for the existing 2D House of the Dead game. Edit Image 1, the old James Taylor selection portrait. Image 2 is the authoritative original HOTD2 SEGA promotional model; Image 3 is the corrected combat sprite and is the continuity reference. Preserve Image 1's bust composition, camera view, stern expression, shoulders, two-handed pistol-holding gesture and crop at the lower jacket. Correct only the model details to the same James as Image 3: short very dark brown hair close to scalp with small separated forward tips, no long chestnut central wave; clean-shaven adult face; light cool grey suit, white shirt, muted grey-green tie. Change the black handgun into the same compact SILVER metallic pistol with dark grip visible in Images 2 and 3, preserving its orientation in his existing hands and showing no markings or extra attachments. Crisp detailed painted-pixel 2D portrait rendering consistent with the new sprite. Retain the portrait as a bust, do not add legs or turn this into a full-body combat pose. Keep head, hands and pistol completely inside canvas with clear transparent margin at top and sides. Lower jacket may end at the bottom edge like Image 1. True transparent RGBA background, no scene, no lighting halo or cast shadow, no text, label, watermark, muzzle flash, smoke or projectile. One portrait, no panel or character sheet.",
+      "change_kind": "legacy_fidelity_correction",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-4107ff05-a642-40d0-9020-d07fcb49ee8f.png",
+      "runtime_role": "selection_illustration",
+      "fighter_id": "james",
+      "art_id": "james",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/james_select.png",
+      "references": [
+        "assets/dossier_curien/saga/james_select.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+      ],
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_select.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png"
+        ],
+        "native_png_copied_without_reencoding": true,
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/james_select.png",
+            "preserved_path": "assets/dossier_curien/saga/james_select.png",
+            "sha256": "915f0cdebbb7dcc52fa2da8c9e3c93281d583c07fbf57d71264a088df10f355d"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_james_sega_press.jpg",
+            "sha256": "3de1b873292da6600e12be93979595141daee4817c1f5c6f3fd919fc41476043"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot10/james_guard.png",
+            "sha256": "057b00c3855fbf311293eb8012e7806047a0f7f91f05dd3c940f5ace0df6a6e0"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod02.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Portrait de sélection adapté au style 2D ; fidélité canonique 1:1 non certifiée.",
+        "Le cadrage coupe le bas de la veste comme le portrait initial ; ce dessin ne représente pas une pose de combat complète."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "0471ceaec22deb3f0dc709d9f4e1a45aa898bc32b16d372a0728d83720c25089",
+        "native_bytes": 1494503,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 886355,
+        "review_bbox_alpha_gt16": [
+          197,
+          42,
+          1065,
+          1222
+        ],
+        "framing": "intentional_bust_crop_at_lower_jacket_with_visible_margins",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "gary_guard",
+      "pose": "guard",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "prompt": "Use case: identity-preserve. Asset type: one independent production PNG sprite key pose for our 2D House of the Dead combat mode. Input image 1 is the edit target and must retain its exact action, limb placement, camera direction and full-body silhouette. Input image 2 is the authoritative original-era SEGA Gary Stewart render (its watermark and background are not part of the asset). Input image 3 is the approved lot-9 2D Gary model and rendering continuity. Correct only the target's character details to match the latter references: youthful clean-shaven adult Gary; wavy parted CHESTNUT BROWN hair with restrained warm highlights rather than blond; dark muted NAVY suit with matching trousers rather than saturated royal blue; white collared shirt, dark gray-green subdued tie, reddish brown formal shoes. Replace the old black handgun with the compact angular SILVER-metal pistol with dark grip visible in the official reference, no invented model markings or attachments. Preserve pose-specific cloth movement, body proportions and facing RIGHT. Crisp detailed 2D pixel-art shading and clear contour matching the approved sprite. Complete head, two hands, gun and both shoes fully in the frame with generous transparent margins. One character and one frame only. True transparent alpha background including gaps between limbs. No scenery, floor, cast shadow, background halo, lettering, labels, watermark, duplicate character, sheet, smoke, muzzle flash, projectile or glow. No damage or gore. POSE INVARIANT: Keep the target's neutral combat-ready stance: feet separated, knees softly flexed, torso upright, both hands around the pistol close to the right shoulder and upper chest, elbows bent. This remains the neutral guard, not a blocking gesture or a firing pose.",
+      "references": [
+        "assets/dossier_curien/saga/gary_guard.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-11e623c1-9d35-4dd4-a9c7-cc81579daab1.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_guard.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_guard.png",
+            "preserved_path": "assets/dossier_curien/saga/gary_guard.png",
+            "sha256": "a711392dcee59836a07fec7f342263a3752521c88a6df30b013b0d20b97e9afe"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "sha256": "8b8deae5a22dfd4bb84bd7f66dec733f07eaccf741239259de082a9a1ab1a92a"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé indépendante par PNG ; les intermédiaires, timings et animations directionnelles complets restent à produire.",
+        "Le fini argenté du pistolet est documenté ; aucun modèle exact ni configuration mécanique n’est certifié."
+      ],
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_guard.png",
+        "sha256": "a711392dcee59836a07fec7f342263a3752521c88a6df30b013b0d20b97e9afe",
+        "reason": "Harmonize this legacy key pose with the documented original-era Gary hair, navy suit, red-brown shoes and silver pistol; retain the old native file."
+      },
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "9d499d91059774a4f505e74f7474de6178d5079087b3bd932b7ff67dffa53f72",
+        "native_bytes": 687026,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1249519,
+        "alpha_bbox": [
+          17,
+          37,
+          1202,
+          1238
+        ],
+        "visible_bbox": [
+          305,
+          68,
+          950,
+          1176
+        ],
+        "review_bbox_alpha_gt16": [
+          304,
+          68,
+          951,
+          1177
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "gary_windup",
+      "pose": "windup",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "prompt": "Use case: identity-preserve. Asset type: one independent production PNG sprite key pose for our 2D House of the Dead combat mode. Input image 1 is the edit target and must retain its exact action, limb placement, camera direction and full-body silhouette. Input image 2 is the authoritative original-era SEGA Gary Stewart render (its watermark and background are not part of the asset). Input image 3 is the approved lot-9 2D Gary model and rendering continuity. Correct only the target's character details to match the latter references: youthful clean-shaven adult Gary; wavy parted CHESTNUT BROWN hair with restrained warm highlights rather than blond; dark muted NAVY suit with matching trousers rather than saturated royal blue; white collared shirt, dark gray-green subdued tie, reddish brown formal shoes. Replace the old black handgun with the compact angular SILVER-metal pistol with dark grip visible in the official reference, no invented model markings or attachments. Preserve pose-specific cloth movement, body proportions and facing RIGHT. Crisp detailed 2D pixel-art shading and clear contour matching the approved sprite. Complete head, two hands, gun and both shoes fully in the frame with generous transparent margins. One character and one frame only. True transparent alpha background including gaps between limbs. No scenery, floor, cast shadow, background halo, lettering, labels, watermark, duplicate character, sheet, smoke, muzzle flash, projectile or glow. No damage or gore. POSE INVARIANT: Keep the target's crouched-forward attack preparation: bent knees, front knee forward, torso leaning right, right hand holding pistol near chest pointed right, left hand a compact fist near the lower ribs. Preserve its coiled weight and separated hands, not a standing idle.",
+      "references": [
+        "assets/dossier_curien/saga/gary_windup.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_windup.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-2930f85d-dba4-4118-9405-d96dfb3ad796.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_windup.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_windup.png",
+            "preserved_path": "assets/dossier_curien/saga/gary_windup.png",
+            "sha256": "04f97e70e4abcc000597f37ff7c259863263db4712d23a54f598890108002a85"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "sha256": "8b8deae5a22dfd4bb84bd7f66dec733f07eaccf741239259de082a9a1ab1a92a"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé indépendante par PNG ; les intermédiaires, timings et animations directionnelles complets restent à produire.",
+        "Le fini argenté du pistolet est documenté ; aucun modèle exact ni configuration mécanique n’est certifié."
+      ],
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_windup.png",
+        "sha256": "04f97e70e4abcc000597f37ff7c259863263db4712d23a54f598890108002a85",
+        "reason": "Harmonize this legacy key pose with the documented original-era Gary hair, navy suit, red-brown shoes and silver pistol; retain the old native file."
+      },
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "0f75686cf6ddf2b105c412dd3441a4ee01a72fefe756c9bb9a894748630512ab",
+        "native_bytes": 725311,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1211275,
+        "alpha_bbox": [
+          47,
+          37,
+          1234,
+          1254
+        ],
+        "visible_bbox": [
+          246,
+          146,
+          1015,
+          1173
+        ],
+        "review_bbox_alpha_gt16": [
+          245,
+          145,
+          1015,
+          1174
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "gary_contact",
+      "pose": "contact",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "prompt": "Use case: identity-preserve. Asset type: one independent production PNG sprite key pose for our 2D House of the Dead combat mode. Input image 1 is the edit target and must retain its exact action, limb placement, camera direction and full-body silhouette. Input image 2 is the authoritative original-era SEGA Gary Stewart render (its watermark and background are not part of the asset). Input image 3 is the approved lot-9 2D Gary model and rendering continuity. Correct only the target's character details to match the latter references: youthful clean-shaven adult Gary; wavy parted CHESTNUT BROWN hair with restrained warm highlights rather than blond; dark muted NAVY suit with matching trousers rather than saturated royal blue; white collared shirt, dark gray-green subdued tie, reddish brown formal shoes. Replace the old black handgun with the compact angular SILVER-metal pistol with dark grip visible in the official reference, no invented model markings or attachments. Preserve pose-specific cloth movement, body proportions and facing RIGHT. Crisp detailed 2D pixel-art shading and clear contour matching the approved sprite. Complete head, two hands, gun and both shoes fully in the frame with generous transparent margins. One character and one frame only. True transparent alpha background including gaps between limbs. No scenery, floor, cast shadow, background halo, lettering, labels, watermark, duplicate character, sheet, smoke, muzzle flash, projectile or glow. No damage or gore. POSE INVARIANT: Keep the target's firing/contact key pose: wide planted stance, front knee bent, both arms extended horizontally right at shoulder height, two-handed grip, pistol barrel horizontal right, jacket and tie moving as in target. Keep the pistol fully visible with extra clear transparent margin to its right. No muzzle flash, projectile, smoke or shell casing baked into the image; these are separate runtime effects.",
+      "references": [
+        "assets/dossier_curien/saga/gary_contact.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_contact.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-7bdb767e-5d18-40f7-bd5b-e9adbcd7cd71.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_contact.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_contact.png",
+            "preserved_path": "assets/dossier_curien/saga/gary_contact.png",
+            "sha256": "69e9ee98336c5c9fb01bfd65254a6f02ce83c0bdec2259442295ffdfd79d1045"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "sha256": "8b8deae5a22dfd4bb84bd7f66dec733f07eaccf741239259de082a9a1ab1a92a"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé indépendante par PNG ; les intermédiaires, timings et animations directionnelles complets restent à produire.",
+        "Le fini argenté du pistolet est documenté ; aucun modèle exact ni configuration mécanique n’est certifié."
+      ],
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_contact.png",
+        "sha256": "69e9ee98336c5c9fb01bfd65254a6f02ce83c0bdec2259442295ffdfd79d1045",
+        "reason": "Harmonize this legacy key pose with the documented original-era Gary hair, navy suit, red-brown shoes and silver pistol; retain the old native file."
+      },
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "51c9e57421634ad76a86ddbd77a310f5fa12dc021037556c8e4dd122638a09b2",
+        "native_bytes": 687430,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1234456,
+        "alpha_bbox": [
+          0,
+          0,
+          1216,
+          1214
+        ],
+        "visible_bbox": [
+          272,
+          90,
+          1146,
+          1175
+        ],
+        "review_bbox_alpha_gt16": [
+          271,
+          89,
+          1147,
+          1175
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "gary_recoil",
+      "pose": "recoil",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "prompt": "Use case: identity-preserve. Asset type: one independent production PNG sprite key pose for our 2D House of the Dead combat mode. Input image 1 is the edit target and must retain its exact action, limb placement, camera direction and full-body silhouette. Input image 2 is the authoritative original-era SEGA Gary Stewart render (its watermark and background are not part of the asset). Input image 3 is the approved lot-9 2D Gary model and rendering continuity. Correct only the target's character details to match the latter references: youthful clean-shaven adult Gary; wavy parted CHESTNUT BROWN hair with restrained warm highlights rather than blond; dark muted NAVY suit with matching trousers rather than saturated royal blue; white collared shirt, dark gray-green subdued tie, reddish brown formal shoes. Replace the old black handgun with the compact angular SILVER-metal pistol with dark grip visible in the official reference, no invented model markings or attachments. Preserve pose-specific cloth movement, body proportions and facing RIGHT. Crisp detailed 2D pixel-art shading and clear contour matching the approved sprite. Complete head, two hands, gun and both shoes fully in the frame with generous transparent margins. One character and one frame only. True transparent alpha background including gaps between limbs. No scenery, floor, cast shadow, background halo, lettering, labels, watermark, duplicate character, sheet, smoke, muzzle flash, projectile or glow. No damage or gore. POSE INVARIANT: Keep the target's struck reaction pose: torso arched backward, head tipped upward, mouth briefly clenched, left hand spread and raised, right arm down near hip holding pistol muzzle toward the ground, knees bent and both shoes fully shown. This is the existing reaction pose, not a weapon-firing recoil; retain its expressive body gesture without injury, blood or added impact effects.",
+      "references": [
+        "assets/dossier_curien/saga/gary_recoil.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_recoil.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-caa331e2-f6d8-4235-9467-002e0d7feec5.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_recoil.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_recoil.png",
+            "preserved_path": "assets/dossier_curien/saga/gary_recoil.png",
+            "sha256": "468d838d846945b653348d68a242fe96bb1b1bce65184ddf6a1cbbc13aeb3f46"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "sha256": "8b8deae5a22dfd4bb84bd7f66dec733f07eaccf741239259de082a9a1ab1a92a"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé indépendante par PNG ; les intermédiaires, timings et animations directionnelles complets restent à produire.",
+        "Le fini argenté du pistolet est documenté ; aucun modèle exact ni configuration mécanique n’est certifié."
+      ],
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_recoil.png",
+        "sha256": "468d838d846945b653348d68a242fe96bb1b1bce65184ddf6a1cbbc13aeb3f46",
+        "reason": "Harmonize this legacy key pose with the documented original-era Gary hair, navy suit, red-brown shoes and silver pistol; retain the old native file."
+      },
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "378f1ff9cfb49124da1e5647a32018b805106f69ddc44f9b769de0d39ec73f42",
+        "native_bytes": 752641,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1211072,
+        "alpha_bbox": [
+          0,
+          21,
+          1224,
+          1254
+        ],
+        "visible_bbox": [
+          306,
+          119,
+          925,
+          1175
+        ],
+        "review_bbox_alpha_gt16": [
+          305,
+          118,
+          926,
+          1176
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "gary_walk1",
+      "pose": "walk1",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "prompt": "Use case: identity-preserve. Asset type: one independent production PNG sprite key pose for our 2D House of the Dead combat mode. Input image 1 is the edit target and must retain its exact action, limb placement, camera direction and full-body silhouette. Input image 2 is the authoritative original-era SEGA Gary Stewart render (its watermark and background are not part of the asset). Input image 3 is the approved lot-9 2D Gary model and rendering continuity. Correct only the target's character details to match the latter references: youthful clean-shaven adult Gary; wavy parted CHESTNUT BROWN hair with restrained warm highlights rather than blond; dark muted NAVY suit with matching trousers rather than saturated royal blue; white collared shirt, dark gray-green subdued tie, reddish brown formal shoes. Replace the old black handgun with the compact angular SILVER-metal pistol with dark grip visible in the official reference, no invented model markings or attachments. Preserve pose-specific cloth movement, body proportions and facing RIGHT. Crisp detailed 2D pixel-art shading and clear contour matching the approved sprite. Complete head, two hands, gun and both shoes fully in the frame with generous transparent margins. One character and one frame only. True transparent alpha background including gaps between limbs. No scenery, floor, cast shadow, background halo, lettering, labels, watermark, duplicate character, sheet, smoke, muzzle flash, projectile or glow. No damage or gore. POSE INVARIANT: Keep the target's first walking key pose exactly: long step toward the right with front leg extended and heel down, back leg extended behind with heel raised, torso upright, both hands holding pistol near upper chest. Preserve the walking stride and the positions of both feet, not an idle stance.",
+      "references": [
+        "assets/dossier_curien/saga/gary_walk1.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk1.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-6b461107-4306-4258-8f87-7a24db6d85c5.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_walk1.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_walk1.png",
+            "preserved_path": "assets/dossier_curien/saga/gary_walk1.png",
+            "sha256": "f9929b2a7a2ca5df4ef861772ca7e3bfb1b9ddb896793d1845af4a1023f47576"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "sha256": "8b8deae5a22dfd4bb84bd7f66dec733f07eaccf741239259de082a9a1ab1a92a"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé indépendante par PNG ; les intermédiaires, timings et animations directionnelles complets restent à produire.",
+        "Le fini argenté du pistolet est documenté ; aucun modèle exact ni configuration mécanique n’est certifié."
+      ],
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_walk1.png",
+        "sha256": "f9929b2a7a2ca5df4ef861772ca7e3bfb1b9ddb896793d1845af4a1023f47576",
+        "reason": "Harmonize this legacy key pose with the documented original-era Gary hair, navy suit, red-brown shoes and silver pistol; retain the old native file."
+      },
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "b2c0f59f01b59c46e4f683dba99ee657c8caa1eebe2dd41252bed240b4f1d288",
+        "native_bytes": 598519,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1290707,
+        "alpha_bbox": [
+          39,
+          69,
+          1240,
+          1238
+        ],
+        "visible_bbox": [
+          188,
+          82,
+          1075,
+          1173
+        ],
+        "review_bbox_alpha_gt16": [
+          187,
+          82,
+          1076,
+          1174
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "gary_walk2",
+      "pose": "walk2",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "prompt": "Use case: identity-preserve. Asset type: one independent production PNG sprite key pose for our 2D House of the Dead combat mode. Input image 1 is the edit target and must retain its exact action, limb placement, camera direction and full-body silhouette. Input image 2 is the authoritative original-era SEGA Gary Stewart render (its watermark and background are not part of the asset). Input image 3 is the approved lot-9 2D Gary model and rendering continuity. Correct only the target's character details to match the latter references: youthful clean-shaven adult Gary; wavy parted CHESTNUT BROWN hair with restrained warm highlights rather than blond; dark muted NAVY suit with matching trousers rather than saturated royal blue; white collared shirt, dark gray-green subdued tie, reddish brown formal shoes. Replace the old black handgun with the compact angular SILVER-metal pistol with dark grip visible in the official reference, no invented model markings or attachments. Preserve pose-specific cloth movement, body proportions and facing RIGHT. Crisp detailed 2D pixel-art shading and clear contour matching the approved sprite. Complete head, two hands, gun and both shoes fully in the frame with generous transparent margins. One character and one frame only. True transparent alpha background including gaps between limbs. No scenery, floor, cast shadow, background halo, lettering, labels, watermark, duplicate character, sheet, smoke, muzzle flash, projectile or glow. No damage or gore. POSE INVARIANT: Keep the target's second walking key pose exactly: torso upright, one leg straight and planted under the hips, the other knee bent with lower leg and shoe lifted behind, both hands around the pistol near upper chest. Preserve the passing-step silhouette distinctly from walk1.",
+      "references": [
+        "assets/dossier_curien/saga/gary_walk2.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+      ],
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_walk2.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-93df861e-afda-4909-9ded-bad8c58e6307.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_walk2.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_walk2.png",
+            "preserved_path": "assets/dossier_curien/saga/gary_walk2.png",
+            "sha256": "b4ed8969429f20bf29aa9c10f77732c608e92870c3da9eace15c7bd7cc4905cd"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "sha256": "8b8deae5a22dfd4bb84bd7f66dec733f07eaccf741239259de082a9a1ab1a92a"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé indépendante par PNG ; les intermédiaires, timings et animations directionnelles complets restent à produire.",
+        "Le fini argenté du pistolet est documenté ; aucun modèle exact ni configuration mécanique n’est certifié."
+      ],
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_walk2.png",
+        "sha256": "b4ed8969429f20bf29aa9c10f77732c608e92870c3da9eace15c7bd7cc4905cd",
+        "reason": "Harmonize this legacy key pose with the documented original-era Gary hair, navy suit, red-brown shoes and silver pistol; retain the old native file."
+      },
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "643f3aa17327781e67a880776a5b51ef1c7c0e345251ab7031687095a85b2d72",
+        "native_bytes": 516138,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1347741,
+        "alpha_bbox": [
+          33,
+          39,
+          1210,
+          1182
+        ],
+        "visible_bbox": [
+          449,
+          69,
+          841,
+          1173
+        ],
+        "review_bbox_alpha_gt16": [
+          448,
+          68,
+          841,
+          1173
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "gary_block",
+      "pose": "block",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "prompt": "Use case: stylized-concept. Asset type: one independent full-body transparent PNG key pose for our 2D House of the Dead combat mode. Input image 1 is the authoritative original-era SEGA Gary Stewart model and palette. Input image 2 is the approved lot-9 Gary 2D art/style. Input image 3 provides the relevant existing neutral silhouette for continuity, not the requested new action. Draw the same youthful clean-shaven adult Gary, wavy parted CHESTNUT BROWN hair with restrained warm highlights, dark muted NAVY suit and trousers, white shirt, subdued dark gray-green tie, reddish brown formal shoes. His compact angular handgun has SILVER-metal slide and body with dark grip as in the SEGA reference. Do not invent markings or attachments. Facing RIGHT in a side-on three-quarter view; crisp high-resolution 2D pixel-art shading, clear contour and adult proportions matching image 2. Entire head, both hands, pistol and both shoes within generous transparent margins. One character, one frame. Real transparent background and gaps between limbs. No ground, scene, cast shadow, background halo, labels, lettering, watermark, duplicates, sheet, muzzle flash, smoke, projectile, glow, blood or damage. POSE: New standing defensive block. Feet set wide with both soles planted, knees slightly bent, weight braced backward. Right hand retains the pistol near the lower chest with muzzle pointed safely right. Left forearm is raised diagonally in front of forehead and temple, palm inward and elbow forward, visibly shielding the head from a blow arriving from the right. Head tucked behind the raised forearm but face and chestnut hair remain readable. This silhouette must be distinct from the neutral two-handed gun guard: do not join the left hand to the gun.",
+      "references": [
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+        "assets/dossier_curien/saga/gary_guard.png"
+      ],
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_block.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-8077ba38-3995-4d04-97de-cef38141f7d2.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_guard.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "sha256": "8b8deae5a22dfd4bb84bd7f66dec733f07eaccf741239259de082a9a1ab1a92a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_guard.png",
+            "preserved_path": "assets/dossier_curien/saga/gary_guard.png",
+            "sha256": "a711392dcee59836a07fec7f342263a3752521c88a6df30b013b0d20b97e9afe"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé indépendante par PNG ; les intermédiaires, timings et animations directionnelles complets restent à produire.",
+        "Le fini argenté du pistolet est documenté ; aucun modèle exact ni configuration mécanique n’est certifié."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "add4489be0c26d49b861ca78dc8f9cbf61ad950443a207013a9997223393fa7f",
+        "native_bytes": 899666,
+        "dimensions": [
+          1086,
+          1448
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1120908,
+        "alpha_bbox": [
+          31,
+          21,
+          1070,
+          1408
+        ],
+        "visible_bbox": [
+          130,
+          82,
+          938,
+          1378
+        ],
+        "review_bbox_alpha_gt16": [
+          129,
+          82,
+          939,
+          1379
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "gary_crouch_guard",
+      "pose": "crouch_guard",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true,
+      "prompt": "Use case: stylized-concept. Asset type: one independent full-body transparent PNG key pose for our 2D House of the Dead combat mode. Input image 1 is the authoritative original-era SEGA Gary Stewart model and palette. Input image 2 is the approved lot-9 Gary 2D art/style. Input image 3 provides the relevant existing neutral silhouette for continuity, not the requested new action. Draw the same youthful clean-shaven adult Gary, wavy parted CHESTNUT BROWN hair with restrained warm highlights, dark muted NAVY suit and trousers, white shirt, subdued dark gray-green tie, reddish brown formal shoes. His compact angular handgun has SILVER-metal slide and body with dark grip as in the SEGA reference. Do not invent markings or attachments. Facing RIGHT in a side-on three-quarter view; crisp high-resolution 2D pixel-art shading, clear contour and adult proportions matching image 2. Entire head, both hands, pistol and both shoes within generous transparent margins. One character, one frame. Real transparent background and gaps between limbs. No ground, scene, cast shadow, background halo, labels, lettering, watermark, duplicates, sheet, muzzle flash, smoke, projectile, glow, blood or damage. POSE: New low defensive block. Use the kneeling lower-body stance of image 3: front foot flat with knee raised, rear knee near ground and rear shoe entirely visible, torso low. Protect the head with left forearm raised diagonally before forehead/temple, palm inward and elbow forward. Right hand alone retains the pistol tightly near upper abdomen with muzzle pointed right. Head tucks slightly behind protective forearm; eyes still look right. Keep the blocking arm distinct and separated from the pistol, unlike the existing crouched two-handed aiming pose. Low full-body silhouette, not a standing block.",
+      "references": [
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+        "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png"
+      ],
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_crouch_guard.png",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-058689f9-29ab-4cfb-b4c4-14e9c0500fea.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_recovery.png",
+            "sha256": "8b8deae5a22dfd4bb84bd7f66dec733f07eaccf741239259de082a9a1ab1a92a"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot9/gary_crouch.png",
+            "sha256": "323532aecf9db7d80fa0f4f2a96bf435260a17dd4117cd97e5eefef52da3c507"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "limitations": [
+        "Reconstruction dessinée pour le mode 2D ; fidélité canonique 1:1 non certifiée.",
+        "Une pose clé indépendante par PNG ; les intermédiaires, timings et animations directionnelles complets restent à produire.",
+        "Le fini argenté du pistolet est documenté ; aucun modèle exact ni configuration mécanique n’est certifié."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "654f33278104eba38791d6228f0e178c877ee501d8eec17c84b080832f89c4e0",
+        "native_bytes": 1050482,
+        "dimensions": [
+          1377,
+          1142
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 1038536,
+        "alpha_bbox": [
+          49,
+          19,
+          1345,
+          1142
+        ],
+        "visible_bbox": [
+          229,
+          83,
+          1106,
+          1096
+        ],
+        "review_bbox_alpha_gt16": [
+          228,
+          82,
+          1107,
+          1097
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "framing": "full_body_and_equipment_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    },
+    {
+      "id": "gary_select",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "select",
+      "runtime_role": "selection_illustration",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_select.png",
+      "references": [
+        "assets/dossier_curien/saga/gary_select.png",
+        "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+        "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png"
+      ],
+      "prompt": "Use case: identity-preserve. Asset type: one transparent selection portrait PNG for our 2D House of the Dead game. Input image 1 is the edit target. Preserve its exact head-and-shoulders bust framing, right-facing three-quarter angle, stern expression, face identity, shoulder silhouette and posture. Input image 2 is the authoritative original-era SEGA Gary Stewart render; input image 3 is the approved corrected Gary model in the current sprite style. Correct ONLY the portrait's character appearance to agree with those references: wavy parted CHESTNUT BROWN hair with restrained warm highlights instead of blond/gold; dark muted NAVY suit instead of saturated royal blue; white collared shirt and desaturated dark gray-green tie. Keep the hair parted and wavy, longer than James Taylor's hairstyle. Retain the youthful clean-shaven adult man and the same crisp detailed 2D pixel-art shading and contour as the corrected sprite. No weapon, no hands or extra props; the original portrait is unarmed and must remain unarmed. True transparent background outside the bust. Keep a clean margin around the entire hair and shoulder outline. The lower edge may deliberately crop the chest as in the original bust portrait, but never crop hair or head. No floor, shadow, scene, background halo, lettering, label, watermark, duplicate character, sheet or decorative border. One portrait only. No full-body pose.",
+      "source_generation_path": "/workspace/scratch/97f858a2aec8/generated_images/exec-17168909-f610-4d89-94b2-159c4bd41709.png",
+      "generation": {
+        "tool": "image_gen.imagegen",
+        "transparent_background": true,
+        "selected_version": "first_completed_output",
+        "native_png_copied_without_reencoding": true,
+        "input_reference_paths": [
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_select.png",
+          "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+          "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png"
+        ],
+        "reference_snapshots": [
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/saga/gary_select.png",
+            "preserved_path": "assets/dossier_curien/saga/gary_select.png",
+            "sha256": "0ef3816f8882c7f43630c34c3ebdc085c3004b9cffe81d188df9bc173dfa64b9"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "preserved_path": "docs/dossier_curien/sources_art/references-2026-12-14/hotd2_gary_sega_press.jpg",
+            "sha256": "53fa318cc133fcf563bf28170ad8321ca6f888c294cc2f953e7c2398aab34ffe"
+          },
+          {
+            "path_at_generation": "/workspace/scratch/eaf7c0681a0b/hotd/assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+            "preserved_path": "assets/dossier_curien/motion_2026-12-14_lot10/gary_guard.png",
+            "sha256": "9d499d91059774a4f505e74f7474de6178d5079087b3bd932b7ff67dffa53f72"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://game.watch.impress.co.jp/docs/20080310/hod03.jpg",
+          "page_url": "https://game.watch.impress.co.jp/docs/20080310/hod.htm",
+          "kind": "SEGA promotional character render hosted by Game Watch for HOTD2 & 3 Return; original-era model, not remake"
+        }
+      ],
+      "legacy_replacement": {
+        "path": "assets/dossier_curien/saga/gary_select.png",
+        "sha256": "0ef3816f8882c7f43630c34c3ebdc085c3004b9cffe81d188df9bc173dfa64b9",
+        "reason": "Harmonize the unarmed selection portrait with corrected chestnut hair, dark navy suit and muted gray-green tie. Keep the original bust framing and native file."
+      },
+      "limitations": [
+        "Portrait redessiné sur référence ; fidélité canonique 1:1 non certifiée.",
+        "La mise en page de sélection ajuste le canevas natif dans son cadre ; les repères anatomiques du portrait ne pilotent pas l’échelle de combat."
+      ],
+      "qa": {
+        "visual_inspection_completed": true,
+        "alpha_channel_inspected": true,
+        "source_bytes_unchanged": true,
+        "canonical_1_to_1_certified": false,
+        "sha256": "c91b117b8bd4f4b5fa79228095c252aa704e2e3ccc725c1ded0a3c645ed24d07",
+        "native_bytes": 1407605,
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "mode": "RGBA",
+        "alpha_extrema": [
+          0,
+          255
+        ],
+        "fully_transparent_pixels": 807997,
+        "alpha_bbox": [
+          0,
+          23,
+          1234,
+          1230
+        ],
+        "visible_bbox": [
+          26,
+          112,
+          1228,
+          1202
+        ],
+        "review_bbox_alpha_gt16": [
+          26,
+          112,
+          1228,
+          1203
+        ],
+        "opaque_edge_pixels": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "intentional_portrait_edge_contacts": [],
+        "intentional_lower_bust_crop": true,
+        "lower_bust_crop_y_px": 1202,
+        "framing": "unarmed_head_and_shoulders_bust_with_intentional_chest_crop_inside_canvas",
+        "rgb_preview_halo_not_used_as_alpha_evidence": true
+      }
+    }
+  ]
+}

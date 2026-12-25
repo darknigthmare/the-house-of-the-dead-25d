@@ -1,0 +1,568 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "provisional": false,
+  "method": "Manual crown-to-chin landmarks on unchanged native PNGs. Standing-equivalent height = reference renderer calibration × pose crown-to-chin span / reference crown-to-chin span. The historical drawings use 905 source pixels per standing height in presentation.gd; preserving that basis keeps head size continuous across states. Neither weapon extents nor the height of a crouched silhouette defines anatomical scale. Pivots follow the pelvis axis and the lowest supporting sole; labelled sole and weapon landmarks are review data only.",
+  "manual_landmark_uncertainty_px": 4,
+  "references": {
+    "g": {
+      "path": "assets/dossier_curien/g_guard.png",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        228,
+        57,
+        796,
+        958
+      ],
+      "standing_height_px": 905,
+      "head_crown_y_px": 57,
+      "chin_y_px": 187,
+      "head_landmark_span_px": 130,
+      "sha256": "87e721884ef400c9dec8db297beac5a332227d0f275b329488f37026e4669859"
+    },
+    "chariot": {
+      "path": "assets/dossier_curien/chariot_guard.png",
+      "dimensions": [
+        1312,
+        1024
+      ],
+      "visible_bbox": [
+        381,
+        31,
+        1286,
+        960
+      ],
+      "standing_height_px": 905,
+      "head_crown_y_px": 132,
+      "chin_y_px": 278,
+      "head_landmark_span_px": 146,
+      "measurement_note": "Crown-to-bottom-of-mask span excludes the halberd. Its blade reaches above the helmet and must not be used to measure body height.",
+      "sha256": "2417062158400757126f159943dd725c1d2f00d2c9efcdf34f3016e9e9ad71f7"
+    },
+    "kate_soiree": {
+      "path": "assets/dossier_curien/motion_2026-12-14_lot8/kate_soiree_guard.png",
+      "standing_height_px": 1206.667,
+      "head_crown_y_px": 56,
+      "chin_y_px": 252,
+      "head_landmark_span_px": 196,
+      "measurement_note": "Approved lot-8 guard carries the same anatomical head-scale basis as the historical calibration, with the corrected costume details.",
+      "dimensions": [
+        1199,
+        1312
+      ],
+      "visible_bbox": [
+        246,
+        56,
+        968,
+        1267
+      ],
+      "sha256": "040597ac196c7198dd501da832375e689af180d430fe5cbaa46c41b430e2edff"
+    },
+    "james": {
+      "path": "assets/dossier_curien/saga/james_guard.png",
+      "standing_height_px": 905,
+      "head_crown_y_px": 58,
+      "chin_y_px": 205,
+      "head_landmark_span_px": 147,
+      "measurement_note": "Anatomical display-scale reference only; newer official reference details govern the new drawing.",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        247,
+        58,
+        778,
+        958
+      ],
+      "sha256": "610078facb3648f328a5440a027ed7e01db9378551d519984872090dda7b19e3"
+    },
+    "gary": {
+      "path": "assets/dossier_curien/saga/gary_guard.png",
+      "standing_height_px": 905,
+      "head_crown_y_px": 59,
+      "chin_y_px": 205,
+      "head_landmark_span_px": 146,
+      "measurement_note": "Anatomical display-scale reference only; newer official reference details govern the new drawing.",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        250,
+        57,
+        776,
+        959
+      ],
+      "sha256": "a711392dcee59836a07fec7f342263a3752521c88a6df30b013b0d20b97e9afe"
+    },
+    "magician": {
+      "path": "assets/dossier_curien/magician_guard.png",
+      "standing_height_px": 905,
+      "head_crown_y_px": 100,
+      "chin_y_px": 192,
+      "head_landmark_span_px": 92,
+      "measurement_note": "Cranial plate crown to chin excludes the two projecting horns and ears, which must not determine anatomical scale.",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "visible_bbox": [
+        319,
+        57,
+        705,
+        958
+      ],
+      "sha256": "9137ceea3bbba769cc849a35ded669dac901f85383930e9893c383aa1d8c93a3"
+    }
+  },
+  "limitations": [
+    "Fourteen named drawings; no complete animation or canonical 1:1 certification.",
+    "Historical James/Gary drawings are anatomical scale references, not authority for the newly corrected hair/weapon details.",
+    "Two explicit registered revisions preserve all previous PNGs and manifests.",
+    "Magician walk1/walk2 are adapted floating movement phases. Their virtual floor origin does not imply a grounded footstep or a complete original flight clip."
+  ],
+  "poses": {
+    "kate_soiree_reload": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "reload",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 68,
+      "chin_y_px": 285,
+      "pivot_px": [
+        480,
+        1485
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          247,
+          1485
+        ],
+        "right_shoe_support": [
+          720,
+          1481
+        ],
+        "magazine_hand": [
+          637,
+          543
+        ],
+        "barrel_review": [
+          847,
+          365
+        ],
+        "earring_review": [
+          464,
+          249
+        ],
+        "neckline_opening_bottom": [
+          493,
+          429
+        ]
+      },
+      "measurement_note": "Final clothing/jewellery revision inspected: visible earring and elongated opening beneath the collar. Same native canvas and foot supports; crown shifts one pixel. Hidden RGB beneath alpha0 is not a visible background."
+    },
+    "kate_soiree_crouch": {
+      "fighter_id": "kate",
+      "art_id": "kate_soiree",
+      "pose": "crouch",
+      "reference_id": "kate_soiree",
+      "head_crown_y_px": 120,
+      "chin_y_px": 370,
+      "pivot_px": [
+        540,
+        1145
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          224,
+          1132
+        ],
+        "front_shoe_support": [
+          870,
+          1139
+        ],
+        "folded_skirt_support": [
+          420,
+          1145
+        ],
+        "barrel_review": [
+          1128,
+          409
+        ]
+      },
+      "measurement_note": "Head crown excludes isolated faint hair pixels; the folded skirt is the lowest support. Kneeling silhouette height is not used as standing height."
+    },
+    "james_recovery": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "recovery",
+      "reference_id": "james",
+      "head_crown_y_px": 77,
+      "chin_y_px": 280,
+      "pivot_px": [
+        490,
+        1462
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          208,
+          1462
+        ],
+        "right_shoe_support": [
+          807,
+          1449
+        ],
+        "relaxed_hand": [
+          684,
+          573
+        ],
+        "barrel_review": [
+          709,
+          481
+        ]
+      }
+    },
+    "james_reload": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "reload",
+      "reference_id": "james",
+      "head_crown_y_px": 56,
+      "chin_y_px": 263,
+      "pivot_px": [
+        495,
+        1500
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          269,
+          1500
+        ],
+        "right_shoe_support": [
+          795,
+          1485
+        ],
+        "magazine_hand": [
+          650,
+          559
+        ],
+        "barrel_review": [
+          765,
+          355
+        ]
+      }
+    },
+    "gary_recovery": {
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "recovery",
+      "reference_id": "gary",
+      "head_crown_y_px": 72,
+      "chin_y_px": 273,
+      "pivot_px": [
+        530,
+        1385
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          269,
+          1385
+        ],
+        "right_shoe_support": [
+          834,
+          1382
+        ],
+        "relaxed_hand": [
+          706,
+          554
+        ],
+        "barrel_review": [
+          753,
+          461
+        ]
+      }
+    },
+    "gary_reload": {
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "reload",
+      "reference_id": "gary",
+      "head_crown_y_px": 69,
+      "chin_y_px": 271,
+      "pivot_px": [
+        535,
+        1387
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          314,
+          1387
+        ],
+        "right_shoe_support": [
+          779,
+          1383
+        ],
+        "magazine_hand": [
+          664,
+          567
+        ],
+        "barrel_review": [
+          787,
+          374
+        ]
+      }
+    },
+    "james_crouch": {
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "crouch",
+      "reference_id": "james",
+      "head_crown_y_px": 130,
+      "chin_y_px": 367,
+      "pivot_px": [
+        570,
+        1190
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          215,
+          1187
+        ],
+        "front_shoe_support": [
+          967,
+          1186
+        ],
+        "knee_support": [
+          470,
+          1190
+        ],
+        "barrel_review": [
+          1042,
+          350
+        ]
+      }
+    },
+    "gary_crouch": {
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "crouch",
+      "reference_id": "gary",
+      "head_crown_y_px": 69,
+      "chin_y_px": 315,
+      "pivot_px": [
+        645,
+        1103
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          316,
+          1087
+        ],
+        "front_shoe_support": [
+          1015,
+          1093
+        ],
+        "knee_support": [
+          611,
+          1103
+        ],
+        "barrel_review": [
+          1106,
+          288
+        ]
+      }
+    },
+    "g_block": {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "block",
+      "reference_id": "g",
+      "head_crown_y_px": 62,
+      "chin_y_px": 270,
+      "pivot_px": [
+        560,
+        1267
+      ],
+      "anchors_px": {
+        "left_shoe_support": [
+          240,
+          1267
+        ],
+        "right_shoe_support": [
+          963,
+          1248
+        ],
+        "guard_fist": [
+          708,
+          137
+        ],
+        "barrel_review": [
+          747,
+          440
+        ]
+      }
+    },
+    "g_crouch_guard": {
+      "fighter_id": "g",
+      "art_id": "g",
+      "pose": "crouch_guard",
+      "reference_id": "g",
+      "head_crown_y_px": 201,
+      "chin_y_px": 419,
+      "pivot_px": [
+        545,
+        1110
+      ],
+      "anchors_px": {
+        "rear_shoe_support": [
+          301,
+          1109
+        ],
+        "front_shoe_support": [
+          911,
+          1104
+        ],
+        "knee_support": [
+          554,
+          1110
+        ],
+        "guard_fist": [
+          790,
+          301
+        ],
+        "barrel_review": [
+          746,
+          594
+        ]
+      }
+    },
+    "chariot_crouch": {
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "crouch",
+      "reference_id": "chariot",
+      "head_crown_y_px": 241,
+      "chin_y_px": 443,
+      "pivot_px": [
+        620,
+        1003
+      ],
+      "anchors_px": {
+        "rear_sole": [
+          184,
+          1003
+        ],
+        "front_sole": [
+          938,
+          1001
+        ],
+        "rear_weapon_grip": [
+          491,
+          738
+        ],
+        "front_weapon_grip": [
+          950,
+          619
+        ]
+      },
+      "measurement_note": "Helmet crown to the bottom of the respirator mask. The halberd projects above and beyond the body; its bounds do not determine anatomical scale."
+    },
+    "chariot_crouch_guard": {
+      "fighter_id": "chariot",
+      "art_id": "chariot",
+      "pose": "crouch_guard",
+      "reference_id": "chariot",
+      "head_crown_y_px": 285,
+      "chin_y_px": 477,
+      "pivot_px": [
+        655,
+        987
+      ],
+      "anchors_px": {
+        "rear_sole": [
+          270,
+          987
+        ],
+        "front_sole": [
+          1010,
+          977
+        ],
+        "rear_weapon_grip": [
+          535,
+          585
+        ],
+        "front_weapon_grip": [
+          870,
+          413
+        ]
+      },
+      "measurement_note": "Helmet crown to the bottom of the respirator mask. The halberd projects above and beyond the body; its bounds do not determine anatomical scale."
+    },
+    "magician_walk1": {
+      "fighter_id": "magician",
+      "art_id": "magician",
+      "pose": "walk1",
+      "reference_id": "magician",
+      "head_crown_y_px": 123,
+      "chin_y_px": 266,
+      "pivot_px": [
+        520,
+        1450
+      ],
+      "anchors_px": {
+        "rear_claw_tip": [
+          299,
+          1264
+        ],
+        "front_claw_tip": [
+          825,
+          1399
+        ],
+        "lower_hand_tip": [
+          166,
+          831
+        ],
+        "raised_hand_tip": [
+          844,
+          378
+        ]
+      },
+      "measurement_note": "Cranial plate crown to chin excludes the projecting horns and ears. Pivot is a virtual floor origin below the floating claws, not a claimed foot contact; the two poses retain approximately 10–11 rendered pixels of hover at profile height308."
+    },
+    "magician_walk2": {
+      "fighter_id": "magician",
+      "art_id": "magician",
+      "pose": "walk2",
+      "reference_id": "magician",
+      "head_crown_y_px": 110,
+      "chin_y_px": 253,
+      "pivot_px": [
+        520,
+        1450
+      ],
+      "anchors_px": {
+        "rear_claw_tip": [
+          252,
+          1342
+        ],
+        "front_claw_tip": [
+          834,
+          1404
+        ],
+        "lower_hand_tip": [
+          242,
+          859
+        ],
+        "raised_hand_tip": [
+          829,
+          356
+        ]
+      },
+      "measurement_note": "Cranial plate crown to chin excludes the projecting horns and ears. Pivot is a virtual floor origin below the floating claws, not a claimed foot contact; the two poses retain approximately 10–11 rendered pixels of hover at profile height308."
+    }
+  }
+}

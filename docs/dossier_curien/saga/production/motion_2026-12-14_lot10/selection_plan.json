@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "source_baseline_commit": "064520290fe779cffc47926ff12feae013cd3f51",
+  "source_baseline_tree_sha": "63c03dec34fb27bed598141f639c4768ec41ae9f",
+  "local_equivalent_snapshot": "a5c06f9780fc76eeabb3d397a6db161df7929b81",
+  "source_gap_matrix": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/MANQUANTS.json",
+  "source_gap_matrix_sha256": "aa375f0786c27a46a9ebfb3ebb9ee354d317d2175bf42ae34738ec2f2d579363",
+  "historical_manifests": [
+    {
+      "path": "data/assets/dossier_curien_motion.json",
+      "sha256": "d1eb9878ecb1d55a63a71ec544d3e4e888954f08a1e77f123976427551618270"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-11-20_lot6.json",
+      "sha256": "10e88a6fbd0c29b438e2516222a0b78086d0a53ac6d96ca0e43b4018bdd47b7e"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot7.json",
+      "sha256": "4e76019f3221c5d4105ad3579f36125380000b2370afa33448477814dfe4200b"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot8.json",
+      "sha256": "32de1118c8109313ec3012dcf0e6e94297c9d837aea5e2de2bdb7dbca47542ac"
+    },
+    {
+      "path": "data/assets/dossier_curien_motion_2026-12-14_lot9.json",
+      "sha256": "ccae67d82cced795c2cae1ebf4a3b7db19f272ec271278c56817568e9506ccf7"
+    }
+  ],
+  "anatomical_reference_source": {
+    "path": "docs/dossier_curien/saga/production/motion_2026-12-14_lot9/calibration.json",
+    "sha256": "59c94f97c7c472b4170e851d908dcce0cf91370a74f468179bdcd0420ab0883d",
+    "reference_ids": [
+      "james",
+      "gary"
+    ],
+    "scope": "Reuse the reviewed lot-9 anatomical display scale. Historical guard drawings establish scale only; supplied SEGA HOTD2 references govern appearance."
+  },
+  "scope": {
+    "native_pngs": 18,
+    "legacy_fidelity_corrections": 14,
+    "registered_revisions_this_lot": 0,
+    "new_named_pose_resolutions": 4,
+    "remaining_before": 242,
+    "remaining_after": 238,
+    "raw_entries_before": 74,
+    "active_visuals_before": 72,
+    "raw_entries_after": 92,
+    "active_visuals_after": 90,
+    "registered_revisions_after": 2,
+    "active_combat_poses_after": 87,
+    "active_selection_portraits_after": 3,
+    "combat_corrections": 12,
+    "selection_portrait_corrections": 2
+  },
+  "replacement_policy": "Add Motion entries ahead of the legacy saga path fallback. None of the eighteen identities occurs in the five historical Motion manifests. Fourteen entries declare their exact legacy path/hash, four resolve documented missing poses, and no new registered replaces declaration is used. Historical PNGs and manifests remain unchanged.",
+  "calibration_policy": {
+    "standing_scale": "reference.standing_height_px * measured_head_span / reference.head_landmark_span_px",
+    "optional_head_axis_px": "Two reviewed native crown/chin points; use Euclidean distance when supplied, with both points inside the canvas and a positive norm. Retain the vertical crown-to-chin calculation when absent.",
+    "data_retention": "Keep all supplied anchors, pivots, head landmarks and optional head-axis points. Native bounds are inspection metrics and never define anatomical stature.",
+    "emitter_ids": [
+      "james_contact",
+      "gary_contact"
+    ],
+    "emitter_scope": "Only these two firing/contact drawings may supply a measured muzzle. The flash remains a separate runtime effect.",
+    "portrait_edge_policy": "Selection portraits may explicitly declare only bottom edge contact for an intentional bust crop. Top, left and right retain transparent margins. All sixteen combat drawings keep the complete body and equipment inside the canvas and may declare no edge contact.",
+    "selection_layout": "Portraits use runtime_role=selection_illustration and the existing illustration selector. Anatomical metadata remains review data; combat pivots and standing-equivalent scale do not drive portrait layout. No portrait emitter is allowed."
+  },
+  "corrections": [
+    {
+      "id": "james_guard",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "guard",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/james_guard.png",
+      "legacy_sha256": "610078facb3648f328a5440a027ed7e01db9378551d519984872090dda7b19e3",
+      "legacy_bytes": 457409,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "james_windup",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "windup",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/james_windup.png",
+      "legacy_sha256": "99a687a4d5f6b88c087d658f7171a667427580696b4d7cea070a75dcb92ad448",
+      "legacy_bytes": 482859,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "james_contact",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "contact",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/james_contact.png",
+      "legacy_sha256": "dbbe1d72fe7f9d758790c899f7118fa1bec08d400549ad462b208f0a51e77eae",
+      "legacy_bytes": 533846,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "james_recoil",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "recoil",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/james_recoil.png",
+      "legacy_sha256": "baf328a8afe7609ea7e569439c121d0bf7ccc033e7b94316caba49e6fd18982b",
+      "legacy_bytes": 505768,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "james_walk1",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "walk1",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/james_walk1.png",
+      "legacy_sha256": "ba39d3957ac2dd428ee872af76614ce05fe61642eaa8ef38ab2e04e2f91b0a58",
+      "legacy_bytes": 685143,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "james_walk2",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "walk2",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/james_walk2.png",
+      "legacy_sha256": "648ca26c6b5893d68ac25d4ab8e8030f0032ed88e88da79789257830e30391d4",
+      "legacy_bytes": 704524,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "gary_guard",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "guard",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/gary_guard.png",
+      "legacy_sha256": "a711392dcee59836a07fec7f342263a3752521c88a6df30b013b0d20b97e9afe",
+      "legacy_bytes": 369815,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "gary_windup",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "windup",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/gary_windup.png",
+      "legacy_sha256": "04f97e70e4abcc000597f37ff7c259863263db4712d23a54f598890108002a85",
+      "legacy_bytes": 467122,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "gary_contact",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "contact",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/gary_contact.png",
+      "legacy_sha256": "69e9ee98336c5c9fb01bfd65254a6f02ce83c0bdec2259442295ffdfd79d1045",
+      "legacy_bytes": 428757,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "gary_recoil",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "recoil",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/gary_recoil.png",
+      "legacy_sha256": "468d838d846945b653348d68a242fe96bb1b1bce65184ddf6a1cbbc13aeb3f46",
+      "legacy_bytes": 492972,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "gary_walk1",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "walk1",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/gary_walk1.png",
+      "legacy_sha256": "f9929b2a7a2ca5df4ef861772ca7e3bfb1b9ddb896793d1845af4a1023f47576",
+      "legacy_bytes": 400181,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "gary_walk2",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "walk2",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/gary_walk2.png",
+      "legacy_sha256": "b4ed8969429f20bf29aa9c10f77732c608e92870c3da9eace15c7bd7cc4905cd",
+      "legacy_bytes": 326946,
+      "reason": "Harmonize this existing HOTD2 state with the supplied SEGA character render and the corrected lot-9 appearance. Preserve the historical PNG unchanged; no new named-pose gap is resolved."
+    },
+    {
+      "id": "james_select",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "select",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/james_select.png",
+      "legacy_sha256": "915f0cdebbb7dcc52fa2da8c9e3c93281d583c07fbf57d71264a088df10f355d",
+      "legacy_bytes": 679334,
+      "reason": "Harmonize this existing HOTD2 selection portrait with the supplied SEGA character render and corrected combat appearance. Preserve the historical portrait unchanged; this illustration resolves no named-pose gap."
+    },
+    {
+      "id": "gary_select",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "select",
+      "change_kind": "legacy_fidelity_correction",
+      "counts_as_named_pose_resolution": false,
+      "legacy_path": "assets/dossier_curien/saga/gary_select.png",
+      "legacy_sha256": "0ef3816f8882c7f43630c34c3ebdc085c3004b9cffe81d188df9bc173dfa64b9",
+      "legacy_bytes": 658062,
+      "reason": "Harmonize this existing HOTD2 selection portrait with the supplied SEGA character render and corrected combat appearance. Preserve the historical portrait unchanged; this illustration resolves no named-pose gap."
+    }
+  ],
+  "new_named_poses": [
+    {
+      "id": "james_block",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "block",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "james_crouch_guard",
+      "fighter_id": "james",
+      "art_id": "james",
+      "pose": "crouch_guard",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "gary_block",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "block",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    },
+    {
+      "id": "gary_crouch_guard",
+      "fighter_id": "gary",
+      "art_id": "gary",
+      "pose": "crouch_guard",
+      "change_kind": "missing_named_pose",
+      "counts_as_named_pose_resolution": true
+    }
+  ],
+  "fidelity_followups_to_close": [
+    {
+      "art_id": "james",
+      "existing_poses_to_review": [
+        "guard",
+        "windup",
+        "contact",
+        "recoil",
+        "walk1",
+        "walk2"
+      ],
+      "status_after": "addressed_for_listed_poses",
+      "canonical_1_to_1_certified": false
+    },
+    {
+      "art_id": "gary",
+      "existing_poses_to_review": [
+        "guard",
+        "windup",
+        "contact",
+        "recoil",
+        "walk1",
+        "walk2"
+      ],
+      "status_after": "addressed_for_listed_poses",
+      "canonical_1_to_1_certified": false
+    }
+  ],
+  "counting_note": "Twelve legacy combat corrections and two legacy selection-portrait corrections resolve no missing-pose slots. Only block and crouch_guard for each existing character reduce the minimal matrix from 242 to 238. Selection portraits do not enter present_poses. No new fighter, costume identity or complete animation is claimed."
+}

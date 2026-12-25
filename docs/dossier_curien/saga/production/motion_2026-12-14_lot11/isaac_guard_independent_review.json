@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "reviewer": "independent /root/hotd_audit",
+  "status": "revision_recommended_before_propagation",
+  "canonical_1_to_1_certified": false,
+  "reviewed_asset": {
+    "path": "assets/dossier_curien/motion_2026-12-14_lot11/isaac_guard.png",
+    "sha256": "9bafdf973b27cc9c396097ea572ec0b826815304a2c18783582dc2a10e304337",
+    "bytes": 913900,
+    "dimensions": [
+      1199,
+      1312
+    ]
+  },
+  "authority": {
+    "path": "docs/dossier_curien/sources_art/references-2026-12-14_lot11/isaac/overkill_g_isaac_sega_promotional.jpg",
+    "sha256": "14b177b8436fea28c49b6df2e07fd22e27f3b2be984328bf89ca40aeaff861b7",
+    "subject": "Isaac at right of original SEGA promotional render"
+  },
+  "visual_inspection_completed": true,
+  "alpha_check": {
+    "mode": "RGBA",
+    "extrema": [
+      0,
+      255
+    ],
+    "bbox_gt16": [
+      231,
+      56,
+      967,
+      1241
+    ],
+    "visible_border_contact": false
+  },
+  "accepted_visual_findings": [
+    "Brown leather jacket open over white crew-neck shirt, gold chain, gray flat cap, short goatee and mustache, light blue jeans and ochre/brown footwear are consistent with the supplied original-era render.",
+    "Full body, hands, firearm and feet fit within the canvas. No painted shot effect or muzzle flash observed."
+  ],
+  "revision_requested": {
+    "area": "handgun silhouette",
+    "finding": "The silver handgun is more compact and less massive than the source. Its forward lower volume is reduced and the barrel/slide looks shorter and slimmer, tending toward a generic compact semiautomatic.",
+    "basis": "Direct comparison with long, thick silver upper and squared fore-end in source render. Approximate apparent weapon length / head height is about 1.15 in sprite versus 1.5 in render; perspective differs, so this is a visual indicator, not calibrated mechanical measurement.",
+    "next_step": "Keep current costume/pose/character; revise only the handgun length, mass and square front from the original render, then inspect before propagating eight poses.",
+    "mechanical_model_certified": false
+  },
+  "pixels_modified": false
+}

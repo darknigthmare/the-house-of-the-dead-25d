@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "canon": false,
+  "status": "proposed",
+  "source_blob": "dd70ccd73b7577886090f5131e86da57495b9457",
+  "modes": [
+    {
+      "id": "arcade_tag",
+      "teams": 8,
+      "format": "single_elimination",
+      "rounds_to_win": 2
+    },
+    {
+      "id": "championship_tag",
+      "teams": 16,
+      "format": "four_groups_of_four_then_top_two_knockout",
+      "rounds_to_win": 2
+    },
+    {
+      "id": "survival_tag",
+      "format": "successive_opponents",
+      "recovery": "limited_between_matches"
+    },
+    {
+      "id": "training_tag",
+      "format": "practice",
+      "options": [
+        "reset_meter",
+        "reset_cooldowns",
+        "record_dummy",
+        "show_hitboxes"
+      ]
+    }
+  ],
+  "rules": {
+    "team_size": 2,
+    "duplicate_fighters": false,
+    "round_seconds": 99,
+    "win": "both opposing fighters KO or higher combined remaining health ratio at timeout",
+    "tie": "draw then replay round",
+    "stage_hazards_ranked": false,
+    "disconnect": "local mode pause; online policy not implemented",
+    "ai": "difficulty profiles to design"
+  },
+  "rewards": [
+    "gallery_cards",
+    "alternate_costume_unlocks",
+    "team_titles",
+    "original_story_endings"
+  ],
+  "teams": [
+    {
+      "id": "duo_0_1",
+      "members": [
+        "oc_hero_1",
+        "oc_hero_2"
+      ],
+      "name": "Extraction AMS"
+    },
+    {
+      "id": "duo_2_7",
+      "members": [
+        "oc_hero_3",
+        "oc_hero_8"
+      ],
+      "name": "Protocole de secours"
+    },
+    {
+      "id": "duo_3_5",
+      "members": [
+        "oc_hero_4",
+        "oc_hero_6"
+      ],
+      "name": "Bastion de rupture"
+    },
+    {
+      "id": "duo_4_8",
+      "members": [
+        "oc_hero_5",
+        "oc_hero_9"
+      ],
+      "name": "Réseau de surveillance"
+    },
+    {
+      "id": "duo_6_9",
+      "members": [
+        "oc_hero_7",
+        "oc_hero_10"
+      ],
+      "name": "Derniers survivants"
+    }
+  ],
+  "tests": [
+    "bracket_no_duplicate_teams",
+    "group_tiebreak_deterministic",
+    "ko_partner_unavailable",
+    "timeout_health_ratio",
+    "save_resume",
+    "unlock_once",
+    "training_reset",
+    "historical_roster_compatibility"
+  ],
+  "limitations": "Proposed modes only. No engine implementation, network support, assets or tests."
+}

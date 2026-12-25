@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "status": "proposed",
+  "canon": false,
+  "mode": "Archives Curien",
+  "currency": {
+    "id": "archive_credits",
+    "earned": [
+      "campaign_clear",
+      "boss_rush_clear",
+      "tag_championship",
+      "bonus_trial"
+    ],
+    "purchase_with_real_money": false
+  },
+  "zones": [
+    {
+      "id": "entrance",
+      "name": "Hall des dossiers",
+      "required": [
+        "background",
+        "interactive_hotspots",
+        "navigation",
+        "unlock_state"
+      ]
+    },
+    {
+      "id": "bestiary",
+      "name": "Laboratoire des créatures",
+      "required": [
+        "background",
+        "interactive_hotspots",
+        "navigation",
+        "unlock_state"
+      ]
+    },
+    {
+      "id": "wardrobe",
+      "name": "Vestiaire AMS",
+      "required": [
+        "background",
+        "interactive_hotspots",
+        "navigation",
+        "unlock_state"
+      ]
+    },
+    {
+      "id": "armory",
+      "name": "Armurerie",
+      "required": [
+        "background",
+        "interactive_hotspots",
+        "navigation",
+        "unlock_state"
+      ]
+    },
+    {
+      "id": "cinema",
+      "name": "Salle de projection",
+      "required": [
+        "background",
+        "interactive_hotspots",
+        "navigation",
+        "unlock_state"
+      ]
+    },
+    {
+      "id": "sound",
+      "name": "Archives sonores",
+      "required": [
+        "background",
+        "interactive_hotspots",
+        "navigation",
+        "unlock_state"
+      ]
+    },
+    {
+      "id": "machines",
+      "name": "Atelier mécanique",
+      "required": [
+        "background",
+        "interactive_hotspots",
+        "navigation",
+        "unlock_state"
+      ]
+    },
+    {
+      "id": "restricted",
+      "name": "Secteur expérimental",
+      "required": [
+        "background",
+        "interactive_hotspots",
+        "navigation",
+        "unlock_state"
+      ]
+    }
+  ],
+  "rewards": [
+    "gallery_card",
+    "costume",
+    "concept_art",
+    "music_original_or_licensed",
+    "ending",
+    "bestiary_entry"
+  ],
+  "trials": [
+    {
+      "id": "rescue",
+      "name": "Sauvetage de civils",
+      "required": [
+        "rules",
+        "stage",
+        "hud",
+        "score",
+        "reward",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "precision",
+      "name": "Cibles de précision",
+      "required": [
+        "rules",
+        "stage",
+        "hud",
+        "score",
+        "reward",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "intercept",
+      "name": "Interception de projectiles",
+      "required": [
+        "rules",
+        "stage",
+        "hud",
+        "score",
+        "reward",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "reload",
+      "name": "Recharge chronométrée",
+      "required": [
+        "rules",
+        "stage",
+        "hud",
+        "score",
+        "reward",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "escape",
+      "name": "Évacuation",
+      "required": [
+        "rules",
+        "stage",
+        "hud",
+        "score",
+        "reward",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "weakpoint",
+      "name": "Points faibles",
+      "required": [
+        "rules",
+        "stage",
+        "hud",
+        "score",
+        "reward",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "tag",
+      "name": "Synchronisation Tag",
+      "required": [
+        "rules",
+        "stage",
+        "hud",
+        "score",
+        "reward",
+        "accessibility"
+      ]
+    },
+    {
+      "id": "survival",
+      "name": "Survie limitée",
+      "required": [
+        "rules",
+        "stage",
+        "hud",
+        "score",
+        "reward",
+        "accessibility"
+      ]
+    }
+  ],
+  "qte": {
+    "optional": true,
+    "alternatives": [
+      "hold",
+      "single_press",
+      "automatic"
+    ],
+    "failure": "score penalty or alternate route, no mandatory accessibility barrier"
+  },
+  "tests": [
+    "unlock_once",
+    "save_roundtrip",
+    "currency_nonnegative",
+    "no_duplicate_reward",
+    "accessible_qte",
+    "historical_archive_compatibility"
+  ],
+  "limitations": "Concept only; reconcile with 29 existing archive trials before implementation."
+}
