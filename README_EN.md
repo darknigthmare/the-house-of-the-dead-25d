@@ -6,6 +6,25 @@ The V2 baseline provides 38 unique 2048×2048 RGBA directional atlases, with eig
 
 The project includes a playable four-chapter campaign with branches, scientists, breakables, Chariot, Hangedman, Hermit, Magician, final-chapter rematches, three endings, credits, score, lives, ammunition, continues and two-player local co-op. Training, Boss Rush, Chapter Select and a local leaderboard are also available.
 
+## Black Tide — original campaign
+
+Five-act campaign (8 to 9 places per route and act) available from the menu (1 or 2 players), with its own story, characters, creatures, bosses, levels and art. Data: `data/runtime/black_tide_timeline.json`. Art: `node scripts/build_black_tide_art.cjs`. Test: `scripts/smoke_original_campaigns.gd`.
+
+The 54 places are real 3D sets built at load time: `src/scenery/black_tide_sets.gd`, `black_tide_town.gd` and `black_tide_station.gd` (one function per place), `scenery_props.gd` (houses, boats, lighthouse, machines...) and `scenery_kit.gd` (shapes, materials, lights, mesh batching).
+
+Play is continuous within an act: the camera walks through the place, passes a door and comes out in the next one, with no panel or fade. Declare a way out with `gate(...)` in the place's function.
+
+Each place chains several waves, declared in `waves`: attacks from the side or from behind, blackouts, survivors, health crates, mini-bosses and hazards to destroy before they hit. The route depends on levers, switches, rescues or those hazards. Code: `src/gameplay/gameplay_runtime_events.gd`.
+
+## Saga campaigns — one homage per game
+
+"Saga campaigns" in the menu: six more campaigns, one per game (*The House of the Dead 2*, *III*, *4*, *Overkill*, *Scarlet Dawn* and *Zombie Revenge*), each with five acts, 40 places and two branches per act. They use that game's heroes, creatures, bosses and moods. **Levels, dialogue and plots are written for this project: they are not copies of the original campaigns.** The first game keeps its four-chapter arcade campaign.
+
+- Content (stories, places, texts): `scripts/saga_campaigns_content.py`. Fights and walks: `python3 scripts/build_saga_campaigns.py`, which writes `data/runtime/saga_*_timeline.json`.
+- Sets: `src/scenery/saga_sets.gd` composes each place from its `place` line.
+- Sprites: `python3 scripts/build_saga_sprites.py`, from art already in this repository.
+- Test: `scripts/smoke_original_campaigns.gd -- --campaign=saga_2 --act=1 --route=failure`.
+
 ## Dossier Curien — November 20, 2026 source update, batches 1 to 6
 
 The 2D combat mode provides **24 playable fighters, 26 story routes, 33 arenas and 29 archive challenges**. The sixth batch adds **Sous-sols AMS — Escape**, **Annexe — Scarlet Dawn**, **Manoir — Papa’s Palace of Pain** and **Égouts industriels — Zombie Revenge**, with three painted layers each. The [four-location report](docs/dossier_curien/saga/production/stages_2026-11-20_lot6/RAPPORT.md) records the inspected references and adaptation decisions. Each arena represents one part of its location; other rooms and routes remain in the inventory.

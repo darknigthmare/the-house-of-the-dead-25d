@@ -225,7 +225,7 @@ func _begin_chapter(index: int) -> void:
 	_apply_node_entry_camera_pose(current_node)
 	state = "chapter_intro"
 	state_timer = 3.2
-	var roman: String = ["I", "II", "III", "IV"][chapter_index]
+	var roman: String = ["I", "II", "III", "IV", "V"][chapter_index]
 	var title := str(current_chapter.get("title", "UNKNOWN"))
 	_show_overlay("CHAPTER %s — %s" % [roman, title], str(current_chapter.get("intro", "")), state_timer)
 	chapter_label.text = _safe_ui_text("CHAPTER %s — %s" % [roman, title])
@@ -556,12 +556,10 @@ func _finish_node() -> void:
 	state_timer = transition_duration
 	var transition_title := _safe_ui_text(str(transition.get("title", "ADVANCING")))
 	var transition_body := _safe_ui_text(str(transition.get("body", "")))
-	if current_node.has("next_success") or str(next_node.get("type", "")) == "boss":
-		_show_overlay(transition_title, transition_body, state_timer)
-	else:
-		center_overlay.visible = false
-		route_label.text = _safe_ui_text("%s - %s" % [transition_title, transition_body])
-		_set_subtitle(transition_body, state_timer)
+	# Never a panel here: the walk to the next place is part of play.
+	center_overlay.visible = false
+	route_label.text = _safe_ui_text("%s - %s" % [transition_title, transition_body])
+	_set_subtitle(transition_body, state_timer)
 
 
 func _update_sequence_transition_camera() -> void:
