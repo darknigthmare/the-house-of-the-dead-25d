@@ -7,6 +7,8 @@ const BACKDROP_PATH := "res://assets/environments/mansion-exterior.png"
 const AUDIO_CUE_MANIFEST_PATH := "res://data/audio/audio_cues.json"
 const UI_CUE_IDS: Array[String] = ["ui_navigate", "ui_confirm", "ui_back", "ui_credit", "ui_join"]
 
+const Arsenal := preload("res://src/gameplay/arsenal.gd")
+const WeaponModelScript := preload("res://src/scenery/weapon_model.gd")
 const OriginalCampaigns := preload("res://src/gameplay/original_campaigns.gd")
 const DossierCurien := preload("res://src/dossier_curien/arena.gd")
 
@@ -267,6 +269,7 @@ func _show_home() -> void:
 	_menu_button(box, _ui_text("JOUER — ARCADE AUTHENTIQUE", "PLAY — AUTHENTIC ARCADE"), _launch_game.bind("arcade", 1, false), false, "ui_credit")
 	_menu_button(box, _ui_text("COOP LOCALE — 2 JOUEURS", "LOCAL CO-OP — 2 PLAYERS"), _launch_game.bind("arcade", 2, false), false, "ui_join")
 	_menu_button(box, _ui_text("CAMPAGNES DE LA SAGA — 7 HISTOIRES", "SAGA CAMPAIGNS — 7 STORIES"), _show_campaigns, false, "ui_credit")
+	_menu_button(box, _ui_text("ARMURERIE — ARMES ET FINITIONS", "ARMOURY — WEAPONS AND FINISHES"), _show_armoury)
 	_menu_button(box, _ui_text("ENTRAÎNEMENT", "TRAINING"), _launch_game.bind("training", 1, false))
 	_menu_button(box, _ui_text("DOSSIER CURIEN — COMBAT 2D", "CURIEN DOSSIER — 2D COMBAT"), _launch_dossier_curien)
 	_menu_button(box, "BOSS RUSH", _launch_game.bind("boss_rush", 1, false))
@@ -303,6 +306,72 @@ func _show_acts(mode: String) -> void:
 		var chapter := campaign.chapters[index] as Dictionary
 		_menu_button(box, _ui_text("ACTE %d — %s", "ACT %d — %s") % [index + 1, _ui_text(str(chapter.title_fr), str(chapter.title))], _launch_game.bind(mode, 1, false, index + 1))
 	_menu_button(box, _ui_text("← RETOUR", "← BACK"), _show_campaigns, false, "ui_back")
+
+
+func _show_armoury(player: int = 1) -> void:
+	current_menu = "armoury"
+	var box := _clear_scrollable_content()
+	_heading(box, _ui_text("ARMURERIE", "ARMOURY"), _ui_text("Le pistolet reste votre arme de base. L'arme spéciale se dégaine avec E ou la molette (J2 : H, manette : Y) et compte ses chargeurs, rendus à chaque acte.", "The pistol stays your base weapon. Draw the special weapon with E or the wheel (P2: H, pad: Y); its magazines are limited and restored every act."))
+	_menu_button(box, _ui_text("JOUEUR %d  •  CHANGER", "PLAYER %d  •  SWITCH") % player, _show_armoury.bind(3 - player), false, "ui_navigate")
+	var weapon := str(SettingsManager.get_value("p%d_weapon" % player))
+	var finish := str(SettingsManager.get_value("p%d_finish" % player))
+	var data := Arsenal.WEAPONS[weapon] as Dictionary
+	_menu_button(box, _ui_text("ARME  •  %s", "WEAPON  •  %s") % _ui_text(data.name[0], data.name[1]), _cycle_loadout.bind(player, "weapon", Arsenal.WEAPONS.keys()))
+	var info := Label.new()
+	info.text = _ui_text(data.info[0], data.info[1])
+	info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	info.add_theme_font_size_override("font_size", 14)
+	box.add_child(info)
+	var finish_name := Arsenal.FINISHES[finish].name as Array
+	_menu_button(box, _ui_text("FINITION  •  %s", "FINISH  •  %s") % _ui_text(finish_name[0], finish_name[1]), _cycle_loadout.bind(player, "finish", Arsenal.FINISHES.keys()))
+	box.add_child(_weapon_preview(weapon, finish))
+	_menu_button(box, _ui_text("← ENREGISTRER & RETOUR", "← SAVE & BACK"), _save_settings_and_return, false, "ui_back")
+
+
+func _cycle_loadout(player: int, slot: String, choices: Array) -> void:
+	var key := "p%d_%s" % [player, slot]
+	SettingsManager.set_value(key, choices[(choices.find(SettingsManager.get_value(key)) + 1) % choices.size()])
+	_show_armoury(player)
+	# Keep the focus on the same button for the next press.
+	var buttons := content_panel.get_child(-1).find_children("*", "Button", true, false)
+	(buttons[1 if slot == "weapon" else 2] as Button).grab_focus()
+
+
+## The chosen weapon turning on its stand.
+func _weapon_preview(weapon: String, finish: String) -> SubViewportContainer:
+	var frame := SubViewportContainer.new()
+	frame.stretch = true
+	# Beside the panel, outside its scrolling.
+	frame.top_level = true
+	frame.position = Vector2(560.0, 210.0)
+	frame.size = Vector2(700.0, 420.0)
+	frame.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var view := SubViewport.new()
+	view.own_world_3d = true
+	view.transparent_bg = true
+	view.msaa_3d = Viewport.MSAA_4X
+	frame.add_child(view)
+	var stand := Node3D.new()
+	view.add_child(stand)
+	var model := WeaponModelScript.new()
+	model.assemble(weapon, finish)
+	stand.add_child(model)
+	model.position.z = -model.muzzle_at.z * 0.45
+	stand.rotation.y = 1.2
+	stand.create_tween().set_loops().tween_property(stand, "rotation:y", TAU, 9.0).as_relative()
+	var eye := Camera3D.new()
+	eye.position = Vector3(0, 0.18, 1.25)
+	eye.rotation.x = -0.13
+	eye.fov = 34.0
+	view.add_child(eye)
+	for lamp: Array in [[Vector3(-1.5, 2, 1.6), "#ffd9a8", 5.0], [Vector3(2, 0.6, 1.2), "#9fc4ff", 4.0], [Vector3(0, 1, -2), "#ff7a5a", 4.0]]:
+		var light := OmniLight3D.new()
+		light.position = lamp[0]
+		light.light_color = Color(str(lamp[1]))
+		light.light_energy = lamp[2]
+		light.omni_range = 6.0
+		view.add_child(light)
+	return frame
 
 
 func _show_leaderboard() -> void:
@@ -376,6 +445,8 @@ func _show_settings() -> void:
 	_add_setting_toggle(box, _ui_text("Réduire les flashes", "Reduce flashes"), "reduced_flashes")
 	_add_setting_toggle(box, _ui_text("Réduire les tremblements", "Reduce camera shake"), "reduced_shake")
 	_add_setting_toggle(box, _ui_text("Démembrement", "Dismemberment"), "dismemberment")
+	_add_setting_toggle(box, _ui_text("Rendu avancé (reflets, brouillard volumétrique)", "Advanced rendering (reflections, volumetric fog)"), "advanced_graphics")
+	_add_setting_toggle(box, _ui_text("Arme visible à l'écran", "Show the weapon on screen"), "show_weapon")
 	_add_setting_toggle(box, _ui_text("Bouton de rechargement", "Reload button"), "button_reload")
 	var blood_row := HBoxContainer.new()
 	var blood_label := Label.new()

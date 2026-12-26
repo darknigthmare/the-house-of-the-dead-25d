@@ -25,6 +25,14 @@ Menu « Campagnes de la saga » : six campagnes de plus, une par jeu (*The House
 - Sprites : `python3 scripts/build_saga_sprites.py`, à partir des dessins déjà présents dans le dépôt.
 - Test : `scripts/smoke_original_campaigns.gd -- --campaign=saga_2 --act=1 --route=failure`.
 
+## Armurerie, skins et rendu
+
+Menu **Armurerie** : six armes spéciales (magnum, fusil à pompe, mitraillette, arbalète, lance-grenades, bobine Tesla) et douze finitions par joueur. En jeu, **E** ou la **molette** dégaine l'arme spéciale (joueur 2 : **H**, manette : **Y**). Ses chargeurs sont limités, rendus à chaque acte ; une médaille en donne un de plus. Sans arme spéciale, les règles arcade ne changent pas.
+
+Des créatures rares (dorées, ardentes, gelées, toxiques, spectrales, sanglantes, du néant) valent le double dans les sept campagnes originales. Les combattants du Dossier Curien ont dix skins, dans l'écran des tenues.
+
+La campagne arcade utilise maintenant les décors 3D dans ses 43 lieux. Reflets et brouillard volumétrique se coupent seuls si la machine est trop lente ; l'option « Rendu avancé » les désactive.
+
 ## Dossier Curien — sources du 20 novembre 2026, lots 1 à 6
 
 Le mode de combat 2D propose **24 combattants, 26 parcours Histoire, 33 arènes et 29 épreuves d’archives**. Le sixième lot ajoute **Sous-sols AMS — Escape**, **Annexe — Scarlet Dawn**, **Manoir — Papa’s Palace of Pain** et **Égouts industriels — Zombie Revenge**, chacun avec trois plans peints. Le [rapport des quatre lieux](docs/dossier_curien/saga/production/stages_2026-11-20_lot6/RAPPORT.md) précise les captures examinées et les décisions d’adaptation. Les quatre arènes représentent un secteur de leur lieu ; les autres salles et parcours restent au listing.

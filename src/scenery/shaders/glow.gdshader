@@ -5,6 +5,7 @@ render_mode unshaded, blend_add, depth_draw_never, cull_disabled, shadows_disabl
 uniform sampler2D grunge_map : filter_linear_mipmap, repeat_enable;
 uniform vec3 color = vec3(1.0);
 uniform int shape = 0;
+uniform float near_fade = 1.0;
 
 varying vec3 world_position;
 
@@ -30,5 +31,5 @@ void fragment() {
 		amount = edge.x * edge.y * smoothstep(0.12, 0.5, roll);
 	}
 	// Never a wall of light when the camera crosses one.
-	ALBEDO = color * amount * smoothstep(0.4, 2.5, -VERTEX.z);
+	ALBEDO = color * amount * mix(1.0, smoothstep(0.4, 2.5, -VERTEX.z), near_fade);
 }

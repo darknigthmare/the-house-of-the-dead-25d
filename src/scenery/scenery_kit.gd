@@ -4,6 +4,7 @@ extends Node3D
 ## and depth cell, so a set with hundreds of pieces costs a few dozen draw calls.
 
 const MATERIAL_ROOT := "res://assets/environments_v2/materials/%s/%s_%s.png"
+const Arsenal := preload("res://src/gameplay/arsenal.gd")
 const SHADERS := "res://src/scenery/shaders/%s.gdshader"
 # Kept short so no batch is reached by more lamps than the renderer allows.
 const CELL_DEPTH := 11.0
@@ -41,8 +42,11 @@ const SURFACES := {
 	"oilskin": ["mansion_worn_red_carpet", 0.9, Vector3(0.5, 0.9, 1.5), 0.0, 0.7, 0.2],
 	"coral": ["garden_mud_moss", 0.8, Vector3(3.4, 1.0, 1.05), 0.0, 0.7, 0.2],
 	"weed": ["garden_mud_moss", 1.2, Vector3(0.5, 1.15, 0.65), 0.0, 0.6, 0.3],
+	"sculpture": ["mansion_damp_plaster", 0.34, Vector3(0.70, 0.74, 0.76), 0.0, 0.8, 0.45],
 	"flesh": ["hermit_web_membrane", 0.26, Vector3(0.95, 0.30, 0.26), 0.0, 0.55, 0.3],
 }
+const PICTURES: Array[String] = ["mansion-exterior", "mansion-hall", "underground-tunnel", "curien-laboratory"]
+const GLASS: Array[String] = ["room", "liquid", "frosted"]
 const VEIN_GLOW := {"flesh": Vector3(0.95, 0.20, 0.05)}
 
 static var _materials: Dictionary = {}
@@ -51,6 +55,10 @@ static var _grunge: ImageTexture
 
 var rng := RandomNumberGenerator.new()
 var piece_count: int = 0
+# Read by light_rig.gd: the reflecting plane and the water that lights the walls.
+var mirror_level: float = 0.0
+var caustic_zone := Vector4.ZERO
+var caustic_light := Vector2.ZERO
 var _xf := Transform3D.IDENTITY
 var _batches: Dictionary = {}
 var _motions: Array[Dictionary] = []
@@ -114,8 +122,28 @@ static func surface(id: String) -> Material:
 			maps[map + "_map"] = load(MATERIAL_ROOT % [data[0], data[0], map])
 		maps.merge({"tiles": data[1], "tint": data[2], "metal": data[3], "roughness_scale": data[4], "wet": data[5], "vein_glow": VEIN_GLOW.get(id, Vector3.ZERO)})
 		material = shader_material("surface", maps)
+	elif id.begins_with("finish:"):
+		var finish := Arsenal.finish_material(id)
+		var parameters := finish["values"] as Dictionary
+		for map: String in ["albedo", "normal", "orm"]:
+			parameters[map + "_map"] = load(MATERIAL_ROOT % [finish.texture, finish.texture, map])
+		material = shader_material("surface", parameters)
 	elif id == "net":
 		material = shader_material("net", {})
+	elif id.begins_with("picture:"):
+		var canvas := StandardMaterial3D.new()
+		canvas.albedo_texture = load("res://assets/environments/%s.png" % PICTURES[int(id.get_slice(":", 1))])
+		# Old varnish.
+		canvas.albedo_color = Color(1.0, 0.86, 0.66)
+		canvas.roughness = 0.4
+		canvas.normal_enabled = true
+		canvas.normal_texture = load(MATERIAL_ROOT % ["mansion_worn_red_carpet", "mansion_worn_red_carpet", "normal"])
+		canvas.normal_scale = 0.35
+		material = canvas
+	elif id.get_slice(":", 0) in GLASS:
+		# "room:#rrggbb:energy", "liquid:..." and "frosted:..."
+		var tone := Color(id.get_slice(":", 1))
+		material = shader_material("glass", {"color": tone, "energy": float(id.get_slice(":", 2)), "kind": GLASS.find(id.get_slice(":", 0))})
 	else:
 		# "light:#rrggbb:energy" is a self-lit pane or bulb.
 		var parts := id.split(":")
@@ -125,6 +153,14 @@ static func surface(id: String) -> Material:
 		material = lit
 	_materials[id] = material
 	return material
+
+
+## Kit surface made from a texture set of the arcade environments.
+static func surface_of(texture_set: String) -> Material:
+	for id: String in SURFACES:
+		if SURFACES[id][0] == texture_set:
+			return surface(id)
+	return surface("stone")
 
 
 static func set_rain(amount: float) -> void:
@@ -470,6 +506,8 @@ func _air(mesh: Mesh, at: Transform3D, color: Color, strength: float, shape: int
 	instance.material_override = shader_material("glow", {"color": Vector3(color.r, color.g, color.b) * strength, "shape": shape})
 	instance.transform = at
 	instance.set_meta("air", true)
+	if shape == 2:
+		instance.layers = 2
 	parent.add_child(instance)
 
 
@@ -523,4 +561,13 @@ func water(at: Vector3, size: Vector2, parameters: Dictionary = {}) -> void:
 	instance.position = at
 	instance.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	instance.material_override = shader_material("water", parameters)
+	instance.layers = 2
 	add_child(instance)
+	var centre := _xf * at
+	# Wide water is what mirrors the place; a narrow channel only lights it.
+	if size.x >= 9.0:
+		mirror_level = centre.y
+	caustic_zone = Vector4(centre.x, centre.z, size.x * 0.5, size.y * 0.5)
+	if caustic_light != Vector2.ZERO:
+		caustic_zone = Vector4(0, centre.z, absf(centre.x) + size.x * 0.5, size.y * 0.5)
+	caustic_light = Vector2(centre.y, 0.5)

@@ -1,4 +1,4 @@
-extends "res://src/gameplay/gameplay_runtime_events.gd"
+extends "res://src/gameplay/gameplay_runtime_arsenal.gd"
 
 
 func _add_backdrop(style: String) -> void:

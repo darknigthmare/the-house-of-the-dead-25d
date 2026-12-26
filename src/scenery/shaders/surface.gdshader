@@ -14,13 +14,35 @@ uniform float normal_strength = 1.0;
 uniform float wet = 0.4;
 uniform float rain = 0.0;
 uniform vec3 vein_glow = vec3(0.0);
+uniform float self_light = 0.0;
+// Set by the place on show (see light_rig.gd).
+global uniform sampler2D mirror_map : filter_linear, repeat_disable;
+global uniform float mirror_level;
+global uniform float mirror_amount;
+global uniform vec4 caustic_zone; // centre x, centre z, half width, half depth
+global uniform vec2 caustic_light; // water level, strength
 
 varying vec3 object_position;
 varying vec3 object_normal;
+varying vec3 world_position;
 
 void vertex() {
 	object_position = VERTEX;
 	object_normal = NORMAL;
+	world_position = (MODEL_MATRIX * vec4(VERTEX, 1.0)).xyz;
+}
+
+// Light focused by moving water: sines folded over each other, thin bright seams.
+float caustics(vec2 p) {
+	vec2 at = mod(p * 1.9, TAU) - 250.0;
+	vec2 fold = at;
+	float sum = 1.0;
+	for (int n = 0; n < 4; n++) {
+		float t = TIME * 0.7 * (1.0 - 3.5 / float(n + 1));
+		fold = at + vec2(cos(t - fold.x) + sin(t + fold.y), sin(t - fold.y) + cos(t + fold.x));
+		sum += 1.0 / length(vec2(at.x / (sin(fold.x + t) * 200.0), at.y / (cos(fold.y + t) * 200.0)));
+	}
+	return min(pow(abs(1.17 - pow(sum * 0.25, 1.4)), 8.0), 1.5);
 }
 
 vec2 ripples(vec2 p) {
@@ -39,6 +61,10 @@ vec2 ripples(vec2 p) {
 }
 
 void fragment() {
+	// The mirror camera stands under the floor: nothing below the plane may hide the room.
+	if (mirror_amount > 0.0 && CAMERA_POSITION_WORLD.y < mirror_level && world_position.y < mirror_level + 0.03) {
+		discard;
+	}
 	vec3 n = normalize(object_normal);
 	vec3 a = abs(n);
 	vec3 p = object_position;
@@ -68,6 +94,15 @@ void fragment() {
 	float macro = texture(grunge_map, uv * 0.061).r;
 	float fine = texture(grunge_map, uv * 0.37 + 0.31).r;
 
+	// Procedural grain under the texture's own detail, for close surfaces.
+	float near = smoothstep(9.0, 2.0, length(VERTEX));
+	if (near > 0.0) {
+		vec2 g = uv * 2.3;
+		float grain = texture(grunge_map, g).r;
+		bump += (vec2(texture(grunge_map, g + vec2(0.012, 0.0)).r, texture(grunge_map, g + vec2(0.0, 0.012)).r) - grain) * 1.6 * near;
+		color *= mix(1.0, 0.75 + grain * 0.5, near * 0.5);
+	}
+
 	float vein = smoothstep(0.12, 0.6, dot(color, vec3(0.333)));
 	color *= tint * mix(0.62, 1.3, macro);
 	// Walls darken and turn green where the tide has been.
@@ -91,5 +126,23 @@ void fragment() {
 	ROUGHNESS = roughness;
 	METALLIC = metal * mix(1.0, 0.0, puddle);
 	SPECULAR = mix(0.45, 0.7, puddle);
-	EMISSION = vein_glow * vein * (0.65 + 0.35 * sin(TIME * 2.1 + p.y * 1.4 + p.z * 0.6));
+	EMISSION = vein_glow * vein * (0.65 + 0.35 * sin(TIME * 2.1 + p.y * 1.4 + p.z * 0.6)) + color * self_light;
+
+	float level = 1.0 - smoothstep(0.05, 0.3, abs(world_position.y - mirror_level));
+	float gloss = max(puddle, (1.0 - roughness) * 0.35 * wet) * smoothstep(0.9, 0.98, n.y) * level * mirror_amount;
+	if (gloss > 0.01) {
+		vec2 at = vec2(1.0 - SCREEN_UV.x, SCREEN_UV.y) + bump * vec2(0.03, 0.05);
+		float blur = mix(0.012, 0.0015, puddle);
+		vec3 seen = (texture(mirror_map, at + vec2(blur, blur)).rgb + texture(mirror_map, at + vec2(-blur, blur * 2.0)).rgb + texture(mirror_map, at + vec2(0.0, -blur * 2.0)).rgb) / 3.0;
+		float fresnel = 0.10 + 0.90 * pow(1.0 - clamp(dot(NORMAL, VIEW), 0.0, 1.0), 5.0);
+		EMISSION += seen * gloss * fresnel * 1.5;
+		SPECULAR *= 1.0 - gloss * 0.7;
+	}
+	if (caustic_light.y > 0.0) {
+		vec2 off = max(abs(world_position.xz - caustic_zone.xy) - caustic_zone.zw, 0.0);
+		float reach = smoothstep(4.0, 0.3, length(off)) * smoothstep(4.5, 0.0, world_position.y - caustic_light.x);
+		if (reach > 0.01) {
+			EMISSION += color * vec3(0.55, 1.0, 0.95) * caustics(world_position.xz + world_position.y * vec2(0.7, 0.4)) * reach * caustic_light.y;
+		}
+	}
 }

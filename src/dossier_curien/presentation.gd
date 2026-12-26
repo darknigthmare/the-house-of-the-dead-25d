@@ -425,6 +425,7 @@ func draw_fighter(c, f, side: int) -> void:
 	var tint := Color.WHITE
 	if f.frost_ticks > 0: tint = Color("abd9ee")
 	if f.stun > 0 and f.stun % 5 < 2: tint = Color(1.0,0.65,0.55)
+	tint.a = 1.0 + float(c.costumes.skins[side])
 	var effect_scale := height / 905.0
 	var has_painted_emitter := false
 	var painted_emitter := Vector2.ZERO
