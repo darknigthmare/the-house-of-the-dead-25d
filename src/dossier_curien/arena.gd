@@ -78,6 +78,7 @@ var sheet_revision := 0
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	material = costumes.skin_material()
 	visuals.load_textures()
 	audio_player.bus = &"SFX"
 	audio_available = audio_library.load_manifest("res://data/audio/audio_cues.json")
@@ -298,7 +299,7 @@ func pick_fighter(m: int, page := 0) -> void:
 		b.focus_entered.connect(preview_fighter.bind(i))
 		b.mouse_entered.connect(preview_fighter.bind(i))
 	page_buttons(page, order.size(), func(p): pick_fighter(m, p))
-	button("Tenues de Kate et Ryan",costumes.show.bind(self,pick_fighter.bind(m,page)))
+	button("Tenues de Kate et Ryan · skins spéciaux",costumes.show.bind(self,pick_fighter.bind(m,page)))
 	button("Retour", rush.courses_menu.bind(self) if mode == Rush.MODE else (menu if case_id == "" else case_details.bind(case_id)))
 
 func preview_fighter(i: int) -> void:

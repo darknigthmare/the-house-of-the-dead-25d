@@ -25,6 +25,14 @@ Each place chains several waves, declared in `waves`: attacks from the side or f
 - Sprites: `python3 scripts/build_saga_sprites.py`, from art already in this repository.
 - Test: `scripts/smoke_original_campaigns.gd -- --campaign=saga_2 --act=1 --route=failure`.
 
+## Armoury, skins and rendering
+
+**Armoury** menu: six side weapons (magnum, pump shotgun, SMG, crossbow, grenade launcher, thunder coil) and twelve finishes per player. In game, **E** or the **wheel** draws the side weapon (player 2: **H**, pad: **Y**). Its magazines are limited and restored every act; a medal gives one more. With no side weapon, the arcade rules do not change.
+
+Rare creatures (golden, burning, frozen, toxic, spectral, bloodied, void) are worth double in the seven original campaigns. Dossier Curien fighters have ten skins, in the outfits screen.
+
+The arcade campaign now uses 3D sets in its 43 places. Reflections and volumetric fog switch off by themselves on slow machines; the "Advanced rendering" option disables them.
+
 ## Dossier Curien — November 20, 2026 source update, batches 1 to 6
 
 The 2D combat mode provides **24 playable fighters, 26 story routes, 33 arenas and 29 archive challenges**. The sixth batch adds **Sous-sols AMS — Escape**, **Annexe — Scarlet Dawn**, **Manoir — Papa’s Palace of Pain** and **Égouts industriels — Zombie Revenge**, with three painted layers each. The [four-location report](docs/dossier_curien/saga/production/stages_2026-11-20_lot6/RAPPORT.md) records the inspected references and adaptation decisions. Each arena represents one part of its location; other rooms and routes remain in the inventory.

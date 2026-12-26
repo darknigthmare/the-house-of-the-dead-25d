@@ -63,8 +63,11 @@ func _mood(sky_id: String, outdoors: bool, fog: Color, density: float, ambient: 
 	environment.fog_sky_affect = 0.25
 	environment.fog_sun_scatter = 0.12
 	environment.tonemap_mode = Environment.TONE_MAPPER_ACES
-	environment.tonemap_exposure = 1.25 if outdoors else 1.5
+	environment.tonemap_exposure = 1.3 if outdoors else 1.7
 	environment.tonemap_white = 5.0
+	environment.ssao_enabled = true
+	environment.ssao_radius = 1.1
+	environment.ssao_intensity = 2.4
 	environment.glow_enabled = true
 	environment.glow_intensity = 0.55
 	environment.glow_bloom = 0.03
@@ -84,10 +87,23 @@ func _mood(sky_id: String, outdoors: bool, fog: Color, density: float, ambient: 
 		moon.light_specular = 0.22
 		moon.rotation_degrees = key_turn
 		moon.shadow_enabled = true
-		moon.shadow_blur = 1.4
+		moon.shadow_blur = 2.2
 		moon.directional_shadow_mode = DirectionalLight3D.SHADOW_ORTHOGONAL
 		moon.directional_shadow_max_distance = 42.0
 		add_child(moon)
+	else:
+		# Lamp-lit places have one lamp that throws shadows down the lane.
+		var key_lamp := SpotLight3D.new()
+		key_lamp.light_color = ambient.lerp(Color.WHITE, 0.35)
+		key_lamp.light_energy = 5.0
+		key_lamp.light_specular = 0.3
+		key_lamp.position = Vector3(-2.6, 4.2, 1.5)
+		key_lamp.rotation_degrees = Vector3(-21, -11, 0)
+		key_lamp.spot_range = 24.0
+		key_lamp.spot_angle = 38.0
+		key_lamp.shadow_enabled = true
+		key_lamp.shadow_blur = 2.0
+		add_child(key_lamp)
 	if rain > 0.0 and outdoors:
 		var flash := DirectionalLight3D.new()
 		flash.light_color = Color("#cfe2ff")
@@ -119,6 +135,10 @@ func _rainfall() -> void:
 	water_drop.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	water_drop.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 	water_drop.albedo_color = Color(0.72, 0.84, 0.92, 0.26)
+	# A drop right against the lens would draw a bar across the screen.
+	water_drop.distance_fade_mode = BaseMaterial3D.DISTANCE_FADE_PIXEL_ALPHA
+	water_drop.distance_fade_min_distance = 1.0
+	water_drop.distance_fade_max_distance = 3.0
 	streak.material = water_drop
 	drops.mesh = streak
 	drops.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF

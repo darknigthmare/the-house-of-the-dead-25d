@@ -6,6 +6,8 @@ extends "res://src/gameplay/gameplay_runtime_presentation.gd"
 
 const OriginalCampaigns := preload("res://src/gameplay/original_campaigns.gd")
 const SetsScript := preload("res://src/scenery/saga_sets.gd")
+const ArcadePlaces := preload("res://src/scenery/arcade_places.gd")
+const LightRigScript := preload("res://src/scenery/light_rig.gd")
 const CameraWalkScript := preload("res://src/rail/camera_walk.gd")
 const WALK_SPEED := 6.4
 const AIRLOCK_SPEED := 3.2
@@ -39,6 +41,7 @@ var boss_stagger: float = 0.0
 var combo_label: Label
 var scenery: Node3D
 var ready_sets: Dictionary = {}
+var light_rig: Node
 var walk: CameraWalkScript
 var walk_time: float = 0.0
 var airlock: Node3D
@@ -94,6 +97,7 @@ func _enter_node(node_id: String) -> void:
 func _build_environment(style: String) -> void:
 	if not _is_original():
 		super._build_environment(style)
+		_dress_arcade()
 		return
 	var previous: Environment = scenery.environment if is_instance_valid(scenery) else null
 	EnvironmentSceneLifecycleScript.clear_immediately(world_root)
@@ -104,11 +108,43 @@ func _build_environment(style: String) -> void:
 	camera_3d.far = 170.0
 	scenery = _take_set(current_node_id)
 	world_root.add_child(scenery)
+	_light_place()
 	# The passage must not change colour at the moment the place changes around it.
 	if previous != null and airlock != null:
 		var blend := scenery.create_tween().set_parallel().set_trans(Tween.TRANS_SINE)
 		for property: String in ["ambient_light_color", "ambient_light_energy", "fog_light_color", "fog_density", "tonemap_exposure"]:
 			blend.tween_property(scenery.environment, property, scenery.environment.get(property), 1.3).from(previous.get(property))
+
+
+## The arcade corridor keeps its walkable boxes and blockers, under a 3D set.
+func _dress_arcade() -> void:
+	var plan := ArcadePlaces.plan(current_node_id)
+	if plan.is_empty():
+		return
+	for child: Node in world_root.get_children():
+		if child is WorldEnvironment or child is Light3D:
+			child.queue_free()
+		elif child is MeshInstance3D and ArcadePlaces.is_kept(child.name):
+			child.material_override = SetsScript.surface_of(str(child.get_meta("material_id", "")))
+		elif child is MeshInstance3D or child is Sprite3D and child.has_meta("environment_prop_id"):
+			child.visible = false
+	get_viewport().msaa_3d = Viewport.MSAA_2X
+	camera_3d.far = 170.0
+	scenery = SetsScript.new()
+	scenery.build(current_node_id, plan)
+	world_root.add_child(scenery)
+	_light_place()
+
+
+func _light_place() -> void:
+	if LightRigScript.too_slow or DisplayServer.get_name() == "headless" or not bool(configuration.get("advanced_graphics", true)):
+		return
+	if light_rig == null:
+		light_rig = LightRigScript.new(camera_3d)
+		add_child(light_rig)
+	# The rig frees itself on a machine that cannot follow.
+	if is_instance_valid(light_rig):
+		light_rig.show_place(scenery)
 
 
 func _take_set(node_id: String) -> Node3D:
@@ -313,7 +349,7 @@ func _create_actor(actor_id: String, at: Vector3, stats: Dictionary, role: Strin
 		var sprite := actor.get_node("Sprite3D") as Sprite3D
 		sprite.flip_h = true
 		sprite.offset.x = -sprite.offset.x
-	if _is_original() and at.y < 0.1:
+	if (_is_original() or is_instance_valid(scenery)) and at.y < 0.1:
 		var fade := GradientTexture2D.new()
 		fade.gradient = Gradient.new()
 		fade.gradient.colors = PackedColorArray([Color(0, 0, 0, 0.75), Color(0, 0, 0, 0)])
@@ -342,6 +378,7 @@ func _create_actor(actor_id: String, at: Vector3, stats: Dictionary, role: Strin
 func _build_sequence_connector(from_pose: Dictionary, to_pose: Dictionary, next_profile: Dictionary) -> void:
 	if not _is_original():
 		super._build_sequence_connector(from_pose, to_pose, next_profile)
+		connector_root.visible = not is_instance_valid(scenery)
 
 
 static func _apply_french(value: Variant) -> void:

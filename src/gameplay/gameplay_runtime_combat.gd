@@ -2431,6 +2431,7 @@ func _add_material_box(node_name: String, at: Vector3, dimensions: Vector3, mate
 	instance.rotation_degrees = rotation_degrees_value
 	_configure_environment_mesh_blocker(instance, node_name, dimensions)
 	instance.material_override = environment_asset_library.create_material(material_id)
+	instance.set_meta("material_id", material_id)
 	world_root.add_child(instance)
 
 

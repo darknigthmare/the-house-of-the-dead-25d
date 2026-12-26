@@ -1,5 +1,18 @@
 # Professional Changelog
 
+## Unreleased — armoury, special skins and lighting
+
+- **Six side weapons** next to the service pistol: magnum, pump shotgun, SMG (hold to fire), crossbow (pierces), grenade launcher and thunder coil. Each has its own magazine, rate, damage, sound and 3D model; spare magazines are limited, restored every act, and medals give one more. Draw with E or the wheel (player 2: H, pad: Y). Default is none, which leaves the arcade rules untouched.
+- **Twelve finishes** for every weapon, chosen per player in the new Armoury menu with a turning 3D preview. The weapon in hand follows the sight, recoils and lights the room; it can be hidden in the options.
+- **Seven special creature skins** (golden, burning, frozen, toxic, spectral, bloodied, void): rare, worth double, in the seven original campaigns only.
+- **Ten skins for every fighter** of Dossier Curien, one choice per side, in the outfits screen. The choice lasts until the game closes.
+- **All 43 places of the arcade campaign now use 3D sets**; encounters, routes and timings are unchanged.
+- Characters receive light: normals from their drawing, wrapped light, light through the edges and a Fresnel rim.
+- New on the Compatibility renderer: planar reflections in puddles, wet floors and water; water caustics; volumetric fog; ambient occlusion; soft shadows from the moon and from one lamp per interior; procedural grain normals. SSR, SDFGI and Godot's own volumetric fog need another renderer, so reflections and fog are project shaders.
+- Reflections and volumetric fog switch themselves off after four seconds under about 38 fps, and can be disabled in the options (`Advanced rendering`).
+- Redrew statues, plants, roots, paintings, cars, lit windows, specimen tanks and greenhouse panes.
+- Added `tests/test_arsenal.gd`, also in CI. A web export was played in Chromium without GL errors. `build/web` has not been re-exported for this change.
+
 ## Unreleased — one campaign per game of the series
 
 - Added six five-act campaigns, homages to *The House of the Dead 2*, *III*, *4*, *Overkill*, *Scarlet Dawn* and *Zombie Revenge*: 240 places, 30 boss fights, 30 mini-bosses, two branches per act, three endings each, French and English. Their levels, dialogue and plots are written for this project; heroes, creatures and bosses come from the series.

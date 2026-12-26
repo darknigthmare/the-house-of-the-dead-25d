@@ -104,7 +104,7 @@ func _wall() -> String:
 
 ## Conservatory panes: frosted glass with the evening behind it.
 func _pane(material: String) -> String:
-	return "light:%s:0.32" % {"greenlit": "#7fae98", "violet": "#8c78b8", "warm": "#b89a78"}.get(plan.mood, "#7f9fb0") if material == "glasswall" else material
+	return "frosted:%s:0.6" % {"greenlit": "#7fae98", "violet": "#8c78b8", "warm": "#b89a78"}.get(plan.mood, "#7f9fb0") if material == "glasswall" else material
 
 
 func _floor() -> String:
@@ -181,7 +181,7 @@ func _block(width: float, height: float, body: String) -> void:
 	for level in int(height / 2.8):
 		for column in int(width / 1.6):
 			var lit := rng.randf() < float(plan.get("lit", 0.35))
-			box("light:%s:%.1f" % [["#ffd49a", "#cfe8ff", "#ffbe78"][rng.randi() % 3], 1.3] if lit else "glass", Vector3(-width * 0.5 + 0.95 + column * 1.55, 1.7 + level * 2.8, 0.04), Vector3(1.25, 1.7, 0.08))
+			box("room:%s:%.1f" % [["#ffd49a", "#cfe8ff", "#ffbe78"][rng.randi() % 3], 1.3] if lit else "glass", Vector3(-width * 0.5 + 0.95 + column * 1.55, 1.7 + level * 2.8, 0.04), Vector3(1.25, 1.7, 0.08))
 		box("ashlar", Vector3(0, 0.45 + level * 2.8, 0.08), Vector3(width + 0.1, 0.3, 0.3))
 	box("iron", Vector3(width * 0.2, height + 0.7, -2), Vector3(1.6, 1.4, 1.4))
 
@@ -275,7 +275,7 @@ func _skyline(radius: float, base: float, count: int, height: float) -> void:
 			for row in int(up / 4.0):
 				for column in 4:
 					if rng.randf() < 0.35:
-						box("light:#ffc07a:1.5", Vector3((column - 1.5) * wide * 0.22, 2.0 + row * 3.6, wide * 0.5 + 0.05), Vector3(0.8, 1.2, 0.05))
+						box("room:#ffc07a:1.6", Vector3((column - 1.5) * wide * 0.22, 2.0 + row * 3.6, wide * 0.5 + 0.05), Vector3(0.8, 1.2, 0.05))
 		)
 
 
@@ -441,10 +441,17 @@ func _mark(kind: String) -> void:
 			ring("ashlar", Vector3(0, 4.5, 0.08), 0.5, 0.1, Vector3(90, 0, 0), 18)
 			shaft(Vector3(0, 3.4, 0.2), Vector3(0, 0.1, 3.4), 1.6, 2.6, "#e0a070", 0.12)
 		"painting":
-			box("brass", Vector3(0, 2.6, 0.04), Vector3(1.5, 1.9, 0.1))
-			box("cloth", Vector3(0, 2.6, 0.1), Vector3(1.2, 1.6, 0.04))
-			ball("panel", Vector3(0, 2.75, 0.12), Vector3(0.44, 0.6, 0.05))
-			box("panel", Vector3(0, 2.15, 0.12), Vector3(0.9, 0.6, 0.04))
+			box("timber", Vector3(0, 2.6, 0.03), Vector3(2.3, 1.42, 0.06))
+			sheet("picture:%d" % rng.randi_range(0, 3), Vector3(-1.06, 3.2, 0.07), Vector3(1.06, 3.2, 0.07), Vector3(-1.06, 2.0, 0.07), Vector3(1.06, 2.0, 0.07), Vector3.ZERO, 0.0, 2, 2)
+			for step in 2:
+				var x := 1.10 + step * 0.07
+				var y := 0.64 + step * 0.07
+				tube("brass", [Vector3(-x, 2.6 - y, 0.1), Vector3(x, 2.6 - y, 0.1)], 0.045 - step * 0.012, -1.0, 1, 6)
+				tube("brass", [Vector3(-x, 2.6 + y, 0.1), Vector3(x, 2.6 + y, 0.1)], 0.045 - step * 0.012, -1.0, 1, 6)
+				for side: float in [-1.0, 1.0]:
+					tube("brass", [Vector3(side * x, 2.6 - y, 0.1), Vector3(side * x, 2.6 + y, 0.1)], 0.045 - step * 0.012, -1.0, 1, 6)
+			for corner: Vector2 in [Vector2(-1, -1), Vector2(1, -1), Vector2(-1, 1), Vector2(1, 1)]:
+				ball("brass", Vector3(corner.x * 1.14, 2.6 + corner.y * 0.68, 0.11), Vector3(0.2, 0.2, 0.09))
 			lamp(Vector3(0, 3.8, 0.4), WARM, 0.0, 1.0, 0.08)
 		"sconce":
 			tube("brass", [Vector3(0, 2.3, 0.05), Vector3(0, 2.2, 0.3), Vector3(0, 2.5, 0.35)], 0.04)
@@ -559,12 +566,22 @@ func prop(kind: String) -> void:
 				box("panel", Vector3(index * 0.9 - 0.7, 0.85, 0), Vector3(0.08, 0.9, 2.2))
 				box("panel", Vector3(index * 0.9 - 0.4, 0.46, 0), Vector3(0.5, 0.08, 2.2))
 		"statue":
-			box("ashlar", Vector3(0, 0.55, 0), Vector3(1.1, 1.1, 1.1))
-			lathe("stone", Vector3(0, 1.1, 0), [Vector2(0.42, 0), Vector2(0.34, 0.7), Vector2(0.24, 1.0), Vector2(0.36, 1.45), Vector2(0.12, 1.65), Vector2(0.1, 1.72)], Vector3.ZERO, 12, true)
-			ball("stone", Vector3(0, 2.95, 0.03), Vector3(0.3, 0.38, 0.32))
+			box("ashlar", Vector3(0, 0.12, 0), Vector3(1.35, 0.24, 1.35))
+			box("ashlar", Vector3(0, 0.6, 0), Vector3(1.0, 0.8, 1.0))
+			box("ashlar", Vector3(0, 1.05, 0), Vector3(1.2, 0.14, 1.2))
+			# Robe falling in folds, bowed hood, joined hands, folded wings.
+			lathe("sculpture", Vector3(0, 1.1, 0), [Vector2(0.44, 0), Vector2(0.38, 0.2), Vector2(0.30, 0.75), Vector2(0.23, 1.05), Vector2(0.31, 1.42), Vector2(0.26, 1.58), Vector2(0.10, 1.70)], Vector3.ZERO, 18, true)
+			for index in 11:
+				var way := Vector3(0, 0, 1).rotated(Vector3.UP, TAU * index / 11.0)
+				tube("sculpture", [way * 0.22 + Vector3(0, 2.15, 0), way * 0.31 + Vector3(0, 1.75, 0), way * (0.42 + 0.04 * (index % 2)) + Vector3(0, 1.12, 0)], 0.03, 0.065, 5, 6)
+			ball("sculpture", Vector3(0, 2.92, 0.06), Vector3(0.26, 0.34, 0.28))
+			lathe("sculpture", Vector3(0, 2.72, -0.02), [Vector2(0.24, 0), Vector2(0.25, 0.2), Vector2(0.18, 0.4), Vector2(0.001, 0.5)], Vector3(14, 0, 0), 14, true)
 			for side: float in [-1.0, 1.0]:
-				tube("stone", [Vector3(side * 0.34, 2.5, 0), Vector3(side * 0.5, 2.1, 0.2), Vector3(side * 0.16, 2.0, 0.4)], 0.09, 0.06)
-				sheet("stone", Vector3(side * 0.1, 2.7, -0.2), Vector3(side * 1.1, 3.3, -0.4), Vector3(side * 0.1, 1.7, -0.2), Vector3(side * 0.7, 1.6, -0.4), Vector3.ZERO, 0.05)
+				tube("sculpture", [Vector3(side * 0.30, 2.5, 0), Vector3(side * 0.40, 2.12, 0.16), Vector3(side * 0.05, 2.18, 0.40)], 0.095, 0.05, 6, 9)
+				for feather in 7:
+					var spread := feather / 6.0
+					tube("sculpture", [Vector3(side * 0.12, 2.55, -0.20), Vector3(side * (0.42 + spread * 0.22), 3.0 - spread * 0.35, -0.34), Vector3(side * (0.62 - spread * 0.12), 2.45 - spread * 0.95, -0.36)], 0.075, 0.03, 6, 6)
+			ball("sculpture", Vector3(0, 2.2, 0.42), Vector3(0.14, 0.22, 0.12))
 		"armor":
 			box("panel", Vector3(0, 0.15, 0), Vector3(0.9, 0.3, 0.8))
 			for side: float in [-1.0, 1.0]:
@@ -692,13 +709,25 @@ func prop(kind: String) -> void:
 				var way := Vector3(0, 0, 1).rotated(Vector3.UP, index * 0.9)
 				tube("weed", [Vector3.ZERO, way * 0.4 + Vector3(0, 1.5, 0), way * 1.0 + Vector3(0, 1.9, 0), way * 1.4 + Vector3(0, 1.2, 0)], 0.09, 0.02)
 			tube("weed", [Vector3.ZERO, Vector3(0.2, 1.6, 0.1), Vector3(0, 2.7, 0.3)], 0.13, 0.07)
-			ball("coral", Vector3(0, 2.8, 0.35), Vector3(0.8, 0.7, 0.8))
-			ball("light:#ffd06a:1.8", Vector3(0, 2.85, 0.66), Vector3(0.34, 0.3, 0.26))
+			# Corolla: two rows of petals opening toward the lane.
+			for index in 13:
+				var turn := TAU * index / 7.0 + (0.45 if index > 6 else 0.0)
+				var open := 0.52 if index < 7 else 0.30
+				var out := Vector3(sin(turn), cos(turn), 0)
+				var side := Vector3(cos(turn), -sin(turn), 0)
+				var middle := Vector3(0, 2.75, 0.34)
+				sheet("coral", middle + out * 0.06 - side * 0.05, middle + out * 0.06 + side * 0.05, middle + out * open - side * 0.13 + Vector3(0, 0, 0.16), middle + out * open + side * 0.13 + Vector3(0, 0, 0.16), Vector3(0, 0, 0.12), 0.0, 4, 5)
+			for index in 6:
+				tube("weed", [Vector3(0, 2.75, 0.34), Vector3(rng.randf_range(-0.1, 0.1), 2.75 + rng.randf_range(-0.1, 0.1), 0.62)], 0.012, 0.006, 2, 5)
+			ball("light:#ffd06a:1.5", Vector3(0, 2.75, 0.42), Vector3(0.13, 0.13, 0.1))
 		"roots":
 			for index in 6:
 				var x := -1.8 + index * 0.7
-				tube("timber", [Vector3(x, 4.8, -0.6), Vector3(x + 0.5, 2.4, 0.1), Vector3(x - 0.3, 0.9, 0.3), Vector3(x + rng.randf_range(-0.6, 0.6), -0.1, 0.7)], 0.24, 0.07)
-			ball("weed", Vector3(0, 0.3, 0.2), Vector3(2.4, 0.8, 1.0))
+				tube("timber", [Vector3(x, 4.8, -0.6), Vector3(x + 0.5, 2.4, 0.1), Vector3(x - 0.3, 0.9, 0.3), Vector3(x + rng.randf_range(-0.6, 0.6), -0.1, 0.7)], 0.15, 0.05, 9, 8)
+				for fork in 2:
+					var from := Vector3(x + 0.3 - fork * 0.4, 2.0 - fork * 0.9, 0.2)
+					tube("timber", [from, from + Vector3(rng.randf_range(-0.7, 0.7), -0.7, 0.25), from + Vector3(rng.randf_range(-1.0, 1.0), -1.9 + fork * 0.8, 0.5)], 0.06, 0.012, 6, 6)
+				rock("rock", Vector3(x, 0.05, 0.4), Vector3(0.9, 0.4, 0.7))
 		"eggs":
 			for index in 5:
 				var at := Vector3(rng.randf_range(-1.3, 1.3), 0, rng.randf_range(-0.5, 0.4))
@@ -749,14 +778,37 @@ func prop(kind: String) -> void:
 
 
 func _car(paint: String, burnt: bool) -> void:
-	box(paint, Vector3(0, 0.62, 0), Vector3(4.1, 0.55, 1.6))
-	lathe(paint, Vector3(-0.2, 0.88, 0), [Vector2(1.5, 0), Vector2(1.1, 0.62), Vector2(0.001, 0.66)], Vector3(0, 45, 0), 4)
+	# Rounded shell: cross-sections from the rear bumper to the bonnet.
+	var rings: Array = []
+	for rib: Array in [[-2.1, 0.5, 0.80, 0.70], [-2.0, 0.36, 0.95, 0.80], [-1.5, 0.30, 1.0, 0.84], [0.9, 0.30, 0.98, 0.84], [1.7, 0.32, 0.88, 0.80], [2.05, 0.38, 0.80, 0.74], [2.15, 0.5, 0.68, 0.64]]:
+		var row := PackedVector3Array()
+		for k in 17:
+			var way := Vector2.from_angle(TAU * k / 16.0)
+			# Squared circle: flat flanks, soft shoulders.
+			way = way.sign() * Vector2(pow(absf(way.x), 0.42), pow(absf(way.y), 0.42))
+			row.append(Vector3(rib[0], lerpf(rib[1], rib[2], way.y * 0.5 + 0.5), way.x * rib[3]))
+		rings.append(row)
+	_emit(paint, _loft_shape(rings, false, true), Transform3D.IDENTITY)
+	lathe("glass", Vector3(-0.35, 0.92, 0), [Vector2(1.42, 0), Vector2(0.98, 0.52), Vector2(0.001, 0.55)], Vector3(0, 45, 0), 4)
+	box(paint, Vector3(-0.35, 1.46, 0), Vector3(1.5, 0.07, 1.42))
 	for side: float in [-1.0, 1.0]:
-		box("glass", Vector3(-0.2, 1.18, side * 0.78), Vector3(1.6, 0.36, 0.3), Vector3(side * 24, 0, 0))
+		for post_x: float in [-0.42, 0.55, 0.0]:
+			tube(paint, [Vector3(-0.35 + post_x * 2.3, 0.94, side * 0.86), Vector3(-0.35 + post_x * 1.5, 1.46, side * 0.70)], 0.045, 0.035, 2, 6)
+		box("iron", Vector3(0, 0.58, side * 0.85), Vector3(3.2, 0.05, 0.03))
+		ball(paint, Vector3(0.62, 1.04, side * 0.98), Vector3(0.12, 0.14, 0.2))
+		box("brass", Vector3(-0.3, 0.78, side * 0.86), Vector3(0.2, 0.035, 0.04))
 		for x: float in [-1.3, 1.3]:
-			post("iron", Vector3(x, 0.34, side * 0.8 - 0.1), 0.34, 0.2, -1.0, Vector3(90, 0, 0), 14)
-		ball("light:#ffe2b0:2.6" if not burnt else "glass", Vector3(2.05, 0.68, side * 0.55), Vector3(0.1, 0.18, 0.28))
-		ball("light:#ff3a2a:2.0" if not burnt else "glass", Vector3(-2.05, 0.7, side * 0.55), Vector3(0.08, 0.14, 0.3))
+			ball("iron", Vector3(x, 0.42, side * 0.72), Vector3(0.86, 0.78, 0.3))
+			post("iron", Vector3(x, 0.34, side * 0.8 - 0.1), 0.33, 0.2, -1.0, Vector3(90, 0, 0), 18)
+			ring("paint", Vector3(x, 0.34, side * 0.91), 0.18, 0.03, Vector3(90, 0, 0), 14)
+			for spoke in 5:
+				var out := Vector2.from_angle(TAU * spoke / 5.0) * 0.18
+				tube("paint", [Vector3(x, 0.34, side * 0.92), Vector3(x + out.x, 0.34 + out.y, side * 0.91)], 0.022, -1.0, 1, 5)
+		ball("light:#ffe2b0:2.6" if not burnt else "glass", Vector3(2.08, 0.66, side * 0.5), Vector3(0.12, 0.16, 0.28))
+		ball("light:#ff3a2a:2.0" if not burnt else "glass", Vector3(-2.06, 0.72, side * 0.52), Vector3(0.08, 0.12, 0.28))
+	box("iron", Vector3(2.13, 0.60, 0), Vector3(0.05, 0.16, 0.6))
+	for bumper: float in [-2.14, 2.16]:
+		tube("paint", [Vector3(bumper, 0.42, -0.72), Vector3(bumper * 1.03, 0.42, 0), Vector3(bumper, 0.42, 0.72)], 0.05, -1.0, 6, 7)
 	if burnt:
 		for index in 5:
 			lathe("light:#ff8a3a:3.2", Vector3(1.0 + rng.randf_range(-0.5, 0.5), 0.9, rng.randf_range(-0.4, 0.4)), [Vector2(0.16, 0), Vector2(0.12, 0.35), Vector2(0.001, rng.randf_range(0.6, 1.3))], Vector3.ZERO, 6)

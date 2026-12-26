@@ -43,7 +43,7 @@ func house(width: float, height: float, body: String, lit: float = 0.4, trim: St
 
 
 func window(at: Vector3, size: Vector2, lit: bool, trim: String = "wood") -> void:
-	box("light:%s:%.1f" % [["#ffb45e", "#ff9c48", "#ffc983"][rng.randi() % 3], [1.2, 1.7, 2.3][rng.randi() % 3]] if lit else "glass", at + Vector3(0, 0, 0.02), Vector3(size.x, size.y, 0.05))
+	box("room:%s:%.1f" % [["#ffb45e", "#ff9c48", "#ffc983"][rng.randi() % 3], [1.2, 1.7, 2.3][rng.randi() % 3]] if lit else "glass", at + Vector3(0, 0, 0.02), Vector3(size.x, size.y, 0.05))
 	for side: float in [-1.0, 1.0]:
 		box("ashlar", at + Vector3(side * (size.x * 0.5 + 0.07), 0, 0.09), Vector3(0.15, size.y + 0.1, 0.2))
 	box("ashlar", at + Vector3(0, size.y * 0.5 + 0.12, 0.1), Vector3(size.x + 0.5, 0.24, 0.24))
@@ -335,7 +335,7 @@ func chain(a: Vector3, b: Vector3, sag: float, link: float = 0.16) -> void:
 
 func tank(color: String = "#58e0b0") -> void:
 	lathe("plate", Vector3.ZERO, [Vector2(0.001, 0), Vector2(0.85, 0), Vector2(0.85, 0.5), Vector2(0.68, 0.6)], Vector3.ZERO, 18)
-	lathe("light:%s:0.55" % color, Vector3(0, 0.6, 0), [Vector2(0.58, 0), Vector2(0.58, 2.2)], Vector3.ZERO, 18)
+	lathe("liquid:%s:1.0" % color, Vector3(0, 0.6, 0), [Vector2(0.58, 0), Vector2(0.58, 2.2)], Vector3.ZERO, 18)
 	lathe("plate", Vector3(0, 2.8, 0), [Vector2(0.68, 0), Vector2(0.85, 0.1), Vector2(0.8, 0.45), Vector2(0.4, 0.7), Vector2(0.001, 0.7)], Vector3.ZERO, 18)
 	for index in 5:
 		var angle := TAU * index / 5.0 + 0.3

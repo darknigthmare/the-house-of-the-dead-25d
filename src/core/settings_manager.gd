@@ -1,5 +1,7 @@
 extends Node
 
+const Arsenal := preload("res://src/gameplay/arsenal.gd")
+
 signal settings_changed(key: String, value: Variant)
 
 const DEFAULTS := {
@@ -18,7 +20,13 @@ const DEFAULTS := {
 	"dismemberment": true,
 	"aim_assist": 0.0,
 	"button_reload": true,
-	"pixel_filter": "sharp"
+	"pixel_filter": "sharp",
+	"advanced_graphics": true,
+	"show_weapon": true,
+	"p1_weapon": "none",
+	"p2_weapon": "none",
+	"p1_finish": "service",
+	"p2_finish": "service"
 }
 
 const AUDIO_BUS_SETTINGS := {
@@ -72,7 +80,7 @@ func _normalize_value(key: String, value: Variant) -> Variant:
 		"language":
 			var locale := str(value).to_lower()
 			return locale if locale in ["fr", "en"] else null
-		"authentic_ratio", "reduced_flashes", "reduced_shake", "dismemberment", "button_reload":
+		"authentic_ratio", "reduced_flashes", "reduced_shake", "dismemberment", "button_reload", "advanced_graphics", "show_weapon":
 			return value if typeof(value) == TYPE_BOOL else null
 		"master_volume", "music_volume", "voice_volume", "effects_volume", "interface_volume", "ambience_volume", "aim_assist":
 			return clampf(float(value), 0.0, 1.0) if typeof(value) in [TYPE_INT, TYPE_FLOAT] else null
@@ -80,6 +88,10 @@ func _normalize_value(key: String, value: Variant) -> Variant:
 			return clampf(float(value), 0.6, 1.8) if typeof(value) in [TYPE_INT, TYPE_FLOAT] else null
 		"blood_level":
 			return clampi(int(value), 0, 2) if typeof(value) in [TYPE_INT, TYPE_FLOAT] else null
+		"p1_weapon", "p2_weapon":
+			return str(value) if Arsenal.WEAPONS.has(str(value)) else null
+		"p1_finish", "p2_finish":
+			return str(value) if Arsenal.FINISHES.has(str(value)) else null
 		"pixel_filter":
 			var filter_name := str(value)
 			return filter_name if filter_name in ["sharp", "smooth"] else null
