@@ -76,7 +76,7 @@ func _models() -> void:
 	for finish: String in Arsenal.FINISHES:
 		for part: String in ["body", "grip", "trim"]:
 			var texture := str(Arsenal.finish_material("finish:%s:%s" % [finish, part]).texture)
-			check(ResourceLoader.exists(SagaSets.MATERIAL_ROOT % [texture, texture, "albedo"]), "texture of %s %s" % [finish, part])
+			check(ResourceLoader.exists(SagaSets.map_path(texture, "albedo")), "texture of %s %s" % [finish, part])
 
 
 ## Every room of the arcade campaign must have a set that builds.

@@ -145,10 +145,14 @@ static func shader_material(shader: String, parameters: Dictionary) -> ShaderMat
 	return material
 
 
+static func map_path(texture_set: String, map: String) -> String:
+	return (PROP_ROOT if texture_set.begins_with("prop_") else MATERIAL_ROOT) % [texture_set, texture_set, map]
+
+
 static func _maps(texture_set: String) -> Dictionary:
 	var maps := {}
 	for map: String in ["albedo", "normal", "orm"]:
-		maps[map + "_map"] = load((PROP_ROOT if texture_set.begins_with("prop_") else MATERIAL_ROOT) % [texture_set, texture_set, map])
+		maps[map + "_map"] = load(map_path(texture_set, map))
 	return maps
 
 
