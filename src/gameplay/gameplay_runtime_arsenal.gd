@@ -226,6 +226,44 @@ func _update_support_hud() -> void:
 				(icons[icon] as TextureRect).modulate = Color(str(data.color)) if icon < full else Color(0.18, 0.2, 0.22, 0.36)
 
 
+# --- Hits ----------------------------------------------------------------------
+
+## A burst of droplets, sparks or gold instead of the plain ball.
+func _spawn_impact(at: Vector3, zone: String) -> void:
+	var bloody := zone not in ["armor", "projectile", "pickup"] and int(configuration.get("blood_level", 2)) > 0
+	var toward := (camera_3d.global_position - at).normalized()
+	var hot := {"armor": Color("#ffd28a"), "projectile": Color("#ffb060"), "pickup": Color("#ffe27a")}.get(zone, Color("#f1c267")) as Color
+	if bloody:
+		_burst(at, toward + Vector3.UP * 0.6, Color("#5a0a0e"), 26 + 10 * int(configuration.get("blood_level", 2)), 0.075, 1.0, 3.6, 0.6)
+		_burst(at, toward + Vector3.UP * 0.2, Color(0.25, 0.02, 0.03, 0.28), 7, 0.42, 1.0, 0.8, 0.5)
+	else:
+		_burst(at, toward + Vector3.UP * 0.5, hot, 30, 0.026, 1.8, 5.0, 0.42)
+		_burst(at, Vector3.UP, Color(0.6, 0.57, 0.52, 0.22), 5, 0.5, 1.0, 0.6, 0.7)
+
+
+func _burst(at: Vector3, way: Vector3, color: Color, amount: int, size: float, glow: float, speed: float, seconds: float) -> void:
+	var drops := CPUParticles3D.new()
+	drops.one_shot = true
+	drops.explosiveness = 0.95
+	drops.amount = amount
+	drops.lifetime = seconds
+	drops.lifetime_randomness = 0.4
+	drops.mesh = SetsScript.droplet(color, size, glow)
+	drops.direction = way
+	drops.spread = 42.0
+	drops.initial_velocity_min = speed * 0.3
+	drops.initial_velocity_max = speed
+	# Smoke hangs, drops and sparks fall.
+	drops.gravity = Vector3(0, 0.3 if size > 0.2 else -9.0, 0)
+	drops.scale_amount_min = 0.4
+	drops.scale_amount_max = 1.5
+	drops.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	drops.position = at
+	fx_root.add_child(drops)
+	drops.emitting = true
+	drops.finished.connect(drops.queue_free)
+
+
 # --- Weapon in view ------------------------------------------------------------
 
 func _drop_model(index: int) -> void:

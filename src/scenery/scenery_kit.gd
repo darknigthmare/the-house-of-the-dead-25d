@@ -49,6 +49,9 @@ const PICTURES: Array[String] = ["mansion-exterior", "mansion-hall", "undergroun
 const GLASS: Array[String] = ["room", "liquid", "frosted"]
 const VEIN_GLOW := {"flesh": Vector3(0.95, 0.20, 0.05)}
 
+# Light that comes through a material (subsurface scattering).
+const TRANSLUCENT := {"flesh": Vector3(2.6, 0.7, 0.4), "weed": Vector3(0.9, 1.6, 0.4), "coral": Vector3(1.6, 0.5, 0.4), "sculpture": Vector3(0.6, 0.62, 0.55), "bone": Vector3(0.9, 0.7, 0.45), "cloth": Vector3(0.7, 0.6, 0.45)}
+
 static var _materials: Dictionary = {}
 static var _shapes: Dictionary = {}
 static var _grunge: ImageTexture
@@ -59,6 +62,11 @@ var piece_count: int = 0
 var mirror_level: float = 0.0
 var caustic_zone := Vector4.ZERO
 var caustic_light := Vector2.ZERO
+# Where god rays come from: a point and its radius or, in `ray_open` places, the
+# direction of the moon and the size of its glow.
+var ray_source := Vector4.ZERO
+var ray_color := Color.BLACK
+var ray_open: bool = false
 var _xf := Transform3D.IDENTITY
 var _batches: Dictionary = {}
 var _motions: Array[Dictionary] = []
@@ -120,7 +128,7 @@ static func surface(id: String) -> Material:
 		var maps := {}
 		for map: String in ["albedo", "normal", "orm"]:
 			maps[map + "_map"] = load(MATERIAL_ROOT % [data[0], data[0], map])
-		maps.merge({"tiles": data[1], "tint": data[2], "metal": data[3], "roughness_scale": data[4], "wet": data[5], "vein_glow": VEIN_GLOW.get(id, Vector3.ZERO)})
+		maps.merge({"tiles": data[1], "tint": data[2], "metal": data[3], "roughness_scale": data[4], "wet": data[5], "vein_glow": VEIN_GLOW.get(id, Vector3.ZERO), "translucency": TRANSLUCENT.get(id, Vector3.ZERO)})
 		material = shader_material("surface", maps)
 	elif id.begins_with("finish:"):
 		var finish := Arsenal.finish_material(id)
@@ -551,6 +559,108 @@ func mist(at: Vector3, size: Vector2, color: String, strength: float = 0.12) -> 
 	_air(plane, Transform3D(Basis.IDENTITY, _xf * at), Color(color), strength, 2, self)
 
 
+# --- Instances and particles ---------------------------------------------------
+
+## Small things by the thousand in one draw call. `rows` are [transform, tint].
+func scatter(mesh: Mesh, parameters: Dictionary, rows: Array) -> void:
+	if rows.is_empty():
+		return
+	var crowd := MultiMesh.new()
+	crowd.transform_format = MultiMesh.TRANSFORM_3D
+	crowd.use_custom_data = true
+	crowd.mesh = mesh
+	crowd.instance_count = rows.size()
+	for index in rows.size():
+		crowd.set_instance_transform(index, rows[index][0])
+		crowd.set_instance_custom_data(index, Color(rows[index][1], rng.randf(), 0, 0))
+	var instance := MultiMeshInstance3D.new()
+	instance.multimesh = crowd
+	instance.material_override = shader_material("clutter", parameters)
+	instance.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	# Too small to matter in a puddle.
+	instance.layers = 2
+	add_child(instance)
+
+
+## Tuft of three bent blades.
+static func grass_mesh() -> Mesh:
+	if not _shapes.has("grass"):
+		var tool := SurfaceTool.new()
+		tool.begin(Mesh.PRIMITIVE_TRIANGLES)
+		for blade in 3:
+			var turn := Basis(Vector3.UP, TAU * blade / 3.0 + 0.4)
+			var lean := 0.10 + blade * 0.07
+			var tip := 1.0 - blade * 0.18
+			var points := [Vector3(-0.035, 0, 0.04), Vector3(0.035, 0, 0.04), Vector3(-0.022, tip * 0.6, 0.04 + lean * 0.4), Vector3(0.022, tip * 0.6, 0.04 + lean * 0.4), Vector3(0, tip, 0.04 + lean * 1.5)]
+			for corner: int in [0, 2, 1, 1, 2, 3, 2, 4, 3]:
+				# Mostly upward: a lawn is lit like the ground it grows from.
+				tool.set_normal((turn * Vector3(0, 0.9, 0.45)).normalized())
+				tool.add_vertex(turn * points[corner])
+		_shapes["grass"] = tool.commit()
+	return _shapes["grass"]
+
+
+## Angular chip, for gravel, plaster and broken wood.
+static func chip_mesh() -> Mesh:
+	if not _shapes.has("chip"):
+		var tool := SurfaceTool.new()
+		tool.begin(Mesh.PRIMITIVE_TRIANGLES)
+		tool.set_smooth_group(-1)
+		var ring := [Vector3(0.5, 0, 0.1), Vector3(0.1, 0, 0.45), Vector3(-0.42, 0, 0.24), Vector3(-0.36, 0, -0.34), Vector3(0.22, 0, -0.42)]
+		for index in 5:
+			for corner: Vector3 in [ring[index], ring[(index + 1) % 5], Vector3(-0.06, 0.42, 0.05)]:
+				tool.add_vertex(corner)
+		tool.generate_normals()
+		_shapes["chip"] = tool.commit()
+	return _shapes["chip"]
+
+
+## Droplets, motes or splashes. Drawn as instances by the renderer.
+func spray(at: Vector3, extents: Vector3, settings: Dictionary) -> CPUParticles3D:
+	var drops := CPUParticles3D.new()
+	drops.position = _xf * at
+	drops.emission_shape = CPUParticles3D.EMISSION_SHAPE_BOX
+	drops.emission_box_extents = extents
+	drops.mesh = droplet(settings.get("color", Color.WHITE), float(settings.get("size", 0.05)), float(settings.get("glow", 1.0)))
+	for key: String in settings:
+		if key not in ["color", "size", "glow"]:
+			drops.set(key, settings[key])
+	drops.preprocess = drops.lifetime
+	drops.layers = 2
+	drops.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	add_child(drops)
+	return drops
+
+
+## Soft round card facing the camera, shared by every particle.
+static func droplet(color: Color, size: float, glow_amount: float = 1.0) -> Mesh:
+	var key := "droplet%s%.3f%.2f" % [color.to_html(), size, glow_amount]
+	if not _shapes.has(key):
+		var fade := GradientTexture2D.new()
+		fade.gradient = Gradient.new()
+		fade.gradient.colors = PackedColorArray([Color.WHITE, Color(1, 1, 1, 0)])
+		fade.width = 32
+		fade.height = 32
+		fade.fill = GradientTexture2D.FILL_RADIAL
+		fade.fill_from = Vector2(0.5, 0.5)
+		fade.fill_to = Vector2(0.5, 0.0)
+		var look := StandardMaterial3D.new()
+		look.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+		look.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		look.billboard_mode = BaseMaterial3D.BILLBOARD_PARTICLES
+		look.vertex_color_use_as_albedo = true
+		look.albedo_texture = fade
+		look.albedo_color = Color(color.r * glow_amount, color.g * glow_amount, color.b * glow_amount, color.a)
+		look.distance_fade_mode = BaseMaterial3D.DISTANCE_FADE_PIXEL_ALPHA
+		look.distance_fade_min_distance = 0.4
+		look.distance_fade_max_distance = 1.6
+		var card := QuadMesh.new()
+		card.size = Vector2.ONE * size
+		card.material = look
+		_shapes[key] = card
+	return _shapes[key]
+
+
 func water(at: Vector3, size: Vector2, parameters: Dictionary = {}) -> void:
 	var plane := PlaneMesh.new()
 	plane.size = size
@@ -564,6 +674,14 @@ func water(at: Vector3, size: Vector2, parameters: Dictionary = {}) -> void:
 	instance.layers = 2
 	add_child(instance)
 	var centre := _xf * at
+	# Rough water throws spray on both sides of the lane.
+	if float(parameters.get("chop", 0.25)) >= 0.16:
+		for side: float in [-1.0, 1.0]:
+			spray(Vector3(at.x + side * minf(size.x * 0.32, 13.0), at.y + 0.1, minf(at.z + size.y * 0.3, -10.0)), Vector3(minf(size.x * 0.15, 6.0), 0.1, 12.0), {
+				"amount": 90, "lifetime": 1.5, "randomness": 0.7, "direction": Vector3(-side * 0.3, 1, 0.3), "spread": 22.0,
+				"initial_velocity_min": 2.2, "initial_velocity_max": 5.2, "gravity": Vector3(-1.2, -7.0, 0),
+				"scale_amount_min": 0.4, "scale_amount_max": 1.8, "color": Color(0.70, 0.84, 0.88, 0.34), "size": 0.13,
+			})
 	# Wide water is what mirrors the place; a narrow channel only lights it.
 	if size.x >= 9.0:
 		mirror_level = centre.y

@@ -15,6 +15,8 @@ uniform float wet = 0.4;
 uniform float rain = 0.0;
 uniform vec3 vein_glow = vec3(0.0);
 uniform float self_light = 0.0;
+// Colour of the light that comes through: flesh, leaves, marble, wax.
+uniform vec3 translucency = vec3(0.0);
 // Set by the place on show (see light_rig.gd).
 global uniform sampler2D mirror_map : filter_linear, repeat_disable;
 global uniform float mirror_level;
@@ -124,9 +126,12 @@ void fragment() {
 	AO = orm.r;
 	AO_LIGHT_AFFECT = 0.4;
 	ROUGHNESS = roughness;
+	BACKLIGHT = translucency * color * mix(0.7, 1.4, fine);
+	// What went in beside the lit side comes out softened around the edge.
+	float rim = 1.0 - clamp(dot(NORMAL, VIEW), 0.0, 1.0);
 	METALLIC = metal * mix(1.0, 0.0, puddle);
 	SPECULAR = mix(0.45, 0.7, puddle);
-	EMISSION = vein_glow * vein * (0.65 + 0.35 * sin(TIME * 2.1 + p.y * 1.4 + p.z * 0.6)) + color * self_light;
+	EMISSION = vein_glow * vein * (0.65 + 0.35 * sin(TIME * 2.1 + p.y * 1.4 + p.z * 0.6)) + color * self_light + translucency * color * rim * rim * 0.22;
 
 	float level = 1.0 - smoothstep(0.05, 0.3, abs(world_position.y - mirror_level));
 	float gloss = max(puddle, (1.0 - roughness) * 0.35 * wet) * smoothstep(0.9, 0.98, n.y) * level * mirror_amount;

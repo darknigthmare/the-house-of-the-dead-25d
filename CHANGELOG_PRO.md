@@ -1,5 +1,15 @@
 # Professional Changelog
 
+## Unreleased — god rays, atmosphere, instancing and sprays
+
+- **God rays**: the volumetric pass walks the screen toward the moon or the lit window of a room and counts how much of it is in view, so towers, trees and creatures cut real shafts.
+- **Atmospheric scattering**: Rayleigh and Mie single scattering in the sky and in the haze between near and far, shared by `atmosphere.gdshaderinc`.
+- **GPU instancing**: grass that sways, gravel and debris are drawn as MultiMesh, up to about 3,600 tufts in one draw call.
+- **Subsurface scattering on the sets**: light goes through flesh, plants, petals, marble, bone and cloth. Characters already had it.
+- **Particle sprays**: blood, sparks and dust on hits (following the blood setting), raindrops bursting on the ground, spray on rough water, dust in lamplight.
+- Already present and kept: albedo maps, shadow mapping, ACES filmic tone mapping.
+- God rays and haze belong to `Advanced rendering`: they stop with it, by option or on a slow machine. `build/web` has not been re-exported.
+
 ## Unreleased — armoury, special skins and lighting
 
 - **Six side weapons** next to the service pistol: magnum, pump shotgun, SMG (hold to fire), crossbow (pierces), grenade launcher and thunder coil. Each has its own magazine, rate, damage, sound and 3D model; spare magazines are limited, restored every act, and medals give one more. Draw with E or the wheel (player 2: H, pad: Y). Default is none, which leaves the arcade rules untouched.

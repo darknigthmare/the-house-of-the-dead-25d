@@ -53,6 +53,7 @@ func _run() -> void:
 	_models()
 	_places()
 	_mirror()
+	_instances()
 	for weapon: String in Arsenal.WEAPONS:
 		if weapon != "none":
 			await _magazine(weapon)
@@ -84,6 +85,25 @@ func _places() -> void:
 		var route: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://data/routes/" + file))
 		for node: Dictionary in route.get("nodes", []):
 			check(ArcadePlaces.PLACES.has(node.id), "arcade set of " + str(node.id))
+
+
+## Ground cover is one instanced draw call; a place knows where its rays come from.
+func _instances() -> void:
+	var yard := SagaSets.new()
+	root.add_child(yard)
+	yard.build("instances_yard", ArcadePlaces.plan("garden_rescue"))
+	var crowds := yard.find_children("*", "MultiMeshInstance3D", true, false)
+	check(crowds.size() == 2, "grass and gravel are two draw calls (%d)" % crowds.size())
+	check(crowds.any(func(crowd: MultiMeshInstance3D) -> bool: return crowd.multimesh.instance_count > 1000), "grass by the thousand")
+	check(yard.ray_open and yard.ray_source.w > 0.0, "the moon throws god rays")
+	check(yard.splashes != null, "rain bursts on the ground")
+	yard.free()
+	var foyer := SagaSets.new()
+	root.add_child(foyer)
+	foyer.build("instances_foyer", ArcadePlaces.plan("foyer_choice"))
+	check(not foyer.ray_open and foyer.ray_source.z < -15.0, "the rose window throws god rays")
+	foyer.free()
+	check((SagaSets.surface("flesh") as ShaderMaterial).get_shader_parameter("translucency") != Vector3.ZERO, "light goes through flesh")
 
 
 ## A point under the water plane is seen where its mirror image stands.

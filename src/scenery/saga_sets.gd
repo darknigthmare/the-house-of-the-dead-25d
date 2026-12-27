@@ -63,6 +63,7 @@ func _compose() -> void:
 	_mood(tone[0], tone[1], Color(str(tone[2])), tone[3], Color(str(tone[4])), tone[5], tone[6], tone[7], float(plan.get("rain", 0.0)))
 	call("_shell_" + str(plan.shell))
 	_sides()
+	_ground_cover(bool(tone[1]))
 	if plan.has("over"):
 		call("_over_" + str(plan.over))
 	if plan.has("hero"):
@@ -80,6 +81,24 @@ func _compose() -> void:
 	light(Vector3(2.4, minf(tall - 0.8, 4.4), -5.0), str(plan.get("glow2", color)), 5.2, 12.5)
 	light(Vector3(0, minf(tall - 1.0, 4.0), end + 3.4), color, 5.2, 11.0)
 	mist(Vector3(0, 0.3, -7), Vector2(half * 1.8, 28), str(MOODS[plan.mood][4]), float(plan.get("mist", 0.12)))
+
+
+## Grass, gravel or chips according to the floor.
+func _ground_cover(outdoors: bool) -> void:
+	var reach := half - 0.3
+	if str(plan.shell) in ["bridge", "car", "canal"]:
+		reach = 3.4
+	elif _channel():
+		reach = half - 3.0
+	var floor_id := _floor()
+	if outdoors and floor_id in ["rock", "reef", "cobble", "quay"] and str(plan.shell) in ["yard", "street"]:
+		var wild := floor_id in ["rock", "reef"]
+		var tones: Array = {"ash": ["#17150f", "#5c5438"], "toxic": ["#10180a", "#5f7228"], "blood": ["#170d0a", "#5e4028"]}.get(plan.mood, ["#0c140c", "#3f5230"])
+		_grass(2.4 if wild else reach - 1.6, reach + (4.0 if wild else 0.0), end, 3600 if wild else 900, tones[0], tones[1], 0.42 if wild else 0.24)
+	match floor_id:
+		"wood", "carpet", "deck": _litter(reach, end, 240, "#1d140d", "#4a3524", 0.045)
+		"tile", "limewash", "plate", "grate": _litter(reach, end, 260, "#2a2a28", "#6a6862", 0.045)
+		_: _litter(reach, end, 520, "#1c1c1a", "#4c4a44", 0.075)
 
 
 func _doors(shell: String = "") -> void:
@@ -935,6 +954,7 @@ func _hero_screen() -> void:
 
 
 func _hero_fan() -> void:
+	_ray_window(Vector3(0, tall - 1.35, 0.3), 1.2, glow)
 	ring("rust", Vector3(0, tall - 1.35, 0.35), 1.25, 0.16, Vector3(90, 0, 0), 28)
 	post("light:%s:1.2" % glow, Vector3(0, tall - 1.35, 0.22), 1.2, 0.04, -1.0, Vector3(90, 0, 0), 24)
 	moving(Vector3(0, tall - 1.35, 0.42), 0, "spin", 1.6, Vector3(0, 0, 1), func() -> void:

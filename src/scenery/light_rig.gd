@@ -77,6 +77,9 @@ func show_place(place: Node3D) -> void:
 	var tone := place.environment.fog_light_color as Color
 	material.set_shader_parameter("fog_color", Vector3(tone.r, tone.g, tone.b))
 	material.set_shader_parameter("density", clampf(place.environment.fog_density * 2.6, 0.018, 0.06))
+	material.set_shader_parameter("ray_source", place.ray_source)
+	material.set_shader_parameter("ray_color", Vector3(place.ray_color.r, place.ray_color.g, place.ray_color.b))
+	material.set_shader_parameter("open", place.ray_open)
 	var lamps: Array[OmniLight3D] = []
 	for child: Node in place.get_children():
 		if child is OmniLight3D:
