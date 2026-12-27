@@ -25,7 +25,13 @@ const families = [
       return { mode: 1, quality: 0.8, mipmaps: true, normalMap: 0 };
     },
   },
+  // Only the package gets lighter: the source PNG files stay untouched.
+  ...['dossier_curien', 'sprites', 'black_tide'].map((name) => ({
+    root: join(root, 'assets', name),
+    select: () => ({ mode: 1, quality: 0.88 }),
+  })),
 ];
+families.push({ root: join(root, 'assets', 'materials'), select: families[1].select });
 
 function walk(directory) {
   const paths = [];
@@ -55,9 +61,11 @@ for (const family of families) {
     let optimized = original;
     optimized = replaceParam(optimized, 'compress/mode', profile.mode);
     optimized = replaceParam(optimized, 'compress/lossy_quality', profile.quality);
-    optimized = replaceParam(optimized, 'mipmaps/generate', profile.mipmaps);
-    optimized = replaceParam(optimized, 'process/normal_map_invert_y', false);
-    optimized = replaceParam(optimized, 'compress/normal_map', profile.normalMap);
+    if ('mipmaps' in profile) {
+      optimized = replaceParam(optimized, 'mipmaps/generate', profile.mipmaps);
+      optimized = replaceParam(optimized, 'process/normal_map_invert_y', false);
+      optimized = replaceParam(optimized, 'compress/normal_map', profile.normalMap);
+    }
     checked += 1;
     if (optimized !== original) {
       changed += 1;

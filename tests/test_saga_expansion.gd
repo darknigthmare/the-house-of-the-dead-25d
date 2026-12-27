@@ -300,11 +300,11 @@ func gallery_extension() -> void:
 		await verify_sheet_layout("Gallery game " + str(game))
 
 func additional_stages() -> void:
-	check(Fighter.PROFILES.size() == 24 and Saga.STAGES.size() == 33 and Saga.ART.size() == 33, "Further arenas preserve the playable roster and align thirty-three art registrations")
+	check(Fighter.PROFILES.size() == 24 and Saga.STAGES.size() == 34 and Saga.ART.size() == 34, "Further arenas preserve the playable roster and align thirty-four art registrations")
 	a.case_id = ""
 	a.mode = 1
 	a.chosen = 0
-	var expected_art := {18:"zr_train", 19:"creeping_flesh", 20:"tower_canal", 21:"strength_colosseum", 22:"fool_enclosure", 23:"sun_bio", 24:"hangedman_roof", 25:"hermit_dome", 26:"prelude_square", 27:"overkill_hospital", 28:"zr_chemical_plant", 29:"ams_underground", 30:"scarlet_annex", 31:"overkill_papa", 32:"zr_sewage"}
+	var expected_art := {18:"zr_train", 19:"creeping_flesh", 20:"tower_canal", 21:"strength_colosseum", 22:"fool_enclosure", 23:"sun_bio", 24:"hangedman_roof", 25:"hermit_dome", 26:"prelude_square", 27:"overkill_hospital", 28:"zr_chemical_plant", 29:"ams_underground", 30:"scarlet_annex", 31:"overkill_papa", 32:"zr_sewage", 33:"ams_post"}
 	for stage_index in expected_art:
 		check(Saga.ART[stage_index] == expected_art[stage_index], "Additional arena preserves its stable art index: " + str(stage_index))
 		a.pick_stage(1, stage_index/a.PAGE_SIZE)

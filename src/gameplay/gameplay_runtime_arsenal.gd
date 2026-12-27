@@ -1,4 +1,4 @@
-extends "res://src/gameplay/gameplay_runtime_events.gd"
+extends "res://src/gameplay/gameplay_runtime_sound.gd"
 
 ## Side weapon of each player (see arsenal.gd), the weapon held in view, and the
 ## lit material and special skins of the actors. With no side weapon chosen the
@@ -6,6 +6,8 @@ extends "res://src/gameplay/gameplay_runtime_events.gd"
 
 const Arsenal := preload("res://src/gameplay/arsenal.gd")
 const WeaponModelScript := preload("res://src/scenery/weapon_model.gd")
+## Time to reach each pose, by columns of the sheet: idle, strides, wind-up, strike, recoil, fall.
+const POSE_SECONDS := {8: [0.143, 0.143, 0.143, 0.143, 0.16, 0.09, 0.07, 0.26], 6: [0.143, 0.143, 0.143, 0.16, 0.09, 0.07]}
 const ACTOR_SHADER := preload("res://src/scenery/shaders/actor.gdshader")
 
 # Per player: weapon id, whether it is in hand, rounds put away, spare magazines.
@@ -27,9 +29,10 @@ func _setup_players(requested_count: int) -> void:
 			weapon = "none"
 		var data := Arsenal.WEAPONS[weapon] as Dictionary
 		side_arms.append({"weapon": weapon, "held": false, "stowed": int(data.get("magazine", 0)), "spares": int(data.get("spares", 0))})
-		if data.has("tone") and not audio_players.has("shot_" + weapon):
+		if weapon != "none" and not audio_players.has("shot_" + weapon):
 			var player := _create_audio_player("Sfx_shot_" + weapon, &"Effects")
-			player.stream = ProceduralSfxScript.tone.callv(data.tone)
+			player.volume_db = SHOT_VOLUME
+			player.stream = load(SOUNDS % ("shot_" + weapon)) as AudioStream
 			audio_players["shot_" + weapon] = player
 		if side_labels.size() < 2:
 			var label := _hud_label(Vector2(178.0 if index == 0 else 794.0, 92.0), Vector2(300.0, 24.0), 15, Color("#d8b46a"))
@@ -354,6 +357,35 @@ func light_sprite(sprite: Sprite3D) -> void:
 		material.set_shader_parameter("rim_color", Vector3(tone.r, tone.g, tone.b))
 	sprite.material_override = material
 	sprite.texture_changed.connect(func() -> void: material.set_shader_parameter("sheet", sprite.texture))
+	var motion := motion_path(sprite.texture.resource_path)
+	if ResourceLoader.exists(motion):
+		material.set_shader_parameter("motion", load(motion))
+		material.set_shader_parameter("grid", Vector2(sprite.hframes, sprite.vframes))
+		material.set_shader_parameter("breath", 1.0)
+		material.set_shader_parameter("own", float(sprite.get_instance_id() % 628) * 0.01)
+		sprite.frame_changed.connect(_move_to_pose.bind(sprite, material))
+		_move_to_pose(sprite, material)
+
+
+static func motion_path(sheet: String) -> String:
+	var name := sheet.get_file().get_basename().get_slice("__v2", 0)
+	var folder := sheet.get_base_dir().get_file()
+	return "res://assets/motion/%s.png" % (folder + "_" + name if folder in ["black_tide", "saga_campaigns"] else name)
+
+
+## Glides from the pose on screen to the new one; another direction is shown at once.
+func _move_to_pose(sprite: Sprite3D, material: ShaderMaterial) -> void:
+	var pose := Vector2(sprite.frame_coords)
+	var last: Variant = material.get_shader_parameter("pose")
+	material.set_shader_parameter("pose", pose)
+	material.set_shader_parameter("breath", 0.0 if pose.x == 7.0 else 1.0)
+	if last == null or (last as Vector2).y != pose.y:
+		material.set_shader_parameter("pose_before", pose.x)
+		return
+	material.set_shader_parameter("pose_before", (last as Vector2).x)
+	material.set_shader_parameter("morph", 0.0)
+	# The stride lasts as long as its step in _animate_actor, so walking never stops.
+	sprite.create_tween().tween_property(material, "shader_parameter/morph", 1.0, POSE_SECONDS[sprite.hframes][int(pose.x)])
 
 
 ## A rare creature is worth twice its score.

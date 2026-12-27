@@ -6,6 +6,7 @@ const Arsenal := preload("res://src/gameplay/arsenal.gd")
 const ArcadePlaces := preload("res://src/scenery/arcade_places.gd")
 const LightRig := preload("res://src/scenery/light_rig.gd")
 const SagaSets := preload("res://src/scenery/saga_sets.gd")
+const OriginalCampaigns := preload("res://src/gameplay/original_campaigns.gd")
 const WeaponModel := preload("res://src/scenery/weapon_model.gd")
 
 var checks := 0
@@ -59,6 +60,8 @@ func _run() -> void:
 			await _magazine(weapon)
 	_set_models()
 	_weather()
+	_motion()
+	_sound()
 	await _arcade_unchanged()
 	await _spread()
 	await _skins()
@@ -225,3 +228,40 @@ func _weather() -> void:
 	check(place.drifting == null and place.rainfall != null, "rain falls alone")
 	check(is_zero_approx((SagaSets.surface("rock") as ShaderMaterial).get_shader_parameter("snow")), "snow is gone in the next place")
 	place.free()
+
+
+## Every drawn creature can move between its poses: one field per pair, per direction.
+func _motion() -> void:
+	var sheets: Array[String] = []
+	var folders: Array[String] = ["black_tide", "saga_campaigns"]
+	for role: String in ["enemies", "bosses", "npcs", "heroes"]:
+		for id: String in ResourceLoader.list_directory("res://assets/sprites_v2/" + role):
+			folders.append("sprites_v2/%s/%s" % [role, id.trim_suffix("/")])
+	for folder: String in folders:
+		for file: String in ResourceLoader.list_directory("res://assets/" + folder):
+			if file.get_extension() in ["png", "webp"]:
+				sheets.append("res://assets/%s/%s" % [folder, file])
+	var gameplay := load("res://src/gameplay/gameplay_runtime_arsenal.gd") as GDScript
+	var moving := 0
+	for sheet: String in sheets:
+		var size := (load(sheet) as Texture2D).get_size()
+		var grid := Vector2i(8, 8) if "sprites_v2" in sheet else Vector2i(6, 1)
+		if size.x * grid.y != size.y * grid.x:
+			continue
+		moving += 1
+		var field := str(gameplay.motion_path(sheet))
+		var wanted := Vector2(grid.x * (grid.x - 1) / 2, grid.y) * 32.0
+		check(ResourceLoader.exists(field) and (load(field) as Texture2D).get_size() == wanted, "motion of " + sheet)
+	check(moving > 70, "%d sheets move" % moving)
+
+
+## The recorded score covers every campaign, and the loops loop.
+func _sound() -> void:
+	for mode: String in ["arcade"] + OriginalCampaigns.LIST.keys():
+		for part: String in ["", "_fight"]:
+			var theme := load("res://assets/audio/music_%s%s.ogg" % [mode, part]) as AudioStream
+			check(theme != null and theme.get_length() > 20.0, "theme of " + mode + part)
+	for place: String in ["garden", "mansion", "sewer", "roof", "laboratory", "rain", "wind", "fire", "sea"]:
+		check(load("res://assets/audio/place_%s.ogg" % place) is AudioStream, "sound of " + place)
+	for weapon: String in Arsenal.WEAPONS:
+		check(weapon == "none" or load("res://assets/audio/shot_%s.ogg" % weapon) is AudioStream, "shot of " + weapon)

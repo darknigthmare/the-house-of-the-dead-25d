@@ -1,5 +1,14 @@
 # Professional Changelog
 
+## Unreleased — continuous motion, score, lighter package and first original arena
+
+- **Creatures move between their drawn poses**: `tools/motion/fields.py` measures how the drawing travels from each pose to every other one (75 sheets), and the actor shader blends the two along that path, with breathing on top. These are computed in-betweens: they do not count as authored V3 clips, whose number is unchanged.
+- **Recorded score**: an exploration theme and a boss theme for each of the 8 campaigns, 9 places and weathers, thunder after each flash, a shot for every weapon, reloads, and groans, snarls and deaths of the creatures. All of it is synthesised by `tools/audio/compose.py`, without samples or quotation of an existing score. The radio still uses its non-verbal placeholders. A limiter on the master bus prevents clipping.
+- **Lighter package**: lossy imports for Dossier Curien, Black Tide, arcade sprites and set materials (`scripts/optimize_texture_imports.mjs`). The source PNG files are untouched. Prop materials gain mipmaps.
+- **Graphics quality** (light, normal, full) replaces the advanced rendering switch, whose saved value is kept, and the options can show the frame rate.
+- **Condemned AMS post**, 34th arena of Dossier Curien and first stage of the original extension, rendered in three planes from the 3D kit by `tools/arena/render_planes.gd`. Its fighters are not drawn yet.
+- `build/web` has not been re-exported.
+
 ## Unreleased — modelled props, landmarks, weather and textures
 
 - **Models made in Blender** replace the assemblies of boxes: 7 weapons with a gloved hand and sleeve, about 60 props (vehicles, statues, armour, furniture, machines, plants, trees, stalls, laboratory) and landmarks (cathedral, clock tower, mansion, glass tower, city blocks). Sources are Python scripts in `tools/blender`; the results are the GLB files of `assets/models`, with baked occlusion and edge wear. No external asset or paid service was used.

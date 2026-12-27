@@ -16,6 +16,8 @@ var environment: Environment
 var rainfall: CPUParticles3D
 var splashes: CPUParticles3D
 var drifting: CPUParticles3D
+var drift_kind: String = ""
+var by_the_sea: bool = false
 var _rain: float = -1.0
 var _snow: float = 0.0
 
@@ -181,6 +183,7 @@ const DRIFTS := {
 
 
 func _drift(kind: String) -> void:
+	drift_kind = kind
 	var look := DRIFTS[kind] as Dictionary
 	drifting = CPUParticles3D.new()
 	drifting.amount = look.amount
@@ -250,6 +253,7 @@ func _lever_stand(at: Vector3) -> void:
 
 
 func _sea(level: float = -1.4, chop: float = 0.32, foam: float = 0.6) -> void:
+	by_the_sea = true
 	water(Vector3(0, level, -34), Vector2(150, 110), {"chop": chop, "foam": foam})
 
 

@@ -8,8 +8,9 @@ const STAGES := ["Cour du manoir", "Antichambre", "Laboratoire de Curien", "Quai
 	"Toit de la tour Goldman", "Chambre d’incubation EFI", "Passage de la tour de l’horloge", "Ponton du bayou", "Parvis du siège Goldman", "Ruines du domaine Scarecrow", "Rue dévastée de Despair",
 	"Toit du train — Zombie Revenge", "Abattoir — Creeping Flesh", "Canal souterrain — Tower", "Colisée — Strength", "Enclos du D.B.R. — Fool", "Chambre BIO — Sun", "Terrasse de Hangedman", "Dôme de culture — Hermit",
 	"Place d’A Prelude", "Hôpital — Ballistic Trauma", "Usine chimique — Zombie Revenge",
-	"Sous-sols AMS — Escape", "Annexe — Scarlet Dawn", "Manoir — Papa’s Palace of Pain", "Égouts industriels — Zombie Revenge"]
-const ART := ["", "", "", "venice", "efi", "subway", "special", "scarlet", "carnival", "ex", "revenge", "goldman", "reactor", "clocktower", "bayou", "worldstage", "moonstage", "citydespair", "zr_train", "creeping_flesh", "tower_canal", "strength_colosseum", "fool_enclosure", "sun_bio", "hangedman_roof", "hermit_dome", "prelude_square", "overkill_hospital", "zr_chemical_plant", "ams_underground", "scarlet_annex", "overkill_papa", "zr_sewage"]
+	"Sous-sols AMS — Escape", "Annexe — Scarlet Dawn", "Manoir — Papa’s Palace of Pain", "Égouts industriels — Zombie Revenge",
+	"Poste AMS condamné — Extension originale"]
+const ART := ["", "", "", "venice", "efi", "subway", "special", "scarlet", "carnival", "ex", "revenge", "goldman", "reactor", "clocktower", "bayou", "worldstage", "moonstage", "citydespair", "zr_train", "creeping_flesh", "tower_canal", "strength_colosseum", "fool_enclosure", "sun_bio", "hangedman_roof", "hermit_dome", "prelude_square", "overkill_hospital", "zr_chemical_plant", "ams_underground", "scarlet_annex", "overkill_papa", "zr_sewage", "ams_post"]
 const STAGE_NOTES := {
 	18: "Adaptation 2D documentée du toit du train de Zombie Revenge.",
 	19: "Adaptation 2D documentée de l’abattoir de Creeping Flesh, dans Overkill.",
@@ -25,7 +26,8 @@ const STAGE_NOTES := {
 	29: "Adaptation 2D documentée des sous-sols AMS du chapitre Escape dans The House of the Dead 4. Le port exact des captures et les autres secteurs restent à préciser.",
 	30: "Adaptation 2D documentée d’un secteur de l’annexe dans House of the Dead: Scarlet Dawn en arcade. Les autres salles et parcours restent à couvrir.",
 	31: "Adaptation 2D documentée du manoir de Papa’s Palace of Pain dans Overkill Extended Cut sur PS3. Les autres salles et parcours restent à couvrir.",
-	32: "Adaptation 2D documentée d’un secteur d’égouts industriels dans Zombie Revenge sur Dreamcast. Les autres secteurs et sous-zones restent à couvrir."
+	32: "Adaptation 2D documentée d’un secteur d’égouts industriels dans Zombie Revenge sur Dreamcast. Les autres secteurs et sous-zones restent à couvrir.",
+	33: "Création originale du projet, sans équivalent dans la série. Premier lieu de l’extension de Mara Voss et Elias Ward."
 }
 const CASES := {
 	"curien": {"name":"The House of the Dead","place":"Manoir Curien","lead":0,"stage":0,"guests":[1,2,3],

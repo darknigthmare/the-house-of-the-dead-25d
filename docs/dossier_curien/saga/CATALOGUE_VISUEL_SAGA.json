@@ -1,6 +1,6 @@
 {
   "titre": "Dossier Curien — Anthologie de combat",
-  "nombre_de_png": 268,
+  "nombre_de_png": 271,
   "nouveaux_png_volume_iii": 86,
   "fichiers": [
     {
@@ -3284,6 +3284,42 @@
       "lot": "2026-11-20_stages",
       "source_production": "docs/dossier_curien/saga/production/stages_2026-11-20/manifest.json",
       "statut": "adaptation_2d_documentee"
+    },
+    {
+      "fichier": "ams_post_back.png",
+      "usage": "back",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "a398967fed9622886f39581a74af3198b6cd46dd464c558c6d521e71a214a603",
+      "lot": "2026-12-27_extension_originale",
+      "source_production": "tools/arena/render_planes.gd",
+      "statut": "creation_originale_rendue_en_3d"
+    },
+    {
+      "fichier": "ams_post_mid.png",
+      "usage": "mid",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "0051635c6de316babe3ba5aa16b6b7907cbda6c8bde60412aae08e5d3652ecd6",
+      "lot": "2026-12-27_extension_originale",
+      "source_production": "tools/arena/render_planes.gd",
+      "statut": "creation_originale_rendue_en_3d"
+    },
+    {
+      "fichier": "ams_post_front.png",
+      "usage": "front",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "4bf03135dc1e8432c0179e6338c9653426bde74270cdd592e7e4cd2d4444d82b",
+      "lot": "2026-12-27_extension_originale",
+      "source_production": "tools/arena/render_planes.gd",
+      "statut": "creation_originale_rendue_en_3d"
     }
   ],
   "nouveaux_png_volume_iv": 40,
@@ -3297,5 +3333,6 @@
   "nouveaux_png_stages_2026_11_20_lot3": 6,
   "nouveaux_png_stages_2026_11_20_lot4": 6,
   "nouveaux_png_stages_2026_11_20_lot5": 9,
-  "nouveaux_png_stages_2026_11_20_lot6": 12
+  "nouveaux_png_stages_2026_11_20_lot6": 12,
+  "nouveaux_png_extension_originale_2026_12_27": 3
 }

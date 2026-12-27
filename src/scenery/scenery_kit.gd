@@ -92,6 +92,9 @@ var caustic_light := Vector2.ZERO
 # direction of the moon and the size of its glow.
 var ray_source := Vector4.ZERO
 var ray_color := Color.BLACK
+## A flash has just begun.
+signal thundered
+
 var ray_open: bool = false
 var _xf := Transform3D.IDENTITY
 var _batches: Dictionary = {}
@@ -118,6 +121,8 @@ func _process(delta: float) -> void:
 				(node as Light3D).light_energy = float(motion.base) * (0.86 + 0.1 * sin(phase * 7.0) + 0.06 * sin(phase * 17.3))
 			"lightning":
 				var beat := fmod(phase, 9.0)
+				if beat < fmod(phase - delta * float(motion.speed), 9.0):
+					thundered.emit()
 				(node as Light3D).light_energy = 2.2 * maxf(0.0, 1.0 - beat * 5.0) + 1.4 * maxf(0.0, 1.0 - absf(beat - 0.32) * 9.0)
 
 
