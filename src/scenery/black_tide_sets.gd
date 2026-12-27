@@ -15,7 +15,9 @@ const SKIES := {
 var environment: Environment
 var rainfall: CPUParticles3D
 var splashes: CPUParticles3D
+var drifting: CPUParticles3D
 var _rain: float = -1.0
+var _snow: float = 0.0
 
 
 func build(node_id: String, _place_plan: Dictionary = {}) -> void:
@@ -65,14 +67,16 @@ func _grass(from: float, reach: float, far: float, count: int, low: String, high
 # Sets are built ahead of time: shared rain only changes when one is entered.
 func _enter_tree() -> void:
 	if _rain >= 0.0:
-		set_rain(_rain)
+		set_weather(_rain, _snow)
 
 
 ## Keeps the rain ahead of the walker; `clear` metres stay dry (a roof overhead).
 func follow(camera: Camera3D, clear: float) -> void:
+	var ahead := -camera.global_basis.z
+	var at := camera.global_position + Vector3(ahead.x, 0, ahead.z).normalized() * (clear + 9.0)
+	if drifting != null:
+		drifting.global_position = Vector3(at.x, 3.4, at.z)
 	if rainfall != null:
-		var ahead := -camera.global_basis.z
-		var at := camera.global_position + Vector3(ahead.x, 0, ahead.z).normalized() * (clear + 9.0)
 		rainfall.global_position = Vector3(at.x, 9.0, at.z)
 		splashes.global_position = Vector3(at.x, 0.03, at.z)
 
@@ -164,6 +168,42 @@ func _mood(sky_id: String, outdoors: bool, fog: Color, density: float, ambient: 
 	if rain > 0.0:
 		_rainfall()
 	_rain = rain
+
+
+## What the air carries, beside rain: kind -> settings of the cloud.
+const DRIFTS := {
+	"snow": {"amount": 700, "speed": 1.25, "way": Vector3(0.35, -1, 0.1), "size": 0.055, "shape": 0, "sway": 0.22, "color": Color(0.90, 0.95, 1.0, 0.85)},
+	"ash": {"amount": 300, "speed": 0.55, "way": Vector3(0.5, -1, 0.2), "size": 0.06, "shape": 2, "sway": 0.35, "color": Color(0.46, 0.44, 0.41, 0.85)},
+	"embers": {"amount": 130, "speed": 0.85, "way": Vector3(0.6, 1, 0.1), "size": 0.034, "shape": 0, "sway": 0.45, "color": Color(4.2, 1.35, 0.30, 0.95)},
+	"leaves": {"amount": 150, "speed": 1.7, "way": Vector3(1.0, -0.42, 0.25), "size": 0.16, "shape": 1, "sway": 0.40, "color": Color(0.46, 0.27, 0.10, 1.0)},
+	"spores": {"amount": 200, "speed": 0.22, "way": Vector3(0.4, 0.5, 0.2), "size": 0.05, "shape": 0, "sway": 0.50, "color": Color(0.75, 1.5, 0.45, 0.70)},
+}
+
+
+func _drift(kind: String) -> void:
+	var look := DRIFTS[kind] as Dictionary
+	drifting = CPUParticles3D.new()
+	drifting.amount = look.amount
+	drifting.lifetime = 5.0
+	drifting.preprocess = 5.0
+	drifting.position = Vector3(0, 3.4, -4)
+	drifting.emission_shape = CPUParticles3D.EMISSION_SHAPE_BOX
+	drifting.emission_box_extents = Vector3(9, 3.6, 9)
+	drifting.direction = look.way
+	drifting.spread = 14.0
+	drifting.gravity = Vector3.ZERO
+	drifting.initial_velocity_min = float(look.speed) * 0.7
+	drifting.initial_velocity_max = float(look.speed) * 1.3
+	drifting.scale_amount_min = 0.55
+	drifting.scale_amount_max = 1.35
+	var tint := look.color as Color
+	var card := QuadMesh.new()
+	card.size = Vector2.ONE * float(look.size)
+	card.material = shader_material("drift", {"color": Vector4(tint.r, tint.g, tint.b, tint.a), "shape": look.shape, "sway": look.sway})
+	drifting.mesh = card
+	drifting.layers = 2
+	drifting.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	add_child(drifting)
 
 
 func _rainfall() -> void:

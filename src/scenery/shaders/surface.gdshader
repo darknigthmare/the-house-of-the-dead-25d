@@ -13,6 +13,7 @@ uniform float roughness_scale = 1.0;
 uniform float normal_strength = 1.0;
 uniform float wet = 0.4;
 uniform float rain = 0.0;
+uniform float snow = 0.0;
 uniform vec3 vein_glow = vec3(0.0);
 uniform float self_light = 0.0;
 // Colour of the light that comes through: flesh, leaves, marble, wax.
@@ -27,6 +28,10 @@ global uniform vec2 caustic_light; // water level, strength
 varying vec3 object_position;
 varying vec3 object_normal;
 varying vec3 world_position;
+
+float grain_at(vec2 uv) {
+	return texture(grunge_map, uv * 1.7 + 0.13).r;
+}
 
 void vertex() {
 	object_position = VERTEX;
@@ -113,23 +118,49 @@ void fragment() {
 	color = mix(color, color * vec3(0.38, 0.52, 0.42), tide);
 	color *= mix(1.0, smoothstep(-0.35, 0.45, p.y) * 0.55 + 0.45, vertical);
 
+	// Baked by the models: shade in the folds (red), rubbed edges (green).
+	float rubbed = (1.0 - COLOR.g) * smoothstep(0.25, 0.6, fine + texture(grunge_map, uv * 1.9).r * 0.5 - 0.2);
+	color = mix(color, color * 1.7 + 0.035, rubbed * 0.7);
+	color *= mix(0.42, 1.0, COLOR.r);
+
 	float puddle = smoothstep(0.52, 0.60, macro * 0.75 + fine * 0.25 + (wet - 0.5) * 0.35) * smoothstep(0.93, 0.99, n.y) * step(0.05, wet);
 	float roughness = clamp(orm.g * roughness_scale * mix(1.0, 0.5, wet * max(1.0 - vertical, tide)), 0.05, 1.0);
 	color *= mix(1.0, 0.42, puddle);
-	roughness = mix(roughness, 0.05, puddle);
+	roughness = mix(roughness * mix(1.0, 0.75, rubbed), 0.05, puddle);
+	if (rain > 0.0 && vertical > 0.0) {
+		// Runnels down the walls, each at its own pace.
+		vec2 run = vec2(uv.x * 9.0 + fine * 1.6, uv.y * 0.55);
+		float lane = fract(sin(floor(run.x) * 91.7) * 4375.5);
+		float drop = smoothstep(0.86, 1.0, fract(-run.y * (0.6 + lane) + TIME * (0.18 + lane * 0.30) + lane * 7.0));
+		float trail = smoothstep(0.42, 0.0, abs(fract(run.x) - 0.5)) * vertical * rain * step(0.45, lane);
+		color *= 1.0 - trail * 0.35;
+		roughness = mix(roughness, 0.12, trail * (0.35 + drop * 0.65));
+		bump.x += (fract(run.x) - 0.5) * trail * (0.6 + drop * 2.0);
+	}
 	bump *= normal_strength * mix(1.0, 0.06, puddle);
 	bump += ripples(p.xz) * puddle * rain * 0.35;
+
+	float drift = 0.0;
+	if (snow > 0.0) {
+		// Fills the hollows first, melts at the foot of the puddles.
+		drift = smoothstep(0.30, 0.62, n.y + (macro - 0.5) * 0.45 + (fine - 0.5) * 0.55 + (grain_at(uv) - 0.5) * 0.5 + (snow - 0.8) * 0.8) * step(0.02, n.y);
+		drift *= 1.0 - puddle * 0.8;
+		float grit = texture(grunge_map, uv * 3.1).r;
+		color = mix(color, vec3(0.42, 0.47, 0.55) * (0.72 + grit * 0.42), drift);
+		roughness = mix(roughness, 0.75, drift);
+		bump = mix(bump, vec2(fine - 0.5, macro - 0.5) * 0.35, drift);
+	}
 
 	vec3 shaded = normalize(n + along_u * bump.x - along_v * bump.y);
 	NORMAL = normalize((VIEW_MATRIX * MODEL_MATRIX * vec4(shaded, 0.0)).xyz);
 	ALBEDO = color;
-	AO = orm.r;
+	AO = orm.r * COLOR.r;
 	AO_LIGHT_AFFECT = 0.4;
 	ROUGHNESS = roughness;
 	BACKLIGHT = translucency * color * mix(0.7, 1.4, fine);
 	// What went in beside the lit side comes out softened around the edge.
 	float rim = 1.0 - clamp(dot(NORMAL, VIEW), 0.0, 1.0);
-	METALLIC = metal * mix(1.0, 0.0, puddle);
+	METALLIC = metal * (1.0 - puddle) * (1.0 - drift);
 	SPECULAR = mix(0.45, 0.7, puddle);
 	EMISSION = vein_glow * vein * (0.65 + 0.35 * sin(TIME * 2.1 + p.y * 1.4 + p.z * 0.6)) + color * self_light + translucency * color * rim * rim * 0.22;
 

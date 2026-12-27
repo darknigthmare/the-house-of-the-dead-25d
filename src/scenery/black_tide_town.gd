@@ -30,7 +30,11 @@ func skirting(half: float, material: String, end: float, levels: Array, thick: f
 
 
 func column(at: Vector3, height: float, radius: float = 0.34, material: String = "ashlar") -> void:
-	lathe(material, at, [Vector2(radius * 1.6, 0), Vector2(radius * 1.6, 0.25), Vector2(radius * 1.15, 0.45), Vector2(radius, 0.6), Vector2(radius * 0.88, height - 0.7), Vector2(radius * 1.2, height - 0.55), Vector2(radius * 1.7, height - 0.1), Vector2(radius * 1.7, height)], Vector3.ZERO, 14)
+	var wide := radius / 0.36
+	var swap := {"ashlar": material}
+	model("column_base", at, Vector3.ZERO, Vector3.ONE * wide, swap)
+	model("column_shaft", at + Vector3(0, 0.5 * wide, 0), Vector3.ZERO, Vector3(wide, height - 1.15 * wide, wide), swap)
+	model("column_head", at + Vector3(0, height, 0), Vector3.ZERO, Vector3.ONE * wide, swap)
 
 
 func chandelier(at: Vector3, radius: float = 1.0, energy: float = 3.6) -> void:
@@ -47,65 +51,29 @@ func chandelier(at: Vector3, radius: float = 1.0, energy: float = 3.6) -> void:
 
 
 func chair(material: String = "wood") -> void:
-	box(material, Vector3(0, 0.46, 0), Vector3(0.46, 0.06, 0.46))
-	box(material, Vector3(0, 0.86, -0.21), Vector3(0.44, 0.5, 0.05), Vector3(-6, 0, 0))
-	for x: float in [-0.19, 0.19]:
-		for z: float in [-0.19, 0.19]:
-			box(material, Vector3(x, 0.22, z), Vector3(0.05, 0.44, 0.05))
+	model("chair", Vector3.ZERO, Vector3.ZERO, Vector3.ONE, {"wood": material})
 
 
 func dining_table(cloth: bool = true) -> void:
-	lathe("wood", Vector3.ZERO, [Vector2(0.4, 0), Vector2(0.09, 0.12), Vector2(0.09, 0.7), Vector2(0.8, 0.74), Vector2(0.8, 0.8), Vector2(0.001, 0.8)], Vector3.ZERO, 18)
+	model("table_round")
 	if cloth:
-		lathe("cloth", Vector3.ZERO, [Vector2(0.9, 0.42), Vector2(0.86, 0.8), Vector2(0.001, 0.83)], Vector3.ZERO, 12)
+		model("table_cloth")
 	for index in 3:
 		place(Vector3(0, 0, 1.05).rotated(Vector3.UP, TAU * index / 3.0 + 0.5), rad_to_deg(TAU * index / 3.0 + 0.5) + rng.randf_range(-20, 20), chair)
-	post("glass", Vector3(0.2, 0.83, 0.1), 0.05, 0.3, 0.02)
-	lathe("paint_white", Vector3(-0.25, 0.83, 0.2), [Vector2(0.001, 0), Vector2(0.17, 0.03)], Vector3.ZERO, 12)
+	lathe("glass", Vector3(0.2, 0.775, 0.1), [Vector2(0.042, 0), Vector2(0.045, 0.02), Vector2(0.045, 0.17), Vector2(0.016, 0.24), Vector2(0.016, 0.31), Vector2(0.020, 0.315)], Vector3.ZERO, 18, true)
+	lathe("ceramic", Vector3(-0.25, 0.775, 0.2), [Vector2(0.001, 0.008), Vector2(0.09, 0.008), Vector2(0.10, 0.02), Vector2(0.15, 0.03), Vector2(0.148, 0.024), Vector2(0.09, 0.0)], Vector3.ZERO, 28)
 
 
-func shelving(width: float, height: float, stock: Array, material: String = "wood") -> void:
-	for side: float in [-1.0, 1.0]:
-		box(material, Vector3(side * width * 0.5, height * 0.5, 0), Vector3(0.08, height, 0.5))
-	var level := 0.12
-	while level < height:
-		box(material, Vector3(0, level, 0), Vector3(width, 0.06, 0.5))
-		var x := -width * 0.5 + 0.2
-		while x < width * 0.5 - 0.15:
-			if rng.randf() < 0.8:
-				var tall := rng.randf_range(0.16, 0.42)
-				if rng.randf() < 0.5:
-					box(stock[rng.randi() % stock.size()], Vector3(x, level + tall * 0.5 + 0.03, 0.02), Vector3(0.24, tall, 0.3))
-				else:
-					post(stock[rng.randi() % stock.size()], Vector3(x, level + 0.03, 0.05), 0.1, tall, -1.0, Vector3.ZERO, 9)
-			x += rng.randf_range(0.26, 0.4)
-		level += 0.62
+func shelving(width: float, height: float, metal: bool = false) -> void:
+	model("shelf_lab" if metal else "shelf_store", Vector3.ZERO, Vector3.ZERO, Vector3(width / (3.6 if metal else 3.4), height / (2.6 if metal else 3.0), 1.0))
 
 
 func gravestone(kind: int) -> void:
-	match kind % 4:
-		0:
-			box("stone", Vector3(0, 0.55, 0), Vector3(0.75, 1.1, 0.16))
-			post("stone", Vector3(0, 1.1, -0.08), 0.375, 0.16, -1.0, Vector3(90, 0, 0), 16)
-		1:
-			box("ashlar", Vector3(0, 0.2, 0), Vector3(0.9, 0.4, 0.6))
-			box("ashlar", Vector3(0, 1.05, 0), Vector3(0.18, 1.5, 0.16))
-			box("ashlar", Vector3(0, 1.35, 0), Vector3(0.85, 0.18, 0.16))
-			ring("ashlar", Vector3(0, 1.35, 0), 0.3, 0.05, Vector3(90, 0, 0), 16)
-		2:
-			box("stone", Vector3(0, 0.3, -0.6), Vector3(1.0, 0.6, 2.0))
-			box("ashlar", Vector3(0, 0.66, -0.6), Vector3(1.15, 0.12, 2.15), Vector3(0, 5, 0))
-		_:
-			lathe("stone", Vector3.ZERO, [Vector2(0.45, 0), Vector2(0.45, 0.4), Vector2(0.3, 0.45), Vector2(0.2, 2.0), Vector2(0.001, 2.35)], Vector3(0, 45, 0), 4)
+	model(["grave_round", "grave_cross", "grave_tomb", "grave_obelisk"][kind % 4], Vector3.ZERO, Vector3(rng.randf_range(-3, 3), rng.randf_range(-6, 6), rng.randf_range(-3, 3)))
 
 
 func dead_tree(height: float) -> void:
-	var trunk := [Vector3.ZERO, Vector3(0.15, height * 0.3, 0.1), Vector3(-0.1, height * 0.55, 0), Vector3(0.25, height * 0.8, -0.1)]
-	tube("timber", trunk, height * 0.05, height * 0.022, 4, 8)
-	for index in 9:
-		var from := (trunk[2] as Vector3).lerp(trunk[3], index / 8.0) if index > 3 else (trunk[1] as Vector3).lerp(trunk[2], index / 3.0)
-		var out := Vector3(0, 0, 1).rotated(Vector3.UP, index * 2.4)
-		tube("timber", [from, from + out * height * 0.16 + Vector3(0, height * 0.09, 0), from + out * height * 0.3 + Vector3(0, height * 0.08, 0), from + out * height * 0.38 + Vector3(0, height * 0.2, 0)], height * 0.017, 0.012, 3, 5)
+	model(["tree_a", "tree_b"][rng.randi() % 2], Vector3.ZERO, Vector3(0, rng.randf_range(0, 360), 0), Vector3.ONE * height)
 
 
 func container(color: String) -> void:
@@ -148,7 +116,7 @@ func bt_customs_house() -> void:
 			column(Vector3(side * 6.3, 0, z), 6.2, 0.36, "ashlar")
 			box("timber", Vector3(0, 6.05, z), Vector3(14.4, 0.4, 0.45))
 			if index < 4:
-				place(Vector3(side * 6.75, 0, z - 3.2), -side * 90.0, shelving.bind(4.6, 3.4, ["paint_red", "cloth", "brass", "oilskin", "wood"]))
+				place(Vector3(side * 6.75, 0, z - 3.2), -side * 90.0, shelving.bind(4.6, 3.4))
 				if side > 0.0:
 					shaft(Vector3(6.9, 5.3, z - 3.2), Vector3(-1.5, 0.1, z - 5.4), 1.6, 3.0, "#cfd8d0", 0.13)
 				place(Vector3(side * 7.0, 4.75, z - 3.2), -side * 90.0, window.bind(Vector3.ZERO, Vector2(2.2, 1.5), false, "timber"))
@@ -722,7 +690,7 @@ func bt_tram_depot() -> void:
 			tube("iron", [Vector3(0, 3.3, 0), Vector3(0, 5.5, -2.6)], 0.03, -1.0, 1, 5)
 		)
 	for side: float in [-1.0, 1.0]:
-		place(Vector3(side * 8.2, 0, -16.0), -side * 90.0, shelving.bind(4.4, 2.8, ["rust", "brass", "paint_red", "iron"], "iron"))
+		place(Vector3(side * 8.2, 0, -16.0), -side * 90.0, shelving.bind(4.4, 2.8, true))
 		for z: float in [-15.0, -17.0]:
 			ring("rust", Vector3(side * 4.4, 0.45, z), 0.42, 0.1, Vector3(90, side * 30.0, 0), 18)
 	_round_window(Vector3(0, 5.2, -20.3), 1.3, "#e6f0d8", 1.4, "rust")

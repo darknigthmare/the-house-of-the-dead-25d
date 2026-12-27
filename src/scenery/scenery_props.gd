@@ -70,10 +70,8 @@ func door_way(at: Vector3, trim: String = "wood") -> void:
 
 
 func street_lamp(energy: float = 3.4, color: String = WARM) -> void:
-	lathe("iron", Vector3.ZERO, [Vector2(0.001, 0), Vector2(0.24, 0), Vector2(0.24, 0.12), Vector2(0.15, 0.3), Vector2(0.17, 0.5), Vector2(0.075, 0.62), Vector2(0.055, 3.3), Vector2(0.1, 3.36), Vector2(0.05, 3.45)], Vector3.ZERO, 10)
-	tube("iron", [Vector3(0, 3.3, 0), Vector3(0, 3.75, 0.12), Vector3(0, 3.82, 0.5), Vector3(0, 3.6, 0.72)], 0.035)
-	lathe("iron", Vector3(0, 3.42, 0.72), [Vector2(0.22, 0.0), Vector2(0.17, 0.16), Vector2(0.04, 0.24)], Vector3.ZERO, 8)
-	lamp(Vector3(0, 3.32, 0.72), color, energy, 10.0)
+	model("street_lamp", Vector3.ZERO, Vector3.ZERO, Vector3.ONE, {"lampglass": "frosted:%s:1.1" % color})
+	lamp(Vector3(0, 3.72, 0), color, energy, 10.0, 0.13)
 
 
 func bollard() -> void:
@@ -83,20 +81,11 @@ func bollard() -> void:
 
 
 func crate(size: float = 0.8) -> void:
-	box("wood", Vector3(0, size * 0.5, 0), Vector3.ONE * size * 0.93)
-	for x: float in [-1.0, 1.0]:
-		for y: float in [0.06, 0.94]:
-			box("timber", Vector3(0, y * size, x * size * 0.47), Vector3(size, 0.1 * size, 0.07 * size))
-			box("timber", Vector3(x * size * 0.47, y * size, 0), Vector3(0.07 * size, 0.1 * size, size))
-		for z: float in [-1.0, 1.0]:
-			box("timber", Vector3(x * size * 0.46, size * 0.5, z * size * 0.46), Vector3(0.12 * size, size, 0.12 * size))
-	box("timber", Vector3(0, size * 0.5, size * 0.475), Vector3(0.1 * size, size * 1.15, 0.05 * size), Vector3(0, 0, 43))
+	model("crate", Vector3.ZERO, Vector3.ZERO, Vector3.ONE * size)
 
 
 func barrel(material: String = "wood") -> void:
-	lathe(material, Vector3.ZERO, [Vector2(0.001, 0.03), Vector2(0.27, 0.03), Vector2(0.29, 0.0), Vector2(0.36, 0.3), Vector2(0.37, 0.48), Vector2(0.36, 0.66), Vector2(0.29, 0.96), Vector2(0.27, 0.93), Vector2(0.001, 0.93)], Vector3.ZERO, 14)
-	for hoop: Vector2 in [Vector2(0.325, 0.13), Vector2(0.372, 0.36), Vector2(0.372, 0.6), Vector2(0.325, 0.83)]:
-		ring("iron", Vector3(0, hoop.y, 0), hoop.x, 0.018, Vector3.ZERO, 14)
+	model("barrel" if material == "wood" else "drum", Vector3.ZERO, Vector3(0, rng.randf_range(0, 360), 0), Vector3.ONE, {"flaked": "flaked" if material == "paint" else material})
 
 
 func cargo(count: int) -> void:
@@ -334,35 +323,15 @@ func chain(a: Vector3, b: Vector3, sag: float, link: float = 0.16) -> void:
 
 
 func tank(color: String = "#58e0b0") -> void:
-	lathe("plate", Vector3.ZERO, [Vector2(0.001, 0), Vector2(0.85, 0), Vector2(0.85, 0.5), Vector2(0.68, 0.6)], Vector3.ZERO, 18)
-	lathe("liquid:%s:1.0" % color, Vector3(0, 0.6, 0), [Vector2(0.58, 0), Vector2(0.58, 2.2)], Vector3.ZERO, 18)
-	lathe("plate", Vector3(0, 2.8, 0), [Vector2(0.68, 0), Vector2(0.85, 0.1), Vector2(0.8, 0.45), Vector2(0.4, 0.7), Vector2(0.001, 0.7)], Vector3.ZERO, 18)
-	for index in 5:
-		var angle := TAU * index / 5.0 + 0.3
-		box("iron", Vector3(sin(angle) * 0.66, 1.7, cos(angle) * 0.66), Vector3(0.08, 2.3, 0.08))
-	coral_tree(Vector3(0, 0.6, 0.5), 1.5)
+	model("tank")
+	lathe("liquid:%s:1.0" % color, Vector3(0, 0.6, 0), [Vector2(0.58, 0), Vector2(0.58, 2.2)], Vector3.ZERO, 28, true, true)
 	halo(Vector3(0, 1.7, 0.6), color, 4.2, 0.35)
-	pipe([Vector3(0, 3.4, 0), Vector3(0, 5.4, 0)], 0.14)
 
 
 # --- Interiors ---------------------------------------------------------------
 
 func bookcase(width: float = 2.4, height: float = 3.2) -> void:
-	box("panel", Vector3(0, height * 0.5, -0.2), Vector3(width, height, 0.1))
-	for side: float in [-1.0, 1.0]:
-		box("panel", Vector3(side * width * 0.5, height * 0.5, 0), Vector3(0.12, height, 0.5))
-	box("panel", Vector3(0, height, 0.03), Vector3(width + 0.3, 0.16, 0.62))
-	box("panel", Vector3(0, 0.1, 0.03), Vector3(width + 0.2, 0.2, 0.58))
-	for shelf in int(height / 0.55):
-		var y := 0.22 + shelf * 0.55
-		box("panel", Vector3(0, y, 0), Vector3(width, 0.06, 0.46))
-		var x := -width * 0.5 + 0.12
-		while x < width * 0.5 - 0.18:
-			var thick := snappedf(rng.randf_range(0.04, 0.1), 0.02)
-			if rng.randf() < 0.86:
-				var tall := snappedf(rng.randf_range(0.28, 0.42), 0.04)
-				box(["carpet", "timber", "oilskin", "weed", "wood"][rng.randi() % 5], Vector3(x + thick * 0.5, y + 0.03 + tall * 0.5, 0.02), Vector3(thick, tall, 0.28), Vector3(0, 0, rng.randf_range(-2, 7) if rng.randf() < 0.3 else 0.0))
-			x += thick + 0.012
+	model("bookcase", Vector3.ZERO, Vector3.ZERO, Vector3(width / 3.2, height / 3.6, 1.0))
 
 
 func table(width: float = 2.2, depth: float = 1.1, material: String = "wood") -> void:
@@ -402,16 +371,7 @@ func great_lens(radius: float, energy: float = 4.0) -> void:
 
 
 func bed() -> void:
-	for x: float in [-1.0, 1.0]:
-		for z: float in [-1.0, 1.0]:
-			post("paint_white", Vector3(x * 0.48, 0, z * 1.0), 0.03, 1.15 if z < 0.0 else 0.85, -1.0, Vector3.ZERO, 6)
-	for end: float in [-1.0, 1.0]:
-		for bar in 5:
-			tube("paint_white", [Vector3(-0.4 + bar * 0.2, 0.45, end), Vector3(-0.4 + bar * 0.2, 0.8, end)], 0.015)
-		tube("paint_white", [Vector3(-0.48, 0.82, end), Vector3(0.48, 0.82, end)], 0.025)
-	box("cloth", Vector3(0, 0.52, 0), Vector3(0.94, 0.2, 1.95))
-	ball("cloth", Vector3(0, 0.68, -0.72), Vector3(0.7, 0.2, 0.4))
-	sheet("cloth", Vector3(-0.5, 0.65, 0.9), Vector3(-0.5, 0.65, -0.3), Vector3(-0.56, 0.12, 0.8), Vector3(-0.58, 0.3, -0.2), Vector3.ZERO, 0.03)
+	model("bed")
 
 
 # --- Living things -----------------------------------------------------------

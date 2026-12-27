@@ -337,7 +337,7 @@ func bt_specimen_lab() -> void:
 		for index in 6:
 			var z := 11.0 - index * 5.2
 			place(Vector3(side * 6.2, 0, z), 0, tank.bind(["#58e0b0", "#6fb8ff", "#58e0b0", "#ff8aa0", "#58e0b0", "#ffd08a"][(index + int(side > 0.0) * 2) % 6]), 1.25)
-			place(Vector3(side * 7.4, 0, z - 2.6), -side * 90.0, shelving.bind(1.7, 2.9, ["glass", "brass", "paint_white", "glass"], "plate"))
+			place(Vector3(side * 7.4, 0, z - 2.6), -side * 90.0, shelving.bind(1.7, 2.9, true))
 			if index % 2 == int(side > 0.0) and index < 5:
 				place(Vector3(side * 4.3, 0, z - 2.4), 90, func() -> void:
 					box("plate", Vector3(0, 0.86, 0), Vector3(2.1, 0.08, 0.9))

@@ -57,6 +57,8 @@ func _run() -> void:
 	for weapon: String in Arsenal.WEAPONS:
 		if weapon != "none":
 			await _magazine(weapon)
+	_set_models()
+	_weather()
 	await _arcade_unchanged()
 	await _spread()
 	await _skins()
@@ -184,3 +186,42 @@ func _skins() -> void:
 	game.wear_skin(plain, "gold")
 	check(int(plain.get_meta("score")) == score * 2, "a special creature is worth double")
 	game.queue_free()
+
+
+# Names the sets give when they place a model; the kit has no surface for them.
+const SWAPPED := ["awning", "barlight", "body", "coldpane", "glow", "grip", "headlight", "lacquer", "lampglass", "pane", "screen", "shellseat", "taillight", "trim", "vendbody"]
+
+
+func _set_models() -> void:
+	var asked := RegEx.create_from_string("model\\(\\[?((?:\"[a-z_]+\"(?:, )?)+)")
+	for script: String in ["black_tide_sets", "black_tide_station", "black_tide_town", "saga_sets", "scenery_props"]:
+		for found: RegExMatch in asked.search_all(FileAccess.get_file_as_string("res://src/scenery/%s.gd" % script)):
+			for id: String in found.get_string(1).replace("\"", "").replace(" ", "").split(",", false):
+				check(ResourceLoader.exists(SagaSets.MODELS % id), "model %s exists" % id)
+	for file: String in DirAccess.get_files_at("res://assets/models"):
+		if file.ends_with(".import"):
+			var id := file.get_slice(".", 0)
+			var shapes := SagaSets._model_shapes(id)
+			var triangles := 0
+			for material: String in shapes:
+				triangles += (shapes[material][0] as PackedVector3Array).size() / 3
+				check(SagaSets.SURFACES.has(material) or material in SWAPPED or material.begins_with("light:"), "%s: material %s is known" % [id, material])
+			check(triangles > 100 and triangles < 50000, "%s has a reasonable weight (%d)" % [id, triangles])
+
+
+func _weather() -> void:
+	for mood: String in SagaSets.WEATHER:
+		check(SagaSets.MOODS[mood][1] and SagaSets.DRIFTS.has(SagaSets.WEATHER[mood]), "weather of %s" % mood)
+	var plan := {"shell": "yard", "mood": "night", "floor": "rock", "inside": "stone", "weather": "snow"}
+	var place := SagaSets.new()
+	place.build("weather_test", plan)
+	root.add_child(place)
+	check(place.drifting != null and place.rainfall == null, "snow replaces rain")
+	check(is_equal_approx((SagaSets.surface("rock") as ShaderMaterial).get_shader_parameter("snow"), 0.85), "snow settles")
+	place.free()
+	place = SagaSets.new()
+	place.build("weather_test", {"shell": "yard", "mood": "night", "floor": "rock", "inside": "stone", "rain": 0.7})
+	root.add_child(place)
+	check(place.drifting == null and place.rainfall != null, "rain falls alone")
+	check(is_zero_approx((SagaSets.surface("rock") as ShaderMaterial).get_shader_parameter("snow")), "snow is gone in the next place")
+	place.free()

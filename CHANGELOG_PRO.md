@@ -1,5 +1,14 @@
 # Professional Changelog
 
+## Unreleased — modelled props, landmarks, weather and textures
+
+- **Models made in Blender** replace the assemblies of boxes: 7 weapons with a gloved hand and sleeve, about 60 props (vehicles, statues, armour, furniture, machines, plants, trees, stalls, laboratory) and landmarks (cathedral, clock tower, mansion, glass tower, city blocks). Sources are Python scripts in `tools/blender`; the results are the GLB files of `assets/models`, with baked occlusion and edge wear. No external asset or paid service was used.
+- **Ten computed texture sets** (bark, marble, cloth, leather, gunmetal, flaking paint, straw, cardboard, leaf, meat), from `tools/blender/textures.py`.
+- **Weather per place**: snow that settles on what faces the sky, ash, embers, wind-blown leaves and spores, beside the existing rain, which now runs down the walls.
+- **Lens**: raindrops that bend the picture (never in the middle), slight colour fringe, soft corners and film grain. It belongs to `Advanced rendering` and stops with it.
+- Animated flames replace the spiky cones of fires, wrecks and braziers. Billboards show faded prints.
+- `tests/test_arsenal.gd` checks that every model exists, that its materials are known and that its weight is bounded, and that weather changes between places. `build/web` has not been re-exported.
+
 ## Unreleased — god rays, atmosphere, instancing and sprays
 
 - **God rays**: the volumetric pass walks the screen toward the moon or the lit window of a room and counts how much of it is in view, so towers, trees and creatures cut real shafts.

@@ -2,7 +2,7 @@ extends Node
 
 ## What the compatibility renderer does not offer: planar reflections on wet
 ## ground and water, volumetric fog around the lamps, and the shared values that
-## feed the caustics. One rig serves whichever place is on show.
+## feed the caustics. Last comes the lens, under the interface. One rig serves whichever place is on show.
 
 const LAMPS := 8
 const HIDDEN_FROM_MIRROR := 2
@@ -19,6 +19,7 @@ var camera: Camera3D
 var mirrors: Array[SubViewport] = []
 var turn: int = 0
 var fog: MeshInstance3D
+var lens: ColorRect
 var level: float = 0.0
 var slow_time: float = 0.0
 
@@ -50,6 +51,16 @@ func _ready() -> void:
 	fog.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	fog.position.z = -1.0
 	camera.add_child(fog)
+	var glass := CanvasLayer.new()
+	glass.layer = -1
+	lens = ColorRect.new()
+	lens.set_anchors_preset(Control.PRESET_FULL_RECT)
+	lens.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var material := ShaderMaterial.new()
+	material.shader = preload("res://src/scenery/shaders/lens.gdshader")
+	lens.material = material
+	glass.add_child(lens)
+	add_child(glass)
 
 
 func _exit_tree() -> void:
@@ -98,6 +109,7 @@ func show_place(place: Node3D) -> void:
 	material.set_shader_parameter("lamp_place", places)
 	material.set_shader_parameter("lamp_color", colors)
 	fog.material_override = material
+	(lens.material as ShaderMaterial).set_shader_parameter("rain", maxf(place._rain, 0.0))
 
 
 func _process(delta: float) -> void:
