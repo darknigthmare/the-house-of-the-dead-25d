@@ -1,5 +1,33 @@
 # Professional Changelog
 
+## Unreleased — continuous motion, score, lighter package and first original arena
+
+- **Creatures move between their drawn poses**: `tools/motion/fields.py` measures how the drawing travels from each pose to every other one (75 sheets), and the actor shader blends the two along that path, with breathing on top. These are computed in-betweens: they do not count as authored V3 clips, whose number is unchanged.
+- **Recorded score**: an exploration theme and a boss theme for each of the 8 campaigns, 9 places and weathers, thunder after each flash, a shot for every weapon, reloads, and groans, snarls and deaths of the creatures. All of it is synthesised by `tools/audio/compose.py`, without samples or quotation of an existing score. The radio still uses its non-verbal placeholders. A limiter on the master bus prevents clipping.
+- **Lighter package**: lossy imports for Dossier Curien, Black Tide, arcade sprites and set materials (`scripts/optimize_texture_imports.mjs`). The source PNG files are untouched. Prop materials gain mipmaps.
+- **Graphics quality** (light, normal, full) replaces the advanced rendering switch, whose saved value is kept, and the options can show the frame rate.
+- **Condemned AMS post**, 34th arena of Dossier Curien and first stage of the original extension, rendered in three planes from the 3D kit by `tools/arena/render_planes.gd`. Its fighters are not drawn yet.
+- `build/web` has not been re-exported.
+
+## Unreleased — modelled props, landmarks, weather and textures
+
+- **Models made in Blender** replace the assemblies of boxes: 7 weapons with a gloved hand and sleeve, about 60 props (vehicles, statues, armour, furniture, machines, plants, trees, stalls, laboratory) and landmarks (cathedral, clock tower, mansion, glass tower, city blocks). Sources are Python scripts in `tools/blender`; the results are the GLB files of `assets/models`, with baked occlusion and edge wear. No external asset or paid service was used.
+- **Ten computed texture sets** (bark, marble, cloth, leather, gunmetal, flaking paint, straw, cardboard, leaf, meat), from `tools/blender/textures.py`.
+- **Weather per place**: snow that settles on what faces the sky, ash, embers, wind-blown leaves and spores, beside the existing rain, which now runs down the walls.
+- **Lens**: raindrops that bend the picture (never in the middle), slight colour fringe, soft corners and film grain. It belongs to `Advanced rendering` and stops with it.
+- Animated flames replace the spiky cones of fires, wrecks and braziers. Billboards show faded prints.
+- `tests/test_arsenal.gd` checks that every model exists, that its materials are known and that its weight is bounded, and that weather changes between places. `build/web` has not been re-exported.
+
+## Unreleased — god rays, atmosphere, instancing and sprays
+
+- **God rays**: the volumetric pass walks the screen toward the moon or the lit window of a room and counts how much of it is in view, so towers, trees and creatures cut real shafts.
+- **Atmospheric scattering**: Rayleigh and Mie single scattering in the sky and in the haze between near and far, shared by `atmosphere.gdshaderinc`.
+- **GPU instancing**: grass that sways, gravel and debris are drawn as MultiMesh, up to about 3,600 tufts in one draw call.
+- **Subsurface scattering on the sets**: light goes through flesh, plants, petals, marble, bone and cloth. Characters already had it.
+- **Particle sprays**: blood, sparks and dust on hits (following the blood setting), raindrops bursting on the ground, spray on rough water, dust in lamplight.
+- Already present and kept: albedo maps, shadow mapping, ACES filmic tone mapping.
+- God rays and haze belong to `Advanced rendering`: they stop with it, by option or on a slow machine. `build/web` has not been re-exported.
+
 ## Unreleased — armoury, special skins and lighting
 
 - **Six side weapons** next to the service pistol: magnum, pump shotgun, SMG (hold to fire), crossbow (pierces), grenade launcher and thunder coil. Each has its own magazine, rate, damage, sound and 3D model; spare magazines are limited, restored every act, and medals give one more. Draw with E or the wheel (player 2: H, pad: Y). Default is none, which leaves the arcade rules untouched.

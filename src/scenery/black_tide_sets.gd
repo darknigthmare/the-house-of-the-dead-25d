@@ -14,28 +14,73 @@ const SKIES := {
 
 var environment: Environment
 var rainfall: CPUParticles3D
+var splashes: CPUParticles3D
+var drifting: CPUParticles3D
+var drift_kind: String = ""
+var by_the_sea: bool = false
 var _rain: float = -1.0
+var _snow: float = 0.0
 
 
 func build(node_id: String, _place_plan: Dictionary = {}) -> void:
 	name = "Scenery_%s" % node_id
 	rng.seed = hash(node_id)
 	call(node_id)
+	# The lane is flat and dry wherever no water covers it.
+	if mirror_level < -0.3 or mirror_level > 0.3 or caustic_zone == Vector4.ZERO:
+		_litter(4.2, -15.0, 220, "#23211e", "#57524a")
 	commit()
+
+
+## The lit window that throws god rays into a room.
+func _ray_window(at: Vector3, radius: float, color: String) -> void:
+	if not ray_open:
+		var centre := _xf * at
+		ray_source = Vector4(centre.x, centre.y, centre.z, radius)
+		ray_color = Color(color)
+
+
+## Gravel and chips, thicker away from the middle of the lane.
+func _litter(reach: float, far: float, count: int, low: String, high: String, size: float = 0.055) -> void:
+	var rows: Array = []
+	for index in count:
+		var x := (1.0 - pow(rng.randf(), 1.8)) * reach * (1.0 if index % 2 else -1.0)
+		var turn := Basis.from_euler(Vector3(rng.randf_range(-0.4, 0.4), rng.randf() * TAU, rng.randf_range(-0.4, 0.4)))
+		rows.append([Transform3D(turn.scaled(Vector3.ONE * size * rng.randf_range(0.4, 2.0)), Vector3(x, 0.004, rng.randf_range(far, 11.0))), rng.randf()])
+	scatter(chip_mesh(), {"low": Color(low), "high": Color(high), "height": 0.4}, rows)
+
+
+func _grass(from: float, reach: float, far: float, count: int, low: String, high: String, tall_blades: float) -> void:
+	var rows: Array = []
+	var patches := FastNoiseLite.new()
+	patches.seed = rng.randi() % 1000
+	patches.frequency = 0.22
+	for index in count:
+		var x := lerpf(from, reach, sqrt(rng.randf())) * (1.0 if index % 2 else -1.0)
+		var z := rng.randf_range(far, 12.0)
+		# It grows in patches.
+		var thick := patches.get_noise_2d(x, z) + 0.35
+		if thick > 0.0:
+			var high_blade := tall_blades * rng.randf_range(0.45, 1.1) * clampf(thick * 1.6, 0.4, 1.2)
+			rows.append([Transform3D(Basis(Vector3.UP, rng.randf() * TAU).scaled(Vector3(1.0, high_blade, 1.0)), Vector3(x, -0.01, z)), rng.randf()])
+	scatter(grass_mesh(), {"low": Color(low), "high": Color(high), "sway": 0.06, "translucency": Vector3(0.35, 0.5, 0.12)}, rows)
 
 
 # Sets are built ahead of time: shared rain only changes when one is entered.
 func _enter_tree() -> void:
 	if _rain >= 0.0:
-		set_rain(_rain)
+		set_weather(_rain, _snow)
 
 
 ## Keeps the rain ahead of the walker; `clear` metres stay dry (a roof overhead).
 func follow(camera: Camera3D, clear: float) -> void:
+	var ahead := -camera.global_basis.z
+	var at := camera.global_position + Vector3(ahead.x, 0, ahead.z).normalized() * (clear + 9.0)
+	if drifting != null:
+		drifting.global_position = Vector3(at.x, 3.4, at.z)
 	if rainfall != null:
-		var ahead := -camera.global_basis.z
-		var at := camera.global_position + Vector3(ahead.x, 0, ahead.z).normalized() * (clear + 9.0)
 		rainfall.global_position = Vector3(at.x, 9.0, at.z)
+		splashes.global_position = Vector3(at.x, 0.03, at.z)
 
 
 func _sky_tone(id: String) -> Dictionary:
@@ -79,6 +124,17 @@ func _mood(sky_id: String, outdoors: bool, fog: Color, density: float, ambient: 
 	var world := WorldEnvironment.new()
 	world.environment = environment
 	add_child(world)
+	ray_open = outdoors
+	ray_color = tone.moon
+	if outdoors:
+		ray_source = Vector4(tone.at.x, tone.at.y, tone.at.z, 0.55)
+	else:
+		# Dust that hangs in the lamplight.
+		spray(Vector3(0, 2.0, -3.0), Vector3(5.0, 1.8, 10.0), {
+			"amount": 70, "lifetime": 9.0, "direction": Vector3(0.4, 0.3, 0.2), "spread": 180.0, "gravity": Vector3.ZERO,
+			"initial_velocity_min": 0.03, "initial_velocity_max": 0.14, "scale_amount_min": 0.4, "scale_amount_max": 1.4,
+			"color": Color(ambient.lightened(0.4), 0.30), "size": 0.028,
+		})
 	if key > 0.0:
 		var moon := DirectionalLight3D.new()
 		moon.light_color = tone.moon
@@ -116,6 +172,43 @@ func _mood(sky_id: String, outdoors: bool, fog: Color, density: float, ambient: 
 	_rain = rain
 
 
+## What the air carries, beside rain: kind -> settings of the cloud.
+const DRIFTS := {
+	"snow": {"amount": 700, "speed": 1.25, "way": Vector3(0.35, -1, 0.1), "size": 0.055, "shape": 0, "sway": 0.22, "color": Color(0.90, 0.95, 1.0, 0.85)},
+	"ash": {"amount": 300, "speed": 0.55, "way": Vector3(0.5, -1, 0.2), "size": 0.06, "shape": 2, "sway": 0.35, "color": Color(0.46, 0.44, 0.41, 0.85)},
+	"embers": {"amount": 130, "speed": 0.85, "way": Vector3(0.6, 1, 0.1), "size": 0.034, "shape": 0, "sway": 0.45, "color": Color(4.2, 1.35, 0.30, 0.95)},
+	"leaves": {"amount": 150, "speed": 1.7, "way": Vector3(1.0, -0.42, 0.25), "size": 0.16, "shape": 1, "sway": 0.40, "color": Color(0.46, 0.27, 0.10, 1.0)},
+	"spores": {"amount": 200, "speed": 0.22, "way": Vector3(0.4, 0.5, 0.2), "size": 0.05, "shape": 0, "sway": 0.50, "color": Color(0.75, 1.5, 0.45, 0.70)},
+}
+
+
+func _drift(kind: String) -> void:
+	drift_kind = kind
+	var look := DRIFTS[kind] as Dictionary
+	drifting = CPUParticles3D.new()
+	drifting.amount = look.amount
+	drifting.lifetime = 5.0
+	drifting.preprocess = 5.0
+	drifting.position = Vector3(0, 3.4, -4)
+	drifting.emission_shape = CPUParticles3D.EMISSION_SHAPE_BOX
+	drifting.emission_box_extents = Vector3(9, 3.6, 9)
+	drifting.direction = look.way
+	drifting.spread = 14.0
+	drifting.gravity = Vector3.ZERO
+	drifting.initial_velocity_min = float(look.speed) * 0.7
+	drifting.initial_velocity_max = float(look.speed) * 1.3
+	drifting.scale_amount_min = 0.55
+	drifting.scale_amount_max = 1.35
+	var tint := look.color as Color
+	var card := QuadMesh.new()
+	card.size = Vector2.ONE * float(look.size)
+	card.material = shader_material("drift", {"color": Vector4(tint.r, tint.g, tint.b, tint.a), "shape": look.shape, "sway": look.sway})
+	drifting.mesh = card
+	drifting.layers = 2
+	drifting.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	add_child(drifting)
+
+
 func _rainfall() -> void:
 	var drops := CPUParticles3D.new()
 	drops.amount = 420
@@ -144,6 +237,12 @@ func _rainfall() -> void:
 	drops.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	add_child(drops)
 	rainfall = drops
+	# Each drop bursts on the ground.
+	splashes = spray(Vector3(0, 0.03, -2), Vector3(8, 0.01, 9), {
+		"amount": 260, "lifetime": 0.28, "randomness": 1.0, "direction": Vector3.UP, "spread": 48.0,
+		"initial_velocity_min": 0.7, "initial_velocity_max": 1.9, "gravity": Vector3(0, -11, 0),
+		"scale_amount_min": 0.5, "scale_amount_max": 1.4, "color": Color(0.74, 0.86, 0.94, 0.42), "size": 0.035,
+	})
 
 
 ## Support for a route lever, drawn by the runtime as a sprite at eye level.
@@ -154,6 +253,7 @@ func _lever_stand(at: Vector3) -> void:
 
 
 func _sea(level: float = -1.4, chop: float = 0.32, foam: float = 0.6) -> void:
+	by_the_sea = true
 	water(Vector3(0, level, -34), Vector2(150, 110), {"chop": chop, "foam": foam})
 
 
@@ -267,6 +367,7 @@ func _truss(z: float, half: float, eaves: float, ridge: float) -> void:
 
 
 func _round_window(at: Vector3, radius: float, color: String, energy: float, frame: String = "ashlar") -> void:
+	_ray_window(at, radius, color)
 	post("light:%s:%.1f" % [color, energy], at, radius, 0.06, -1.0, Vector3(90, 0, 0), 28)
 	ring(frame, at + Vector3(0, 0, 0.1), radius * 1.06, radius * 0.1, Vector3(90, 0, 0), 28)
 	ring("iron", at + Vector3(0, 0, 0.1), radius * 0.5, radius * 0.025, Vector3(90, 0, 0), 20)

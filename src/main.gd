@@ -28,6 +28,7 @@ func _ready() -> void:
 	var saved_settings := SaveManager.data.get("settings", {}) as Dictionary
 	SettingsManager.load_dictionary(saved_settings)
 	_build_ui_audio()
+	_build_fps_counter()
 	_build_menu()
 	_show_home()
 
@@ -71,6 +72,26 @@ func _unhandled_input(event: InputEvent) -> void:
 		_play_ui_cue("ui_back")
 		_show_home()
 		get_viewport().set_input_as_handled()
+
+
+func _build_fps_counter() -> void:
+	var layer := CanvasLayer.new()
+	layer.layer = 100
+	var label := Label.new()
+	label.position = Vector2(8.0, 4.0)
+	label.add_theme_color_override("font_outline_color", Color.BLACK)
+	label.add_theme_constant_override("outline_size", 6)
+	layer.add_child(label)
+	add_child(layer)
+	var beat := Timer.new()
+	beat.wait_time = 0.5
+	beat.process_mode = Node.PROCESS_MODE_ALWAYS
+	beat.autostart = true
+	beat.timeout.connect(func() -> void:
+		layer.visible = bool(SettingsManager.get_value("show_fps", false))
+		label.text = "%d i/s · %.1f ms" % [Engine.get_frames_per_second(), 1000.0 / maxf(Engine.get_frames_per_second(), 1.0)]
+	)
+	layer.add_child(beat)
 
 
 func _build_ui_audio() -> void:
@@ -445,22 +466,11 @@ func _show_settings() -> void:
 	_add_setting_toggle(box, _ui_text("Réduire les flashes", "Reduce flashes"), "reduced_flashes")
 	_add_setting_toggle(box, _ui_text("Réduire les tremblements", "Reduce camera shake"), "reduced_shake")
 	_add_setting_toggle(box, _ui_text("Démembrement", "Dismemberment"), "dismemberment")
-	_add_setting_toggle(box, _ui_text("Rendu avancé (reflets, brouillard volumétrique)", "Advanced rendering (reflections, volumetric fog)"), "advanced_graphics")
+	_add_setting_toggle(box, _ui_text("Afficher les images par seconde", "Show frames per second"), "show_fps")
 	_add_setting_toggle(box, _ui_text("Arme visible à l'écran", "Show the weapon on screen"), "show_weapon")
 	_add_setting_toggle(box, _ui_text("Bouton de rechargement", "Reload button"), "button_reload")
-	var blood_row := HBoxContainer.new()
-	var blood_label := Label.new()
-	blood_label.text = _ui_text("Niveau de sang", "Blood level")
-	blood_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	blood_row.add_child(blood_label)
-	var blood_choice := OptionButton.new()
-	blood_choice.add_item(_ui_text("Désactivé", "Off"))
-	blood_choice.add_item(_ui_text("Réduit", "Reduced"))
-	blood_choice.add_item(_ui_text("Arcade", "Arcade"))
-	blood_choice.selected = int(SettingsManager.get_value("blood_level", 2))
-	blood_choice.item_selected.connect(func(index: int) -> void: SettingsManager.set_value("blood_level", index))
-	blood_row.add_child(blood_choice)
-	box.add_child(blood_row)
+	_add_setting_choice(box, _ui_text("Qualité graphique", "Graphics quality"), "graphics_quality", [_ui_text("Légère", "Light"), _ui_text("Normale", "Normal"), _ui_text("Complète (reflets, brouillard volumétrique)", "Full (reflections, volumetric fog)")])
+	_add_setting_choice(box, _ui_text("Niveau de sang", "Blood level"), "blood_level", [_ui_text("Désactivé", "Off"), _ui_text("Réduit", "Reduced"), _ui_text("Arcade", "Arcade")])
 	_add_setting_slider(box, _ui_text("Assistance de visée", "Aim assist"), "aim_assist")
 	_add_setting_slider(box, _ui_text("Volume général", "Master volume"), "master_volume")
 	_add_setting_slider(box, _ui_text("Volume musique", "Music volume"), "music_volume")
@@ -481,6 +491,21 @@ func _show_settings() -> void:
 	calibration_text.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	calibration.add_child(calibration_text)
 	_menu_button(box, _ui_text("← ENREGISTRER & RETOUR", "← SAVE & BACK"), _save_settings_and_return, false, "ui_back")
+
+
+func _add_setting_choice(box: VBoxContainer, label_text: String, key: String, names: Array[String]) -> void:
+	var row := HBoxContainer.new()
+	var label := Label.new()
+	label.text = label_text
+	label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	row.add_child(label)
+	var choice := OptionButton.new()
+	for text: String in names:
+		choice.add_item(text)
+	choice.selected = int(SettingsManager.get_value(key, 2))
+	choice.item_selected.connect(func(index: int) -> void: SettingsManager.set_value(key, index))
+	row.add_child(choice)
+	box.add_child(row)
 
 
 func _add_setting_toggle(box: VBoxContainer, label_text: String, key: String) -> void:

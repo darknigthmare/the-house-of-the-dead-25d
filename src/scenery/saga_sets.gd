@@ -25,6 +25,8 @@ const MOODS := {
 	"violetin": ["cold_room", false, "#2e1c34", 0.013, "#a088a8", 1.0, 0.0, Vector3.ZERO],
 	"violet": ["cold_room", false, "#2b1f38", 0.012, "#9684aa", 1.05, 0.0, Vector3.ZERO],
 }
+# What drifts in the air outdoors when it does not rain; "weather" in a plan wins.
+const WEATHER := {"dusk": "leaves", "dawn": "leaves", "night": "leaves", "ash": "ash", "blood": "embers", "toxic": "spores", "violetout": "spores"}
 const MORE_SKIES := {
 	"dusk": {"zenith": Color("#1b1a2c"), "horizon": Color("#8a4c3c"), "moon": Color("#ffc79a"), "at": Vector3(-0.2, 0.24, -0.95)},
 	"dawn": {"zenith": Color("#2c3a52"), "horizon": Color("#c98a5c"), "moon": Color("#ffe0b0"), "at": Vector3(0.12, 0.18, -0.97)},
@@ -61,8 +63,14 @@ func _compose() -> void:
 	tall = float(plan.get("tall", 5.6))
 	end = float(plan.get("end", -20.0))
 	_mood(tone[0], tone[1], Color(str(tone[2])), tone[3], Color(str(tone[4])), tone[5], tone[6], tone[7], float(plan.get("rain", 0.0)))
+	if tone[1]:
+		var weather := str(plan.get("weather", "" if float(plan.get("rain", 0.0)) > 0.0 else WEATHER.get(plan.mood, "")))
+		if weather != "":
+			_drift(weather)
+		_snow = 0.85 if weather == "snow" else 0.0
 	call("_shell_" + str(plan.shell))
 	_sides()
+	_ground_cover(bool(tone[1]))
 	if plan.has("over"):
 		call("_over_" + str(plan.over))
 	if plan.has("hero"):
@@ -80,6 +88,24 @@ func _compose() -> void:
 	light(Vector3(2.4, minf(tall - 0.8, 4.4), -5.0), str(plan.get("glow2", color)), 5.2, 12.5)
 	light(Vector3(0, minf(tall - 1.0, 4.0), end + 3.4), color, 5.2, 11.0)
 	mist(Vector3(0, 0.3, -7), Vector2(half * 1.8, 28), str(MOODS[plan.mood][4]), float(plan.get("mist", 0.12)))
+
+
+## Grass, gravel or chips according to the floor.
+func _ground_cover(outdoors: bool) -> void:
+	var reach := half - 0.3
+	if str(plan.shell) in ["bridge", "car", "canal"]:
+		reach = 3.4
+	elif _channel():
+		reach = half - 3.0
+	var floor_id := _floor()
+	if outdoors and floor_id in ["rock", "reef", "cobble", "quay"] and str(plan.shell) in ["yard", "street"]:
+		var wild := floor_id in ["rock", "reef"]
+		var tones: Array = {"ash": ["#17150f", "#5c5438"], "toxic": ["#10180a", "#5f7228"], "blood": ["#170d0a", "#5e4028"]}.get(plan.mood, ["#0c140c", "#3f5230"])
+		_grass(2.4 if wild else reach - 1.6, reach + (4.0 if wild else 0.0), end, 3600 if wild else 900, tones[0], tones[1], 0.42 if wild else 0.24)
+	match floor_id:
+		"wood", "carpet", "deck": _litter(reach, end, 240, "#1d140d", "#4a3524", 0.045)
+		"tile", "limewash", "plate", "grate": _litter(reach, end, 260, "#2a2a28", "#6a6862", 0.045)
+		_: _litter(reach, end, 520, "#1c1c1a", "#4c4a44", 0.075)
 
 
 func _doors(shell: String = "") -> void:
@@ -269,14 +295,8 @@ func _skyline(radius: float, base: float, count: int, height: float) -> void:
 		var angle := lerpf(-78.0, 78.0, (index + rng.randf()) / count)
 		var way := Vector3(0, 0, -radius * rng.randf_range(0.8, 1.35)).rotated(Vector3.UP, deg_to_rad(angle))
 		var up := height * rng.randf_range(0.45, 1.3)
-		place(way + Vector3(0, base, -8), -angle, func() -> void:
-			var wide := rng.randf_range(5.0, 11.0)
-			box("stone", Vector3(0, up * 0.5, 0), Vector3(wide, up, wide))
-			for row in int(up / 4.0):
-				for column in 4:
-					if rng.randf() < 0.35:
-						box("room:#ffc07a:1.6", Vector3((column - 1.5) * wide * 0.22, 2.0 + row * 3.6, wide * 0.5 + 0.05), Vector3(0.8, 1.2, 0.05))
-		)
+		var wide := rng.randf_range(0.7, 1.4)
+		model(["block_a", "block_b", "block_c"][index % 3], way + Vector3(0, base, -8), Vector3(0, -angle + rng.randf_range(-20, 20), 0), Vector3(wide, up / 20.0, wide), {"pane": "light:#ffc07a:1.3"})
 
 
 func _shell_roof() -> void:
@@ -509,8 +529,10 @@ func prop(kind: String) -> void:
 		"barrels":
 			for index in 3:
 				place(Vector3(-0.9 + index * 0.85, 0, rng.randf_range(-0.3, 0.2)), 0, barrel.bind(["wood", "rust", "paint"][index]))
-		"shelf": shelving(3.4, 3.0, ["paint_red", "cloth", "brass", "oilskin", "wood"])
-		"stock": shelving(3.6, 2.6, ["paint_white", "paint", "glass", "paint_red"], "iron")
+		"shelf":
+			model("shelf_store")
+		"stock":
+			model("shelf_lab")
 		"books": bookcase(3.2, 3.6)
 		"table": dining_table()
 		"grave": gravestone(rng.randi())
@@ -526,293 +548,153 @@ func prop(kind: String) -> void:
 			sheet("cloth", Vector3(-1.3, 2.5, 0.3), Vector3(0.7, 2.5, 0.3), Vector3(-1.3, 0.3, 0.3), Vector3(0.5, 0.3, 0.3), Vector3.ZERO, 0.12, 16, 4)
 			bed()
 		"desk":
-			table(2.0, 0.9, "panel")
-			box("paint_white", Vector3(-0.3, 1.12, -0.1), Vector3(0.62, 0.48, 0.4))
-			box("light:#6fc4d8:1.4", Vector3(-0.3, 1.13, 0.11), Vector3(0.5, 0.36, 0.02))
-			for index in 4:
-				box("cloth", Vector3(0.55, 0.86 + index * 0.035, 0.05), Vector3(0.32, 0.03, 0.42), Vector3(0, rng.randf_range(-14, 14), 0))
-			place(Vector3(0.1, 0, 0.85), 200, chair.bind("iron"))
+			model("table_long")
+			model("monitor", Vector3(-0.1, 0.778, -0.12), Vector3.ZERO, Vector3.ONE, {"screen": "light:#1f6f80:0.9"})
+			place(Vector3(0.1, 0, 0.95), 200, chair)
+			halo(Vector3(-0.1, 1.15, 0.3), "#6fc4d8", 1.6, 0.25)
 		"server":
 			for index in 3:
-				var x := -1.1 + index * 1.1
-				box("iron", Vector3(x, 1.25, 0), Vector3(1.0, 2.5, 0.9))
-				for row in 9:
-					box("light:%s:2.2" % ["#4affc0", "#4aa8ff", "#ff5a4a"][rng.randi() % 3], Vector3(x + rng.randf_range(-0.36, 0.36), 0.35 + row * 0.24, 0.47), Vector3(0.12, 0.03, 0.02))
-					box("plate", Vector3(x, 0.28 + row * 0.24, 0.46), Vector3(0.9, 0.05, 0.03))
+				model("server", Vector3(-1.05 + index * 1.05, 0, 0))
 		"lockers":
 			for index in 5:
-				box("paint", Vector3(-1.2 + index * 0.6, 1.05, 0), Vector3(0.56, 2.1, 0.6), Vector3(0, 12 if index == 3 else 0, 0))
-				for slot in 3:
-					box("iron", Vector3(-1.2 + index * 0.6, 1.6 + slot * 0.1, 0.31), Vector3(0.32, 0.03, 0.03))
+				model("locker", Vector3(-1.2 + index * 0.6, 0, 0), Vector3(0, 9 if index == 3 else 0, 0))
 		"vending":
 			for index in 2:
-				var x := -0.65 + index * 1.3
-				box(["paint_red", "oilskin"][index], Vector3(x, 1.0, 0), Vector3(1.15, 2.0, 0.85))
-				box("light:%s:1.8" % ["#ffe0c0", "#c0e8ff"][index], Vector3(x - 0.12, 1.3, 0.44), Vector3(0.75, 1.0, 0.03))
-				for can in 9:
-					post(["paint_red", "brass", "oilskin"][can % 3], Vector3(x - 0.38 + can % 3 * 0.25, 0.95 + can / 3 * 0.32, 0.47), 0.055, 0.2, -1.0, Vector3.ZERO, 7)
+				model("vending", Vector3(-0.65 + index * 1.3, 0, 0), Vector3.ZERO, Vector3.ONE, {"vendbody": ["lacquer:#7a1512", "lacquer:#123a5c"][index]})
 			halo(Vector3(0, 1.4, 0.8), glow, 3.0, 0.35)
 		"cage":
-			for index in 15:
-				post("iron", Vector3(-1.5 + index * 0.214, 0, 0.5), 0.028, 2.7, -1.0, Vector3.ZERO, 5)
-			for y: float in [0.06, 1.4, 2.7]:
-				box("iron", Vector3(0, y, 0.5), Vector3(3.1, 0.09, 0.09))
-			box("iron", Vector3(0, 2.75, -0.1), Vector3(3.1, 0.1, 1.3))
-			for index in 3:
-				ball("bone", Vector3(rng.randf_range(-1, 1), 0.12, rng.randf_range(-0.3, 0.3)), Vector3(0.24, 0.24, 0.28))
+			model("cage")
 		"pew":
-			for index in 2:
-				box("panel", Vector3(0, 0.5, index * 0.9 - 0.4), Vector3(2.6, 0.09, 0.5), Vector3(0, 90, 0))
-				box("panel", Vector3(index * 0.9 - 0.7, 0.85, 0), Vector3(0.08, 0.9, 2.2))
-				box("panel", Vector3(index * 0.9 - 0.4, 0.46, 0), Vector3(0.5, 0.08, 2.2))
+			model("pew")
 		"statue":
-			box("ashlar", Vector3(0, 0.12, 0), Vector3(1.35, 0.24, 1.35))
-			box("ashlar", Vector3(0, 0.6, 0), Vector3(1.0, 0.8, 1.0))
-			box("ashlar", Vector3(0, 1.05, 0), Vector3(1.2, 0.14, 1.2))
-			# Robe falling in folds, bowed hood, joined hands, folded wings.
-			lathe("sculpture", Vector3(0, 1.1, 0), [Vector2(0.44, 0), Vector2(0.38, 0.2), Vector2(0.30, 0.75), Vector2(0.23, 1.05), Vector2(0.31, 1.42), Vector2(0.26, 1.58), Vector2(0.10, 1.70)], Vector3.ZERO, 18, true)
-			for index in 11:
-				var way := Vector3(0, 0, 1).rotated(Vector3.UP, TAU * index / 11.0)
-				tube("sculpture", [way * 0.22 + Vector3(0, 2.15, 0), way * 0.31 + Vector3(0, 1.75, 0), way * (0.42 + 0.04 * (index % 2)) + Vector3(0, 1.12, 0)], 0.03, 0.065, 5, 6)
-			ball("sculpture", Vector3(0, 2.92, 0.06), Vector3(0.26, 0.34, 0.28))
-			lathe("sculpture", Vector3(0, 2.72, -0.02), [Vector2(0.24, 0), Vector2(0.25, 0.2), Vector2(0.18, 0.4), Vector2(0.001, 0.5)], Vector3(14, 0, 0), 14, true)
-			for side: float in [-1.0, 1.0]:
-				tube("sculpture", [Vector3(side * 0.30, 2.5, 0), Vector3(side * 0.40, 2.12, 0.16), Vector3(side * 0.05, 2.18, 0.40)], 0.095, 0.05, 6, 9)
-				for feather in 7:
-					var spread := feather / 6.0
-					tube("sculpture", [Vector3(side * 0.12, 2.55, -0.20), Vector3(side * (0.42 + spread * 0.22), 3.0 - spread * 0.35, -0.34), Vector3(side * (0.62 - spread * 0.12), 2.45 - spread * 0.95, -0.36)], 0.075, 0.03, 6, 6)
-			ball("sculpture", Vector3(0, 2.2, 0.42), Vector3(0.14, 0.22, 0.12))
+			model("angel")
 		"armor":
-			box("panel", Vector3(0, 0.15, 0), Vector3(0.9, 0.3, 0.8))
-			for side: float in [-1.0, 1.0]:
-				post("plate", Vector3(side * 0.16, 0.3, 0), 0.11, 0.85, 0.13)
-				tube("plate", [Vector3(side * 0.34, 1.75, 0), Vector3(side * 0.42, 1.35, 0.08), Vector3(side * 0.3, 1.1, 0.26)], 0.08)
-				ball("brass", Vector3(side * 0.34, 1.78, 0), Vector3(0.28, 0.22, 0.28))
-			lathe("plate", Vector3(0, 1.12, 0), [Vector2(0.24, 0), Vector2(0.32, 0.5), Vector2(0.14, 0.7)], Vector3.ZERO, 12, true)
-			ball("plate", Vector3(0, 2.0, 0), Vector3(0.28, 0.36, 0.3))
-			tube("wood", [Vector3(0.46, 0.3, 0.3), Vector3(0.46, 2.6, 0.3)], 0.03, -1.0, 1, 6)
-			box("iron", Vector3(0.56, 2.35, 0.3), Vector3(0.34, 0.5, 0.04))
+			model("knight")
 		"fireplace":
-			box("ashlar", Vector3(0, 1.3, -0.3), Vector3(3.0, 2.6, 0.9))
-			box("iron", Vector3(0, 0.8, 0.12), Vector3(1.6, 1.4, 0.2))
-			for index in 5:
-				lathe("light:#ff8a3a:3.4", Vector3(-0.5 + index * 0.25, 0.2, 0.26), [Vector2(0.12, 0), Vector2(0.1, 0.25), Vector2(0.001, rng.randf_range(0.5, 0.9))], Vector3.ZERO, 6)
-			box("ashlar", Vector3(0, 2.0, 0.2), Vector3(3.4, 0.22, 0.7))
-			halo(Vector3(0, 0.6, 0.5), "#ff7a30", 3.6, 0.6)
+			model("fireplace")
+			flames(Vector3(0, 0.30, -0.08), 0.85, 1.05, "#ff7a30")
 			light(Vector3(0, 1.0, 1.2), "#ff8038", 3.0, 7.0)
-			candles(Vector3(0, 2.1, 0.3), 5)
+			candles(Vector3(0, 2.18, 0.1), 5)
 		"piano":
-			box("panel", Vector3(0, 0.75, 0), Vector3(1.8, 1.3, 0.7))
-			box("bone", Vector3(0, 0.82, 0.42), Vector3(1.5, 0.05, 0.22))
-			for index in 14:
-				box("iron", Vector3(-0.68 + index * 0.104, 0.86, 0.37), Vector3(0.045, 0.04, 0.12))
+			model("piano")
 			place(Vector3(0, 0, 1.0), 180, chair)
-			candles(Vector3(0, 1.4, 0), 3)
-		"car": _car(["paint_red", "paint_white", "oilskin", "paint", "rust"][rng.randi() % 5], false)
+			candles(Vector3(0, 1.42, 0), 3)
+		"car": _car(["lacquer:#6a1410", "lacquer:#8a8578", "lacquer:#16304a", "lacquer:#2c3f30", "lacquer:#1a1a1c"][rng.randi() % 5], false)
 		"wreck": _car("rust", true)
 		"stall":
-			box("wood", Vector3(0, 0.5, 0), Vector3(3.0, 1.0, 1.0))
-			for index in 12:
-				ball(["paint_red", "coral", "weed", "brass"][index / 3], Vector3(-1.25 + index * 0.23, 1.08, rng.randf_range(-0.3, 0.35)), Vector3.ONE * rng.randf_range(0.2, 0.32))
-			for x: float in [-1.45, 1.45]:
-				post("timber", Vector3(x, 0, 0.5), 0.045, 2.3)
-			sheet(["carpet", "oilskin", "cloth"][rng.randi() % 3], Vector3(-1.7, 2.9, -0.6), Vector3(1.7, 2.9, -0.6), Vector3(-1.7, 2.25, 0.8), Vector3(1.7, 2.25, 0.8), Vector3(0, -0.1, 0), 0.05)
+			model("stall", Vector3.ZERO, Vector3.ZERO, Vector3.ONE, {"awning": ["carpet", "oilskin", "cloth"][rng.randi() % 3]})
 		"bench":
-			box("wood", Vector3(0, 0.48, 0), Vector3(2.0, 0.08, 0.5))
-			box("wood", Vector3(0, 0.85, -0.24), Vector3(2.0, 0.4, 0.06), Vector3(-10, 0, 0))
-			for x: float in [-0.8, 0.8]:
-				box("iron", Vector3(x, 0.24, 0), Vector3(0.08, 0.48, 0.5))
+			model("bench")
 		"trash":
-			post("iron", Vector3(-0.5, 0, 0), 0.3, 0.9, 0.34)
-			for index in 6:
-				rock("oilskin" if index % 2 else "rock", Vector3(rng.randf_range(-0.2, 1.1), 0.2, rng.randf_range(-0.4, 0.4)), Vector3(0.6, 0.5, 0.6))
+			barrel("rust")
+			for index in 5:
+				var size := rng.randf_range(0.75, 1.15)
+				model("trashbag", Vector3(0.5 + index % 3 * 0.42, index / 3 * 0.32, rng.randf_range(-0.35, 0.35)), Vector3(rng.randf_range(-12, 12), rng.randf_range(0, 360), rng.randf_range(-12, 12)), Vector3.ONE * size)
 		"barricade":
-			for index in 4:
-				box("wood", Vector3(0, 0.4 + index * 0.42, 0.1), Vector3(2.8, 0.26, 0.09), Vector3(0, 0, rng.randf_range(-9, 9)))
-			for x: float in [-1.0, 0.9]:
-				box("timber", Vector3(x, 0.95, 0), Vector3(0.16, 1.9, 0.16), Vector3(6, 0, rng.randf_range(-5, 5)))
-			ball("light:#ff9a3a:4.0", Vector3(1.0, 2.0, 0.1), Vector3.ONE * 0.2)
-			halo(Vector3(1.0, 2.0, 0.2), "#ff9a3a", 2.4, 0.5)
+			model("barricade")
+			place(Vector3(1.0, 1.95, 0.1), 0, func() -> void:
+				lathe("rust", Vector3.ZERO, [Vector2(0.075, 0), Vector2(0.075, 0.03), Vector2(0.05, 0.05), Vector2(0.05, 0.19), Vector2(0.085, 0.21), Vector2(0.02, 0.27)], Vector3.ZERO, 14)
+				ball("light:#ff9a3a:3.4", Vector3(0, 0.12, 0), Vector3(0.115, 0.14, 0.115))
+			)
+			halo(Vector3(1.0, 2.08, 0.2), "#ff9a3a", 2.4, 0.5)
 		"sandbags":
 			for row in 4:
 				for index in 5 - row % 2:
-					ball("cloth", Vector3(-1.2 + index * 0.6 + row % 2 * 0.3, 0.15 + row * 0.24, 0), Vector3(0.66, 0.3, 0.45))
+					model("sandbag", Vector3(-1.24 + index * 0.62 + row % 2 * 0.31, row * 0.165, rng.randf_range(-0.04, 0.04)), Vector3(0, rng.randf_range(-9, 9) + 180.0 * (index % 2), rng.randf_range(-3, 3)))
 		"firebarrel":
-			post("rust", Vector3.ZERO, 0.34, 1.0)
-			for index in 6:
-				lathe("light:#ff8a3a:3.6", Vector3(rng.randf_range(-0.2, 0.2), 0.9, rng.randf_range(-0.2, 0.2)), [Vector2(0.12, 0), Vector2(0.09, 0.3), Vector2(0.001, rng.randf_range(0.5, 1.0))], Vector3.ZERO, 6)
-			halo(Vector3(0, 1.4, 0.2), "#ff8a3a", 4.0, 0.6)
+			model("firebarrel")
+			flames(Vector3(0, 0.62, 0), 0.72, 1.25)
 			light(Vector3(0, 1.7, 0.4), "#ff8438", 2.6, 7.0)
 		"turnstile":
-			for index in 3:
-				box("plate", Vector3(-1.1 + index * 1.1, 0.5, 0), Vector3(0.3, 1.0, 1.1))
-				tube("iron", [Vector3(-1.0 + index * 1.1, 0.9, 0), Vector3(-0.45 + index * 1.1, 0.7, 0)], 0.03, -1.0, 1, 5)
-				box("light:#6aff9a:2.0", Vector3(-1.1 + index * 1.1, 1.02, 0.3), Vector3(0.14, 0.02, 0.14))
+			model("turnstile")
 		"seats":
 			for index in 4:
-				box(str(plan.get("trim", "paint_red")), Vector3(-1.2 + index * 0.8, 0.46, 0), Vector3(0.62, 0.08, 0.6))
-				box(str(plan.get("trim", "paint_red")), Vector3(-1.2 + index * 0.8, 0.86, -0.28), Vector3(0.6, 0.7, 0.08), Vector3(-8, 0, 0))
-			box("iron", Vector3(0, 0.3, 0), Vector3(3.0, 0.1, 0.12))
+				model("seat", Vector3(-1.2 + index * 0.8, 0, 0), Vector3.ZERO, Vector3.ONE, {"shellseat": str(plan.get("trim", "paint_red"))})
 		"column": column(Vector3.ZERO, tall, 0.36)
 		"pillar":
 			box("tile", Vector3(0, tall * 0.5, 0), Vector3(0.9, tall, 0.9))
-			box("light:%s:1.4" % glow, Vector3(0, 2.4, 0.47), Vector3(0.7, 0.9, 0.03))
+			picture_sign(Vector3(0, 2.2, 0.48), Vector2(0.72, 1.05))
 		"machine":
-			box("plate", Vector3(0, 0.9, 0), Vector3(2.8, 1.8, 1.1))
-			for index in 3:
-				gauge(Vector3(-0.9 + index * 0.6, 1.45, 0.57), 0.3)
-			pipe([Vector3(1.0, 1.8, 0), Vector3(1.0, 3.0, 0), Vector3(1.0, 3.0, -0.6)], 0.14)
-			box("light:#ff6a3a:2.4", Vector3(0.9, 0.8, 0.57), Vector3(0.6, 0.5, 0.02))
-			flywheel(Vector3(-0.9, 0.7, 0.62), 0, 0.42, 0.8)
+			model("machine")
+			halo(Vector3(0.93, 0.66, 0.8), "#ff6a2a", 1.8, 0.45)
+			flywheel(Vector3(-0.9, 0.62, 0.68), 0, 0.36, 0.8)
 		"vat":
-			lathe("brass", Vector3.ZERO, [Vector2(1.0, 0), Vector2(1.1, 0.3), Vector2(1.1, 1.9), Vector2(0.95, 2.1)], Vector3.ZERO, 20)
-			post("light:%s:1.4" % str(plan.get("tank", "#8aff7a")), Vector3(0, 1.98, 0), 0.95, 0.04, -1.0, Vector3.ZERO, 20)
-			for y: float in [0.5, 1.5]:
-				ring("iron", Vector3(0, y, 0), 1.1, 0.05)
+			model("vat")
+			post("light:%s:1.4" % str(plan.get("tank", "#8aff7a")), Vector3(0, 1.93, 0), 1.01, 0.04, -1.0, Vector3.ZERO, 30)
 			halo(Vector3(0, 2.3, 0.4), str(plan.get("tank", "#8aff7a")), 3.4, 0.45)
 		"conveyor":
-			box("iron", Vector3(0, 0.8, 0), Vector3(4.2, 0.14, 1.0))
-			for index in 9:
-				post("plate", Vector3(-2.0 + index * 0.5, 0.86, -0.5), 0.07, 1.0, -1.0, Vector3(90, 0, 0), 8)
+			model("conveyor")
 			for index in 3:
-				box(["paint_white", "wood", "coral"][index], Vector3(-1.3 + index * 1.3, 1.12, 0), Vector3(0.7, 0.42, 0.6))
-			for x: float in [-1.8, 1.8]:
-				box("iron", Vector3(x, 0.4, 0), Vector3(0.1, 0.8, 0.9))
+				var at := Vector3(-1.3 + index * 1.2, 0.88, rng.randf_range(-0.08, 0.08))
+				if index == 2:
+					model("trashbag", at, Vector3(0, rng.randf_range(0, 360), 0), Vector3.ONE * 0.8)
+				else:
+					model("carton", at, Vector3(0, rng.randf_range(-20, 20), 0), Vector3.ONE * rng.randf_range(0.75, 1.0))
 		"carcass":
 			for index in 2:
-				var at := Vector3(-0.8 + index * 1.6, 3.9, 0)
-				chain(at, at - Vector3(0, 0.8, 0), 0.0, 0.1)
-				lathe("coral", at - Vector3(0, 2.7, 0), [Vector2(0.001, 0), Vector2(0.24, 0.2), Vector2(0.42, 0.9), Vector2(0.34, 1.5), Vector2(0.12, 1.9)], Vector3.ZERO, 10, true)
-				for rib in 5:
-					ring("bone", at - Vector3(0, 1.5 + rib * 0.17, 0), 0.4 - absf(rib - 2.0) * 0.03, 0.03, Vector3.ZERO, 12)
+				var at := Vector3(-0.8 + index * 1.6, 1.0, 0)
+				chain(at + Vector3(0, 2.9, 0), at + Vector3(0, 2.2, 0), 0.0, 0.1)
+				model("carcass", at, Vector3(0, rng.randf_range(-35, 35), 0))
 		"hay":
 			for index in 4:
-				box("rope", Vector3(-0.7 + index % 2 * 1.35, 0.4 + index / 2 * 0.78, rng.randf_range(-0.1, 0.1)), Vector3(1.25, 0.74, 0.8), Vector3(0, rng.randf_range(-8, 8), 0))
+				model("hay", Vector3(-0.68 + index % 2 * 1.32, index / 2 * 0.71, rng.randf_range(-0.1, 0.1)), Vector3(0, rng.randf_range(-8, 8) + 180.0 * (index % 2), 0))
 		"booth":
-			for x: float in [-1.6, 1.6]:
-				post("paint_white", Vector3(x, 0, 0.6), 0.06, 2.9)
-			box("paint_red", Vector3(0, 0.5, 0.5), Vector3(3.3, 1.0, 0.3))
-			for index in 8:
-				sheet("carpet" if index % 2 else "cloth", Vector3(-1.8 + index * 0.45, 3.9, -0.5), Vector3(-1.35 + index * 0.45, 3.9, -0.5), Vector3(-1.8 + index * 0.45, 2.8, 0.9), Vector3(-1.35 + index * 0.45, 2.8, 0.9), Vector3.ZERO, 0.0, 2, 3)
-				ball("light:%s:3.4" % ["#ffd24a", "#ff5a6a"][index % 2], Vector3(-1.6 + index * 0.45, 2.74, 0.94), Vector3.ONE * 0.11)
-			for index in 5:
-				ball(["coral", "oilskin", "brass", "weed", "paint_red"][index], Vector3(-1.2 + index * 0.6, 2.0, -0.3), Vector3(0.4, 0.5, 0.35))
+			model("booth")
 			halo(Vector3(0, 2.5, 1.0), "#ffb85a", 4.0, 0.4)
 		"popcorn":
-			box("paint_red", Vector3(0, 0.7, 0), Vector3(1.3, 0.9, 0.8))
-			box("light:#ffe6b0:1.2", Vector3(0, 1.55, 0), Vector3(1.1, 0.8, 0.7))
-			sheet("carpet", Vector3(-0.8, 2.3, -0.5), Vector3(0.8, 2.3, -0.5), Vector3(-0.8, 2.05, 0.6), Vector3(0.8, 2.05, 0.6))
-			for x: float in [-0.6, 0.6]:
-				ring("brass", Vector3(x, 0.38, 0.45), 0.34, 0.04, Vector3(90, 0, 0), 16)
+			model("popcorn")
+			halo(Vector3(0, 1.5, 0.5), "#ffe2a0", 1.8, 0.3)
 		"plant":
-			for index in 7:
-				var way := Vector3(0, 0, 1).rotated(Vector3.UP, index * 0.9)
-				tube("weed", [Vector3.ZERO, way * 0.4 + Vector3(0, 1.5, 0), way * 1.0 + Vector3(0, 1.9, 0), way * 1.4 + Vector3(0, 1.2, 0)], 0.09, 0.02)
-			tube("weed", [Vector3.ZERO, Vector3(0.2, 1.6, 0.1), Vector3(0, 2.7, 0.3)], 0.13, 0.07)
-			# Corolla: two rows of petals opening toward the lane.
-			for index in 13:
-				var turn := TAU * index / 7.0 + (0.45 if index > 6 else 0.0)
-				var open := 0.52 if index < 7 else 0.30
-				var out := Vector3(sin(turn), cos(turn), 0)
-				var side := Vector3(cos(turn), -sin(turn), 0)
-				var middle := Vector3(0, 2.75, 0.34)
-				sheet("coral", middle + out * 0.06 - side * 0.05, middle + out * 0.06 + side * 0.05, middle + out * open - side * 0.13 + Vector3(0, 0, 0.16), middle + out * open + side * 0.13 + Vector3(0, 0, 0.16), Vector3(0, 0, 0.12), 0.0, 4, 5)
-			for index in 6:
-				tube("weed", [Vector3(0, 2.75, 0.34), Vector3(rng.randf_range(-0.1, 0.1), 2.75 + rng.randf_range(-0.1, 0.1), 0.62)], 0.012, 0.006, 2, 5)
-			ball("light:#ffd06a:1.5", Vector3(0, 2.75, 0.42), Vector3(0.13, 0.13, 0.1))
+			model("bloom", Vector3.ZERO, Vector3(0, rng.randf_range(-20, 20), 0), Vector3.ONE * rng.randf_range(0.85, 1.05))
 		"roots":
-			for index in 6:
-				var x := -1.8 + index * 0.7
-				tube("timber", [Vector3(x, 4.8, -0.6), Vector3(x + 0.5, 2.4, 0.1), Vector3(x - 0.3, 0.9, 0.3), Vector3(x + rng.randf_range(-0.6, 0.6), -0.1, 0.7)], 0.15, 0.05, 9, 8)
-				for fork in 2:
-					var from := Vector3(x + 0.3 - fork * 0.4, 2.0 - fork * 0.9, 0.2)
-					tube("timber", [from, from + Vector3(rng.randf_range(-0.7, 0.7), -0.7, 0.25), from + Vector3(rng.randf_range(-1.0, 1.0), -1.9 + fork * 0.8, 0.5)], 0.06, 0.012, 6, 6)
-				rock("rock", Vector3(x, 0.05, 0.4), Vector3(0.9, 0.4, 0.7))
+			model("roots")
+			for index in 5:
+				_boulder("rock", Vector3(-1.7 + index * 0.85, 0.05, 0.4), 0.75)
 		"eggs":
 			for index in 5:
-				var at := Vector3(rng.randf_range(-1.3, 1.3), 0, rng.randf_range(-0.5, 0.4))
-				var high := rng.randf_range(0.7, 1.5)
-				lathe("flesh", at, [Vector2(0.45, 0), Vector2(0.42, high * 0.4), Vector2(0.28, high * 0.8), Vector2(0.001, high)], Vector3.ZERO, 10, true)
-				ball("light:#ffb04a:1.4", at + Vector3(0, high * 0.45, 0.26), Vector3(0.3, high * 0.4, 0.36))
+				var at := Vector3(-1.3 + index * 0.65, 0, rng.randf_range(-0.5, 0.4))
+				var high := rng.randf_range(0.8, 1.45)
+				model("egg", at, Vector3(rng.randf_range(-6, 6), rng.randf_range(0, 360), rng.randf_range(-6, 6)), Vector3(0.75, 1.0, 0.75) * high)
+				ball("light:#ffb04a:1.6", at + Vector3(0, high * 0.93, 0), Vector3(0.15, 0.05, 0.15) * high)
+			halo(Vector3(0, 0.9, 0.5), "#ff9a4a", 2.8, 0.3)
 		"rubble":
-			for index in 7:
-				rock(_wall() if _wall() != "plaster" else "stone", Vector3(rng.randf_range(-1.6, 1.6), rng.randf_range(0.1, 0.5), rng.randf_range(-0.7, 0.4)), Vector3.ONE * rng.randf_range(0.5, 1.2))
-			tube("rust", [Vector3(-0.6, 0, 0), Vector3(-0.3, 1.3, 0.1), Vector3(0.3, 1.7, 0.2)], 0.035, -1.0, 3, 5)
+			for index in 9:
+				_boulder("rubble", Vector3(rng.randf_range(-1.6, 1.6), rng.randf_range(0.05, 0.35), rng.randf_range(-0.7, 0.4)), rng.randf_range(0.4, 1.15))
+			for index in 3:
+				var root := Vector3(-0.7 + index * 0.6, 0.1, rng.randf_range(-0.3, 0.2))
+				tube("rust", [root, root + Vector3(0.12, 0.8, 0.1), root + Vector3(rng.randf_range(-0.5, 0.6), 1.35, 0.3)], 0.016, -1.0, 6, 8)
 		"generator":
-			box("paint", Vector3(0, 0.75, 0), Vector3(2.4, 1.3, 1.1))
-			for index in 7:
-				box("iron", Vector3(-0.9 + index * 0.24, 0.8, 0.57), Vector3(0.09, 0.9, 0.05))
-			post("rust", Vector3(0.9, 1.4, 0), 0.1, 1.1)
-			ball("light:#6aff9a:3.0", Vector3(0.85, 1.1, 0.58), Vector3.ONE * 0.12)
-			tube("iron", [Vector3(-1.2, 0.4, 0.3), Vector3(-1.7, 0.05, 0.6), Vector3(-2.4, 0.04, 0.3)], 0.05)
+			model("generator")
 		"console":
-			box("plate", Vector3(0, 0.5, 0), Vector3(2.8, 1.0, 0.9))
-			box("paint", Vector3(0, 1.08, 0.05), Vector3(2.8, 0.1, 1.0), Vector3(18, 0, 0))
-			for index in 14:
-				box("light:%s:2.4" % ["#ff5a4a", "#4affa0", "#ffd24a", "#4ac8ff"][index % 4], Vector3(-1.2 + index % 7 * 0.4, 1.17 - index / 7 * 0.09, 0.02 + index / 7 * 0.28), Vector3(0.12, 0.05, 0.1), Vector3(18, 0, 0))
-			for index in 2:
-				box("light:#3f9fb8:1.4", Vector3(-0.7 + index * 1.4, 1.75, -0.3), Vector3(1.2, 0.8, 0.05), Vector3(-6, 0, 0))
-				box("iron", Vector3(-0.7 + index * 1.4, 1.75, -0.36), Vector3(1.34, 0.94, 0.1), Vector3(-6, 0, 0))
+			model("console")
+			halo(Vector3(0, 1.7, 0.3), "#5fc8e0", 3.0, 0.22)
 		"coffin":
-			box("panel", Vector3(0, 0.45, 0), Vector3(2.3, 0.7, 0.8))
-			box("panel", Vector3(0.2, 0.86, 0.14), Vector3(2.3, 0.12, 0.85), Vector3(0, 9, 5))
-			box("ashlar", Vector3(0, 0.06, 0), Vector3(2.7, 0.14, 1.2))
-			box("brass", Vector3(0.2, 0.94, 0.14), Vector3(0.9, 0.03, 0.08), Vector3(0, 9, 5))
+			model("coffin")
 		"boxes":
 			for index in 6:
-				box("rope", Vector3(-0.9 + index % 3 * 0.8, 0.32 + index / 3 * 0.62, rng.randf_range(-0.15, 0.15)), Vector3(0.7, 0.6, 0.6), Vector3(0, rng.randf_range(-12, 12), 0))
+				model("carton", Vector3(-0.85 + index % 3 * 0.84, index / 3 * 0.595, rng.randf_range(-0.12, 0.12)), Vector3(0, rng.randf_range(-12, 12) + 180.0 * (index % 2), 0))
 		"bar":
-			box("panel", Vector3(0, 0.55, 0.2), Vector3(4.2, 1.1, 0.6))
-			box("wood", Vector3(0, 1.13, 0.25), Vector3(4.4, 0.08, 0.8))
-			for index in 4:
-				post("iron", Vector3(-1.5 + index, 0, 0.95), 0.04, 0.7)
-				post("carpet", Vector3(-1.5 + index, 0.7, 0.95), 0.2, 0.1)
-			for index in 16:
-				post(["glass", "brass", "weed", "coral"][index % 4], Vector3(-1.8 + index * 0.24, 1.5 + index % 2 * 0.62, -0.6), 0.055, 0.4, 0.025, Vector3.ZERO, 7)
-			for y: float in [1.48, 2.1]:
-				box("light:%s:1.0" % str(plan.get("glow2", glow)), Vector3(0, y - 0.03, -0.62), Vector3(4.0, 0.05, 0.3))
+			model("bar", Vector3.ZERO, Vector3.ZERO, Vector3.ONE, {"barlight": "light:%s:2.4" % str(plan.get("glow2", glow))})
 		"fountain":
-			lathe("ashlar", Vector3.ZERO, [Vector2(1.2, 0), Vector2(1.2, 0.6), Vector2(1.0, 0.6), Vector2(1.0, 0.35), Vector2(0.001, 0.35)], Vector3.ZERO, 20)
-			lathe("stone", Vector3(0, 0.3, 0), [Vector2(0.26, 0), Vector2(0.14, 1.0), Vector2(0.6, 1.3), Vector2(0.56, 1.4), Vector2(0.1, 1.36), Vector2(0.1, 2.0), Vector2(0.001, 2.3)], Vector3.ZERO, 14)
+			model("fountain")
+			water(Vector3(0, 0.56, 0), Vector2(1.5, 1.5), {"chop": 0.02, "foam": 0.1})
+			for index in 4:
+				var way := Vector3(0, 0, 1).rotated(Vector3.UP, PI * 0.25 + index * PI * 0.5)
+				tube("glass", [way * 0.33 + Vector3(0, 0.94, 0), way * 0.55 + Vector3(0, 0.88, 0), way * 0.68 + Vector3(0, 0.56, 0)], 0.014, 0.022, 6, 6)
 		_: push_error("Unknown prop: " + kind)
 
 
+func _boulder(material: String, at: Vector3, size: float) -> void:
+	model(["rock_a", "rock_b", "rock_c"][rng.randi() % 3], at, Vector3(rng.randf_range(-25, 25), rng.randf_range(0, 360), rng.randf_range(-25, 25)), Vector3.ONE * size, {"rock": material})
+
+
 func _car(paint: String, burnt: bool) -> void:
-	# Rounded shell: cross-sections from the rear bumper to the bonnet.
-	var rings: Array = []
-	for rib: Array in [[-2.1, 0.5, 0.80, 0.70], [-2.0, 0.36, 0.95, 0.80], [-1.5, 0.30, 1.0, 0.84], [0.9, 0.30, 0.98, 0.84], [1.7, 0.32, 0.88, 0.80], [2.05, 0.38, 0.80, 0.74], [2.15, 0.5, 0.68, 0.64]]:
-		var row := PackedVector3Array()
-		for k in 17:
-			var way := Vector2.from_angle(TAU * k / 16.0)
-			# Squared circle: flat flanks, soft shoulders.
-			way = way.sign() * Vector2(pow(absf(way.x), 0.42), pow(absf(way.y), 0.42))
-			row.append(Vector3(rib[0], lerpf(rib[1], rib[2], way.y * 0.5 + 0.5), way.x * rib[3]))
-		rings.append(row)
-	_emit(paint, _loft_shape(rings, false, true), Transform3D.IDENTITY)
-	lathe("glass", Vector3(-0.35, 0.92, 0), [Vector2(1.42, 0), Vector2(0.98, 0.52), Vector2(0.001, 0.55)], Vector3(0, 45, 0), 4)
-	box(paint, Vector3(-0.35, 1.46, 0), Vector3(1.5, 0.07, 1.42))
-	for side: float in [-1.0, 1.0]:
-		for post_x: float in [-0.42, 0.55, 0.0]:
-			tube(paint, [Vector3(-0.35 + post_x * 2.3, 0.94, side * 0.86), Vector3(-0.35 + post_x * 1.5, 1.46, side * 0.70)], 0.045, 0.035, 2, 6)
-		box("iron", Vector3(0, 0.58, side * 0.85), Vector3(3.2, 0.05, 0.03))
-		ball(paint, Vector3(0.62, 1.04, side * 0.98), Vector3(0.12, 0.14, 0.2))
-		box("brass", Vector3(-0.3, 0.78, side * 0.86), Vector3(0.2, 0.035, 0.04))
-		for x: float in [-1.3, 1.3]:
-			ball("iron", Vector3(x, 0.42, side * 0.72), Vector3(0.86, 0.78, 0.3))
-			post("iron", Vector3(x, 0.34, side * 0.8 - 0.1), 0.33, 0.2, -1.0, Vector3(90, 0, 0), 18)
-			ring("paint", Vector3(x, 0.34, side * 0.91), 0.18, 0.03, Vector3(90, 0, 0), 14)
-			for spoke in 5:
-				var out := Vector2.from_angle(TAU * spoke / 5.0) * 0.18
-				tube("paint", [Vector3(x, 0.34, side * 0.92), Vector3(x + out.x, 0.34 + out.y, side * 0.91)], 0.022, -1.0, 1, 5)
-		ball("light:#ffe2b0:2.6" if not burnt else "glass", Vector3(2.08, 0.66, side * 0.5), Vector3(0.12, 0.16, 0.28))
-		ball("light:#ff3a2a:2.0" if not burnt else "glass", Vector3(-2.06, 0.72, side * 0.52), Vector3(0.08, 0.12, 0.28))
-	box("iron", Vector3(2.13, 0.60, 0), Vector3(0.05, 0.16, 0.6))
-	for bumper: float in [-2.14, 2.16]:
-		tube("paint", [Vector3(bumper, 0.42, -0.72), Vector3(bumper * 1.03, 0.42, 0), Vector3(bumper, 0.42, 0.72)], 0.05, -1.0, 6, 7)
+	var dead := {"lacquer": "flaked", "chrome": "rust", "headlight": "glass", "taillight": "shell"}
+	var alive := {"lacquer": paint, "headlight": "light:#ffe2b0:2.2", "taillight": "light:#ff3a2a:1.6"}
+	model("car", Vector3.ZERO, Vector3(0, 0, 1.5 if burnt else 0.0), Vector3.ONE, dead if burnt else alive)
 	if burnt:
-		for index in 5:
-			lathe("light:#ff8a3a:3.2", Vector3(1.0 + rng.randf_range(-0.5, 0.5), 0.9, rng.randf_range(-0.4, 0.4)), [Vector2(0.16, 0), Vector2(0.12, 0.35), Vector2(0.001, rng.randf_range(0.6, 1.3))], Vector3.ZERO, 6)
-		halo(Vector3(1.0, 1.4, 0.4), "#ff8a3a", 5.0, 0.6)
+		flames(Vector3(1.35, 0.85, 0), 1.25, 1.7)
+		flames(Vector3(-0.4, 1.0, 0.1), 0.8, 1.0)
 		light(Vector3(1.0, 1.9, 1.2), "#ff8438", 3.0, 8.0)
 
 
@@ -866,7 +748,8 @@ func _over_flags() -> void:
 		tube("rope", [Vector3(-half - 0.5, 6.0, z), Vector3(0, 5.0, z), Vector3(half + 0.5, 6.0, z)], 0.02, -1.0, 6, 4)
 		for item in 13:
 			var t := (item - 6) / 6.0
-			box(["carpet", "oilskin", "brass", "cloth"][item % 4], Vector3(t * half, 4.85 + t * t, z), Vector3(0.34, 0.34, 0.02), Vector3(0, 0, 45))
+			var top := Vector3(t * half, 5.0 + t * t, z)
+			sheet(["carpet", "oilskin", "shell", "cloth"][item % 4], top + Vector3(-0.21, 0, 0), top + Vector3(0.21, 0, 0), top + Vector3(0.02, -0.56, 0.06), top + Vector3(0.04, -0.56, 0.06), Vector3(0, 0, 0.06), 0.012, 5, 4)
 
 
 func _over_webs() -> void:
@@ -889,36 +772,21 @@ func _over_vines() -> void:
 # --- Landmarks, at the end of the lane; doors stay clear below 3.4 m -----------------
 
 func _hero_clock() -> void:
-	box("ashlar", Vector3(0, 11.0, -10.5), Vector3(5.4, 22, 5.4))
-	_round_window(Vector3(0, 17.0, -7.7), 2.0, "#ffe6ae", 2.2)
-	for turn: float in [-24.0, 80.0]:
-		box("iron", Vector3(0, 17.0, -7.4) + Vector3(-sin(deg_to_rad(turn)), cos(deg_to_rad(turn)), 0) * 0.7, Vector3(0.14, 1.5, 0.06), Vector3(0, 0, turn))
-	lathe("slate", Vector3(0, 22.0, -10.5), [Vector2(4.4, 0), Vector2(3.0, 2.0), Vector2(0.001, 9.0)], Vector3(0, 45, 0), 4)
-	for x: float in [-1.4, 1.4]:
-		box("light:#ffb45e:1.4", Vector3(x, 11.5, -7.75), Vector3(0.7, 2.4, 0.1))
+	model("clocktower", Vector3.ZERO, Vector3.ZERO, Vector3.ONE, {"pane": "light:#ffb45e:1.4"})
+	_round_window(Vector3(0, 17.0, -7.9), 1.95, "#ffe6ae", 2.2)
+	for hand: Vector2 in [Vector2(-24.0, 1.6), Vector2(80.0, 1.1)]:
+		box("iron", Vector3(0, 17.0, -7.6) + Vector3(-sin(deg_to_rad(hand.x)), cos(deg_to_rad(hand.x)), 0) * hand.y * 0.42, Vector3(0.14, hand.y, 0.05), Vector3(0, 0, hand.x))
 
 
 func _hero_cathedral() -> void:
-	box("ashlar", Vector3(0, 9.0, -9.0), Vector3(13.0, 18.0, 6.0))
-	_round_window(Vector3(0, 11.0, -5.9), 2.4, "#ff9a6a", 1.8)
-	for side: float in [-1.0, 1.0]:
-		box("stone", Vector3(side * 6.8, 13.0, -8.6), Vector3(3.8, 26.0, 4.4))
-		lathe("slate", Vector3(side * 6.8, 26.0, -8.6), [Vector2(3.0, 0), Vector2(0.001, 9.0)], Vector3(0, 45, 0), 4)
-		box("light:#ffb45e:1.2", Vector3(side * 6.8, 19.0, -6.3), Vector3(0.9, 3.4, 0.1))
-	lathe("slate", Vector3(0, 18.0, -9.0), [Vector2(8.6, 0), Vector2(0.001, 5.0)], Vector3(0, 45, 0), 4)
+	model("cathedral", Vector3.ZERO, Vector3.ZERO, Vector3.ONE, {"pane": "room:#ffb45e:1.5"})
+	_round_window(Vector3(0, 11.0, -5.95), 2.4, "#ff9a6a", 1.8)
 
 
 func _hero_tower() -> void:
-	# Glass headquarters, lit from inside.
-	box("glass", Vector3(0, 24, -24), Vector3(16, 48, 12))
-	for level in 15:
-		box("plate", Vector3(0, 2 + level * 3.2, -17.9), Vector3(16.3, 0.3, 0.4))
-		for column in 9:
-			if rng.randf() < 0.55:
-				box("light:%s:1.5" % ["#ffd49a", "#bfe4ff"][rng.randi() % 2], Vector3(-7.1 + column * 1.78, 3.6 + level * 3.2, -17.95), Vector3(1.4, 2.2, 0.06))
-	tube("iron", [Vector3(0, 48, -24), Vector3(0, 60, -24)], 0.3, 0.08, 1, 6)
-	ball("light:#ff3a2a:5.0", Vector3(0, 60, -24), Vector3.ONE * 0.8)
-	halo(Vector3(0, 60, -23), "#ff3a2a", 8.0, 0.7)
+	model("headquarters", Vector3.ZERO, Vector3.ZERO, Vector3.ONE, {"pane": "room:#ffcf94:1.5", "coldpane": "room:#b8dcff:1.2"})
+	ball("light:#ff3a2a:5.0", Vector3(0, 64, -24), Vector3.ONE * 0.8)
+	halo(Vector3(0, 64, -23), "#ff3a2a", 8.0, 0.7)
 
 
 func _hero_rose() -> void:
@@ -935,6 +803,7 @@ func _hero_screen() -> void:
 
 
 func _hero_fan() -> void:
+	_ray_window(Vector3(0, tall - 1.35, 0.3), 1.2, glow)
 	ring("rust", Vector3(0, tall - 1.35, 0.35), 1.25, 0.16, Vector3(90, 0, 0), 28)
 	post("light:%s:1.2" % glow, Vector3(0, tall - 1.35, 0.22), 1.2, 0.04, -1.0, Vector3(90, 0, 0), 24)
 	moving(Vector3(0, tall - 1.35, 0.42), 0, "spin", 1.6, Vector3(0, 0, 1), func() -> void:
@@ -1051,14 +920,8 @@ func _hero_tree() -> void:
 
 
 func _hero_mansion() -> void:
-	place(Vector3(0, 0, -12), 0, house.bind(20.0, 12.0, "stone", 0.5, "timber"))
-	for side: float in [-1.0, 1.0]:
-		place(Vector3(side * 12.5, 0, -10), 0, func() -> void:
-			post("stone", Vector3(0, 0, -3), 3.2, 15.0, -1.0, Vector3.ZERO, 14)
-			lathe("slate", Vector3(0, 15.0, -3), [Vector2(3.9, 0), Vector2(0.001, 7.0)], Vector3.ZERO, 14)
-			for level in 3:
-				box("light:#ffb45e:1.6", Vector3(0, 4.0 + level * 4.0, 0.22), Vector3(0.7, 1.8, 0.1))
-		)
+	model("manor", Vector3.ZERO, Vector3.ZERO, Vector3.ONE, {"pane": "room:#ffb45e:1.8"})
+	halo(Vector3(0, 3.2, -7.6), "#ffb45e", 5.0, 0.35)
 
 
 func _hero_heart() -> void:
@@ -1094,16 +957,34 @@ func _hero_gate() -> void:
 	lamp(Vector3(0, 6.6, 4.1), glow, 2.4, 9.0, 0.24)
 
 
+## Printed panel lit from behind or by its lamps, sun-bleached and streaked.
+func picture_sign(at: Vector3, size: Vector2, energy: float = 1.1) -> void:
+	var look := shader_material("poster", {"picture": load("res://assets/environments/%s.png" % PICTURES[rng.randi() % PICTURES.size()]), "tint": Color(str(plan.get("glow2", glow))), "energy": energy, "aspect": size.x / size.y})
+	var card := QuadMesh.new()
+	card.size = size
+	var panel := MeshInstance3D.new()
+	panel.mesh = card
+	panel.material_override = look
+	panel.transform = _xf * Transform3D(Basis.IDENTITY, at)
+	panel.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	add_child(panel)
+
+
 func _hero_billboard() -> void:
 	for x: float in [-4.0, 4.0]:
 		post("iron", Vector3(x, 0, -2.4), 0.22, 9.0)
-	box("iron", Vector3(0, 10.0, -2.4), Vector3(12.0, 4.6, 0.4))
-	box("light:%s:0.9" % str(plan.get("glow2", "#d85a3a")), Vector3(0, 10.0, -2.15), Vector3(11.4, 4.0, 0.06))
+		tube("iron", [Vector3(x, 0.2, -5.4), Vector3(x, 8.0, -2.6)], 0.09, -1.0, 1, 8)
+	for index in 9:
+		tube("iron", [Vector3(-4.0 + index, 7.5, -2.55), Vector3(-3.5 + index if index < 8 else 4.0, 8.6 if index % 2 else 6.6, -2.55)], 0.05, -1.0, 1, 6)
+	box("iron", Vector3(0, 10.0, -2.4), Vector3(12.0, 4.6, 0.3))
+	box("grate", Vector3(0, 7.45, -1.7), Vector3(12.0, 0.08, 1.1))
+	picture_sign(Vector3(0, 10.0, -2.2), Vector2(11.4, 4.1), 0.75)
 	for index in 5:
-		box("light:#fff0c8:2.6", Vector3(0, 8.8 + index * 0.6, -2.08), Vector3(8.4 - index % 2 * 3.0, 0.22, 0.04))
-	for index in 12:
-		ball("light:#ffd24a:4.0", Vector3(-5.8 + index * 1.05, 12.5, -2.0), Vector3.ONE * 0.24)
-	halo(Vector3(0, 10.0, -1.4), "#ffb06a", 16.0, 0.35)
+		var x := -4.6 + index * 2.3
+		tube("iron", [Vector3(x, 7.5, -1.3), Vector3(x, 7.7, -0.9), Vector3(x, 8.0, -0.85)], 0.04, -1.0, 4, 6)
+		lathe("iron", Vector3(x, 8.0, -0.9), [Vector2(0.06, -0.12), Vector2(0.2, 0.1), Vector2(0.18, 0.1)], Vector3(-35, 0, 0), 14)
+		ball("light:#ffe2b0:4.0", Vector3(x, 8.06, -0.95), Vector3(0.24, 0.1, 0.24))
+		halo(Vector3(x, 8.3, -1.2), "#ffd8a0", 2.6, 0.4)
 
 
 # --- More things that come at the player ---------------------------------------------

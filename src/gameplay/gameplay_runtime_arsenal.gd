@@ -1,4 +1,4 @@
-extends "res://src/gameplay/gameplay_runtime_events.gd"
+extends "res://src/gameplay/gameplay_runtime_sound.gd"
 
 ## Side weapon of each player (see arsenal.gd), the weapon held in view, and the
 ## lit material and special skins of the actors. With no side weapon chosen the
@@ -6,6 +6,8 @@ extends "res://src/gameplay/gameplay_runtime_events.gd"
 
 const Arsenal := preload("res://src/gameplay/arsenal.gd")
 const WeaponModelScript := preload("res://src/scenery/weapon_model.gd")
+## Time to reach each pose, by columns of the sheet: idle, strides, wind-up, strike, recoil, fall.
+const POSE_SECONDS := {8: [0.143, 0.143, 0.143, 0.143, 0.16, 0.09, 0.07, 0.26], 6: [0.143, 0.143, 0.143, 0.16, 0.09, 0.07]}
 const ACTOR_SHADER := preload("res://src/scenery/shaders/actor.gdshader")
 
 # Per player: weapon id, whether it is in hand, rounds put away, spare magazines.
@@ -27,9 +29,10 @@ func _setup_players(requested_count: int) -> void:
 			weapon = "none"
 		var data := Arsenal.WEAPONS[weapon] as Dictionary
 		side_arms.append({"weapon": weapon, "held": false, "stowed": int(data.get("magazine", 0)), "spares": int(data.get("spares", 0))})
-		if data.has("tone") and not audio_players.has("shot_" + weapon):
+		if weapon != "none" and not audio_players.has("shot_" + weapon):
 			var player := _create_audio_player("Sfx_shot_" + weapon, &"Effects")
-			player.stream = ProceduralSfxScript.tone.callv(data.tone)
+			player.volume_db = SHOT_VOLUME
+			player.stream = load(SOUNDS % ("shot_" + weapon)) as AudioStream
 			audio_players["shot_" + weapon] = player
 		if side_labels.size() < 2:
 			var label := _hud_label(Vector2(178.0 if index == 0 else 794.0, 92.0), Vector2(300.0, 24.0), 15, Color("#d8b46a"))
@@ -226,6 +229,44 @@ func _update_support_hud() -> void:
 				(icons[icon] as TextureRect).modulate = Color(str(data.color)) if icon < full else Color(0.18, 0.2, 0.22, 0.36)
 
 
+# --- Hits ----------------------------------------------------------------------
+
+## A burst of droplets, sparks or gold instead of the plain ball.
+func _spawn_impact(at: Vector3, zone: String) -> void:
+	var bloody := zone not in ["armor", "projectile", "pickup"] and int(configuration.get("blood_level", 2)) > 0
+	var toward := (camera_3d.global_position - at).normalized()
+	var hot := {"armor": Color("#ffd28a"), "projectile": Color("#ffb060"), "pickup": Color("#ffe27a")}.get(zone, Color("#f1c267")) as Color
+	if bloody:
+		_burst(at, toward + Vector3.UP * 0.6, Color("#5a0a0e"), 26 + 10 * int(configuration.get("blood_level", 2)), 0.075, 1.0, 3.6, 0.6)
+		_burst(at, toward + Vector3.UP * 0.2, Color(0.25, 0.02, 0.03, 0.28), 7, 0.42, 1.0, 0.8, 0.5)
+	else:
+		_burst(at, toward + Vector3.UP * 0.5, hot, 30, 0.026, 1.8, 5.0, 0.42)
+		_burst(at, Vector3.UP, Color(0.6, 0.57, 0.52, 0.22), 5, 0.5, 1.0, 0.6, 0.7)
+
+
+func _burst(at: Vector3, way: Vector3, color: Color, amount: int, size: float, glow: float, speed: float, seconds: float) -> void:
+	var drops := CPUParticles3D.new()
+	drops.one_shot = true
+	drops.explosiveness = 0.95
+	drops.amount = amount
+	drops.lifetime = seconds
+	drops.lifetime_randomness = 0.4
+	drops.mesh = SetsScript.droplet(color, size, glow)
+	drops.direction = way
+	drops.spread = 42.0
+	drops.initial_velocity_min = speed * 0.3
+	drops.initial_velocity_max = speed
+	# Smoke hangs, drops and sparks fall.
+	drops.gravity = Vector3(0, 0.3 if size > 0.2 else -9.0, 0)
+	drops.scale_amount_min = 0.4
+	drops.scale_amount_max = 1.5
+	drops.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	drops.position = at
+	fx_root.add_child(drops)
+	drops.emitting = true
+	drops.finished.connect(drops.queue_free)
+
+
 # --- Weapon in view ------------------------------------------------------------
 
 func _drop_model(index: int) -> void:
@@ -316,6 +357,35 @@ func light_sprite(sprite: Sprite3D) -> void:
 		material.set_shader_parameter("rim_color", Vector3(tone.r, tone.g, tone.b))
 	sprite.material_override = material
 	sprite.texture_changed.connect(func() -> void: material.set_shader_parameter("sheet", sprite.texture))
+	var motion := motion_path(sprite.texture.resource_path)
+	if ResourceLoader.exists(motion):
+		material.set_shader_parameter("motion", load(motion))
+		material.set_shader_parameter("grid", Vector2(sprite.hframes, sprite.vframes))
+		material.set_shader_parameter("breath", 1.0)
+		material.set_shader_parameter("own", float(sprite.get_instance_id() % 628) * 0.01)
+		sprite.frame_changed.connect(_move_to_pose.bind(sprite, material))
+		_move_to_pose(sprite, material)
+
+
+static func motion_path(sheet: String) -> String:
+	var name := sheet.get_file().get_basename().get_slice("__v2", 0)
+	var folder := sheet.get_base_dir().get_file()
+	return "res://assets/motion/%s.png" % (folder + "_" + name if folder in ["black_tide", "saga_campaigns"] else name)
+
+
+## Glides from the pose on screen to the new one; another direction is shown at once.
+func _move_to_pose(sprite: Sprite3D, material: ShaderMaterial) -> void:
+	var pose := Vector2(sprite.frame_coords)
+	var last: Variant = material.get_shader_parameter("pose")
+	material.set_shader_parameter("pose", pose)
+	material.set_shader_parameter("breath", 0.0 if pose.x == 7.0 else 1.0)
+	if last == null or (last as Vector2).y != pose.y:
+		material.set_shader_parameter("pose_before", pose.x)
+		return
+	material.set_shader_parameter("pose_before", (last as Vector2).x)
+	material.set_shader_parameter("morph", 0.0)
+	# The stride lasts as long as its step in _animate_actor, so walking never stops.
+	sprite.create_tween().tween_property(material, "shader_parameter/morph", 1.0, POSE_SECONDS[sprite.hframes][int(pose.x)])
 
 
 ## A rare creature is worth twice its score.

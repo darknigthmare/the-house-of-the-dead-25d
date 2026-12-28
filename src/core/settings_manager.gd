@@ -21,7 +21,9 @@ const DEFAULTS := {
 	"aim_assist": 0.0,
 	"button_reload": true,
 	"pixel_filter": "sharp",
-	"advanced_graphics": true,
+	# 0 light, 1 normal, 2 full (reflections, volumetric fog, lens).
+	"graphics_quality": 2,
+	"show_fps": false,
 	"show_weapon": true,
 	"p1_weapon": "none",
 	"p2_weapon": "none",
@@ -63,6 +65,9 @@ func get_value(key: String, fallback: Variant = null) -> Variant:
 
 func load_dictionary(data: Dictionary) -> void:
 	values = DEFAULTS.duplicate(true)
+	# Saves from before the three levels only knew on and off.
+	if data.get("advanced_graphics") == false:
+		values.graphics_quality = 1
 	for key in DEFAULTS:
 		if data.has(key):
 			var normalized: Variant = _normalize_value(str(key), data[key])
@@ -80,13 +85,13 @@ func _normalize_value(key: String, value: Variant) -> Variant:
 		"language":
 			var locale := str(value).to_lower()
 			return locale if locale in ["fr", "en"] else null
-		"authentic_ratio", "reduced_flashes", "reduced_shake", "dismemberment", "button_reload", "advanced_graphics", "show_weapon":
+		"authentic_ratio", "reduced_flashes", "reduced_shake", "dismemberment", "button_reload", "show_fps", "show_weapon":
 			return value if typeof(value) == TYPE_BOOL else null
 		"master_volume", "music_volume", "voice_volume", "effects_volume", "interface_volume", "ambience_volume", "aim_assist":
 			return clampf(float(value), 0.0, 1.0) if typeof(value) in [TYPE_INT, TYPE_FLOAT] else null
 		"crosshair_scale":
 			return clampf(float(value), 0.6, 1.8) if typeof(value) in [TYPE_INT, TYPE_FLOAT] else null
-		"blood_level":
+		"blood_level", "graphics_quality":
 			return clampi(int(value), 0, 2) if typeof(value) in [TYPE_INT, TYPE_FLOAT] else null
 		"p1_weapon", "p2_weapon":
 			return str(value) if Arsenal.WEAPONS.has(str(value)) else null
@@ -107,6 +112,9 @@ func _apply_audio() -> void:
 	var master_index := AudioServer.get_bus_index("Master")
 	if master_index >= 0:
 		_set_bus_volume(master_index, float(values.get("master_volume", 0.8)))
+		# A shotgun over a boss theme must not clip.
+		if AudioServer.get_bus_effect_count(master_index) == 0:
+			AudioServer.add_bus_effect(master_index, AudioEffectHardLimiter.new())
 	for bus_name: String in AUDIO_BUS_SETTINGS:
 		var bus_index := _ensure_audio_bus(bus_name)
 		_set_bus_volume(bus_index, float(values.get(AUDIO_BUS_SETTINGS[bus_name], 1.0)))

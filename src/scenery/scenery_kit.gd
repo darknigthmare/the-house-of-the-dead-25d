@@ -4,6 +4,8 @@ extends Node3D
 ## and depth cell, so a set with hundreds of pieces costs a few dozen draw calls.
 
 const MATERIAL_ROOT := "res://assets/environments_v2/materials/%s/%s_%s.png"
+# Drawn by tools/blender/textures.py.
+const PROP_ROOT := "res://assets/materials/%s/%s_%s.png"
 const Arsenal := preload("res://src/gameplay/arsenal.gd")
 const SHADERS := "res://src/scenery/shaders/%s.gdshader"
 # Kept short so no batch is reached by more lamps than the renderer allows.
@@ -34,20 +36,47 @@ const SURFACES := {
 	"grate": ["lab_grated_floor", 0.8, Vector3(1.7, 1.7, 1.7), 0.5, 0.8, 0.2],
 	"brass": ["lab_grimy_glass", 0.6, Vector3(1.75, 1.15, 0.48), 0.85, 0.55, 0.0],
 	"glass": ["lab_grimy_glass", 0.4, Vector3(0.30, 0.42, 0.46), 0.3, 0.22, 0.2],
+	"rubble": ["garden_mud_moss", 0.55, Vector3(1.55, 1.40, 1.45), 0.0, 1.0, 0.1],
 	"rock": ["garden_mud_moss", 0.38, Vector3(0.95, 1.05, 1.15), 0.0, 0.8, 0.55],
 	"reef": ["sewer_slick_stone", 0.24, Vector3(1.15, 1.35, 1.35), 0.0, 0.75, 0.65],
-	"bone": ["mansion_damp_plaster", 0.5, Vector3(1.05, 0.95, 0.76), 0.0, 0.8, 0.1],
-	"rope": ["mansion_oak_door", 3.0, Vector3(1.3, 1.25, 1.1), 0.0, 1.0, 0.0],
-	"cloth": ["mansion_damp_plaster", 0.8, Vector3(0.75, 0.76, 0.74), 0.0, 1.0, 0.3],
 	"oilskin": ["mansion_worn_red_carpet", 0.9, Vector3(0.5, 0.9, 1.5), 0.0, 0.7, 0.2],
 	"coral": ["garden_mud_moss", 0.8, Vector3(3.4, 1.0, 1.05), 0.0, 0.7, 0.2],
-	"weed": ["garden_mud_moss", 1.2, Vector3(0.5, 1.15, 0.65), 0.0, 0.6, 0.3],
-	"sculpture": ["mansion_damp_plaster", 0.34, Vector3(0.70, 0.74, 0.76), 0.0, 0.8, 0.45],
+	"sculpture": ["prop_marble", 0.55, Vector3(0.80, 0.82, 0.80), 0.0, 1.0, 0.45],
+	"bone": ["prop_marble", 1.4, Vector3(1.0, 0.86, 0.62), 0.0, 0.9, 0.1],
+	"cloth": ["prop_weave", 0.9, Vector3(0.85, 0.85, 0.83), 0.0, 1.0, 0.2],
+	"rope": ["prop_straw", 1.1, Vector3(0.95, 0.90, 0.80), 0.0, 1.0, 0.0],
+	"straw": ["prop_straw", 0.8, Vector3(1.05, 1.0, 0.9), 0.0, 1.0, 0.0],
+	"weed": ["prop_leaf", 1.3, Vector3(0.80, 0.95, 0.80), 0.0, 0.8, 0.2],
+	"leaf": ["prop_leaf", 0.8, Vector3(0.75, 0.85, 0.75), 0.0, 0.9, 0.15],
+	"petal": ["prop_meat", 1.1, Vector3(0.85, 0.28, 0.32), 0.0, 1.0, 0.0],
+	"bark": ["prop_bark", 0.8, Vector3(0.95, 0.95, 0.95), 0.0, 1.0, 0.3],
+	"meat": ["prop_meat", 0.7, Vector3(0.62, 0.52, 0.50), 0.0, 0.8, 0.2],
+	"leather": ["prop_leather", 1.6, Vector3(1.0, 1.0, 1.0), 0.0, 1.0, 0.0],
+	"rubber": ["prop_leather", 2.2, Vector3(0.28, 0.32, 0.38), 0.0, 1.1, 0.2],
+	"steel": ["prop_gunmetal", 0.8, Vector3(0.95, 0.98, 1.02), 0.55, 1.0, 0.1],
+	"chrome": ["prop_gunmetal", 0.5, Vector3(1.35, 1.35, 1.38), 0.7, 0.5, 0.05],
+	"copper": ["prop_gunmetal", 0.8, Vector3(1.7, 0.85, 0.50), 0.6, 0.9, 0.0],
+	"ceramic": ["prop_marble", 0.8, Vector3(1.0, 0.94, 0.82), 0.0, 0.45, 0.0],
+	"cardboard": ["prop_cardboard", 0.8, Vector3(1.0, 1.0, 1.0), 0.0, 1.0, 0.0],
+	"flaked": ["prop_paint", 0.5, Vector3(0.75, 0.80, 0.82), 0.3, 1.0, 0.3],
+	"sleeve": ["prop_weave", 0.9, Vector3(0.22, 0.25, 0.30), 0.0, 1.0, 0.0],
+	"shell": ["lab_painted_metal", 0.4, Vector3(2.0, 0.35, 0.25), 0.0, 0.7, 0.0],
+	"scope": ["lab_grimy_glass", 0.4, Vector3(0.20, 0.38, 0.55), 0.3, 0.15, 0.0],
+	"shaftwood": ["mansion_oak_door", 0.9, Vector3(0.9, 0.85, 0.8), 0.0, 1.0, 0.0],
+	"fletch": ["mansion_worn_red_carpet", 0.9, Vector3(1.6, 0.9, 0.7), 0.0, 1.0, 0.0],
+	"ebony": ["mansion_dark_wood_panel", 0.33, Vector3(0.42, 0.38, 0.36), 0.05, 0.45, 0.0],
+	"mattress": ["prop_weave", 0.6, Vector3(0.95, 0.86, 0.70), 0.0, 1.0, 0.0],
+	"specimen": ["prop_meat", 0.8, Vector3(1.5, 1.6, 1.45), 0.0, 0.7, 0.0],
 	"flesh": ["hermit_web_membrane", 0.26, Vector3(0.95, 0.30, 0.26), 0.0, 0.55, 0.3],
 }
+const MODELS := "res://assets/models/%s.glb"
+const HELD_TILES := 5.0
 const PICTURES: Array[String] = ["mansion-exterior", "mansion-hall", "underground-tunnel", "curien-laboratory"]
 const GLASS: Array[String] = ["room", "liquid", "frosted"]
 const VEIN_GLOW := {"flesh": Vector3(0.95, 0.20, 0.05)}
+
+# Light that comes through a material (subsurface scattering).
+const TRANSLUCENT := {"flesh": Vector3(2.6, 0.7, 0.4), "weed": Vector3(0.7, 1.0, 0.3), "leaf": Vector3(0.7, 1.0, 0.3), "petal": Vector3(1.6, 0.5, 0.4), "meat": Vector3(1.0, 0.3, 0.25), "specimen": Vector3(0.7, 0.6, 0.45), "coral": Vector3(1.6, 0.5, 0.4), "sculpture": Vector3(0.6, 0.62, 0.55), "bone": Vector3(0.9, 0.7, 0.45), "cloth": Vector3(0.7, 0.6, 0.45)}
 
 static var _materials: Dictionary = {}
 static var _shapes: Dictionary = {}
@@ -59,6 +88,14 @@ var piece_count: int = 0
 var mirror_level: float = 0.0
 var caustic_zone := Vector4.ZERO
 var caustic_light := Vector2.ZERO
+# Where god rays come from: a point and its radius or, in `ray_open` places, the
+# direction of the moon and the size of its glow.
+var ray_source := Vector4.ZERO
+var ray_color := Color.BLACK
+## A flash has just begun.
+signal thundered
+
+var ray_open: bool = false
 var _xf := Transform3D.IDENTITY
 var _batches: Dictionary = {}
 var _motions: Array[Dictionary] = []
@@ -84,6 +121,8 @@ func _process(delta: float) -> void:
 				(node as Light3D).light_energy = float(motion.base) * (0.86 + 0.1 * sin(phase * 7.0) + 0.06 * sin(phase * 17.3))
 			"lightning":
 				var beat := fmod(phase, 9.0)
+				if beat < fmod(phase - delta * float(motion.speed), 9.0):
+					thundered.emit()
 				(node as Light3D).light_energy = 2.2 * maxf(0.0, 1.0 - beat * 5.0) + 1.4 * maxf(0.0, 1.0 - absf(beat - 0.32) * 9.0)
 
 
@@ -111,22 +150,43 @@ static func shader_material(shader: String, parameters: Dictionary) -> ShaderMat
 	return material
 
 
+static func map_path(texture_set: String, map: String) -> String:
+	return (PROP_ROOT if texture_set.begins_with("prop_") else MATERIAL_ROOT) % [texture_set, texture_set, map]
+
+
+static func _maps(texture_set: String) -> Dictionary:
+	var maps := {}
+	for map: String in ["albedo", "normal", "orm"]:
+		maps[map + "_map"] = load(map_path(texture_set, map))
+	return maps
+
+
 static func surface(id: String) -> Material:
 	if _materials.has(id):
 		return _materials[id]
 	var material: Material
 	if SURFACES.has(id):
 		var data := SURFACES[id] as Array
-		var maps := {}
-		for map: String in ["albedo", "normal", "orm"]:
-			maps[map + "_map"] = load(MATERIAL_ROOT % [data[0], data[0], map])
-		maps.merge({"tiles": data[1], "tint": data[2], "metal": data[3], "roughness_scale": data[4], "wet": data[5], "vein_glow": VEIN_GLOW.get(id, Vector3.ZERO)})
+		var maps := _maps(data[0])
+		maps.merge({"tiles": data[1], "tint": data[2], "metal": data[3], "roughness_scale": data[4], "wet": data[5], "vein_glow": VEIN_GLOW.get(id, Vector3.ZERO), "translucency": TRANSLUCENT.get(id, Vector3.ZERO)})
 		material = shader_material("surface", maps)
+	elif id.begins_with("lacquer:"):
+		# "lacquer:#rrggbb": car paint, dusty and scratched.
+		var paint := Color(id.get_slice(":", 1))
+		var coat := _maps("prop_gunmetal")
+		coat.merge({"tiles": 0.35, "tint": Vector3(paint.r, paint.g, paint.b) * 2.0, "metal": 0.2, "roughness_scale": 0.62, "wet": 0.12})
+		material = shader_material("surface", coat)
+	elif id.begins_with("held:"):
+		# Same surface at the scale of something held in the hand.
+		var close := (surface(id.get_slice(":", 1)) as ShaderMaterial).duplicate() as ShaderMaterial
+		close.set_shader_parameter("tiles", HELD_TILES)
+		close.set_shader_parameter("wet", 0.0)
+		close.set_shader_parameter("self_light", 0.32)
+		material = close
 	elif id.begins_with("finish:"):
 		var finish := Arsenal.finish_material(id)
 		var parameters := finish["values"] as Dictionary
-		for map: String in ["albedo", "normal", "orm"]:
-			parameters[map + "_map"] = load(MATERIAL_ROOT % [finish.texture, finish.texture, map])
+		parameters.merge(_maps(finish.texture))
 		material = shader_material("surface", parameters)
 	elif id == "net":
 		material = shader_material("net", {})
@@ -163,9 +223,12 @@ static func surface_of(texture_set: String) -> Material:
 	return surface("stone")
 
 
-static func set_rain(amount: float) -> void:
-	for id: String in SURFACES:
-		(surface(id) as ShaderMaterial).set_shader_parameter("rain", amount)
+## Rain runs on the walls and pits the puddles; snow settles on what faces the sky.
+static func set_weather(rain: float, snow: float) -> void:
+	for id: String in _materials:
+		if _materials[id] is ShaderMaterial and not (id.begins_with("held:") or id.begins_with("finish:")):
+			_materials[id].set_shader_parameter("rain", rain)
+			_materials[id].set_shader_parameter("snow", snow)
 
 
 # --- Batching ----------------------------------------------------------------
@@ -176,11 +239,63 @@ func _emit(material: String, shape: Array, at: Transform3D) -> void:
 	var world := _xf * at
 	var key := "%s|%d" % [material, floori(world.origin.z / CELL_DEPTH)]
 	if not _batches.has(key):
-		_batches[key] = [PackedVector3Array(), PackedVector3Array(), PackedVector2Array()]
+		_batches[key] = [PackedVector3Array(), PackedVector3Array(), PackedVector2Array(), PackedColorArray()]
 	var batch := _batches[key] as Array
 	batch[0].append_array(world * (shape[0] as PackedVector3Array))
 	batch[1].append_array(Transform3D(world.basis.inverse().transposed(), Vector3.ZERO) * (shape[1] as PackedVector3Array))
 	batch[2].append_array(shape[2] as PackedVector2Array)
+	batch[3].append_array(shape[3] if shape.size() > 3 else _plain(shape[0].size()))
+
+
+## Vertex colours of a piece with neither baked shade nor worn edges.
+static func _plain(count: int) -> PackedColorArray:
+	var colors := PackedColorArray()
+	colors.resize(count)
+	colors.fill(Color.WHITE)
+	return colors
+
+
+## Bevels are worn: their triangles join corners that face different ways.
+static func _wear(normals: PackedVector3Array) -> PackedColorArray:
+	var colors := _plain(normals.size())
+	for index in range(0, normals.size(), 3):
+		if normals[index] != normals[index + 1] or normals[index] != normals[index + 2]:
+			for corner in 3:
+				colors[index + corner].g = 0.35
+	return colors
+
+
+## Model made in Blender (tools/blender), split by kit material.
+static func _model_shapes(id: String) -> Dictionary:
+	var key := "model:" + id
+	if not _shapes.has(key):
+		var shapes := {}
+		var scene := (load(MODELS % id) as PackedScene).instantiate()
+		for instance: MeshInstance3D in scene.find_children("*", "MeshInstance3D", true, false):
+			for part in instance.mesh.get_surface_count():
+				var arrays := instance.mesh.surface_get_arrays(part)
+				var points := PackedVector3Array()
+				var normals := PackedVector3Array()
+				var colors := PackedColorArray()
+				for index: int in arrays[Mesh.ARRAY_INDEX]:
+					points.append(arrays[Mesh.ARRAY_VERTEX][index])
+					normals.append(arrays[Mesh.ARRAY_NORMAL][index])
+					colors.append(arrays[Mesh.ARRAY_COLOR][index])
+				var uvs := PackedVector2Array()
+				uvs.resize(points.size())
+				shapes[instance.mesh.surface_get_material(part).resource_name] = [points, normals, uvs, colors]
+		scene.free()
+		_shapes[key] = shapes
+	return _shapes[key]
+
+
+## `swap` replaces kit materials of the model by others.
+func model(id: String, at: Vector3 = Vector3.ZERO, turn: Vector3 = Vector3.ZERO, size: Vector3 = Vector3.ONE, swap: Dictionary = {}) -> void:
+	var shapes := _model_shapes(id)
+	var pose := _turn(turn, at)
+	pose.basis = pose.basis.scaled_local(size)
+	for material: String in shapes:
+		_emit(swap.get(material, material), shapes[material], pose)
 
 
 func commit(parent: Node3D = self) -> void:
@@ -191,6 +306,7 @@ func commit(parent: Node3D = self) -> void:
 		arrays[Mesh.ARRAY_VERTEX] = batch[0]
 		arrays[Mesh.ARRAY_NORMAL] = batch[1]
 		arrays[Mesh.ARRAY_TEX_UV] = batch[2]
+		arrays[Mesh.ARRAY_COLOR] = batch[3]
 		var mesh := ArrayMesh.new()
 		mesh.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES, arrays)
 		var instance := MeshInstance3D.new()
@@ -298,6 +414,7 @@ static func _box_shape(size: Vector3) -> Array:
 			for sz: float in signs:
 				var s := Vector3(sx, sy, sz)
 				_triangle(shape, [corner.call(0, s), corner.call(1, s), corner.call(2, s)], [facing.call(0, s), facing.call(1, s), facing.call(2, s)], uv)
+	shape.append(_wear(shape[1]))
 	_shapes[key] = shape
 	return shape
 
@@ -517,6 +634,35 @@ func halo(at: Vector3, color: String, size: float, strength: float = 0.5) -> voi
 	_air(quad, Transform3D(Basis.IDENTITY, _xf * at), Color(color), strength, 0, self)
 
 
+## Living fire: three cards of flame, sparks and a glow. No light of its own.
+func flames(at: Vector3, wide: float, high: float, color: String = "#ff8a3a") -> void:
+	for index in 3:
+		var card := MeshInstance3D.new()
+		if not _shapes.has("flame"):
+			var quad := QuadMesh.new()
+			quad.center_offset = Vector3(0, 0.5, 0)
+			_shapes["flame"] = quad
+		card.mesh = _shapes["flame"]
+		card.material_override = _fire()
+		card.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		card.set_meta("air", true)
+		var way := Vector3(rng.randf_range(-0.22, 0.22), 0, rng.randf_range(-0.1, 0.1)) * wide
+		card.transform = Transform3D(Basis.from_scale(Vector3(wide, high * rng.randf_range(0.75, 1.1), 1.0)), _xf * (at + way))
+		add_child(card)
+	spray(at + Vector3(0, high * 0.4, 0), Vector3(wide * 0.3, 0.1, wide * 0.2), {
+		"amount": 12, "lifetime": 1.7, "randomness": 0.8, "direction": Vector3.UP, "spread": 24.0, "gravity": Vector3(0.3, 0.9, 0),
+		"initial_velocity_min": 0.5, "initial_velocity_max": 1.5, "scale_amount_min": 0.4, "scale_amount_max": 1.2,
+		"color": Color(1.0, 0.55, 0.18, 0.9), "size": 0.03, "glow": 3.0,
+	})
+	halo(at + Vector3(0, high * 0.45, 0.2), color, maxf(wide, high) * 3.2, 0.5)
+
+
+static func _fire() -> ShaderMaterial:
+	if not _materials.has("fire"):
+		_materials["fire"] = shader_material("fire", {})
+	return _materials["fire"]
+
+
 ## Lit bulb with its halo and, unless energy is 0, a real light.
 func lamp(at: Vector3, color: String = "#ffb060", energy: float = 3.0, reach: float = 9.0, bulb: float = 0.16) -> void:
 	ball("light:%s:3.0" % color, at, Vector3.ONE * bulb)
@@ -551,6 +697,108 @@ func mist(at: Vector3, size: Vector2, color: String, strength: float = 0.12) -> 
 	_air(plane, Transform3D(Basis.IDENTITY, _xf * at), Color(color), strength, 2, self)
 
 
+# --- Instances and particles ---------------------------------------------------
+
+## Small things by the thousand in one draw call. `rows` are [transform, tint].
+func scatter(mesh: Mesh, parameters: Dictionary, rows: Array) -> void:
+	if rows.is_empty():
+		return
+	var crowd := MultiMesh.new()
+	crowd.transform_format = MultiMesh.TRANSFORM_3D
+	crowd.use_custom_data = true
+	crowd.mesh = mesh
+	crowd.instance_count = rows.size()
+	for index in rows.size():
+		crowd.set_instance_transform(index, rows[index][0])
+		crowd.set_instance_custom_data(index, Color(rows[index][1], rng.randf(), 0, 0))
+	var instance := MultiMeshInstance3D.new()
+	instance.multimesh = crowd
+	instance.material_override = shader_material("clutter", parameters)
+	instance.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	# Too small to matter in a puddle.
+	instance.layers = 2
+	add_child(instance)
+
+
+## Tuft of three bent blades.
+static func grass_mesh() -> Mesh:
+	if not _shapes.has("grass"):
+		var tool := SurfaceTool.new()
+		tool.begin(Mesh.PRIMITIVE_TRIANGLES)
+		for blade in 3:
+			var turn := Basis(Vector3.UP, TAU * blade / 3.0 + 0.4)
+			var lean := 0.10 + blade * 0.07
+			var tip := 1.0 - blade * 0.18
+			var points := [Vector3(-0.035, 0, 0.04), Vector3(0.035, 0, 0.04), Vector3(-0.022, tip * 0.6, 0.04 + lean * 0.4), Vector3(0.022, tip * 0.6, 0.04 + lean * 0.4), Vector3(0, tip, 0.04 + lean * 1.5)]
+			for corner: int in [0, 2, 1, 1, 2, 3, 2, 4, 3]:
+				# Mostly upward: a lawn is lit like the ground it grows from.
+				tool.set_normal((turn * Vector3(0, 0.9, 0.45)).normalized())
+				tool.add_vertex(turn * points[corner])
+		_shapes["grass"] = tool.commit()
+	return _shapes["grass"]
+
+
+## Angular chip, for gravel, plaster and broken wood.
+static func chip_mesh() -> Mesh:
+	if not _shapes.has("chip"):
+		var tool := SurfaceTool.new()
+		tool.begin(Mesh.PRIMITIVE_TRIANGLES)
+		tool.set_smooth_group(-1)
+		var ring := [Vector3(0.5, 0, 0.1), Vector3(0.1, 0, 0.45), Vector3(-0.42, 0, 0.24), Vector3(-0.36, 0, -0.34), Vector3(0.22, 0, -0.42)]
+		for index in 5:
+			for corner: Vector3 in [ring[index], ring[(index + 1) % 5], Vector3(-0.06, 0.42, 0.05)]:
+				tool.add_vertex(corner)
+		tool.generate_normals()
+		_shapes["chip"] = tool.commit()
+	return _shapes["chip"]
+
+
+## Droplets, motes or splashes. Drawn as instances by the renderer.
+func spray(at: Vector3, extents: Vector3, settings: Dictionary) -> CPUParticles3D:
+	var drops := CPUParticles3D.new()
+	drops.position = _xf * at
+	drops.emission_shape = CPUParticles3D.EMISSION_SHAPE_BOX
+	drops.emission_box_extents = extents
+	drops.mesh = droplet(settings.get("color", Color.WHITE), float(settings.get("size", 0.05)), float(settings.get("glow", 1.0)))
+	for key: String in settings:
+		if key not in ["color", "size", "glow"]:
+			drops.set(key, settings[key])
+	drops.preprocess = drops.lifetime
+	drops.layers = 2
+	drops.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	add_child(drops)
+	return drops
+
+
+## Soft round card facing the camera, shared by every particle.
+static func droplet(color: Color, size: float, glow_amount: float = 1.0) -> Mesh:
+	var key := "droplet%s%.3f%.2f" % [color.to_html(), size, glow_amount]
+	if not _shapes.has(key):
+		var fade := GradientTexture2D.new()
+		fade.gradient = Gradient.new()
+		fade.gradient.colors = PackedColorArray([Color.WHITE, Color(1, 1, 1, 0)])
+		fade.width = 32
+		fade.height = 32
+		fade.fill = GradientTexture2D.FILL_RADIAL
+		fade.fill_from = Vector2(0.5, 0.5)
+		fade.fill_to = Vector2(0.5, 0.0)
+		var look := StandardMaterial3D.new()
+		look.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+		look.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		look.billboard_mode = BaseMaterial3D.BILLBOARD_PARTICLES
+		look.vertex_color_use_as_albedo = true
+		look.albedo_texture = fade
+		look.albedo_color = Color(color.r * glow_amount, color.g * glow_amount, color.b * glow_amount, color.a)
+		look.distance_fade_mode = BaseMaterial3D.DISTANCE_FADE_PIXEL_ALPHA
+		look.distance_fade_min_distance = 0.4
+		look.distance_fade_max_distance = 1.6
+		var card := QuadMesh.new()
+		card.size = Vector2.ONE * size
+		card.material = look
+		_shapes[key] = card
+	return _shapes[key]
+
+
 func water(at: Vector3, size: Vector2, parameters: Dictionary = {}) -> void:
 	var plane := PlaneMesh.new()
 	plane.size = size
@@ -558,12 +806,20 @@ func water(at: Vector3, size: Vector2, parameters: Dictionary = {}) -> void:
 	plane.subdivide_depth = clampi(int(size.y * 0.8), 2, 90)
 	var instance := MeshInstance3D.new()
 	instance.mesh = plane
-	instance.position = at
+	instance.transform = _xf * Transform3D(Basis.IDENTITY, at)
 	instance.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
 	instance.material_override = shader_material("water", parameters)
 	instance.layers = 2
 	add_child(instance)
 	var centre := _xf * at
+	# Rough water throws spray on both sides of the lane.
+	if float(parameters.get("chop", 0.25)) >= 0.16:
+		for side: float in [-1.0, 1.0]:
+			spray(Vector3(at.x + side * minf(size.x * 0.32, 13.0), at.y + 0.1, minf(at.z + size.y * 0.3, -10.0)), Vector3(minf(size.x * 0.15, 6.0), 0.1, 12.0), {
+				"amount": 90, "lifetime": 1.5, "randomness": 0.7, "direction": Vector3(-side * 0.3, 1, 0.3), "spread": 22.0,
+				"initial_velocity_min": 2.2, "initial_velocity_max": 5.2, "gravity": Vector3(-1.2, -7.0, 0),
+				"scale_amount_min": 0.4, "scale_amount_max": 1.8, "color": Color(0.70, 0.84, 0.88, 0.34), "size": 0.13,
+			})
 	# Wide water is what mirrors the place; a narrow channel only lights it.
 	if size.x >= 9.0:
 		mirror_level = centre.y

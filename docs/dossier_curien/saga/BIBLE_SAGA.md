@@ -58,6 +58,10 @@ Les annexes suivantes distinguent présence déclarée, base statique, intégrat
 
 Bible de la saga · volume II · novembre 2026
 
+## Actualisation du 27 décembre 2026 — premier lieu de l’extension originale
+
+Le **Poste AMS condamné** (rencontre `oc_encounter_1`) devient la 34e arène. Ses trois plans sont rendus depuis le kit 3D du rail shooter par `tools/arena/render_planes.gd`, sans image générée ni référence à un lieu de la série. Ils sont rangés avec les autres arènes, dans `assets/dossier_curien/saga/ams_post_*.png`, et non au chemin proposé par la file de production. L’extension compte donc **3 ressources sur 130**. Mara Voss et Elias Ward restent à dessiner : la sélection garde 24 combattants.
+
 ## Actualisation du 20 novembre 2026 — six lots et poses de Rikiya
 
 Les sources proposent **24 combattants, 26 parcours Histoire, 33 arènes et 29 épreuves d’archives**. Le sixième lot ajoute **Sous-sols AMS — Escape**, **Annexe — Scarlet Dawn**, **Manoir — Papa’s Palace of Pain** et **Égouts industriels — Zombie Revenge**, après les onze lieux des cinq premiers lots. Chacun possède trois plans peints et garde le sol de combat à 601. Le [rapport des quatre arènes](production/stages_2026-11-20_lot6/RAPPORT.md) précise l’adaptation d’un secteur d’Escape, de l’annexe arcade, du manoir PS3 Extended Cut et des égouts Dreamcast. Le port exact des captures HOTD4 et les autres secteurs restent à préciser.

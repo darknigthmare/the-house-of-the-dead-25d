@@ -81,9 +81,6 @@ func _load_campaign() -> void:
 			environment_asset_library.nodes[node.id] = node.environment
 	for profile: Dictionary in (campaign.actors as Dictionary).values() + (campaign.bosses as Dictionary).values():
 		sprite_sheets.append(load(str(profile.texture)))
-	var latch := _create_audio_player("Sfx_door", &"Effects")
-	latch.stream = ProceduralSfxScript.tone(82.0, 0.42, 0.5, 9.0, 0.62)
-	audio_players["door"] = latch
 	combo_label = _hud_label(Vector2(178.0, 128.0), Vector2(300.0, 30.0), 20, Color("#ffcf7e"))
 
 
@@ -103,7 +100,7 @@ func _build_environment(style: String) -> void:
 	EnvironmentSceneLifecycleScript.clear_immediately(world_root)
 	environment_scene_profile = environment_asset_library.get_scene_profile(current_node_id, style)
 	_set_ambience_for_style(str(environment_scene_profile.style))
-	get_viewport().msaa_3d = Viewport.MSAA_2X
+	_set_quality()
 	# The horizon and the lighthouse beams reach past the arcade corridor.
 	camera_3d.far = 170.0
 	scenery = _take_set(current_node_id)
@@ -128,7 +125,7 @@ func _dress_arcade() -> void:
 			child.material_override = SetsScript.surface_of(str(child.get_meta("material_id", "")))
 		elif child is MeshInstance3D or child is Sprite3D and child.has_meta("environment_prop_id"):
 			child.visible = false
-	get_viewport().msaa_3d = Viewport.MSAA_2X
+	_set_quality()
 	camera_3d.far = 170.0
 	scenery = SetsScript.new()
 	scenery.build(current_node_id, plan)
@@ -136,8 +133,18 @@ func _dress_arcade() -> void:
 	_light_place()
 
 
+func _quality() -> int:
+	return int(configuration.get("graphics_quality", 2))
+
+
+## The light level draws fewer pixels and no smoothing.
+func _set_quality() -> void:
+	get_viewport().msaa_3d = Viewport.MSAA_2X if _quality() > 0 else Viewport.MSAA_DISABLED
+	get_viewport().scaling_3d_scale = 1.0 if _quality() > 0 else 0.67
+
+
 func _light_place() -> void:
-	if LightRigScript.too_slow or DisplayServer.get_name() == "headless" or not bool(configuration.get("advanced_graphics", true)):
+	if LightRigScript.too_slow or DisplayServer.get_name() == "headless" or _quality() < 2:
 		return
 	if light_rig == null:
 		light_rig = LightRigScript.new(camera_3d)
@@ -159,11 +166,6 @@ func _take_set(node_id: String) -> Node3D:
 	return fresh
 
 
-## Five acts share the four chapter themes; the last one keeps the finale.
-func _set_music_for_chapter(index: int) -> void:
-	super._set_music_for_chapter(([0, 1, 2, 0, 3][clampi(index, 0, 4)] as int) if _is_original() else index)
-
-
 func _begin_chapter(index: int) -> void:
 	walk = null
 	_free_airlock()
@@ -182,8 +184,6 @@ func _prepare_sets() -> void:
 			return
 		if node.id != current_node_id and not ready_sets.has(node.id):
 			ready_sets[node.id] = _take_set(str(node.id))
-		# Ambiences are synthesised on first use: do it now, not in a doorway.
-		audio_cue_library.build_stream("ambience_%s" % node.style)
 	for cue_id: String in ["voice_radio_rogan", "voice_radio_curien", "voice_radio_scientist", "voice_radio_g"]:
 		audio_cue_library.build_stream(cue_id)
 
@@ -202,6 +202,7 @@ func _free_airlock() -> void:
 
 func _exit_tree() -> void:
 	_free_ready_sets()
+	get_viewport().scaling_3d_scale = 1.0
 	super._exit_tree()
 
 

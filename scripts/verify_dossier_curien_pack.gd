@@ -164,8 +164,8 @@ func _game_contract(scripts: Dictionary) -> int:
 	_check(profiles.size() == 24, "Mounted code contains the 24 combat profiles")
 	_check(cases.has("curien") and manor_routes.size() == 4, "The manor Chronicle has four routes and is counted once")
 	_check(story_count == 26, "Mounted code has 26 routes: manor + other Chronicles + alternates")
-	_check(stages.size() == 33, "Mounted code contains 33 arenas")
-	for prefix in ["zr_train", "creeping_flesh", "tower_canal", "strength_colosseum", "fool_enclosure", "sun_bio", "hangedman_roof", "hermit_dome", "prelude_square", "overkill_hospital", "zr_chemical_plant", "ams_underground", "scarlet_annex", "overkill_papa", "zr_sewage"]:
+	_check(stages.size() == 34, "Mounted code contains 34 arenas")
+	for prefix in ["zr_train", "creeping_flesh", "tower_canal", "strength_colosseum", "fool_enclosure", "sun_bio", "hangedman_roof", "hermit_dome", "prelude_square", "overkill_hospital", "zr_chemical_plant", "ams_underground", "scarlet_annex", "overkill_papa", "zr_sewage", "ams_post"]:
 		for plane in ["back", "mid", "front"]:
 			var path := "res://assets/dossier_curien/saga/%s_%s.png" % [prefix, plane]
 			_check(ResourceLoader.exists(path, "Texture2D") and ResourceLoader.load(path, "Texture2D") is Texture2D, "Mounted arena plane loads: " + path)
